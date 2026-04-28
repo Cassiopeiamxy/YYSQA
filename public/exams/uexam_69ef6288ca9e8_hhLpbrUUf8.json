@@ -1,0 +1,4683 @@
+{
+  "id": "uexam_69ef6288ca9e8_hhLpbrUUf8",
+  "title": "基础知识考前冲刺一",
+  "sourceUrl": "https://appa8aiyxhk5189.h5.tcm.xiaoeknow.com/xe.exam.question_list/1.0.0?app_id=appA8AIyXhk5189&content_app_id=&exam_id=ex_66c6daa51c114_8VdQUf5C&uexam_id=uexam_69ef6288ca9e8_hhLpbrUUf8&is_analysis_page=1",
+  "sourceConfUrl": "https://appa8aiyxhk5189.h5.tcm.xiaoeknow.com/xe.exam.result.conf/1.0.0?exam_id=ex_66c6daa51c114_8VdQUf5C&app_id=appA8AIyXhk5189",
+  "sourceNote": "import",
+  "importedAt": "2026-04-27T13:53:31.389Z",
+  "questions": [
+    {
+      "id": "qs_66c6da8806752_ml4C2hSX0A2",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 1,
+      "stem": "<p>母乳免疫物质不包括()</p>",
+      "stemText": "母乳免疫物质不包括()",
+      "options": [
+        {
+          "id": "op_900066c6da87ef74d_S70T",
+          "text": "<p>白细胞</p>",
+          "textPlain": "白细胞",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87ef79e_Zwsc",
+          "text": "<p>抗体</p>",
+          "textPlain": "抗体",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87ef7e9_AGbc",
+          "text": "<p>免疫蛋白</p>",
+          "textPlain": "免疫蛋白",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87ef83a_aCd9",
+          "text": "<p>脂肪酸</p>",
+          "textPlain": "脂肪酸",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87ef83a_aCd9"
+      ],
+      "correctAnswer": "op_900066c6da87ef83a_aCd9",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da88066fb_ErtXKZWZ0A3",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 2,
+      "stem": "<p>蛋白质功效比值是评价蛋白质()的指标</p>",
+      "stemText": "蛋白质功效比值是评价蛋白质()的指标",
+      "options": [
+        {
+          "id": "op_900066c6da87ef971_ACxw",
+          "text": "<p>消化率</p>",
+          "textPlain": "消化率",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87ef9bf_5uON",
+          "text": "<p>真消化率</p>",
+          "textPlain": "真消化率",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87efa0a_Qhzb",
+          "text": "<p>转化率</p>",
+          "textPlain": "转化率",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87efa37_Yq8N",
+          "text": "<p>利用率</p>",
+          "textPlain": "利用率",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87efa37_Yq8N"
+      ],
+      "correctAnswer": "op_900066c6da87efa37_Yq8N",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da88066a6_eCj48fz70A4",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 3,
+      "stem": "<p>膳食纤维每天摄入量以()g为宜</p>",
+      "stemText": "膳食纤维每天摄入量以()g为宜",
+      "options": [
+        {
+          "id": "op_900066c6da87efb5a_UJzO",
+          "text": "<p>5--10</p>",
+          "textPlain": "5--10",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87efbaa_5SM8",
+          "text": "<p>10--15</p>",
+          "textPlain": "10--15",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87efbf6_B27f",
+          "text": "<p>25--30</p>",
+          "textPlain": "25--30",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87efc41_itbx",
+          "text": "<p>10--20</p>",
+          "textPlain": "10--20",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87efbf6_B27f"
+      ],
+      "correctAnswer": "op_900066c6da87efbf6_B27f",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8806654_aj0QZM4s0A5",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 4,
+      "stem": "<p>膳食中每天饱和脂肪酸摄入能量应占总能量的()</p>",
+      "stemText": "膳食中每天饱和脂肪酸摄入能量应占总能量的()",
+      "options": [
+        {
+          "id": "op_900066c6da87efd49_jhpM",
+          "text": "<p>0.05</p>",
+          "textPlain": "0.05",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87efd97_gogE",
+          "text": "<p>0.1</p>",
+          "textPlain": "0.1",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87efde7_ykoy",
+          "text": "<p>0.15</p>",
+          "textPlain": "0.15",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87efe1e_1Ymm",
+          "text": "<p>0.3</p>",
+          "textPlain": "0.3",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87efd97_gogE"
+      ],
+      "correctAnswer": "op_900066c6da87efd97_gogE",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da88065ca_CSBcQKyi0A6",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 5,
+      "stem": "<p>食物能量按由大到小的次序排列，正确的是()</p>",
+      "stemText": "食物能量按由大到小的次序排列，正确的是()",
+      "options": [
+        {
+          "id": "op_900066c6da87eff26_BvdX",
+          "text": "<p>60g淀粉&gt;30g花生油&gt;60g小米&gt;60g番茄</p>",
+          "textPlain": "60g淀粉&gt;30g花生油&gt;60g小米&gt;60g番茄",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87eff79_hIh5",
+          "text": "<p>60g淀粉&gt;30g花生油&gt;60g番茄&gt;60g小米</p>",
+          "textPlain": "60g淀粉&gt;30g花生油&gt;60g番茄&gt;60g小米",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87effc5_atWW",
+          "text": "<p>30g花生油&gt;60g淀粉&gt;60g番茄&gt;60g小米</p>",
+          "textPlain": "30g花生油&gt;60g淀粉&gt;60g番茄&gt;60g小米",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f0011_HM9o",
+          "text": "<p>30g花生油&gt;60g淀粉&gt;60g小米&gt;60g番茄</p>",
+          "textPlain": "30g花生油&gt;60g淀粉&gt;60g小米&gt;60g番茄",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87f0011_HM9o"
+      ],
+      "correctAnswer": "op_900066c6da87f0011_HM9o",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8806571_7LzYuy1P0A7",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 6,
+      "stem": "<p>低温储存食品的原理主要是低温可以()</p>",
+      "stemText": "低温储存食品的原理主要是低温可以()",
+      "options": [
+        {
+          "id": "op_900066c6da87f0114_bkPE",
+          "text": "<p>利用低温抑制微生物的生长繁殖</p>",
+          "textPlain": "利用低温抑制微生物的生长繁殖",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87f0160_sPy8",
+          "text": "<p>杀灭所有的微生物</p>",
+          "textPlain": "杀灭所有的微生物",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f01b5_HVQy",
+          "text": "<p>停止酶的活动</p>",
+          "textPlain": "停止酶的活动",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f0207_ImEO",
+          "text": "<p>去除食品中的杂质</p>",
+          "textPlain": "去除食品中的杂质",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87f0114_bkPE"
+      ],
+      "correctAnswer": "op_900066c6da87f0114_bkPE",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da880651b_ePKn55cZ0A8",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 7,
+      "stem": "<p>学龄前儿童是指()岁的儿童</p>",
+      "stemText": "学龄前儿童是指()岁的儿童",
+      "options": [
+        {
+          "id": "op_900066c6da87f0312_q8Rr",
+          "text": "<p>3--12</p>",
+          "textPlain": "3--12",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f0360_no73",
+          "text": "<p>6--12</p>",
+          "textPlain": "6--12",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f03aa_yQmd",
+          "text": "<p>3--6</p>",
+          "textPlain": "3--6",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87f03f5_l3tI",
+          "text": "<p>3--18</p>",
+          "textPlain": "3--18",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87f03aa_yQmd"
+      ],
+      "correctAnswer": "op_900066c6da87f03aa_yQmd",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da88064ca_tZpjrL0i0A9",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 8,
+      "stem": "<p>下列哪类食物是最经济的能量来源()</p>",
+      "stemText": "下列哪类食物是最经济的能量来源()",
+      "options": [
+        {
+          "id": "op_900066c6da87f0507_p2Gf",
+          "text": "<p>蔬菜水果类</p>",
+          "textPlain": "蔬菜水果类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f0553_xg3x",
+          "text": "<p>畜禽类</p>",
+          "textPlain": "畜禽类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f059b_i055",
+          "text": "<p>蛋奶类</p>",
+          "textPlain": "蛋奶类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f05e4_w9tu",
+          "text": "<p>粮谷类</p>",
+          "textPlain": "粮谷类",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87f05e4_w9tu"
+      ],
+      "correctAnswer": "op_900066c6da87f05e4_w9tu",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da880647b_aSlUtl4l0A10",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 9,
+      "stem": "<p>蔬菜不正确的烹调加工方法()</p>",
+      "stemText": "蔬菜不正确的烹调加工方法()",
+      "options": [
+        {
+          "id": "op_900066c6da87f06fe_h6pj",
+          "text": "<p>现吃现炒</p>",
+          "textPlain": "现吃现炒",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f074c_zvhS",
+          "text": "<p>先泡后洗</p>",
+          "textPlain": "先泡后洗",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87f0795_MhEL",
+          "text": "<p>现炒现切</p>",
+          "textPlain": "现炒现切",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f07dd_giGi",
+          "text": "<p>急火快炒</p>",
+          "textPlain": "急火快炒",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87f074c_zvhS"
+      ],
+      "correctAnswer": "op_900066c6da87f074c_zvhS",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da880642e_zgnNx7DG0A11",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 10,
+      "stem": "<p>巴氏灭菌法能用于以下哪种()</p>",
+      "stemText": "巴氏灭菌法能用于以下哪种()",
+      "options": [
+        {
+          "id": "op_900066c6da87f08d9_HmCw",
+          "text": "<p>罐头</p>",
+          "textPlain": "罐头",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f0924_xPWA",
+          "text": "<p>乳酪</p>",
+          "textPlain": "乳酪",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f096c_prwQ",
+          "text": "<p>鲜奶</p>",
+          "textPlain": "鲜奶",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87f09b5_WMu4",
+          "text": "<p>饮料</p>",
+          "textPlain": "饮料",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87f096c_prwQ"
+      ],
+      "correctAnswer": "op_900066c6da87f096c_prwQ",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da88063cc_WZnUxK3T0A12",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 11,
+      "stem": "<p>牛奶中碳水化合物的存在形式为()</p>",
+      "stemText": "牛奶中碳水化合物的存在形式为()",
+      "options": [
+        {
+          "id": "op_900066c6da87f0aca_QqQl",
+          "text": "<p>葡萄糖</p>",
+          "textPlain": "葡萄糖",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f0b18_sK3h",
+          "text": "<p>糖原</p>",
+          "textPlain": "糖原",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f0b64_TCPA",
+          "text": "<p>乳糖</p>",
+          "textPlain": "乳糖",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87f0bae_I6Be",
+          "text": "<p>半乳糖</p>",
+          "textPlain": "半乳糖",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87f0b64_TCPA"
+      ],
+      "correctAnswer": "op_900066c6da87f0b64_TCPA",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da880636f_NCbAAS5h0A13",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 12,
+      "stem": "<p>脂肪大部分在()吸收</p>",
+      "stemText": "脂肪大部分在()吸收",
+      "options": [
+        {
+          "id": "op_900066c6da87f0caa_AaHC",
+          "text": "<p>大肠</p>",
+          "textPlain": "大肠",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f0d00_gWc9",
+          "text": "<p>肝脏</p>",
+          "textPlain": "肝脏",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f0d4f_0zPo",
+          "text": "<p>小肠</p>",
+          "textPlain": "小肠",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87f0d99_7for",
+          "text": "<p>胃</p>",
+          "textPlain": "胃",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87f0d4f_0zPo"
+      ],
+      "correctAnswer": "op_900066c6da87f0d4f_0zPo",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da880631d_xLpgdLZp0A14",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 13,
+      "stem": "<p>进行气体交换的场所是()</p>",
+      "stemText": "进行气体交换的场所是()",
+      "options": [
+        {
+          "id": "op_900066c6da87f0ead_HlSQ",
+          "text": "<p>气管</p>",
+          "textPlain": "气管",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f0efa_S8tl",
+          "text": "<p>鼻</p>",
+          "textPlain": "鼻",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f0f43_7zcv",
+          "text": "<p>咽</p>",
+          "textPlain": "咽",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f0f8a_YjKp",
+          "text": "<p>肺</p>",
+          "textPlain": "肺",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87f0f8a_YjKp"
+      ],
+      "correctAnswer": "op_900066c6da87f0f8a_YjKp",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da88062ad_ZHsh8L1d0A15",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 14,
+      "stem": "<p>正常人的血浆PH值为()</p>",
+      "stemText": "正常人的血浆PH值为()",
+      "options": [
+        {
+          "id": "op_900066c6da87f1084_Lnua",
+          "text": "<p>5.35-6.35</p>",
+          "textPlain": "5.35-6.35",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f10d0_C3dZ",
+          "text": "<p>6.35-7.35</p>",
+          "textPlain": "6.35-7.35",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f1118_vsxk",
+          "text": "<p>7.35-7.45</p>",
+          "textPlain": "7.35-7.45",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87f1160_baMp",
+          "text": "<p>7.45-7.85</p>",
+          "textPlain": "7.45-7.85",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87f1118_vsxk"
+      ],
+      "correctAnswer": "op_900066c6da87f1118_vsxk",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da880624c_wvwN526t0A16",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 15,
+      "stem": "<p>正常每人早/中/晚餐各占一天总能量是()</p>",
+      "stemText": "正常每人早/中/晚餐各占一天总能量是()",
+      "options": [
+        {
+          "id": "op_900066c6da87f1281_R8lN",
+          "text": "<p>早餐30%，午餐50%，晚餐20%</p>",
+          "textPlain": "早餐30%，午餐50%，晚餐20%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f12d0_MYJo",
+          "text": "<p>早餐20%，午餐60%，晚餐20%</p>",
+          "textPlain": "早餐20%，午餐60%，晚餐20%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f131c_HtJS",
+          "text": "<p>早餐20%，午餐50%，晚餐30%</p>",
+          "textPlain": "早餐20%，午餐50%，晚餐30%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f1368_0E3J",
+          "text": "<p>早餐30%，午餐40%，晚餐30%</p>",
+          "textPlain": "早餐30%，午餐40%，晚餐30%",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87f1368_0E3J"
+      ],
+      "correctAnswer": "op_900066c6da87f1368_0E3J",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da88061ea_6lyH1KO30A17",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 16,
+      "stem": "<p>n-3系列脂肪酸是()分类</p>",
+      "stemText": "n-3系列脂肪酸是()分类",
+      "options": [
+        {
+          "id": "op_900066c6da87f1468_XWXF",
+          "text": "<p>按脂肪酸碳链长度</p>",
+          "textPlain": "按脂肪酸碳链长度",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f14b6_OXg4",
+          "text": "<p>按脂肪酸饱和程度</p>",
+          "textPlain": "按脂肪酸饱和程度",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f150b_6dOZ",
+          "text": "<p>按第一个双键的位置</p>",
+          "textPlain": "按第一个双键的位置",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87f157d_ngID",
+          "text": "<p>按胆固醇的数量</p>",
+          "textPlain": "按胆固醇的数量",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87f150b_6dOZ"
+      ],
+      "correctAnswer": "op_900066c6da87f150b_6dOZ",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8806194_ksq2l2PU0A18",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 17,
+      "stem": "<p>维生素E中，以()的生物活性最高</p>",
+      "stemText": "维生素E中，以()的生物活性最高",
+      "options": [
+        {
+          "id": "op_900066c6da87f16cd_P96u",
+          "text": "<p>β-生育酚</p>",
+          "textPlain": "β-生育酚",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f171b_fyiY",
+          "text": "<p>y-生育酚</p>",
+          "textPlain": "y-生育酚",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f1764_jVYM",
+          "text": "<p>a-生育酚</p>",
+          "textPlain": "a-生育酚",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87f17ae_GjLr",
+          "text": "<p>a-三烯生育酚</p>",
+          "textPlain": "a-三烯生育酚",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87f1764_jVYM"
+      ],
+      "correctAnswer": "op_900066c6da87f1764_jVYM",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8806135_KcIWW4IH0A19",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 18,
+      "stem": "<p>必需脂肪酸是指()</p>",
+      "stemText": "必需脂肪酸是指()",
+      "options": [
+        {
+          "id": "op_900066c6da87f18c2_i8uw",
+          "text": "<p>单不饱和脂肪酸</p>",
+          "textPlain": "单不饱和脂肪酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f190e_ASKw",
+          "text": "<p>n-3系统脂肪酸</p>",
+          "textPlain": "n-3系统脂肪酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f1958_Tund",
+          "text": "<p>人体不可缺少而体内又不能合成的脂肪酸</p>",
+          "textPlain": "人体不可缺少而体内又不能合成的脂肪酸",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87f19d2_Xyf5",
+          "text": "<p>n-6系统脂肪酸</p>",
+          "textPlain": "n-6系统脂肪酸",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87f1958_Tund"
+      ],
+      "correctAnswer": "op_900066c6da87f1958_Tund",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da88060cf_4ZXKSA8m0A20",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 19,
+      "stem": "<p>以下对食物热效应的解释哪项不正确()</p>",
+      "stemText": "以下对食物热效应的解释哪项不正确()",
+      "options": [
+        {
+          "id": "op_900066c6da87f1aef_tSQ7",
+          "text": "<p>过去称食物特殊动力作用</p>",
+          "textPlain": "过去称食物特殊动力作用",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f1b3e_WYm2",
+          "text": "<p>因摄食而引起的能量额外消耗</p>",
+          "textPlain": "因摄食而引起的能量额外消耗",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f1b8a_sBEu",
+          "text": "<p>这种额外能量消耗伴有体温升高</p>",
+          "textPlain": "这种额外能量消耗伴有体温升高",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f1bd5_tYY2",
+          "text": "<p>这种额外能量消耗与摄食无关</p>",
+          "textPlain": "这种额外能量消耗与摄食无关",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87f1bd5_tYY2"
+      ],
+      "correctAnswer": "op_900066c6da87f1bd5_tYY2",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da880607d_iSRiircd0A21",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 20,
+      "stem": "<p>下列解释诚实守信的说法哪一种是错误的()</p>",
+      "stemText": "下列解释诚实守信的说法哪一种是错误的()",
+      "options": [
+        {
+          "id": "op_900066c6da87f1cd2_Jl9R",
+          "text": "<p>不讲假话，不歪曲事实</p>",
+          "textPlain": "不讲假话，不歪曲事实",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f1d32_KKQ1",
+          "text": "<p>投机取巧，趁机捞点便宜</p>",
+          "textPlain": "投机取巧，趁机捞点便宜",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87f1d4f_iMPI",
+          "text": "<p>讲信誉，重信用</p>",
+          "textPlain": "讲信誉，重信用",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f1d99_qbU5",
+          "text": "<p>在职业上履行自己承担的义务</p>",
+          "textPlain": "在职业上履行自己承担的义务",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87f1d32_KKQ1"
+      ],
+      "correctAnswer": "op_900066c6da87f1d32_KKQ1",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8806008_dQWOZxkf0A22",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 21,
+      "stem": "<p>中国营养学会推荐我国居民的碳水化合物的膳食供给量应占总能量的()</p>",
+      "stemText": "中国营养学会推荐我国居民的碳水化合物的膳食供给量应占总能量的()",
+      "options": [
+        {
+          "id": "op_900066c6da87f1eca_JhMP",
+          "text": "<p>45%-50%</p>",
+          "textPlain": "45%-50%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f1f18_122z",
+          "text": "<p>70%以上</p>",
+          "textPlain": "70%以上",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f1f6a_eeg3",
+          "text": "<p>50%-65%</p>",
+          "textPlain": "50%-65%",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87f1fc6_VaSz",
+          "text": "<p>30%以下</p>",
+          "textPlain": "30%以下",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87f1f6a_eeg3"
+      ],
+      "correctAnswer": "op_900066c6da87f1f6a_eeg3",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8805fc1_HYwPf7GF0A23",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 22,
+      "stem": "<p>谷类中的碳水化合物主要是()</p>",
+      "stemText": "谷类中的碳水化合物主要是()",
+      "options": [
+        {
+          "id": "op_900066c6da87f2169_cXtj",
+          "text": "<p>葡萄糖</p>",
+          "textPlain": "葡萄糖",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f21ce_KJqx",
+          "text": "<p>纤维素</p>",
+          "textPlain": "纤维素",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f222c_88C7",
+          "text": "<p>淀粉</p>",
+          "textPlain": "淀粉",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87f2289_CROm",
+          "text": "<p>果糖</p>",
+          "textPlain": "果糖",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87f222c_88C7"
+      ],
+      "correctAnswer": "op_900066c6da87f222c_88C7",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8805f71_cmTMbLx00A24",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 23,
+      "stem": "<p>引起食物腐败的主要原因()</p>",
+      "stemText": "引起食物腐败的主要原因()",
+      "options": [
+        {
+          "id": "op_900066c6da87f23fa_nuAF",
+          "text": "<p>水</p>",
+          "textPlain": "水",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f2449_WLX2",
+          "text": "<p>微生物</p>",
+          "textPlain": "微生物",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87f2493_3ubL",
+          "text": "<p>氧气</p>",
+          "textPlain": "氧气",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f24dc_27I7",
+          "text": "<p>湿度</p>",
+          "textPlain": "湿度",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87f2449_WLX2"
+      ],
+      "correctAnswer": "op_900066c6da87f2449_WLX2",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8805f23_dctLn7tz0A25",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 24,
+      "stem": "<p>下列哪项属于社会主义道德基本规范()</p>",
+      "stemText": "下列哪项属于社会主义道德基本规范()",
+      "options": [
+        {
+          "id": "op_900066c6da87f2637_JnM3",
+          "text": "<p>爱岗敬业</p>",
+          "textPlain": "爱岗敬业",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87f2689_pB3B",
+          "text": "<p>职业道德</p>",
+          "textPlain": "职业道德",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f26df_tm6j",
+          "text": "<p>实用主义</p>",
+          "textPlain": "实用主义",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f272d_asp8",
+          "text": "<p>个人利益为先</p>",
+          "textPlain": "个人利益为先",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87f2637_JnM3"
+      ],
+      "correctAnswer": "op_900066c6da87f2637_JnM3",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8805ed6_7gmv1kjD0A26",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 25,
+      "stem": "<p>主要参与能量代谢的维生素包括()</p>",
+      "stemText": "主要参与能量代谢的维生素包括()",
+      "options": [
+        {
+          "id": "op_900066c6da87f2857_qXrm",
+          "text": "<p>维生素A</p>",
+          "textPlain": "维生素A",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f28a3_O9e4",
+          "text": "<p>B族维生素</p>",
+          "textPlain": "B族维生素",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87f28ed_zepJ",
+          "text": "<p>维生素</p>",
+          "textPlain": "维生素",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f2944_0Dz6",
+          "text": "<p>维生素E</p>",
+          "textPlain": "维生素E",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87f28a3_O9e4"
+      ],
+      "correctAnswer": "op_900066c6da87f28a3_O9e4",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8805e88_pLqNXxv00A27",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 26,
+      "stem": "<p>制作香肠时，在加入亚硝酸盐时加入维生素C，是为了()</p>",
+      "stemText": "制作香肠时，在加入亚硝酸盐时加入维生素C，是为了()",
+      "options": [
+        {
+          "id": "op_900066c6da87f2a5f_2934",
+          "text": "<p>增加鲜味</p>",
+          "textPlain": "增加鲜味",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f2ab2_zMht",
+          "text": "<p>防止蛋白质变质</p>",
+          "textPlain": "防止蛋白质变质",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f2afe_JUwc",
+          "text": "<p>阻止转换成亚硝酸胺</p>",
+          "textPlain": "阻止转换成亚硝酸胺",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87f2b52_T1GN",
+          "text": "<p>防止香肠腐败变质</p>",
+          "textPlain": "防止香肠腐败变质",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87f2afe_JUwc"
+      ],
+      "correctAnswer": "op_900066c6da87f2afe_JUwc",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8805e38_PekFw2BG0A28",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 27,
+      "stem": "<p>除()外，没有一种食品能够满足人体的所有需要</p>",
+      "stemText": "除()外，没有一种食品能够满足人体的所有需要",
+      "options": [
+        {
+          "id": "op_900066c6da87f2c90_m6I9",
+          "text": "<p>猪肉</p>",
+          "textPlain": "猪肉",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f2cdd_s055",
+          "text": "<p>母乳</p>",
+          "textPlain": "母乳",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87f2d14_MFhL",
+          "text": "<p>燕麦</p>",
+          "textPlain": "燕麦",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f2d5c_jlC3",
+          "text": "<p>牛奶</p>",
+          "textPlain": "牛奶",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87f2cdd_s055"
+      ],
+      "correctAnswer": "op_900066c6da87f2cdd_s055",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8805de0_gVytydsw0A29",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 28,
+      "stem": "<p>中国营养学会推荐成人脂肪摄入量应控制在总能量的()</p>",
+      "stemText": "中国营养学会推荐成人脂肪摄入量应控制在总能量的()",
+      "options": [
+        {
+          "id": "op_900066c6da87f2e5e_hhq5",
+          "text": "<p>0.45</p>",
+          "textPlain": "0.45",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f2eaa_P2XH",
+          "text": "<p>25%~30%</p>",
+          "textPlain": "25%~30%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f2ef2_PpoR",
+          "text": "<p>20%以下</p>",
+          "textPlain": "20%以下",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f2f39_Lqkd",
+          "text": "<p>20%~30%</p>",
+          "textPlain": "20%~30%",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87f2f39_Lqkd"
+      ],
+      "correctAnswer": "op_900066c6da87f2f39_Lqkd",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8805d2b_wx5f9n7C0A30",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 29,
+      "stem": "<p>EAR值和RNI值换算公式()</p>",
+      "stemText": "EAR值和RNI值换算公式()",
+      "options": [
+        {
+          "id": "op_900066c6da87f306a_GMEz",
+          "text": "<p>RNI=EAR+2SD</p>",
+          "textPlain": "RNI=EAR+2SD",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87f30b7_zdYZ",
+          "text": "<p>RNI=EAR-SD</p>",
+          "textPlain": "RNI=EAR-SD",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f3109_tGiJ",
+          "text": "<p>RNI=EAR+SD</p>",
+          "textPlain": "RNI=EAR+SD",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f315c_wAl6",
+          "text": "<p>RNI=ER-ZSD</p>",
+          "textPlain": "RNI=ER-ZSD",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87f306a_GMEz"
+      ],
+      "correctAnswer": "op_900066c6da87f306a_GMEz",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8805cd9_QaNQFR2a0A31",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 30,
+      "stem": "<p>学龄儿童膳食中推荐的脂肪供能比是()</p>",
+      "stemText": "学龄儿童膳食中推荐的脂肪供能比是()",
+      "options": [
+        {
+          "id": "op_900066c6da87f3265_a3Qs",
+          "text": "<p>20%~25%</p>",
+          "textPlain": "20%~25%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f32af_FQc1",
+          "text": "<p>20%~30%</p>",
+          "textPlain": "20%~30%",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87f32f9_8eEh",
+          "text": "<p>30%~35%</p>",
+          "textPlain": "30%~35%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f3340_dJUF",
+          "text": "<p>35%~40%</p>",
+          "textPlain": "35%~40%",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87f32af_FQc1"
+      ],
+      "correctAnswer": "op_900066c6da87f32af_FQc1",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8805c71_3Uj7AgYM0A32",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 31,
+      "stem": "<p>下列哪种食物的消毒不适合于用巴氏消毒法()</p>",
+      "stemText": "下列哪种食物的消毒不适合于用巴氏消毒法()",
+      "options": [
+        {
+          "id": "op_900066c6da87f3465_LZ66",
+          "text": "<p>鲜奶</p>",
+          "textPlain": "鲜奶",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f34b3_jbGK",
+          "text": "<p>果汁</p>",
+          "textPlain": "果汁",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f34e6_5n0I",
+          "text": "<p>肉类罐头食品</p>",
+          "textPlain": "肉类罐头食品",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87f3535_j1q2",
+          "text": "<p>葡萄酒</p>",
+          "textPlain": "葡萄酒",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87f34e6_5n0I"
+      ],
+      "correctAnswer": "op_900066c6da87f34e6_5n0I",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8805c20_Nli9iQOo0A33",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 32,
+      "stem": "<p>不是膳食纤维特性的是()</p>",
+      "stemText": "不是膳食纤维特性的是()",
+      "options": [
+        {
+          "id": "op_900066c6da87f3635_wRD4",
+          "text": "<p>吸水作用</p>",
+          "textPlain": "吸水作用",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f3683_ARiv",
+          "text": "<p>供能作用</p>",
+          "textPlain": "供能作用",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87f36cd_fERO",
+          "text": "<p>黏滞作用</p>",
+          "textPlain": "黏滞作用",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f3717_TOou",
+          "text": "<p>阳离子交换作用</p>",
+          "textPlain": "阳离子交换作用",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f3761_TX2z",
+          "text": "<p>细菌发酵作用</p>",
+          "textPlain": "细菌发酵作用",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87f3683_ARiv"
+      ],
+      "correctAnswer": "op_900066c6da87f3683_ARiv",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8805be9_j1hpedlY0A34",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 33,
+      "stem": "<p>怀孕前体重较轻，指数小于18.5的孕妇，怀孕期间增加的体重范围Kg</p>",
+      "stemText": "怀孕前体重较轻，指数小于18.5的孕妇，怀孕期间增加的体重范围Kg",
+      "options": [
+        {
+          "id": "op_900066c6da87f3868_74ly",
+          "text": "<p>6-6.8</p>",
+          "textPlain": "6-6.8",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f38df_9FF7",
+          "text": "<p>8-9.0</p>",
+          "textPlain": "8-9.0",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f392f_R3Xl",
+          "text": "<p>12.5-18</p>",
+          "textPlain": "12.5-18",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f399b_UOBp",
+          "text": "<p>45612</p>",
+          "textPlain": "45612",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87f399b_UOBp"
+      ],
+      "correctAnswer": "op_900066c6da87f399b_UOBp",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8805b9c_R9JG7ZIY0A35",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 34,
+      "stem": "<p>丁基羟基茴香醚属于什么食品添加剂()</p>",
+      "stemText": "丁基羟基茴香醚属于什么食品添加剂()",
+      "options": [
+        {
+          "id": "op_900066c6da87f3aab_ikH6",
+          "text": "<p>防腐剂</p>",
+          "textPlain": "防腐剂",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f3af6_jKlQ",
+          "text": "<p>发色剂</p>",
+          "textPlain": "发色剂",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f3b41_uaPE",
+          "text": "<p>抗氧化剂</p>",
+          "textPlain": "抗氧化剂",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87f3b8e_vQCD",
+          "text": "<p>食品强化剂</p>",
+          "textPlain": "食品强化剂",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87f3b41_uaPE"
+      ],
+      "correctAnswer": "op_900066c6da87f3b41_uaPE",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8805b4b_574ke08C0A36",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 35,
+      "stem": "<p>血清和血浆的区别()</p>",
+      "stemText": "血清和血浆的区别()",
+      "options": [
+        {
+          "id": "op_900066c6da87f3c91_o6ax",
+          "text": "<p>血清含纤维蛋白原</p>",
+          "textPlain": "血清含纤维蛋白原",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f3cb5_D4rp",
+          "text": "<p>血浆含纤维蛋白原</p>",
+          "textPlain": "血浆含纤维蛋白原",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87f3d02_jkCP",
+          "text": "<p>血清含有血细胞</p>",
+          "textPlain": "血清含有血细胞",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f3d58_9Qju",
+          "text": "<p>血浆含有血细胞</p>",
+          "textPlain": "血浆含有血细胞",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87f3cb5_D4rp"
+      ],
+      "correctAnswer": "op_900066c6da87f3cb5_D4rp",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8805af8_suPB8EGk0A37",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 36,
+      "stem": "<p>婴幼儿胃容量多少ml()</p>",
+      "stemText": "婴幼儿胃容量多少ml()",
+      "options": [
+        {
+          "id": "op_900066c6da87f3ec6_A2n2",
+          "text": "<p>20-25</p>",
+          "textPlain": "20-25",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f3f15_hFPX",
+          "text": "<p>25-30</p>",
+          "textPlain": "25-30",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f3f60_URpj",
+          "text": "<p>25-50</p>",
+          "textPlain": "25-50",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87f3fb2_Gcga",
+          "text": "<p>30-50</p>",
+          "textPlain": "30-50",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87f3f60_URpj"
+      ],
+      "correctAnswer": "op_900066c6da87f3f60_URpj",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8805aaa_XoPRjKsg0A38",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 37,
+      "stem": "<p>引起副溶血性弧菌中毒的常见食物()</p>",
+      "stemText": "引起副溶血性弧菌中毒的常见食物()",
+      "options": [
+        {
+          "id": "op_900066c6da87f413e_i1hd",
+          "text": "<p>奶类</p>",
+          "textPlain": "奶类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f4194_wVjF",
+          "text": "<p>海产品</p>",
+          "textPlain": "海产品",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87f41e9_aNu8",
+          "text": "<p>肉类</p>",
+          "textPlain": "肉类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87f4238_gD9C",
+          "text": "<p>发酵食品</p>",
+          "textPlain": "发酵食品",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87f4194_wVjF"
+      ],
+      "correctAnswer": "op_900066c6da87f4194_wVjF",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8805a5e_lQ40uIHK0A39",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 38,
+      "stem": "<p>维生素E的主要食物来源()</p>",
+      "stemText": "维生素E的主要食物来源()",
+      "options": [
+        {
+          "id": "op_900066c6da880012d_2kEe",
+          "text": "<p>肉类</p>",
+          "textPlain": "肉类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da880017d_NIlt",
+          "text": "<p>鱼类</p>",
+          "textPlain": "鱼类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da88001c9_JKeL",
+          "text": "<p>水果</p>",
+          "textPlain": "水果",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8800213_4qhO",
+          "text": "<p>植物油</p>",
+          "textPlain": "植物油",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da8800213_4qhO"
+      ],
+      "correctAnswer": "op_900066c6da8800213_4qhO",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8805a11_V7tTfIZz0A40",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 39,
+      "stem": "<p>学龄儿童脂肪的摄入量占能量总摄入量的比例()</p>",
+      "stemText": "学龄儿童脂肪的摄入量占能量总摄入量的比例()",
+      "options": [
+        {
+          "id": "op_900066c6da880033d_PtzM",
+          "text": "<p>35%-40%</p>",
+          "textPlain": "35%-40%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da880039e_2juh",
+          "text": "<p>25%-30%</p>",
+          "textPlain": "25%-30%",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da88003eb_9Z21",
+          "text": "<p>25%-35%</p>",
+          "textPlain": "25%-35%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8800435_KkGW",
+          "text": "<p>30%-40%</p>",
+          "textPlain": "30%-40%",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da880039e_2juh"
+      ],
+      "correctAnswer": "op_900066c6da880039e_2juh",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da88059c3_wVzvoh2T0A41",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 40,
+      "stem": "<p>下列哪种营养素具有抗氧化性()</p>",
+      "stemText": "下列哪种营养素具有抗氧化性()",
+      "options": [
+        {
+          "id": "op_900066c6da880055b_0WLg",
+          "text": "<p>烟酸</p>",
+          "textPlain": "烟酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da88005a9_X4QQ",
+          "text": "<p>泛酸</p>",
+          "textPlain": "泛酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da88005f5_id05",
+          "text": "<p>维生素b</p>",
+          "textPlain": "维生素b",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da880063f_i6sf",
+          "text": "<p>β胡萝卜素</p>",
+          "textPlain": "β胡萝卜素",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da880063f_i6sf"
+      ],
+      "correctAnswer": "op_900066c6da880063f_i6sf",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8805975_9kp5V3lK0A42",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 41,
+      "stem": "<p>可促进非血红铁素吸收的是()</p>",
+      "stemText": "可促进非血红铁素吸收的是()",
+      "options": [
+        {
+          "id": "op_900066c6da8800746_VbAS",
+          "text": "<p>蔬菜</p>",
+          "textPlain": "蔬菜",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da88007a2_0gkP",
+          "text": "<p>骨汤</p>",
+          "textPlain": "骨汤",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da88007ef_Xorx",
+          "text": "<p>鱼肉</p>",
+          "textPlain": "鱼肉",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da8800838_ctK9",
+          "text": "<p>植酸</p>",
+          "textPlain": "植酸",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da88007ef_Xorx"
+      ],
+      "correctAnswer": "op_900066c6da88007ef_Xorx",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8805927_CjvYfCSl0A43",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 42,
+      "stem": "<p>下列属于轻体力男子2250kcal的标准是()</p>",
+      "stemText": "下列属于轻体力男子2250kcal的标准是()",
+      "options": [
+        {
+          "id": "op_900066c6da880093f_Bfjd",
+          "text": "<p>65kg中体力劳动女子</p>",
+          "textPlain": "65kg中体力劳动女子",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da880098d_PJl6",
+          "text": "<p>65kg中体力劳动男子</p>",
+          "textPlain": "65kg中体力劳动男子",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da88009ff_95UH",
+          "text": "<p>60kg中体力劳动男子</p>",
+          "textPlain": "60kg中体力劳动男子",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8800a53_sgAo",
+          "text": "<p>60kg重体力劳动男子</p>",
+          "textPlain": "60kg重体力劳动男子",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da880093f_Bfjd"
+      ],
+      "correctAnswer": "op_900066c6da880093f_Bfjd",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da88058d8_XEgGItRj0A44",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 43,
+      "stem": "<p>食物热处理最常用的温度是()</p>",
+      "stemText": "食物热处理最常用的温度是()",
+      "options": [
+        {
+          "id": "op_900066c6da8800b52_2RG5",
+          "text": "<p>100</p>",
+          "textPlain": "100",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da8800ba2_LxBs",
+          "text": "<p>80</p>",
+          "textPlain": "80",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8800bee_vvOk",
+          "text": "<p>60</p>",
+          "textPlain": "60",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8800c38_ppVD",
+          "text": "<p>40</p>",
+          "textPlain": "40",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da8800b52_2RG5"
+      ],
+      "correctAnswer": "op_900066c6da8800b52_2RG5",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da880587e_tGcjmiN10A45",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 44,
+      "stem": "<p>抑制土豆发芽采用()</p>",
+      "stemText": "抑制土豆发芽采用()",
+      "options": [
+        {
+          "id": "op_900066c6da8800d2d_lOBR",
+          "text": "<p>腌渍保存</p>",
+          "textPlain": "腌渍保存",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8800d85_T1c2",
+          "text": "<p>熏制法</p>",
+          "textPlain": "熏制法",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8800de7_4h4l",
+          "text": "<p>高温杀菌法</p>",
+          "textPlain": "高温杀菌法",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8800e74_Xyw2",
+          "text": "<p>辐射保藏法</p>",
+          "textPlain": "辐射保藏法",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da8800e74_Xyw2"
+      ],
+      "correctAnswer": "op_900066c6da8800e74_Xyw2",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da88057b3_lUikkbIy0A46",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 45,
+      "stem": "<p>不需要分解可以直接吸收的物质是()</p>",
+      "stemText": "不需要分解可以直接吸收的物质是()",
+      "options": [
+        {
+          "id": "op_900066c6da8800f85_M8EP",
+          "text": "<p>甘油三酯</p>",
+          "textPlain": "甘油三酯",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8800fdc_e89d",
+          "text": "<p>甘油二酯</p>",
+          "textPlain": "甘油二酯",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8801041_34P9",
+          "text": "<p>磷脂</p>",
+          "textPlain": "磷脂",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da88010a2_oMe9",
+          "text": "<p>胆固醇</p>",
+          "textPlain": "胆固醇",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da88010a2_oMe9"
+      ],
+      "correctAnswer": "op_900066c6da88010a2_oMe9",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8805764_01qsF1bI0A47",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 46,
+      "stem": "<p>和肉类相比较，鱼类中()</p>",
+      "stemText": "和肉类相比较，鱼类中()",
+      "options": [
+        {
+          "id": "op_900066c6da88011e6_KUMH",
+          "text": "<p>脂肪含量较高，且多为饱和脂肪酸</p>",
+          "textPlain": "脂肪含量较高，且多为饱和脂肪酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da880124a_3wrH",
+          "text": "<p>脂肪含量较低，且多为饱和脂肪酸</p>",
+          "textPlain": "脂肪含量较低，且多为饱和脂肪酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da88012a8_RSgG",
+          "text": "<p>脂肪含量较高，且多为不饱和脂肪酸</p>",
+          "textPlain": "脂肪含量较高，且多为不饱和脂肪酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8801328_vMyZ",
+          "text": "<p>脂肪含量较低，且多为不饱和脂肪酸</p>",
+          "textPlain": "脂肪含量较低，且多为不饱和脂肪酸",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da8801328_vMyZ"
+      ],
+      "correctAnswer": "op_900066c6da8801328_vMyZ",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8805715_Njwtnw8Y0A48",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 47,
+      "stem": "<p>牛奶中乳糖含量一般为()g/100g</p>",
+      "stemText": "牛奶中乳糖含量一般为()g/100g",
+      "options": [
+        {
+          "id": "op_900066c6da88014d3_ll7B",
+          "text": "<p>2.5~3.5</p>",
+          "textPlain": "2.5~3.5",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da880152b_u2iv",
+          "text": "<p>3.5~4.5</p>",
+          "textPlain": "3.5~4.5",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da880157e_QWCK",
+          "text": "<p>4.5~5.5</p>",
+          "textPlain": "4.5~5.5",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da88015cc_rZp3",
+          "text": "<p>5.5~6.5</p>",
+          "textPlain": "5.5~6.5",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da880157e_QWCK"
+      ],
+      "correctAnswer": "op_900066c6da880157e_QWCK",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da88056c7_zlhw7puF0A49",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 48,
+      "stem": "<p>动物肌肉内碳水化合物的存在形式为()</p>",
+      "stemText": "动物肌肉内碳水化合物的存在形式为()",
+      "options": [
+        {
+          "id": "op_900066c6da88016f0_5Vao",
+          "text": "<p>葡萄糖</p>",
+          "textPlain": "葡萄糖",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8801745_qU6H",
+          "text": "<p>乳糖</p>",
+          "textPlain": "乳糖",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8801791_LBly",
+          "text": "<p>半乳糖</p>",
+          "textPlain": "半乳糖",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da88017dd_6oFQ",
+          "text": "<p>糖原</p>",
+          "textPlain": "糖原",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da88017dd_6oFQ"
+      ],
+      "correctAnswer": "op_900066c6da88017dd_6oFQ",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da880567a_k8e9G2tZ0A50",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 49,
+      "stem": "<p>安全摄入范围是指()</p>",
+      "stemText": "安全摄入范围是指()",
+      "options": [
+        {
+          "id": "op_900066c6da8801998_FcGU",
+          "text": "<p>RNI与UL之间</p>",
+          "textPlain": "RNI与UL之间",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da8801a03_ppyQ",
+          "text": "<p>RNI与AI之间</p>",
+          "textPlain": "RNI与AI之间",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8801a51_SGTr",
+          "text": "<p>EAR与RNI之间</p>",
+          "textPlain": "EAR与RNI之间",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8801aa2_bRpC",
+          "text": "<p>EAR与AI之间</p>",
+          "textPlain": "EAR与AI之间",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da8801998_FcGU"
+      ],
+      "correctAnswer": "op_900066c6da8801998_FcGU",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da880562d_Rv9f8sh30A51",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 50,
+      "stem": "<p>膳食宝塔共有几层()</p>",
+      "stemText": "膳食宝塔共有几层()",
+      "options": [
+        {
+          "id": "op_900066c6da8801be7_2Emu",
+          "text": "<p>8</p>",
+          "textPlain": "8",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8801c35_ZkTV",
+          "text": "<p>7</p>",
+          "textPlain": "7",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8801c81_YFGJ",
+          "text": "<p>6</p>",
+          "textPlain": "6",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8801cce_PKA8",
+          "text": "<p>5</p>",
+          "textPlain": "5",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da8801cce_PKA8"
+      ],
+      "correctAnswer": "op_900066c6da8801cce_PKA8",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da88055df_dytDcCYD0A52",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 51,
+      "stem": "<p>以下关于胰液的描述错误的是()</p>",
+      "stemText": "以下关于胰液的描述错误的是()",
+      "options": [
+        {
+          "id": "op_900066c6da8801e38_84fO",
+          "text": "<p>胰液是由胰腺的外分泌腺分泌的</p>",
+          "textPlain": "胰液是由胰腺的外分泌腺分泌的",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8801e8b_vLRQ",
+          "text": "<p>胰液是弱酸性液体</p>",
+          "textPlain": "胰液是弱酸性液体",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da8801ed9_LeKC",
+          "text": "<p>胰液能中和进入十二指肠的胃酸</p>",
+          "textPlain": "胰液能中和进入十二指肠的胃酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8801f37_mVWb",
+          "text": "<p>胰液提供小肠内多种消化酶的最适pH值</p>",
+          "textPlain": "胰液提供小肠内多种消化酶的最适pH值",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da8801e8b_vLRQ"
+      ],
+      "correctAnswer": "op_900066c6da8801e8b_vLRQ",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8805592_JFHuOFvU0A53",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 52,
+      "stem": "<p>职业道德的社会作用()</p>",
+      "stemText": "职业道德的社会作用()",
+      "options": [
+        {
+          "id": "op_900066c6da88020ac_JqFL",
+          "text": "<p>社会主义精神文明建设基础</p>",
+          "textPlain": "社会主义精神文明建设基础",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da88020fb_igco",
+          "text": "<p>有助于维护和提高本行业的信誉</p>",
+          "textPlain": "有助于维护和提高本行业的信誉",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8802147_fb6d",
+          "text": "<p>提高整个社会道德水平</p>",
+          "textPlain": "提高整个社会道德水平",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da880219c_GzEu",
+          "text": "<p>调节从业人员内部及从业人员与服务对象的关系</p>",
+          "textPlain": "调节从业人员内部及从业人员与服务对象的关系",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da8802147_fb6d"
+      ],
+      "correctAnswer": "op_900066c6da8802147_fb6d",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8805544_KrHlIpzJ0A54",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 53,
+      "stem": "<p>实验室测定中的负荷试验主要针对()</p>",
+      "stemText": "实验室测定中的负荷试验主要针对()",
+      "options": [
+        {
+          "id": "op_900066c6da88022e2_7oV9",
+          "text": "<p>水溶性维生素</p>",
+          "textPlain": "水溶性维生素",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da8802330_yNLq",
+          "text": "<p>维生素</p>",
+          "textPlain": "维生素",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da880237a_EB1H",
+          "text": "<p>蛋白质</p>",
+          "textPlain": "蛋白质",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da88023c3_9G0Y",
+          "text": "<p>脂溶性维生素</p>",
+          "textPlain": "脂溶性维生素",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da88022e2_7oV9"
+      ],
+      "correctAnswer": "op_900066c6da88022e2_7oV9",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da88054f7_RiRgV4I50A55",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 54,
+      "stem": "<p>亚油酸属于()脂肪酸</p>",
+      "stemText": "亚油酸属于()脂肪酸",
+      "options": [
+        {
+          "id": "op_900066c6da88024bf_1Wo5",
+          "text": "<p>n-2系列</p>",
+          "textPlain": "n-2系列",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da880250e_szyO",
+          "text": "<p>n-3系列</p>",
+          "textPlain": "n-3系列",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8802566_K7Da",
+          "text": "<p>n-4系列</p>",
+          "textPlain": "n-4系列",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da88025bd_T9JJ",
+          "text": "<p>n-5系列</p>",
+          "textPlain": "n-5系列",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8802607_Dx3e",
+          "text": "<p>n-6系列</p>",
+          "textPlain": "n-6系列",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da8802607_Dx3e"
+      ],
+      "correctAnswer": "op_900066c6da8802607_Dx3e",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da88054a8_Qm9yvIXe0A56",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 55,
+      "stem": "<p>大豆的第一限制氨基酸是()</p>",
+      "stemText": "大豆的第一限制氨基酸是()",
+      "options": [
+        {
+          "id": "op_900066c6da8802763_l3lR",
+          "text": "<p>蛋氨酸</p>",
+          "textPlain": "蛋氨酸",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da88027b4_6BVe",
+          "text": "<p>赖氨酸</p>",
+          "textPlain": "赖氨酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8802800_MrOz",
+          "text": "<p>丙氨酸</p>",
+          "textPlain": "丙氨酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da880284f_w51u",
+          "text": "<p>苏氨酸</p>",
+          "textPlain": "苏氨酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da88028a2_QpmM",
+          "text": "<p>亮氨酸</p>",
+          "textPlain": "亮氨酸",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da8802763_l3lR"
+      ],
+      "correctAnswer": "op_900066c6da8802763_l3lR",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8805453_d6ZGOqmC0A57",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 56,
+      "stem": "<p>合成维生素D3的前体是()</p>",
+      "stemText": "合成维生素D3的前体是()",
+      "options": [
+        {
+          "id": "op_900066c6da88029e1_Fjt7",
+          "text": "<p>1,25-(OH)2-D3</p>",
+          "textPlain": "1,25-(OH)2-D3",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8802a33_ek7f",
+          "text": "<p>7-去氢胆固醇</p>",
+          "textPlain": "7-去氢胆固醇",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da8802a7e_zTe2",
+          "text": "<p>1,24-(OH)2-D3</p>",
+          "textPlain": "1,24-(OH)2-D3",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8802ac7_zgTq",
+          "text": "<p>硫胺素</p>",
+          "textPlain": "硫胺素",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da8802a33_ek7f"
+      ],
+      "correctAnswer": "op_900066c6da8802a33_ek7f",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8804d5d_u5Sc0MaG0A58",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 57,
+      "stem": "<p>刘某为了使粥粘稠加入了碱，他的做法下列损失最多的营养是()</p>",
+      "stemText": "刘某为了使粥粘稠加入了碱，他的做法下列损失最多的营养是()",
+      "options": [
+        {
+          "id": "op_900066c6da8802bdd_mRvz",
+          "text": "<p>矿物质</p>",
+          "textPlain": "矿物质",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8802c31_oKbZ",
+          "text": "<p>维生素</p>",
+          "textPlain": "维生素",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da8802c80_GDyw",
+          "text": "<p>蛋白质</p>",
+          "textPlain": "蛋白质",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8802ccf_TJ6y",
+          "text": "<p>脂肪</p>",
+          "textPlain": "脂肪",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da8802c31_oKbZ"
+      ],
+      "correctAnswer": "op_900066c6da8802c31_oKbZ",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8804d0e_uMOlPAvE0A59",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 58,
+      "stem": "<p>幼儿全部20颗乳牙出齐应不迟于()岁</p>",
+      "stemText": "幼儿全部20颗乳牙出齐应不迟于()岁",
+      "options": [
+        {
+          "id": "op_900066c6da8802e0d_WaE1",
+          "text": "<p>2</p>",
+          "textPlain": "2",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8802e5c_pLEM",
+          "text": "<p>2.5</p>",
+          "textPlain": "2.5",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da8802ea8_18AR",
+          "text": "<p>3</p>",
+          "textPlain": "3",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8802ef3_GWB2",
+          "text": "<p>3.5</p>",
+          "textPlain": "3.5",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da8802e5c_pLEM"
+      ],
+      "correctAnswer": "op_900066c6da8802e5c_pLEM",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8804cc1_XALXaYDp0A60",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 59,
+      "stem": "<p>公共营养师职业守则不对从事公共营养师职业的人员的()进行要求</p>",
+      "stemText": "公共营养师职业守则不对从事公共营养师职业的人员的()进行要求",
+      "options": [
+        {
+          "id": "op_900066c6da8803011_XnbZ",
+          "text": "<p>职业目标</p>",
+          "textPlain": "职业目标",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da8803074_Kv1d",
+          "text": "<p>职业责任</p>",
+          "textPlain": "职业责任",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da88030c5_Q4Om",
+          "text": "<p>专业技术胜任能力</p>",
+          "textPlain": "专业技术胜任能力",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da880311e_MvlU",
+          "text": "<p>与同行、社会关系</p>",
+          "textPlain": "与同行、社会关系",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da8803011_XnbZ"
+      ],
+      "correctAnswer": "op_900066c6da8803011_XnbZ",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8804c79_acESqNfC0A61",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 60,
+      "stem": "<p>公共营养师职业道德不包括()</p>",
+      "stemText": "公共营养师职业道德不包括()",
+      "options": [
+        {
+          "id": "op_900066c6da880325a_OHVt",
+          "text": "<p>忠于职守</p>",
+          "textPlain": "忠于职守",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da88032b7_vn9t",
+          "text": "<p>爱岗敬业</p>",
+          "textPlain": "爱岗敬业",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8803302_wCnG",
+          "text": "<p>钻研业务</p>",
+          "textPlain": "钻研业务",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da880334d_kECt",
+          "text": "<p>学习文化</p>",
+          "textPlain": "学习文化",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da880334d_kECt"
+      ],
+      "correctAnswer": "op_900066c6da880334d_kECt",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8804c31_4InXrIjj0A62",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 61,
+      "stem": "<p>敬业是一种对待自己职业的应有态度，它的核心要求是()</p>",
+      "stemText": "敬业是一种对待自己职业的应有态度，它的核心要求是()",
+      "options": [
+        {
+          "id": "op_900066c6da88034a8_NzPK",
+          "text": "<p>对待工作可以应付了事</p>",
+          "textPlain": "对待工作可以应付了事",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8803502_t2UD",
+          "text": "<p>对待工作勤奋努力，精益求精，尽职尽责</p>",
+          "textPlain": "对待工作勤奋努力，精益求精，尽职尽责",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da8803569_vcX4",
+          "text": "<p>努力工作只为挣钱养家</p>",
+          "textPlain": "努力工作只为挣钱养家",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da88035d8_hiSp",
+          "text": "<p>认真工作是为了受到领导、群众的好评</p>",
+          "textPlain": "认真工作是为了受到领导、群众的好评",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da8803502_t2UD"
+      ],
+      "correctAnswer": "op_900066c6da8803502_t2UD",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8804be1_7Q22nHjR0A63",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 62,
+      "stem": "<p>下列哪项不属于职业道德的特点()</p>",
+      "stemText": "下列哪项不属于职业道德的特点()",
+      "options": [
+        {
+          "id": "op_900066c6da8803717_XsOU",
+          "text": "<p>阶段性</p>",
+          "textPlain": "阶段性",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da8803766_IJK1",
+          "text": "<p>行业性</p>",
+          "textPlain": "行业性",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da88037b2_TXEX",
+          "text": "<p>规范性</p>",
+          "textPlain": "规范性",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8803801_zb28",
+          "text": "<p>社会性</p>",
+          "textPlain": "社会性",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da8803717_XsOU"
+      ],
+      "correctAnswer": "op_900066c6da8803717_XsOU",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8804b9b_uMxRpa0B0A64",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 63,
+      "stem": "<p>从营养学角度来看，保障成功妊娠的基础是()</p>",
+      "stemText": "从营养学角度来看，保障成功妊娠的基础是()",
+      "options": [
+        {
+          "id": "op_900066c6da8803927_5UBX",
+          "text": "<p>合理补充微量元素</p>",
+          "textPlain": "合理补充微量元素",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8803976_j6lx",
+          "text": "<p>合理摄取能量</p>",
+          "textPlain": "合理摄取能量",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da88039c1_FfAP",
+          "text": "<p>补充维生素</p>",
+          "textPlain": "补充维生素",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8803a10_64BE",
+          "text": "<p>尽早开始补充叶酸</p>",
+          "textPlain": "尽早开始补充叶酸",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da8803976_j6lx"
+      ],
+      "correctAnswer": "op_900066c6da8803976_j6lx",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8804b4e_UcnCsoii0A65",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 64,
+      "stem": "<p>一般用于婴幼儿食品添加中的参照哪种蛋白质模式()</p>",
+      "stemText": "一般用于婴幼儿食品添加中的参照哪种蛋白质模式()",
+      "options": [
+        {
+          "id": "op_900066c6da8803b60_gIU3",
+          "text": "<p>牛乳蛋白</p>",
+          "textPlain": "牛乳蛋白",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8803bb2_oPiB",
+          "text": "<p>人乳蛋白</p>",
+          "textPlain": "人乳蛋白",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da8803bfe_5Hdj",
+          "text": "<p>鸡蛋蛋白</p>",
+          "textPlain": "鸡蛋蛋白",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8803c47_9QYX",
+          "text": "<p>酪蛋白</p>",
+          "textPlain": "酪蛋白",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da8803bb2_oPiB"
+      ],
+      "correctAnswer": "op_900066c6da8803bb2_oPiB",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8804b05_P3BvhrQq0A66",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 65,
+      "stem": "<p>胃分泌的内因子不足时，则()吸收不良，影响红细胞的生成，造成巨幼红细胞性贫血</p>",
+      "stemText": "胃分泌的内因子不足时，则()吸收不良，影响红细胞的生成，造成巨幼红细胞性贫血",
+      "options": [
+        {
+          "id": "op_900066c6da8803d79_0ElP",
+          "text": "<p>维生素A</p>",
+          "textPlain": "维生素A",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8803dc5_IgBJ",
+          "text": "<p>维生素B1</p>",
+          "textPlain": "维生素B1",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8803e11_PEFL",
+          "text": "<p>维生素B2</p>",
+          "textPlain": "维生素B2",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8803e5e_upEo",
+          "text": "<p>维生素B12</p>",
+          "textPlain": "维生素B12",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da8803e5e_upEo"
+      ],
+      "correctAnswer": "op_900066c6da8803e5e_upEo",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8804ac1_V34mjENE0A67",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 66,
+      "stem": "<p>按营养素新的分类，()为微量营养素</p>",
+      "stemText": "按营养素新的分类，()为微量营养素",
+      "options": [
+        {
+          "id": "op_900066c6da8803f7d_5nE1",
+          "text": "<p>蛋白质</p>",
+          "textPlain": "蛋白质",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8803fd1_kYn8",
+          "text": "<p>脂肪</p>",
+          "textPlain": "脂肪",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da880401c_ZLHq",
+          "text": "<p>矿物质</p>",
+          "textPlain": "矿物质",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da8804067_lq3P",
+          "text": "<p>糖类</p>",
+          "textPlain": "糖类",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da880401c_ZLHq"
+      ],
+      "correctAnswer": "op_900066c6da880401c_ZLHq",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8804a7d_fQuvUi6e0A68",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 67,
+      "stem": "<p>长期摄入过量易在肝脏内蓄积，导致毒性作用的维生素是()</p>",
+      "stemText": "长期摄入过量易在肝脏内蓄积，导致毒性作用的维生素是()",
+      "options": [
+        {
+          "id": "op_900066c6da8804178_JEFO",
+          "text": "<p>维生素B2</p>",
+          "textPlain": "维生素B2",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da88041c5_2Pta",
+          "text": "<p>维生素A</p>",
+          "textPlain": "维生素A",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da880420f_GCd2",
+          "text": "<p>维生素C</p>",
+          "textPlain": "维生素C",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da880425d_uzkw",
+          "text": "<p>维生素B12</p>",
+          "textPlain": "维生素B12",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da88042b5_Tgj4",
+          "text": "<p>叶酸</p>",
+          "textPlain": "叶酸",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da88041c5_2Pta"
+      ],
+      "correctAnswer": "op_900066c6da88041c5_2Pta",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da8804a38_xgIrVBUn0A69",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 68,
+      "stem": "<p>河豚最毒的部分是()</p>",
+      "stemText": "河豚最毒的部分是()",
+      "options": [
+        {
+          "id": "op_900066c6da88043b8_KbXu",
+          "text": "<p>眼睛</p>",
+          "textPlain": "眼睛",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8804406_TOie",
+          "text": "<p>卵巢和肝脏</p>",
+          "textPlain": "卵巢和肝脏",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da8804451_pSfN",
+          "text": "<p>肌肉</p>",
+          "textPlain": "肌肉",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da88044b8_xBcr",
+          "text": "<p>血液</p>",
+          "textPlain": "血液",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da8804406_TOie"
+      ],
+      "correctAnswer": "op_900066c6da8804406_TOie",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da88049f0_88s17Lmv0A70",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 69,
+      "stem": "<p>下列能被人体消化吸收的碳水化合物是()</p>",
+      "stemText": "下列能被人体消化吸收的碳水化合物是()",
+      "options": [
+        {
+          "id": "op_900066c6da88045c1_Z4Bf",
+          "text": "<p>棉子糖</p>",
+          "textPlain": "棉子糖",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da880460e_hiqC",
+          "text": "<p>果胶</p>",
+          "textPlain": "果胶",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8804658_avGl",
+          "text": "<p>纤维素</p>",
+          "textPlain": "纤维素",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da88046a1_deVm",
+          "text": "<p>淀粉</p>",
+          "textPlain": "淀粉",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da88046a1_deVm"
+      ],
+      "correctAnswer": "op_900066c6da88046a1_deVm",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da88049a4_iGqW4ET70A71",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 70,
+      "stem": "<p>玉米中所含有的呈结合型的且不易被人体利用的维生素是()</p>",
+      "stemText": "玉米中所含有的呈结合型的且不易被人体利用的维生素是()",
+      "options": [
+        {
+          "id": "op_900066c6da88047c4_TWCN",
+          "text": "<p>硫氨酸</p>",
+          "textPlain": "硫氨酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da8804811_3j8X",
+          "text": "<p>核黄素</p>",
+          "textPlain": "核黄素",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da880485c_Nhaw",
+          "text": "<p>尼克酸</p>",
+          "textPlain": "尼克酸",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da88048a6_VDiQ",
+          "text": "<p>泛酸</p>",
+          "textPlain": "泛酸",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da880485c_Nhaw"
+      ],
+      "correctAnswer": "op_900066c6da880485c_Nhaw",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da87ef528_drP0xwbP1A2",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 71,
+      "stem": "<p>与先天畸形有关的营养素或行为的有()</p>",
+      "stemText": "与先天畸形有关的营养素或行为的有()",
+      "options": [
+        {
+          "id": "op_900066c6da87ea241_n76h",
+          "text": "<p>孕妇酗酒</p>",
+          "textPlain": "孕妇酗酒",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ea29d_AcWz",
+          "text": "<p>孕妇缺锌、叶酸</p>",
+          "textPlain": "孕妇缺锌、叶酸",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ea2e9_OHK9",
+          "text": "<p>孕妇摄入维生素A过多</p>",
+          "textPlain": "孕妇摄入维生素A过多",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ea338_pTFW",
+          "text": "<p>孕妇早期血糖升高</p>",
+          "textPlain": "孕妇早期血糖升高",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87ea241_n76h",
+        "op_900066c6da87ea29d_AcWz",
+        "op_900066c6da87ea2e9_OHK9",
+        "op_900066c6da87ea338_pTFW"
+      ],
+      "correctAnswer": [
+        "op_900066c6da87ea241_n76h",
+        "op_900066c6da87ea29d_AcWz",
+        "op_900066c6da87ea2e9_OHK9",
+        "op_900066c6da87ea338_pTFW"
+      ],
+      "analysis": "<p></p><ol style=\"list-style-type: decimal;;padding-left:30px;\" class=\" list-paddingleft-2\"><li><p><span style=\"font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; font-weight: 700; line-height: 24px; flex: 0 1 auto; flex-direction: row; justify-content: normal; align-items: normal; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0);\">孕妇酗酒 ✅ 致畸</span>酒精可透过胎盘，造成<span style=\"font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; font-weight: 700; line-height: 24px; flex: 0 1 auto; flex-direction: row; justify-content: normal; align-items: normal; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0);\">胎儿酒精综合征</span>：小头畸形、面部畸形、心脏缺损、智力低下、生长迟缓。</p></li><li><p><span style=\"font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; font-weight: 700; line-height: 24px; flex: 0 1 auto; flex-direction: row; justify-content: normal; align-items: normal; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0);\">孕妇缺锌、缺叶酸 ✅ 致畸</span></p></li></ol><ul style=\"list-style-type: disc;;padding-left:30px;\" class=\" list-paddingleft-2\"><li><p><span style=\"font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; font-weight: 700; line-height: 24px; flex: 0 1 auto; flex-direction: row; justify-content: normal; align-items: normal; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0);\">叶酸缺乏</span>：最典型 → <span style=\"font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; font-weight: 700; line-height: 24px; flex: 0 1 auto; flex-direction: row; justify-content: normal; align-items: normal; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0);\">神经管畸形</span>（脊柱裂、无脑儿）。</p></li><li><p><span style=\"font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; font-weight: 700; line-height: 24px; flex: 0 1 auto; flex-direction: row; justify-content: normal; align-items: normal; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0);\">锌缺乏</span>：影响细胞分裂与胚胎发育 → 中枢神经、骨骼、泌尿畸形，早产、低体重。</p></li></ul><ol start=\"3\" style=\"list-style-type: decimal;;padding-left:30px;\" class=\" list-paddingleft-2\"><li><p><span style=\"font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; font-weight: 700; line-height: 24px; flex: 0 1 auto; flex-direction: row; justify-content: normal; align-items: normal; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0);\">维生素 A 摄入过多 ✅ 致畸</span>过量（尤其是药用大剂量）为强致畸物 → 颅面畸形、心脏畸形、中枢神经系统畸形、腭裂。（正常饮食量没事，别补高剂量）</p></li><li><p><span style=\"font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; font-weight: 700; line-height: 24px; flex: 0 1 auto; flex-direction: row; justify-content: normal; align-items: normal; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0);\">孕早期血糖升高 ✅ 致畸</span>早孕高血糖 / 未控糖尿病：胚胎代谢异常 → <span style=\"font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; font-weight: 700; line-height: 24px; flex: 0 1 auto; flex-direction: row; justify-content: normal; align-items: normal; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0);\">心脏畸形、神经管畸形、骨骼、肾脏、消化道畸形风险显著升高</span>。</p></li></ol><p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da87ef4e3_0xGRs9ie1A3",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 72,
+      "stem": "<p>防腐剂包括()</p>",
+      "stemText": "防腐剂包括()",
+      "options": [
+        {
+          "id": "op_900066c6da87ea574_6SXB",
+          "text": "<p>山梨酸钾</p>",
+          "textPlain": "山梨酸钾",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ea5e2_QTUv",
+          "text": "<p>苯甲酸钠</p>",
+          "textPlain": "苯甲酸钠",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ea63e_igbg",
+          "text": "<p>丁基羟基茴香醚</p>",
+          "textPlain": "丁基羟基茴香醚",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87ea692_ndSd",
+          "text": "<p>对羟基苯甲酸</p>",
+          "textPlain": "对羟基苯甲酸",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87ea574_6SXB",
+        "op_900066c6da87ea5e2_QTUv",
+        "op_900066c6da87ea692_ndSd"
+      ],
+      "correctAnswer": [
+        "op_900066c6da87ea574_6SXB",
+        "op_900066c6da87ea5e2_QTUv",
+        "op_900066c6da87ea692_ndSd"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da87ef49f_7n2j0fFf1A4",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 73,
+      "stem": "<p>关于胃酸的描述正确的是()</p>",
+      "stemText": "关于胃酸的描述正确的是()",
+      "options": [
+        {
+          "id": "op_900066c6da87ea86e_x98y",
+          "text": "<p>维持胃内PH值，是钙铁等处于结合状态</p>",
+          "textPlain": "维持胃内PH值，是钙铁等处于结合状态",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87ea8cd_uBPA",
+          "text": "<p>可激活胃蛋白酶原形成胃蛋白酶</p>",
+          "textPlain": "可激活胃蛋白酶原形成胃蛋白酶",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ea923_4q4m",
+          "text": "<p>杀死同时进入胃内的微生物</p>",
+          "textPlain": "杀死同时进入胃内的微生物",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ea981_IUqN",
+          "text": "<p>胃酸有盐酸构成，由胃黏膜的壁细胞分泌</p>",
+          "textPlain": "胃酸有盐酸构成，由胃黏膜的壁细胞分泌",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87ea8cd_uBPA",
+        "op_900066c6da87ea923_4q4m",
+        "op_900066c6da87ea981_IUqN"
+      ],
+      "correctAnswer": [
+        "op_900066c6da87ea8cd_uBPA",
+        "op_900066c6da87ea923_4q4m",
+        "op_900066c6da87ea981_IUqN"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da87ef45b_DI5HFSOb1A5",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 74,
+      "stem": "<p>下列关于食物GI值标准()</p>",
+      "stemText": "下列关于食物GI值标准()",
+      "options": [
+        {
+          "id": "op_900066c6da87eab28_5l9U",
+          "text": "<p>高GI大于100</p>",
+          "textPlain": "高GI大于100",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87eab89_3CD5",
+          "text": "<p>高GI大于70</p>",
+          "textPlain": "高GI大于70",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87eabe5_8vtt",
+          "text": "<p>中GI大于55小于70</p>",
+          "textPlain": "中GI大于55小于70",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87eac53_Tl20",
+          "text": "<p>低GI小于55</p>",
+          "textPlain": "低GI小于55",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87eab89_3CD5",
+        "op_900066c6da87eabe5_8vtt",
+        "op_900066c6da87eac53_Tl20"
+      ],
+      "correctAnswer": [
+        "op_900066c6da87eab89_3CD5",
+        "op_900066c6da87eabe5_8vtt",
+        "op_900066c6da87eac53_Tl20"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da87ef416_Xh7k2hXX1A6",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 75,
+      "stem": "<p>中国居民膳食宝塔2022版和2016版先比，强调适量吃<br/>鱼的摄入次数()摄入量()</p>",
+      "stemText": "中国居民膳食宝塔2022版和2016版先比，强调适量吃 鱼的摄入次数()摄入量()",
+      "options": [
+        {
+          "id": "op_900066c6da87eae1a_eXwE",
+          "text": "<p>每周至少吃一次</p>",
+          "textPlain": "每周至少吃一次",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87eae73_SV2H",
+          "text": "<p>每周至少吃两次</p>",
+          "textPlain": "每周至少吃两次",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87eaec8_NiR0",
+          "text": "<p>每周吃120-200g</p>",
+          "textPlain": "每周吃120-200g",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87eaf1c_wAtg",
+          "text": "<p>每周吃 300-500g</p>",
+          "textPlain": "每周吃 300-500g",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87eae73_SV2H",
+        "op_900066c6da87eaf1c_wAtg"
+      ],
+      "correctAnswer": [
+        "op_900066c6da87eae73_SV2H",
+        "op_900066c6da87eaf1c_wAtg"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da87ef3d3_MXjsBIdr1A7",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 76,
+      "stem": "<p>推荐东方膳食模式是由于此模式饮食位特征区域人群中()</p>",
+      "stemText": "推荐东方膳食模式是由于此模式饮食位特征区域人群中()",
+      "options": [
+        {
+          "id": "op_900066c6da87eb0be_0aOI",
+          "text": "<p>慢性病发病率低</p>",
+          "textPlain": "慢性病发病率低",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87eb1c3_OPS9",
+          "text": "<p>慢性病患病率低</p>",
+          "textPlain": "慢性病患病率低",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87eb228_0Y7y",
+          "text": "<p>预期寿命较高</p>",
+          "textPlain": "预期寿命较高",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87eb2df_EQPp",
+          "text": "<p>超重肥胖比例较高</p>",
+          "textPlain": "超重肥胖比例较高",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87eb0be_0aOI",
+        "op_900066c6da87eb1c3_OPS9",
+        "op_900066c6da87eb228_0Y7y"
+      ],
+      "correctAnswer": [
+        "op_900066c6da87eb0be_0aOI",
+        "op_900066c6da87eb1c3_OPS9",
+        "op_900066c6da87eb228_0Y7y"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da87ef38f_uW3Prwn91A8",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 77,
+      "stem": "<p>下列可提供优质蛋白的食物包括()</p>",
+      "stemText": "下列可提供优质蛋白的食物包括()",
+      "options": [
+        {
+          "id": "op_900066c6da87eb4d0_zXP0",
+          "text": "<p>番茄</p>",
+          "textPlain": "番茄",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87eb529_OmM7",
+          "text": "<p>牛肉</p>",
+          "textPlain": "牛肉",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87eb580_5ECK",
+          "text": "<p>鸡蛋</p>",
+          "textPlain": "鸡蛋",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87eb5d3_u4iW",
+          "text": "<p>豆腐</p>",
+          "textPlain": "豆腐",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87eb529_OmM7",
+        "op_900066c6da87eb580_5ECK",
+        "op_900066c6da87eb5d3_u4iW"
+      ],
+      "correctAnswer": [
+        "op_900066c6da87eb529_OmM7",
+        "op_900066c6da87eb580_5ECK",
+        "op_900066c6da87eb5d3_u4iW"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da87ef34c_kPGtXJL81A9",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 78,
+      "stem": "<p>参与食物消化吸收的器官有()</p>",
+      "stemText": "参与食物消化吸收的器官有()",
+      "options": [
+        {
+          "id": "op_900066c6da87eb762_ah5j",
+          "text": "<p>胃</p>",
+          "textPlain": "胃",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87eb7c8_GX3a",
+          "text": "<p>牙</p>",
+          "textPlain": "牙",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87eb821_Leld",
+          "text": "<p>十二指肠</p>",
+          "textPlain": "十二指肠",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87eb876_8B6m",
+          "text": "<p>阑尾</p>",
+          "textPlain": "阑尾",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87eb762_ah5j",
+        "op_900066c6da87eb7c8_GX3a",
+        "op_900066c6da87eb821_Leld"
+      ],
+      "correctAnswer": [
+        "op_900066c6da87eb762_ah5j",
+        "op_900066c6da87eb7c8_GX3a",
+        "op_900066c6da87eb821_Leld"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da87ef307_SLbGevW71A10",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 79,
+      "stem": "<p>辅酶形成参与能量代谢的维生素包括()</p>",
+      "stemText": "辅酶形成参与能量代谢的维生素包括()",
+      "options": [
+        {
+          "id": "op_900066c6da87eb9ee_nWz8",
+          "text": "<p>B1</p>",
+          "textPlain": "B1",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87eba43_5xCS",
+          "text": "<p>B2</p>",
+          "textPlain": "B2",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87eba95_TU5S",
+          "text": "<p>维生素E</p>",
+          "textPlain": "维生素E",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87ebaf5_1ajG",
+          "text": "<p>维生素A</p>",
+          "textPlain": "维生素A",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87eb9ee_nWz8",
+        "op_900066c6da87eba43_5xCS"
+      ],
+      "correctAnswer": [
+        "op_900066c6da87eb9ee_nWz8",
+        "op_900066c6da87eba43_5xCS"
+      ],
+      "analysis": "<p></p><p>（1）维生素B1：在硫胺素焦磷酸激酶的作用下，与三磷酸腺苷（ATP）结合形成硫胺素焦磷酸（TPP）。TPP是维生素B1的活性形式，在体内构成α-酮酸脱氢酶体系和转酮醇酶的辅酶，维持体内正常代谢。</p><p>（2）核黄素：在体内与ATP作用形成黄素单核苷酸（FMN）和黄素腺嘌呤二核苷酸（FAD），在生物氧化中起递氢体的作用，参与氨基酸、脂肪酸和碳水化合物的代谢。</p><p>（3）烟酰胺：在体内与腺嘌呤、核糖和磷酸结合构成辅酶I和辅酶Ⅱ，在生物氧化还原反应中起电子载体或递氢体作用，参与体内物质和能量代谢。</p><p>故选AB</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da87ef2bd_qa7T7vwk1A11",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 80,
+      "stem": "<p>下列食物中，含可溶性膳食纤维的有()</p>",
+      "stemText": "下列食物中，含可溶性膳食纤维的有()",
+      "options": [
+        {
+          "id": "op_900066c6da87ebc7f_qXUt",
+          "text": "<p>燕麦</p>",
+          "textPlain": "燕麦",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87ebcd7_Hj93",
+          "text": "<p>全谷</p>",
+          "textPlain": "全谷",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ebd2a_TW4r",
+          "text": "<p>大麦</p>",
+          "textPlain": "大麦",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ebd80_Eqlx",
+          "text": "<p>水果</p>",
+          "textPlain": "水果",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87ebcd7_Hj93",
+        "op_900066c6da87ebd2a_TW4r"
+      ],
+      "correctAnswer": [
+        "op_900066c6da87ebcd7_Hj93",
+        "op_900066c6da87ebd2a_TW4r"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da87ef276_fI5Urlq81A12",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 81,
+      "stem": "<p>大豆是老年人补充蛋白质的首选食物，是因为()</p>",
+      "stemText": "大豆是老年人补充蛋白质的首选食物，是因为()",
+      "options": [
+        {
+          "id": "op_900066c6da87ebee9_yuFl",
+          "text": "<p>大豆比较廉价</p>",
+          "textPlain": "大豆比较廉价",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ebf42_yaoO",
+          "text": "<p>大豆蛋白是优质蛋白</p>",
+          "textPlain": "大豆蛋白是优质蛋白",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ebf88_uEdZ",
+          "text": "<p>大豆蛋白可以防骨质疏松</p>",
+          "textPlain": "大豆蛋白可以防骨质疏松",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ebfdc_azPk",
+          "text": "<p>大豆中的植物营养物质可以预防心血管疾病</p>",
+          "textPlain": "大豆中的植物营养物质可以预防心血管疾病",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87ebee9_yuFl",
+        "op_900066c6da87ebf42_yaoO",
+        "op_900066c6da87ebf88_uEdZ"
+      ],
+      "correctAnswer": [
+        "op_900066c6da87ebee9_yuFl",
+        "op_900066c6da87ebf42_yaoO",
+        "op_900066c6da87ebf88_uEdZ"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da87ef251_CcJNSsG11A13",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 82,
+      "stem": "<p>公共营养师主要从事的工作内容包括()</p>",
+      "stemText": "公共营养师主要从事的工作内容包括()",
+      "options": [
+        {
+          "id": "op_900066c6da87ec141_WwWi",
+          "text": "<p>进行人体营养状况评价、管理和指导</p>",
+          "textPlain": "进行人体营养状况评价、管理和指导",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ec19b_f20Y",
+          "text": "<p>进行膳食营养评价、管理和指导</p>",
+          "textPlain": "进行膳食营养评价、管理和指导",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ec1ef_g65K",
+          "text": "<p>进行营养知识的咨询与宣教</p>",
+          "textPlain": "进行营养知识的咨询与宣教",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ec244_rmkp",
+          "text": "<p>疾病治疗</p>",
+          "textPlain": "疾病治疗",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87ec141_WwWi",
+        "op_900066c6da87ec19b_f20Y",
+        "op_900066c6da87ec1ef_g65K"
+      ],
+      "correctAnswer": [
+        "op_900066c6da87ec141_WwWi",
+        "op_900066c6da87ec19b_f20Y",
+        "op_900066c6da87ec1ef_g65K"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da87ef20c_Y8sRQr021A14",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 83,
+      "stem": "<p>氨基酸评分的作用是()</p>",
+      "stemText": "氨基酸评分的作用是()",
+      "options": [
+        {
+          "id": "op_900066c6da87ec3c6_yFKu",
+          "text": "<p>明确哪种氨基酸是限制氨基酸</p>",
+          "textPlain": "明确哪种氨基酸是限制氨基酸",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ec41e_P8of",
+          "text": "<p>可以评价食物蛋白质的营养价值</p>",
+          "textPlain": "可以评价食物蛋白质的营养价值",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87ec4f3_2LCN",
+          "text": "<p>适用于单一食物蛋白质的评价</p>",
+          "textPlain": "适用于单一食物蛋白质的评价",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ec877_07DP",
+          "text": "<p>适用于混合食物的蛋白质的评价</p>",
+          "textPlain": "适用于混合食物的蛋白质的评价",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87ec3c6_yFKu",
+        "op_900066c6da87ec4f3_2LCN"
+      ],
+      "correctAnswer": [
+        "op_900066c6da87ec3c6_yFKu",
+        "op_900066c6da87ec4f3_2LCN"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da87ef1c9_12FTrI6z1A15",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 84,
+      "stem": "<p>在进行膳食能量评价时，属于纯热能的食物有()</p>",
+      "stemText": "在进行膳食能量评价时，属于纯热能的食物有()",
+      "options": [
+        {
+          "id": "op_900066c6da87ec9f5_auye",
+          "text": "<p>植物油</p>",
+          "textPlain": "植物油",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87eca43_ArMj",
+          "text": "<p>淀粉</p>",
+          "textPlain": "淀粉",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87eca8b_qAvH",
+          "text": "<p>糖</p>",
+          "textPlain": "糖",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ecad4_HMMQ",
+          "text": "<p>薯类</p>",
+          "textPlain": "薯类",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87ec9f5_auye",
+        "op_900066c6da87eca43_ArMj",
+        "op_900066c6da87eca8b_qAvH"
+      ],
+      "correctAnswer": [
+        "op_900066c6da87ec9f5_auye",
+        "op_900066c6da87eca43_ArMj",
+        "op_900066c6da87eca8b_qAvH"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da87ef187_DSfy9MA91A16",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 85,
+      "stem": "<p>相对于城市，欠发达农村儿章最常出现的营养问题()</p>",
+      "stemText": "相对于城市，欠发达农村儿章最常出现的营养问题()",
+      "options": [
+        {
+          "id": "op_900066c6da87ecc0a_mxsV",
+          "text": "<p>维生素A缺乏</p>",
+          "textPlain": "维生素A缺乏",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ecc56_vaBe",
+          "text": "<p>肥胖</p>",
+          "textPlain": "肥胖",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87ecc9f_1ob3",
+          "text": "<p>缺铁性贫血</p>",
+          "textPlain": "缺铁性贫血",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ecce6_9d4v",
+          "text": "<p>维生素B1缺乏</p>",
+          "textPlain": "维生素B1缺乏",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87ecc0a_mxsV",
+        "op_900066c6da87ecc9f_1ob3"
+      ],
+      "correctAnswer": [
+        "op_900066c6da87ecc0a_mxsV",
+        "op_900066c6da87ecc9f_1ob3"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da87ef143_XiveOJyb1A17",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 86,
+      "stem": "<p>脂肪的生理功能包括()</p>",
+      "stemText": "脂肪的生理功能包括()",
+      "options": [
+        {
+          "id": "op_900066c6da87ecde4_2GRm",
+          "text": "<p>维持体温</p>",
+          "textPlain": "维持体温",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ece30_ydgH",
+          "text": "<p>保护脏器</p>",
+          "textPlain": "保护脏器",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ece78_U4B3",
+          "text": "<p>提高膳食感官性状</p>",
+          "textPlain": "提高膳食感官性状",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ecec0_9Q55",
+          "text": "<p>增加饱腹感</p>",
+          "textPlain": "增加饱腹感",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87ecde4_2GRm",
+        "op_900066c6da87ece30_ydgH",
+        "op_900066c6da87ece78_U4B3",
+        "op_900066c6da87ecec0_9Q55"
+      ],
+      "correctAnswer": [
+        "op_900066c6da87ecde4_2GRm",
+        "op_900066c6da87ece30_ydgH",
+        "op_900066c6da87ece78_U4B3",
+        "op_900066c6da87ecec0_9Q55"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da87ef100_3kkYt4uh1A18",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 87,
+      "stem": "<p>蛋白质的互补作用原则()</p>",
+      "stemText": "蛋白质的互补作用原则()",
+      "options": [
+        {
+          "id": "op_900066c6da87ecfe6_RXzR",
+          "text": "<p>食物的生物学种属越远越好</p>",
+          "textPlain": "食物的生物学种属越远越好",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ed0ce_Qs8M",
+          "text": "<p>搭配的种类越多越好</p>",
+          "textPlain": "搭配的种类越多越好",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ed125_8LrK",
+          "text": "<p>蛋白质越多越好</p>",
+          "textPlain": "蛋白质越多越好",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87ed16f_o2ET",
+          "text": "<p>食用时间越近越好</p>",
+          "textPlain": "食用时间越近越好",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87ecfe6_RXzR",
+        "op_900066c6da87ed0ce_Qs8M",
+        "op_900066c6da87ed16f_o2ET"
+      ],
+      "correctAnswer": [
+        "op_900066c6da87ecfe6_RXzR",
+        "op_900066c6da87ed0ce_Qs8M",
+        "op_900066c6da87ed16f_o2ET"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da87ef0bc_XVX6wmpL1A19",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 88,
+      "stem": "<p>牛乳中的乳糖对婴儿肠道有()益处</p>",
+      "stemText": "牛乳中的乳糖对婴儿肠道有()益处",
+      "options": [
+        {
+          "id": "op_900066c6da87ed27f_cy6o",
+          "text": "<p>促进钙的吸收</p>",
+          "textPlain": "促进钙的吸收",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ed2eb_6kUU",
+          "text": "<p>蛋白质的吸收</p>",
+          "textPlain": "蛋白质的吸收",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87ed33e_c5si",
+          "text": "<p>双歧杆菌生长</p>",
+          "textPlain": "双歧杆菌生长",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ed38d_nMZs",
+          "text": "<p>维D的吸收</p>",
+          "textPlain": "维D的吸收",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87ed27f_cy6o",
+        "op_900066c6da87ed33e_c5si"
+      ],
+      "correctAnswer": [
+        "op_900066c6da87ed27f_cy6o",
+        "op_900066c6da87ed33e_c5si"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da87ef079_0EZiKn7z1A20",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 89,
+      "stem": "<p>每天喝足量水，饮水应()</p>",
+      "stemText": "每天喝足量水，饮水应()",
+      "options": [
+        {
+          "id": "op_900066c6da87ed4ce_1l8F",
+          "text": "<p>少量多次喝</p>",
+          "textPlain": "少量多次喝",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ed51e_qM6p",
+          "text": "<p>主动喝水</p>",
+          "textPlain": "主动喝水",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ed56a_mtWR",
+          "text": "<p>感到口渴时才喝水</p>",
+          "textPlain": "感到口渴时才喝水",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87ed5b6_B6iH",
+          "text": "<p>最好选择茶水</p>",
+          "textPlain": "最好选择茶水",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87ed601_3WiC",
+          "text": "<p>多选择添加了维生素和矿物质的饮料</p>",
+          "textPlain": "多选择添加了维生素和矿物质的饮料",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87ed4ce_1l8F",
+        "op_900066c6da87ed51e_qM6p"
+      ],
+      "correctAnswer": [
+        "op_900066c6da87ed4ce_1l8F",
+        "op_900066c6da87ed51e_qM6p"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da87ef035_pwKwm5Cc1A21",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 90,
+      "stem": "<p>相对于城市，欠发达发村儿章最常出现的营养问题()</p>",
+      "stemText": "相对于城市，欠发达发村儿章最常出现的营养问题()",
+      "options": [
+        {
+          "id": "op_900066c6da87ed700_TU8A",
+          "text": "<p>维生素A缺乏</p>",
+          "textPlain": "维生素A缺乏",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ed751_x2fr",
+          "text": "<p>肥胖</p>",
+          "textPlain": "肥胖",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87ed7a6_92jD",
+          "text": "<p>缺铁性贫血</p>",
+          "textPlain": "缺铁性贫血",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ed7f7_PJT9",
+          "text": "<p>维生素B1缺乏</p>",
+          "textPlain": "维生素B1缺乏",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87ed700_TU8A",
+        "op_900066c6da87ed7a6_92jD"
+      ],
+      "correctAnswer": [
+        "op_900066c6da87ed700_TU8A",
+        "op_900066c6da87ed7a6_92jD"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da87eefed_wyYaPLs41A22",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 91,
+      "stem": "<p>青少年选择食物的要点()</p>",
+      "stemText": "青少年选择食物的要点()",
+      "options": [
+        {
+          "id": "op_900066c6da87ed923_lRwp",
+          "text": "<p>保证优质蛋白质摄取</p>",
+          "textPlain": "保证优质蛋白质摄取",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ed970_uJSi",
+          "text": "<p>注意铁、锌的补充</p>",
+          "textPlain": "注意铁、锌的补充",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ed9ba_oijP",
+          "text": "<p>保证蔬菜，尤其是绿叶蔬菜的摄入</p>",
+          "textPlain": "保证蔬菜，尤其是绿叶蔬菜的摄入",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87eda03_3GXd",
+          "text": "<p>多吃谷类，供给充足的能量</p>",
+          "textPlain": "多吃谷类，供给充足的能量",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87ed923_lRwp",
+        "op_900066c6da87ed970_uJSi",
+        "op_900066c6da87ed9ba_oijP",
+        "op_900066c6da87eda03_3GXd"
+      ],
+      "correctAnswer": [
+        "op_900066c6da87ed923_lRwp",
+        "op_900066c6da87ed970_uJSi",
+        "op_900066c6da87ed9ba_oijP",
+        "op_900066c6da87eda03_3GXd"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da87eefa7_2taeTMep1A23",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 92,
+      "stem": "<p>公共营养师分为四个等级，目前有()</p>",
+      "stemText": "公共营养师分为四个等级，目前有()",
+      "options": [
+        {
+          "id": "op_900066c6da87edaeb_nQLq",
+          "text": "<p>四级</p>",
+          "textPlain": "四级",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87edb3e_ERS8",
+          "text": "<p>三级</p>",
+          "textPlain": "三级",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87edb87_gyOf",
+          "text": "<p>二级</p>",
+          "textPlain": "二级",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87edbce_jidB",
+          "text": "<p>一级</p>",
+          "textPlain": "一级",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87edaeb_nQLq",
+        "op_900066c6da87edb3e_ERS8",
+        "op_900066c6da87edb87_gyOf"
+      ],
+      "correctAnswer": [
+        "op_900066c6da87edaeb_nQLq",
+        "op_900066c6da87edb3e_ERS8",
+        "op_900066c6da87edb87_gyOf"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da87eef63_56dfoATl1A24",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 93,
+      "stem": "<p>含碘量丰富的食品有()</p>",
+      "stemText": "含碘量丰富的食品有()",
+      "options": [
+        {
+          "id": "op_900066c6da87edd6e_K6EJ",
+          "text": "<p>海带</p>",
+          "textPlain": "海带",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87eddbd_Lusy",
+          "text": "<p>深绿色蔬菜</p>",
+          "textPlain": "深绿色蔬菜",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87ede0a_s8rz",
+          "text": "<p>干贝</p>",
+          "textPlain": "干贝",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ede53_Rf8p",
+          "text": "<p>紫菜</p>",
+          "textPlain": "紫菜",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87edea0_VQ9z",
+          "text": "<p>海鱼</p>",
+          "textPlain": "海鱼",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87edd6e_K6EJ",
+        "op_900066c6da87ede0a_s8rz",
+        "op_900066c6da87ede53_Rf8p",
+        "op_900066c6da87edea0_VQ9z"
+      ],
+      "correctAnswer": [
+        "op_900066c6da87edd6e_K6EJ",
+        "op_900066c6da87ede0a_s8rz",
+        "op_900066c6da87ede53_Rf8p",
+        "op_900066c6da87edea0_VQ9z"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da87eef1e_01MVnPpX1A25",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 94,
+      "stem": "<p>绝经后妇女容易骨折的因素()</p>",
+      "stemText": "绝经后妇女容易骨折的因素()",
+      "options": [
+        {
+          "id": "op_900066c6da87edfae_vjFe",
+          "text": "<p>雌激素水平低</p>",
+          "textPlain": "雌激素水平低",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87edffc_DOao",
+          "text": "<p>身体活动减少</p>",
+          "textPlain": "身体活动减少",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87ee045_zRHJ",
+          "text": "<p>维生素D产生减少</p>",
+          "textPlain": "维生素D产生减少",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87ee08f_OK7r",
+          "text": "<p>骨吸收增加</p>",
+          "textPlain": "骨吸收增加",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87edfae_vjFe",
+        "op_900066c6da87ee08f_OK7r"
+      ],
+      "correctAnswer": [
+        "op_900066c6da87edfae_vjFe",
+        "op_900066c6da87ee08f_OK7r"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da87eeed5_UXrH9MKD1A26",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 95,
+      "stem": "<p>黄曲霉毒素感染的食物()</p>",
+      "stemText": "黄曲霉毒素感染的食物()",
+      "options": [
+        {
+          "id": "op_900066c6da87ee195_y6Ke",
+          "text": "<p>蔬菜</p>",
+          "textPlain": "蔬菜",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87ee1e0_zxa9",
+          "text": "<p>花生</p>",
+          "textPlain": "花生",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ee231_z856",
+          "text": "<p>咸肉</p>",
+          "textPlain": "咸肉",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87ee27a_VM8V",
+          "text": "<p>玉米</p>",
+          "textPlain": "玉米",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87ee1e0_zxa9",
+        "op_900066c6da87ee27a_VM8V"
+      ],
+      "correctAnswer": [
+        "op_900066c6da87ee1e0_zxa9",
+        "op_900066c6da87ee27a_VM8V"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da87eee7d_qj9rOWmP1A27",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 96,
+      "stem": "<p>公共营养师职业守则有()</p>",
+      "stemText": "公共营养师职业守则有()",
+      "options": [
+        {
+          "id": "op_900066c6da87ee39f_7pc3",
+          "text": "<p>关注经济、文化欠发达的地区、人群和个体营养缺乏问题</p>",
+          "textPlain": "关注经济、文化欠发达的地区、人群和个体营养缺乏问题",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ee3ee_O46f",
+          "text": "<p>以改善我国居民营养状况及身体素质为己任</p>",
+          "textPlain": "以改善我国居民营养状况及身体素质为己任",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ee439_c8fn",
+          "text": "<p>严格遵守国家政府部门的相关法律、法规和制度</p>",
+          "textPlain": "严格遵守国家政府部门的相关法律、法规和制度",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ee484_UtOw",
+          "text": "<p>及时更新专业知识</p>",
+          "textPlain": "及时更新专业知识",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87ee39f_7pc3",
+        "op_900066c6da87ee3ee_O46f",
+        "op_900066c6da87ee439_c8fn",
+        "op_900066c6da87ee484_UtOw"
+      ],
+      "correctAnswer": [
+        "op_900066c6da87ee39f_7pc3",
+        "op_900066c6da87ee3ee_O46f",
+        "op_900066c6da87ee439_c8fn",
+        "op_900066c6da87ee484_UtOw"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da87eee5e_b5sBipSi1A28",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 97,
+      "stem": "<p>大豆中的非营养因子()</p>",
+      "stemText": "大豆中的非营养因子()",
+      "options": [
+        {
+          "id": "op_900066c6da87ee588_D9Le",
+          "text": "<p>蛋白酶抑制剂</p>",
+          "textPlain": "蛋白酶抑制剂",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ee5d5_moKJ",
+          "text": "<p>植酸</p>",
+          "textPlain": "植酸",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ee61e_RnDe",
+          "text": "<p>植物红细胞凝血素</p>",
+          "textPlain": "植物红细胞凝血素",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ee668_rP4M",
+          "text": "<p>皂甙类</p>",
+          "textPlain": "皂甙类",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87ee588_D9Le",
+        "op_900066c6da87ee5d5_moKJ",
+        "op_900066c6da87ee61e_RnDe",
+        "op_900066c6da87ee668_rP4M"
+      ],
+      "correctAnswer": [
+        "op_900066c6da87ee588_D9Le",
+        "op_900066c6da87ee5d5_moKJ",
+        "op_900066c6da87ee61e_RnDe",
+        "op_900066c6da87ee668_rP4M"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da87eee19_189ZzkZq1A29",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 98,
+      "stem": "<p>低温储存食品的基本原理是()</p>",
+      "stemText": "低温储存食品的基本原理是()",
+      "options": [
+        {
+          "id": "op_900066c6da87ee77f_koHK",
+          "text": "<p>利用低温控制微生物的生长繁殖</p>",
+          "textPlain": "利用低温控制微生物的生长繁殖",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ee7cb_GEOD",
+          "text": "<p>控制酶的活动</p>",
+          "textPlain": "控制酶的活动",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ee816_9cse",
+          "text": "<p>杀灭所有微生物</p>",
+          "textPlain": "杀灭所有微生物",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87ee85e_CPaM",
+          "text": "<p>停止酶的活动</p>",
+          "textPlain": "停止酶的活动",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87ee77f_koHK",
+        "op_900066c6da87ee7cb_GEOD"
+      ],
+      "correctAnswer": [
+        "op_900066c6da87ee77f_koHK",
+        "op_900066c6da87ee7cb_GEOD"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da87eedd3_ykBWB7uz1A30",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 99,
+      "stem": "<p>母乳喂养的优越性体现在()</p>",
+      "stemText": "母乳喂养的优越性体现在()",
+      "options": [
+        {
+          "id": "op_900066c6da87ee969_j93p",
+          "text": "<p>母乳中的营养成分全面</p>",
+          "textPlain": "母乳中的营养成分全面",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87ee9b7_kvBd",
+          "text": "<p>有利于婴儿颌骨和牙齿的发育</p>",
+          "textPlain": "有利于婴儿颌骨和牙齿的发育",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87eea09_KzHz",
+          "text": "<p>降低感染性疾病的发病</p>",
+          "textPlain": "降低感染性疾病的发病",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87eea51_XEco",
+          "text": "<p>预防成年慢性病</p>",
+          "textPlain": "预防成年慢性病",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87ee969_j93p",
+        "op_900066c6da87ee9b7_kvBd",
+        "op_900066c6da87eea09_KzHz",
+        "op_900066c6da87eea51_XEco"
+      ],
+      "correctAnswer": [
+        "op_900066c6da87ee969_j93p",
+        "op_900066c6da87ee9b7_kvBd",
+        "op_900066c6da87eea09_KzHz",
+        "op_900066c6da87eea51_XEco"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6da87eed8b_ekhyCzix1A31",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 100,
+      "stem": "<p>碳水化合物的分类()</p>",
+      "stemText": "碳水化合物的分类()",
+      "options": [
+        {
+          "id": "op_900066c6da87eeb75_9rJM",
+          "text": "<p>糖</p>",
+          "textPlain": "糖",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87eebd0_m5hR",
+          "text": "<p>糖精</p>",
+          "textPlain": "糖精",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6da87eec2c_7GG0",
+          "text": "<p>多糖</p>",
+          "textPlain": "多糖",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6da87eec79_JhYi",
+          "text": "<p>寡糖</p>",
+          "textPlain": "寡糖",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6da87eeb75_9rJM",
+        "op_900066c6da87eec2c_7GG0",
+        "op_900066c6da87eec79_JhYi"
+      ],
+      "correctAnswer": [
+        "op_900066c6da87eeb75_9rJM",
+        "op_900066c6da87eec2c_7GG0",
+        "op_900066c6da87eec79_JhYi"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    }
+  ],
+  "scoring": {
+    "exam": {
+      "fullScore": null,
+      "passScore": null
+    },
+    "fromQuestions": {
+      "leafQuestionCount": 100,
+      "totalConfiguredScore": 100
+    }
+  },
+  "_stats": {
+    "questionCount": 100,
+    "leafQuestionCount": 100,
+    "totalConfiguredScore": 100
+  }
+}

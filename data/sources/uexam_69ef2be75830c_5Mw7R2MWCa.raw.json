@@ -1,0 +1,5359 @@
+{
+  "code": 0,
+  "msg": "success",
+  "data": {
+    "question_list": [
+      {
+        "id": "qs_6900b53ef3855_xJsYo9iy0A36",
+        "type": 0,
+        "sort": 1,
+        "content": "<p>[单选题]研究发现，增加全谷物摄入有益于健康描述错误的是 ()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53eeebe4_LIf3"
+          ]
+        ],
+        "analysis": "<p>全谷物增加摄入可降低全因死亡率、心血管疾病、2 型糖尿病、结直肠癌的发病风险，有助于维持正常体重、延缓体重增长。故选 C。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef3855_xJsYo9iy0A36",
+            "id": "op_90006900b53eeeb2f_uk7H",
+            "content": "<p>降低结直肠癌的发病风险</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3855_xJsYo9iy0A36",
+            "id": "op_90006900b53eeeb8b_LAPW",
+            "content": "<p>降低心血管疾病、2 型糖尿病的发病风险</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3855_xJsYo9iy0A36",
+            "id": "op_90006900b53eeebe4_LIf3",
+            "content": "<p>与全因死亡没有关系</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3855_xJsYo9iy0A36",
+            "id": "op_90006900b53eeec38_bpDy",
+            "content": "<p>有助于维持正常体重、延缓体重增长</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]研究发现，增加全谷物摄入有益于健康描述错误的是 ()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef3eb5_KwtNolRa0A15",
+        "type": 0,
+        "sort": 2,
+        "content": "<p>[单选题]如饮酒应限量，“限量”是指（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53eeba05_HgSx"
+          ]
+        ],
+        "analysis": "<p>基础知识 P210。高度酒含量高，白酒基本上是纯能量食物，不含其他营养素。无节制的饮酒，会使食欲下降，食物摄入量减少，以致发生多种营养素缺乏、急慢性酒精中毒、酒精性脂肪肝，严重时还会造成酒精性肝硬化。过量饮酒还会增加患高血压、中风等疾病的危险；并可导致事故及暴力的增加，对个人健康和社会安定都是有害的，应该严禁酗酒。另外饮酒还会增加患某些癌症的危险。若饮酒尽可能饮用低度酒，并控制在适当的限量以下，建议成年人一天饮用酒的酒精量不超过 15g，孕妇和儿童青少年应忌酒。故选 C。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef3eb5_KwtNolRa0A15",
+            "id": "op_90006900b53eeb912_JpMv",
+            "content": "<p>成年男性一天饮用酒的酒精量不超过 20g，女性不超过 10g</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3eb5_KwtNolRa0A15",
+            "id": "op_90006900b53eeb9a6_CciX",
+            "content": "<p>成年男性一天饮用酒的酒精量不超过 22g，女性不超过 17g</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3eb5_KwtNolRa0A15",
+            "id": "op_90006900b53eeba05_HgSx",
+            "content": "<p>成年人一天饮用酒的酒精量不超过 15g</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3eb5_KwtNolRa0A15",
+            "id": "op_90006900b53eeba5f_uDJK",
+            "content": "<p>成年男性一天饮用酒的酒精量不超过 28g，女性不超过 18g</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3eb5_KwtNolRa0A15",
+            "id": "op_90006900b53eebac6_hrBv",
+            "content": "<p>成年男性一天饮用酒的酒精量不超过 30g，女性不超过 20g</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]如饮酒应限量，“限量”是指（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53f000ac_0adM5kMz0A3",
+        "type": 0,
+        "sort": 3,
+        "content": "<p>[单选题]按照中国居民膳食宝塔的要求，动物性食物的摄入量为（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ee9578_uTXb"
+          ]
+        ],
+        "analysis": "<p>技能操作 P153。鱼、禽、肉、蛋等动物性食物是膳食指南推荐适量食用的一类食物。在能量需要 1600~2400kcal 水平下，每周吃鱼 280~525g，畜禽肉 280~525g，蛋类 280~350g，平均每天摄入总量 120~200g。优先选择鱼和禽，吃鸡蛋不要弃蛋黄，少吃肥肉、烟熏和腌制肉制品。故选 D。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53f000ac_0adM5kMz0A3",
+            "id": "op_90006900b53ee9462_3l1o",
+            "content": "<p>25~50g</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53f000ac_0adM5kMz0A3",
+            "id": "op_90006900b53ee94c0_saKN",
+            "content": "<p>50~ 100g</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53f000ac_0adM5kMz0A3",
+            "id": "op_90006900b53ee951d_68jN",
+            "content": "<p>100~150g</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53f000ac_0adM5kMz0A3",
+            "id": "op_90006900b53ee9578_uTXb",
+            "content": "<p>120~200g</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]按照中国居民膳食宝塔的要求，动物性食物的摄入量为（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef3a46_h0HRLcnz0A29",
+        "type": 0,
+        "sort": 4,
+        "content": "<p>[单选题]衡量食不过量的最好指标是（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53eedc08_VQI0"
+          ]
+        ],
+        "analysis": "<p>进食量和运动是保持健康体重的两个主要因素，食物提供人体能量，运动消耗能量。如果进食量过大而运动量不足，多余的能量就会在体内以脂肪的形式积存下来，增加体重，造成超重或肥胖；相反若食量不足，可由于能量不足引起体重过低或消瘦。体重过高和过低都是不健康的表现，易患多种疾病，缩短寿命。所以，应保持进食量和运动量的平衡，使摄入的各种食物所提供的能量既能满足机体需要，而又不造成体内能量过剩，使体重维持在适宜范围。成人的健康体重是指体质指数（BMI）为 18.5～23. 9kg/m2<br/>.故选 B。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef3a46_h0HRLcnz0A29",
+            "id": "op_90006900b53eedbbf_xWbI",
+            "content": "<p>能量的推荐摄入量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3a46_h0HRLcnz0A29",
+            "id": "op_90006900b53eedc08_VQI0",
+            "content": "<p>体重</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3a46_h0HRLcnz0A29",
+            "id": "op_90006900b53eedc4d_ttku",
+            "content": "<p>糖尿病的发病率</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3a46_h0HRLcnz0A29",
+            "id": "op_90006900b53eedc8b_MMwQ",
+            "content": "<p>高血脂的发生率</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3a46_h0HRLcnz0A29",
+            "id": "op_90006900b53eedcd3_PGF7",
+            "content": "<p>运动的能量消耗</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]衡量食不过量的最好指标是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef3b79_EZ16EUB70A25",
+        "type": 0,
+        "sort": 5,
+        "content": "<p>[单选题]（）的人群的主要营养问题是营养缺乏病。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53eed205_lqtl"
+          ]
+        ],
+        "analysis": "<p>技能操作 P153。（1）以动植物食物为主的平衡膳食结构：膳食中动物性食物与植物性食物比例比较适当。日本人的膳食可以作为该类型的代表。该类型膳食的特点是：能量能够满足人体需要，又不至过剩。蛋白质、脂肪和碳水化合物的供能比例合理。来自于植物性食物的膳食纤维和来自于动物性食物的营养素（如铁、钙等）均比较充足，同时动物脂肪又不高，有利于避免营养缺乏病和营养过剩性疾病，促进健康。此类膳食结构已经成为世界各国调整膳食结构的参考。（2）以植物性食物为主的膳食结构：膳食构成以植物性食物为主，动物性食物为辅。大多数发展中国家的膳食属此类型。其特点是：谷物食品消费量大，动物性食品消数量小。动物性蛋白质一般占蛋白质总量的 10%~20%，植物性食物提供的能量占总能量近 90%。该类型的膳食能量基本可满足人体需要，但蛋白质、脂肪摄入量均低，主要来自动物性食物的营养素（如铁、钙、维生素 A 等）摄入不足。营养缺乏病是这些国家人群的主要营养问题。但从另一方面看，以植物性食物为主的膳食结构，膳食纤维充足、动物性脂肪较低，有利于冠心病和高脂血症的预防。（3）以动物性食物为主的膳食结构：这种膳食结构是多数欧美发达国家的典型膳食结构，属于营养过剩型的膳食。主要特点是提供高能量、高脂肪、高蛋白质而含有膳食纤较低。与植物性为主的膳食结构相比，营养过剩是此类膳食结构国家人群所面临的主要健康问题。（4）地中海膳食结构：该膳食结构的特点是居住在地中海地区的居民所特有的，意大利希腊可作为该种膳食结构的代表。故选 B。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef3b79_EZ16EUB70A25",
+            "id": "op_90006900b53eed1b9_Nomy",
+            "content": "<p>以动植物食物为主的平衡膳食结构</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3b79_EZ16EUB70A25",
+            "id": "op_90006900b53eed205_lqtl",
+            "content": "<p>以植物性食物为主的膳食结构</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3b79_EZ16EUB70A25",
+            "id": "op_90006900b53eed251_FS9S",
+            "content": "<p>以动物性食物为主的膳食结构</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3b79_EZ16EUB70A25",
+            "id": "op_90006900b53eed29a_wlxn",
+            "content": "<p>地中海膳食结构</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3b79_EZ16EUB70A25",
+            "id": "op_90006900b53eed2de_60yI",
+            "content": "<p>日本的膳食结构</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]（）的人群的主要营养问题是营养缺乏病。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef3db7_XmEQSTed0A18",
+        "type": 0,
+        "sort": 6,
+        "content": "<p>[单选题]UL 的主要用途是（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53eec2c0_r6FS"
+          ]
+        ],
+        "analysis": "<p>基础知识 P218。可耐受最高摄入量（UL）是指平均每日可以摄入该营养素的最高量。这一摄入水平对一般人群中的几乎所有个体来说都不至于损害健康，但并不表示可能是有益的。故选 D。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef3db7_XmEQSTed0A18",
+            "id": "op_90006900b53eec1b8_2Z6u",
+            "content": "<p>作为群体营养素摄入量的目标</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3db7_XmEQSTed0A18",
+            "id": "op_90006900b53eec213_EExT",
+            "content": "<p>作为健康个体营养素摄入量的目标</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3db7_XmEQSTed0A18",
+            "id": "op_90006900b53eec268_wNEM",
+            "content": "<p>评估人群中摄入不足的比例</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3db7_XmEQSTed0A18",
+            "id": "op_90006900b53eec2c0_r6FS",
+            "content": "<p>检查个体摄入量过高的可能</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3db7_XmEQSTed0A18",
+            "id": "op_90006900b53eec31d_3Yrk",
+            "content": "<p>综合评价营养素摄入的水平</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]UL 的主要用途是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53f000fe_QlOqFAMY0A2",
+        "type": 0,
+        "sort": 7,
+        "content": "<p>[单选题]钙的最好食物来源（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ee9346_gJjp"
+          ]
+        ],
+        "analysis": "<p>基础知识 P100.奶和奶制品是钙的最佳食物来源，含量丰富，且吸收率高。豆类、坚果类、绿色蔬菜、各种瓜子也是钙的良好来源。少数食物如虾皮海带，发菜芝麻酱等含钙量也特别高。故选D.</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53f000fe_QlOqFAMY0A2",
+            "id": "op_90006900b53ee9251_ncla",
+            "content": "<p>谷类</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53f000fe_QlOqFAMY0A2",
+            "id": "op_90006900b53ee92aa_GSFt",
+            "content": "<p>肉类</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53f000fe_QlOqFAMY0A2",
+            "id": "op_90006900b53ee92fa_SCYs",
+            "content": "<p>蛋类</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53f000fe_QlOqFAMY0A2",
+            "id": "op_90006900b53ee9346_gJjp",
+            "content": "<p>奶类</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]钙的最好食物来源（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef34d6_1biMBjL10A48",
+        "type": 0,
+        "sort": 8,
+        "content": "<p>[单选题]《中国居民膳食指南》(2022) 建议合理吃零食，合理的说法是 ()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ef073c_Khs0"
+          ]
+        ],
+        "analysis": "<p>零食是指非正餐时间食用的食物或饮料，不包括水。任何食物都含有一定量的能量和营养素，当身体活动增加或前一餐摄入不足时，可以作为一日三餐之外的营养补充。选择和食用应注意:①选择营养素密度高的食物和新鲜蔬果、坚果等.少选油炸或膨化食品。②低盐低糖低脂食物可每天适当食用，高盐高糖高脂食物限制食用，偶尔食用。③数量:不宜多，不影响正餐为宜。④时间:两餐之间食用，睡前 1h 不宜吃。故选 C。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef34d6_1biMBjL10A48",
+            "id": "op_90006900b53ef06a2_yGER",
+            "content": "<p>与正餐一起食用</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef34d6_1biMBjL10A48",
+            "id": "op_90006900b53ef06f0_dKz3",
+            "content": "<p>零食不能作为一日膳食中的一部分</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef34d6_1biMBjL10A48",
+            "id": "op_90006900b53ef073c_Khs0",
+            "content": "<p>选择营养素密度高的食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef34d6_1biMBjL10A48",
+            "id": "op_90006900b53ef0784_apRK",
+            "content": "<p>想吃多少吃多少，不受限制</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]《中国居民膳食指南》(2022) 建议合理吃零食，合理的说法是 ()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53f00057_NEd4SE8W0A4",
+        "type": 0,
+        "sort": 9,
+        "content": "<p>[单选题]在计划膳食中，用（）作为营养状况适宜的目标。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ee96eb_oao2"
+          ]
+        ],
+        "analysis": "<p>基础知识 P218。膳食营养素参考摄入量（DRIs）的应用包括评价膳食和计划膳食两个方面。在评价膳食工作中，用它作为一个尺度，来衡量人们实际摄入的营养素量是否适宜。在计划膳食工作中，用它作为营养状况适宜的目标，建议如何合理地摄取食物来达到这个目标。故选 A。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53f00057_NEd4SE8W0A4",
+            "id": "op_90006900b53ee96eb_oao2",
+            "content": "<p>DRIs</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53f00057_NEd4SE8W0A4",
+            "id": "op_90006900b53ee9744_KsF6",
+            "content": "<p>EAR</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53f00057_NEd4SE8W0A4",
+            "id": "op_90006900b53ee9793_uZGf",
+            "content": "<p>AI</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53f00057_NEd4SE8W0A4",
+            "id": "op_90006900b53ee97e0_PW5C",
+            "content": "<p>RNI</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53f00057_NEd4SE8W0A4",
+            "id": "op_90006900b53ee9831_q3gW",
+            "content": "<p>UL</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]在计划膳食中，用（）作为营养状况适宜的目标。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef41af_w5k5drQI0A6",
+        "type": 0,
+        "sort": 10,
+        "content": "<p>[单选题]制订膳食计划常用以食物为基础的（）作依据。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ee9d05_dtqg"
+          ]
+        ],
+        "analysis": "<p>基础知识 P220。（1）为个人计划膳食的目的是使个体的营养素摄入量接近其推荐摄入量或者适宜摄入量。包括设定适宜的营养素摄入目标和制订膳食计划两个步骤。（2）制订膳食计划常用以食物为基础的膳食指南作依据。以往营养学界都用 RDA 作标准，通过多种途径指导人们的食物消费。在欧美发达国家，食物的营养成分标注比较规范，计划者常利用食物标签来计划膳食。计划人员在实际工作中可以使用中国居民膳食指南和中国居民平衡膳食宝塔制订食物消费计划，然后再根据食物营养成分数据复查计划的膳食是否满足了 RNI和 AI 又不超过 UL 水平。故选 C。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef41af_w5k5drQI0A6",
+            "id": "op_90006900b53ee9c51_UZls",
+            "content": "<p>食物的平均消费水平</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef41af_w5k5drQI0A6",
+            "id": "op_90006900b53ee9caa_XD1V",
+            "content": "<p>人们的饮食习惯</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef41af_w5k5drQI0A6",
+            "id": "op_90006900b53ee9d05_dtqg",
+            "content": "<p>膳食指南</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef41af_w5k5drQI0A6",
+            "id": "op_90006900b53ee9d74_sc3Q",
+            "content": "<p>营养素密度法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef41af_w5k5drQI0A6",
+            "id": "op_90006900b53ee9dd8_pqdT",
+            "content": "<p>适宜的摄入量</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]制订膳食计划常用以食物为基础的（）作依据。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef407b_ZV3QXQ7L0A9",
+        "type": 0,
+        "sort": 11,
+        "content": "<p>[单选题]（）是中国传统膳食的主体，也是人体能量的主要来源。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53eea4e9_QKSO"
+          ]
+        ],
+        "analysis": "<p>谷类食物是中国传统膳食的主体也是人体最主要最经济的能量来源，食物多样，谷类为主是平衡膳食的主要特征。故选 C。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef407b_ZV3QXQ7L0A9",
+            "id": "op_90006900b53eea422_doqc",
+            "content": "<p>蔬菜</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef407b_ZV3QXQ7L0A9",
+            "id": "op_90006900b53eea47f_AyIo",
+            "content": "<p>水果</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef407b_ZV3QXQ7L0A9",
+            "id": "op_90006900b53eea4e9_QKSO",
+            "content": "<p>谷类</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef407b_ZV3QXQ7L0A9",
+            "id": "op_90006900b53eea53e_aW0X",
+            "content": "<p>肉类</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef407b_ZV3QXQ7L0A9",
+            "id": "op_90006900b53eea58f_bhWa",
+            "content": "<p>鱼类</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]（）是中国传统膳食的主体，也是人体能量的主要来源。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef3e0b_Rtrs35jE0A17",
+        "type": 0,
+        "sort": 12,
+        "content": "<p>[单选题]安全摄入范围是指（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53eebf05_pVfG"
+          ]
+        ],
+        "analysis": "<p>基础知识 P218。（1）推荐摄入量（RNI）是指可满足某一特定性别、年龄及生理状况群体绝大多数（97%~98%）个体需求的摄入水平。可耐受最高摄入量（UL）是指平均每日可以摄入该营养素的最高量。平均需要量（EAR）是可以满足某一特定性别、年龄及生理状况群体中半数个体的需要量的摄入水平。（2）膳食营养素在 RNI 和 UL 之间可以满足人体营养需要，又不会有毒副作用，所以安全摄入范围是 RNI 与 UL 之间。故选 A。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef3e0b_Rtrs35jE0A17",
+            "id": "op_90006900b53eebf05_pVfG",
+            "content": "<p>RNI 与 UL 之间</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3e0b_Rtrs35jE0A17",
+            "id": "op_90006900b53eebf5d_ZVNJ",
+            "content": "<p>RNI 与 AI 之间</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3e0b_Rtrs35jE0A17",
+            "id": "op_90006900b53eebfb1_y8Xu",
+            "content": "<p>EAR 与 RNI 之间</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3e0b_Rtrs35jE0A17",
+            "id": "op_90006900b53eec007_ALFS",
+            "content": "<p>EAR 与 UL 之间</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3e0b_Rtrs35jE0A17",
+            "id": "op_90006900b53eec05b_fwci",
+            "content": "<p>EAR 与 AI 之间</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]安全摄入范围是指（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef3444_g4JQixjQ0A50",
+        "type": 0,
+        "sort": 13,
+        "content": "<p>[单选题]《中国居民膳食指南》 (2022) 推荐规律进餐，防止挑食偏食的措施，不包括 ()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ef0b43_1MDh"
+          ]
+        ],
+        "analysis": "<p>挑食是指对食物的挑剔行为，只吃自己喜欢的食物。偏食是指对某些食物的偏好，只吃自己喜欢吃的食物，不吃或很少吃其他食物的饮食行为。防止挑食偏食的措施: 充分认识偏食挑食对营养素摄入及健康的危害:尝试吃原来不吃的食物:变换烹调方法。故选 D。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef3444_g4JQixjQ0A50",
+            "id": "op_90006900b53ef0a59_gP0O",
+            "content": "<p>认识挑食偏食对健康的危害</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3444_g4JQixjQ0A50",
+            "id": "op_90006900b53ef0aad_oGkF",
+            "content": "<p>变换烹调方法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3444_g4JQixjQ0A50",
+            "id": "op_90006900b53ef0af8_8TQv",
+            "content": "<p>尝试吃原来不吃的食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3444_g4JQixjQ0A50",
+            "id": "op_90006900b53ef0b43_1MDh",
+            "content": "<p>吃营养补充剂纠正即可</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]《中国居民膳食指南》 (2022) 推荐规律进餐，防止挑食偏食的措施，不包括 ()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef3fe1_kopzmvV40A11",
+        "type": 0,
+        "sort": 14,
+        "content": "<p>[单选题]下列（）是天然抗氧化物质的主要来源。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53eeace1_5IU5"
+          ]
+        ],
+        "analysis": "<p>基础知识 P166。蔬菜水果中富含维生素 C 和植物化学物，维生素 C 和植物化学物具有良好的抗氧化作用。故选 C。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef3fe1_kopzmvV40A11",
+            "id": "op_90006900b53eeabd9_NEeX",
+            "content": "<p>粮谷类</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3fe1_kopzmvV40A11",
+            "id": "op_90006900b53eeac7b_45Nr",
+            "content": "<p>深海鱼类</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3fe1_kopzmvV40A11",
+            "id": "op_90006900b53eeace1_5IU5",
+            "content": "<p>蔬菜和水果</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3fe1_kopzmvV40A11",
+            "id": "op_90006900b53eead56_sYr6",
+            "content": "<p>山珍海味</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3fe1_kopzmvV40A11",
+            "id": "op_90006900b53eeadbb_PL1m",
+            "content": "<p>鲍参鱼翅</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]下列（）是天然抗氧化物质的主要来源。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef3ada_XJgMxOsF0A27",
+        "type": 0,
+        "sort": 15,
+        "content": "<p>[单选题]我国第一个膳食指南是（）年制定的。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53eed70a_5qB2"
+          ]
+        ],
+        "analysis": "<p>技能操作 P217。膳食指南（DG）是根据营养学原则，结合国情，教育人民群众采用平衡膳食，以达到合理营养促进健康目的的指导性意见。中国营养学会于 1989 年制定了我国第一个膳食指南，共有以下 8 条内容。故选 C。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef3ada_XJgMxOsF0A27",
+            "id": "op_90006900b53eed658_NAe6",
+            "content": "<p>1982</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3ada_XJgMxOsF0A27",
+            "id": "op_90006900b53eed6b1_57JB",
+            "content": "<p>1985</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3ada_XJgMxOsF0A27",
+            "id": "op_90006900b53eed70a_5qB2",
+            "content": "<p>1989</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3ada_XJgMxOsF0A27",
+            "id": "op_90006900b53eed763_lxgA",
+            "content": "<p>1993</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3ada_XJgMxOsF0A27",
+            "id": "op_90006900b53eed7bc_tihe",
+            "content": "<p>1997</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]我国第一个膳食指南是（）年制定的。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef40d5_500RCJ6J0A8",
+        "type": 0,
+        "sort": 16,
+        "content": "<p>[单选题]2022 年版的《中国居民膳食指南》包括（）条内容。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53eea2a2_Ymjy"
+          ]
+        ],
+        "analysis": "<p>《中国居民膳食指南》（2022）一般人群膳食指南内容如下：食物多样，合理搭配；吃动平衡，健康体重；多吃蔬果、奶类、大豆；适量吃鱼、禽、蛋和瘦肉；少油少盐，控糖限酒；规律进餐，足量饮水；会烹会选，会看标签；公筷分餐，杜绝浪费。故选 D。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef40d5_500RCJ6J0A8",
+            "id": "op_90006900b53eea1bd_3I0B",
+            "content": "<p>5</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef40d5_500RCJ6J0A8",
+            "id": "op_90006900b53eea1ec_Ah6W",
+            "content": "<p>6</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef40d5_500RCJ6J0A8",
+            "id": "op_90006900b53eea249_xPVh",
+            "content": "<p>7</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef40d5_500RCJ6J0A8",
+            "id": "op_90006900b53eea2a2_Ymjy",
+            "content": "<p>8</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef40d5_500RCJ6J0A8",
+            "id": "op_90006900b53eea2f4_du3Z",
+            "content": "<p>9</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]2022 年版的《中国居民膳食指南》包括（）条内容。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef32e2_qi0Rl0j30A55",
+        "type": 0,
+        "sort": 17,
+        "content": "<p>[单选题]在外点餐或选购外卖需要掌握一些点餐技巧，不包括 ()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ef1530_07NE"
+          ]
+        ],
+        "analysis": "<p>外卖及在外就餐点餐技巧: ①外卖及在外就餐应纳入膳食计划: 根据一段时间内就餐频次、食物种类和数量调整其他餐次，保证能量平衡、膳食合理。②挑选主食，不忘全谷物:对主食的选购避免不吃主食和只吃主食，或者搭配由高淀粉食物做成的菜看:挑选时含有全谷物的主食。③挑选菜着，少油炸、荤素搭配: 多人点餐，建议蔬菜:肉菜=3:1~2:1 的比例点餐，以清淡为主:鱼和豆制品代替畜禽肉，少选油炸食品:经常在外就餐，注意不同餐次菜看种类和食疗的调换，注意搭配水果和奶。④不要大份量，适量不浪费。⑤提出少油、少盐、少糖的健康诉求。故选 A。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef32e2_qi0Rl0j30A55",
+            "id": "op_90006900b53ef1530_07NE",
+            "content": "<p>点自己常吃的或喜欢吃的</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef32e2_qi0Rl0j30A55",
+            "id": "op_90006900b53ef1582_ydXy",
+            "content": "<p>挑选菜肴，荤素搭配少油炸</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef32e2_qi0Rl0j30A55",
+            "id": "op_90006900b53ef1a51_qp3G",
+            "content": "<p>挑选主食，不忘全谷物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef32e2_qi0Rl0j30A55",
+            "id": "op_90006900b53ef1a8b_Bhoo",
+            "content": "<p>不要大份量，适量不浪费</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]在外点餐或选购外卖需要掌握一些点餐技巧，不包括 ()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef4235_QTqXhi1n0A5",
+        "type": 0,
+        "sort": 18,
+        "content": "<p>[单选题]能量 RNI 和 EAR 的关系是（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ee9a74_wHhz"
+          ]
+        ],
+        "analysis": "<p>基础知识 P220。设定适宜的营养素摄入目标要考虑到已经建立了 DRIs 的所有营养素。应当使各种营养素的摄入量都在安全摄入范围之内，即都能达到各自的 RNI 或 AI，而又不超过它们的 UL。能量的 RNI 等于它的 EAR，所以在计划膳食中能量摄入量时，应当用平均能量需要量（EER）作为唯一参考值。而且要随时检测体重，根据体重的情况适时地调整能量目标，以保持适宜体重。同时要考虑膳食的构成，使能量的来源分布合理。故选 D。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef4235_QTqXhi1n0A5",
+            "id": "op_90006900b53ee9952_tspk",
+            "content": "<p>RNI=EAR+2SD</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef4235_QTqXhi1n0A5",
+            "id": "op_90006900b53ee99a6_2x6m",
+            "content": "<p>RNI=EAR-2SD</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef4235_QTqXhi1n0A5",
+            "id": "op_90006900b53ee99e4_8Q1z",
+            "content": "<p>RNI=1.2×EAR</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef4235_QTqXhi1n0A5",
+            "id": "op_90006900b53ee9a74_wHhz",
+            "content": "<p>RNI=EAR</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef4235_QTqXhi1n0A5",
+            "id": "op_90006900b53ee9acc_perZ",
+            "content": "<p>以上都不对</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]能量 RNI 和 EAR 的关系是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef3b2b_AjkzYN2K0A26",
+        "type": 0,
+        "sort": 19,
+        "content": "<p>[单选题]（）是属于营养过剩型的膳食结构。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53eed492_BayP"
+          ]
+        ],
+        "analysis": "<p>技能操作 P153（1）以动植物食物为主的平衡膳食结构：膳食中动物性食物与植物性食物比例比较适当。日本人的膳食可以作为该类型的代表。该类型膳食的特点是：能量能够满足人体需要，又不至过剩。蛋白质、脂肪和碳水化合物的供能比例合理。来自于植物性食物的膳食纤维和来自于动物性食物的营养素（如铁、钙等）均比较充足，同时动物脂肪又不高，有利于避免营养缺乏病和营养过剩性疾病，促进健康。此类膳食结构已经成为世界各国调整膳食结构的参考。（2）以植物性食物为主的膳食结构：膳食构成以植物性食物为主，动物性食物为辅。大多数发展中国家的膳食属此类型。其特点是：谷物食品消费量大，动物性食品消数量小。动物性蛋白质一般占蛋白质总量的 10%～20%，植物性食物提供的能量占总能量近 90%。该类型的膳食能量基本可满足人体需要，但蛋白质、脂肪摄入量均低，主要来自动物性食物的营养素（如铁、钙、维生素 A 等）摄入不足。营养缺乏病是这些国家人群的主要营养问题。但从另一方面看，以植物性食物为主的膳食结构，膳食纤维充足、动物性脂肪较低，有利于冠心病和高脂血症的预防。（3）以动物性食物为主的膳食结构：这种膳食结构是多数欧美发达国家的典型膳食结构，属于营养过剩型的膳食。主要特点是提供高能量、高脂肪、高蛋白质而含有膳食纤较低。与植物性为主的膳食结构相比，营养过剩是此类膳食结构国家人群所面临的主要健康问题。（4）地中海膳食结构：该膳食结构的特点是居住在地中海地区的居民所特有的，意大利希腊可作为该种膳食结构的代表。故选 C。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef3b2b_AjkzYN2K0A26",
+            "id": "op_90006900b53eed3f8_iv8Q",
+            "content": "<p>以动植物食物为主的平衡膳食结构</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3b2b_AjkzYN2K0A26",
+            "id": "op_90006900b53eed447_ltFL",
+            "content": "<p>以植物性食物为主的膳食结构</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3b2b_AjkzYN2K0A26",
+            "id": "op_90006900b53eed492_BayP",
+            "content": "<p>以动物性食物为主的膳食结构</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3b2b_AjkzYN2K0A26",
+            "id": "op_90006900b53eed4f1_5Bah",
+            "content": "<p>地中海膳食结构</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3b2b_AjkzYN2K0A26",
+            "id": "op_90006900b53eed53c_NXPI",
+            "content": "<p>日本的膳食结构</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]（）是属于营养过剩型的膳食结构。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef3c23_uxfc95dv0A23",
+        "type": 0,
+        "sort": 20,
+        "content": "<p>[单选题]大豆及其制品营养特点错误的是（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53eecd7e_i2O5"
+          ]
+        ],
+        "analysis": "<p>基础知识 P163。大豆类主要提供蛋白质、脂肪、膳食纤维、矿物质、B 族维生素和维生素 E。大豆含蛋白质高达 36%~40%，氨基酸组成也比较合理，在体内的利用率较高，是植物蛋白中非常好的蛋白来源。豆类脂肪含量以大豆类为高，在 15%以上。大豆含有植<br/>物固醇、大豆异黄酮等成分。故选 B。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef3c23_uxfc95dv0A23",
+            "id": "op_90006900b53eecd31_xxbR",
+            "content": "<p>蛋白质含量高</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3c23_uxfc95dv0A23",
+            "id": "op_90006900b53eecd7e_i2O5",
+            "content": "<p>氨基酸不平衡</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3c23_uxfc95dv0A23",
+            "id": "op_90006900b53eecdc8_VSP2",
+            "content": "<p>脂肪含量高</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3c23_uxfc95dv0A23",
+            "id": "op_90006900b53eece11_zlWg",
+            "content": "<p>大豆中还含有丰富的钙、硫胺素、核黄素</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3c23_uxfc95dv0A23",
+            "id": "op_90006900b53eece57_PXnB",
+            "content": "<p>大豆异黄酮</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]大豆及其制品营养特点错误的是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef3f4c_E0mSNhUs0A13",
+        "type": 0,
+        "sort": 21,
+        "content": "<p>[单选题]《中国居民膳食指南》（2022）建议成人每日食盐的摄入量以不宜超过（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53eeb345_fRk5"
+          ]
+        ],
+        "analysis": "<p>《中国居民膳食指南》建议成人每天食盐不超过 5g。故选 D。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef3f4c_E0mSNhUs0A13",
+            "id": "op_90006900b53eeb298_Snvv",
+            "content": "<p>3</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3f4c_E0mSNhUs0A13",
+            "id": "op_90006900b53eeb2ef_ofrl",
+            "content": "<p>4</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3f4c_E0mSNhUs0A13",
+            "id": "op_90006900b53eeb345_fRk5",
+            "content": "<p>5</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3f4c_E0mSNhUs0A13",
+            "id": "op_90006900b53eeb39a_6pFz",
+            "content": "<p>6</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3f4c_E0mSNhUs0A13",
+            "id": "op_90006900b53eeb423_8d2K",
+            "content": "<p>7</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]《中国居民膳食指南》（2022）建议成人每日食盐的摄入量以不宜超过（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef3d23_kPp1TTgZ0A20",
+        "type": 0,
+        "sort": 22,
+        "content": "<p>[单选题]中国居民膳食中膳食纤维的主要来源是（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53eec87d_bkjm"
+          ]
+        ],
+        "analysis": "<p>技能操作 P159 膳食纤维来源于植物性食物，蔬菜水果含量丰富，粮谷类膳食纤维主要存在于谷皮中，精制米面脱去了谷皮，所以膳食纤维含量不高。故选 E。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef3d23_kPp1TTgZ0A20",
+            "id": "op_90006900b53eec72c_JB3K",
+            "content": "<p>肉类</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3d23_kPp1TTgZ0A20",
+            "id": "op_90006900b53eec784_a56V",
+            "content": "<p>鸡蛋</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3d23_kPp1TTgZ0A20",
+            "id": "op_90006900b53eec7d8_N09m",
+            "content": "<p>牛乳</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3d23_kPp1TTgZ0A20",
+            "id": "op_90006900b53eec82e_8xen",
+            "content": "<p>精制米面</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3d23_kPp1TTgZ0A20",
+            "id": "op_90006900b53eec87d_bkjm",
+            "content": "<p>水果蔬菜</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]中国居民膳食中膳食纤维的主要来源是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef3bd4_fKGdWYNw0A24",
+        "type": 0,
+        "sort": 23,
+        "content": "<p>[单选题]下列编制食谱的原则中，哪项是不正确的（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53eecfaf_BAOX"
+          ]
+        ],
+        "analysis": "<p>计划膳食是为个人或团体设计一个食谱，使其能够满足居民的营养需要，同时要能被进餐者愉快地接受。因此，编制食谱要尽量采用多种多样的食物，尽量采用当地生产和供应的食物；同时还要考虑到进餐者的社会经济状况、宗教信仰及饮食文化传统等因素。故选 B。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef3bd4_fKGdWYNw0A24",
+            "id": "op_90006900b53eecf60_tP4w",
+            "content": "<p>尽量采用多种多样的食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3bd4_fKGdWYNw0A24",
+            "id": "op_90006900b53eecfaf_BAOX",
+            "content": "<p>尽量采用全国各地生产的食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3bd4_fKGdWYNw0A24",
+            "id": "op_90006900b53eecffa_Bj2v",
+            "content": "<p>考虑进餐者的社会经济状况</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3bd4_fKGdWYNw0A24",
+            "id": "op_90006900b53eed04a_OW49",
+            "content": "<p>考虑宗教信仰因素</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3bd4_fKGdWYNw0A24",
+            "id": "op_90006900b53eed0a4_K9wI",
+            "content": "<p>考虑饮食文化传统因素</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]下列编制食谱的原则中，哪项是不正确的（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef3d6d_8pZFKxLO0A19",
+        "type": 0,
+        "sort": 24,
+        "content": "<p>[单选题]关于平衡膳食宝塔的说法不正确的是（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53eec472_OUvi"
+          ]
+        ],
+        "analysis": "<p>技能操作 152。（1）平衡膳食宝塔共分五层，包含我们每天应吃的主要食物种类。宝塔各层位置和面积不同，这在一定程度上反映出各类食物在膳食中的地位和应占的比重。谷类食物位居底层，每人每天应吃 200~300 克；蔬菜和水果居第二层，每天应吃 300~500 克和 200~350 克；鱼、禽、肉、蛋等动物性食物位于第三层，每天应吃 120~200 克（畜禽肉40～75 克，水产品 40~75 克，蛋类 40~50 克）；奶类和豆类食物合居第四层，每天应吃奶类及奶制品 300 克和豆类及豆制品 25~35 克。第五层塔尖是油和盐，每天食用油 25~30 克，盐&lt;5 克。酒精和添加糖不是膳食组成的基本食物。（2）膳食宝塔建议的各类食物的摄入量中，各类食物的重量不是指某一种具体食物的重量，而是一类食物的总量，是指食物可食部分的生重。故选 A。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef3d6d_8pZFKxLO0A19",
+            "id": "op_90006900b53eec472_OUvi",
+            "content": "<p>平衡膳食宝塔共分为 6 层，包含了人们每天应吃的主要食物种类</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3d6d_8pZFKxLO0A19",
+            "id": "op_90006900b53eec4d6_wk1z",
+            "content": "<p>宝塔中提出了油脂类和食盐的建议摄入量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3d6d_8pZFKxLO0A19",
+            "id": "op_90006900b53eec515_LuAd",
+            "content": "<p>宝塔各层位置和面积不同，在一定程度上反映出各类食物在膳食中的地位和应占的比重</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3d6d_8pZFKxLO0A19",
+            "id": "op_90006900b53eec573_UF5M",
+            "content": "<p>宝塔建议的各类食物的摄入量一般是指食物的生重</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3d6d_8pZFKxLO0A19",
+            "id": "op_90006900b53eec5d0_uCnq",
+            "content": "<p>蔬菜和水果居宝塔的第二层</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]关于平衡膳食宝塔的说法不正确的是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef3733_nOZVjNrQ0A40",
+        "type": 0,
+        "sort": 25,
+        "content": "<p>[单选题]《中国居民膳食指南》 (2022) 推荐“少盐少油，控糖限酒”，食盐减量的方法，描述错误的有 ()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53eef4d8_o7jb"
+          ]
+        ],
+        "analysis": "<p>食盐减量的方法:①选用新鲜食材，巧用替代方法:烹调时尽可能保留食材天然味道，烹调时用醋、柠檬汁、香料、葱姜等调味，替代盐和酱油。②合理运用烹调方法: 烹制菜看时等到快出锅或关火时再加盐，可以减少用量。③做好总量控制: 除烹调用盐外，考虑到零食、即食食品调味料和在外就餐等。④注意隐性盐 (钠)问题，少吃高盐 (钠) 食品: 鸡精、油、腌制食品等含钠量较高，要减少食用。一些零食添加食聘学会看食品标签，拒绝高盐食品。⑤学习量化:使用限盐，逐渐减少用量。故选 C。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef3733_nOZVjNrQ0A40",
+            "id": "op_90006900b53eef442_UQsj",
+            "content": "<p>学习量化，做到总量控制</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3733_nOZVjNrQ0A40",
+            "id": "op_90006900b53eef491_USWC",
+            "content": "<p>选用新鲜食材，巧用替代方法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3733_nOZVjNrQ0A40",
+            "id": "op_90006900b53eef4d8_o7jb",
+            "content": "<p>合理运用烹调方法，蔬菜入锅时加盐</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3733_nOZVjNrQ0A40",
+            "id": "op_90006900b53eef51f_pOKo",
+            "content": "<p>少吃高盐零食，注意隐形盐</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]《中国居民膳食指南》 (2022) 推荐“少盐少油，控糖限酒”，食盐减量的方法，描述错误的有 ()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef3f96_lsnrdLWz0A12",
+        "type": 0,
+        "sort": 26,
+        "content": "<p>[单选题]与牛奶相比，瘦肉的（）含量高且吸收较好。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53eeafc2_a2XD"
+          ]
+        ],
+        "analysis": "<p>基础知识 P112。牛奶是贫铁食物，且吸收率不高，而瘦肉中的铁含量高，且为血红素素，较易被人体吸收利用。故选 A。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef3f96_lsnrdLWz0A12",
+            "id": "op_90006900b53eeafc2_a2XD",
+            "content": "<p>铁</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3f96_lsnrdLWz0A12",
+            "id": "op_90006900b53eeb01e_ehHT",
+            "content": "<p>钙</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3f96_lsnrdLWz0A12",
+            "id": "op_90006900b53eeb074_SWbh",
+            "content": "<p>维生素 B2</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3f96_lsnrdLWz0A12",
+            "id": "op_90006900b53eeb0ca_ydU5",
+            "content": "<p>维生素 C</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3f96_lsnrdLWz0A12",
+            "id": "op_90006900b53eeb120_dTq2",
+            "content": "<p>维生素 A</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]与牛奶相比，瘦肉的（）含量高且吸收较好。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef414a_SQSu9jrN0A7",
+        "type": 0,
+        "sort": 27,
+        "content": "<p>[单选题]最新的《中国居民膳食指南》是（）年颁布的。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ee9ff2_vEvf"
+          ]
+        ],
+        "analysis": "<p>最新的《中国居民膳食指南》是 2022 年颁布的。故选 C。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef414a_SQSu9jrN0A7",
+            "id": "op_90006900b53ee9f48_3dkY",
+            "content": "<p>1997</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef414a_SQSu9jrN0A7",
+            "id": "op_90006900b53ee9f9e_oRzQ",
+            "content": "<p>1999</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef414a_SQSu9jrN0A7",
+            "id": "op_90006900b53ee9ff2_vEvf",
+            "content": "<p>2022</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef414a_SQSu9jrN0A7",
+            "id": "op_90006900b53eea044_XF0i",
+            "content": "<p>2005</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef414a_SQSu9jrN0A7",
+            "id": "op_90006900b53eea096_wDY3",
+            "content": "<p>2016</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]最新的《中国居民膳食指南》是（）年颁布的。\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef35f6_JfJ1cyTs0A44",
+        "type": 0,
+        "sort": 28,
+        "content": "<p>[单选题]以下描述错误的是 ()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53eefdf6_UI9x"
+          ]
+        ],
+        "analysis": "<p>(1) 高能量: 通常指提供 400kcal/100a 以上能(2) 高盐: 通常指钠含量≥800mg 量的食物。100g 的食品，尤指零食和膨化食品。(3)高糖饮料的标准通常为<span style=\"font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; font-family: ui-sans-serif, system-ui, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-weight: 700; line-height: 24px; flex: 0 1 auto; flex-direction: row; justify-content: normal; align-items: normal; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0);\">每 100ml 含糖量≥11.5g</span>（或＞5g），选项中 “211.5g/100ml” 的数值明显错误，因此该描述错误。 (4) 高油/高脂: 通常指脂肪含量≥20g/100g 的食品，尤指零食和膨化食品。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef35f6_JfJ1cyTs0A44",
+            "id": "op_90006900b53eefd49_bg1k",
+            "content": "<p>高能量食物通常指提供 400kcal/100g 以上能量的食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef35f6_JfJ1cyTs0A44",
+            "id": "op_90006900b53eefda2_ilKs",
+            "content": "<p>高盐食品通常指钠含量≥800mg/100g 的食品</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef35f6_JfJ1cyTs0A44",
+            "id": "op_90006900b53eefdf6_UI9x",
+            "content": "<p>高糖饮料是指饮料糖含量 211.5g/100m</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef35f6_JfJ1cyTs0A44",
+            "id": "op_90006900b53eefe4a_pzDO",
+            "content": "<p>高油/高脂食品通常指脂肪含量 230g/100g 的食品</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]以下描述错误的是 ()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef3f01_1RTeRk9b0A14",
+        "type": 0,
+        "sort": 29,
+        "content": "<p>[单选题]减少烹调油用量是指每天烹调油摄入量不宜超过（）。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53eeb6c3_Hg6B"
+          ]
+        ],
+        "analysis": "<p>烹调油包括各种烹调用的动物油和植物油，植物油包括花生油、豆油、菜子油、芝麻油、调和油等，动物油包括猪油、牛油、黄油等。过多脂肪和动物脂肪摄入会增加肥胖、反式脂肪酸增高心血管疾病的发病风险。应减少烹调油和动物脂肪用量，每天的烹调油摄入量为 25～30g。对于成年人脂肪提供能量占总能量的 30%以下。故选 D。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef3f01_1RTeRk9b0A14",
+            "id": "op_90006900b53eeb5b0_D7Kz",
+            "content": "<p>60g 或 85g</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3f01_1RTeRk9b0A14",
+            "id": "op_90006900b53eeb611_uqBV",
+            "content": "<p>45g 或 60g</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3f01_1RTeRk9b0A14",
+            "id": "op_90006900b53eeb66a_mOjm",
+            "content": "<p>30g 或 45g</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3f01_1RTeRk9b0A14",
+            "id": "op_90006900b53eeb6c3_Hg6B",
+            "content": "<p>25g 或 30g</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3f01_1RTeRk9b0A14",
+            "id": "op_90006900b53eeb742_q78M",
+            "content": "<p>15g 或 25g</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]减少烹调油用量是指每天烹调油摄入量不宜超过（）。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef37c3_SQ2sZsms0A38",
+        "type": 0,
+        "sort": 30,
+        "content": "<p>[单选题]把好鱼、禽、蛋和瘦肉摄入适量关的途径，不包括 ()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53eef057_kZy6"
+          ]
+        ],
+        "analysis": "<p>建议适量摄入鱼、禽、蛋和瘦肉，把好适量摄入关的途径:D 控制总量，分散食用: 每天最好不应少于 3 类动物性食物: 成人水产品和畜禽肉总量不超过 1.1kg/周，鸡蛋不超过 7个/周，1 周内鱼和畜禽肉、蛋类可以互换:分散在每天各餐中，避免集中使用，以便提供优质蛋白质和发挥蛋白质互补作用。2 小份量，量化有效: 小份量是实现食物多样和控制总量的好办法。肉可以切成丝或片进行烹饪。3 在外就餐时减少肉类摄入:点餐时做到荤素搭配，清淡为主，尽量用鱼和豆制品代替畜禽肉。故选 C。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef37c3_SQ2sZsms0A38",
+            "id": "op_90006900b53eeefa2_oyPI",
+            "content": "<p>小份量，量化有效</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef37c3_SQ2sZsms0A38",
+            "id": "op_90006900b53eeeff8_DNa7",
+            "content": "<p>控制总量，分散食用</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef37c3_SQ2sZsms0A38",
+            "id": "op_90006900b53eef057_kZy6",
+            "content": "<p>多选畜禽肉</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef37c3_SQ2sZsms0A38",
+            "id": "op_90006900b53eef0ab_0Zdn",
+            "content": "<p>在外就餐时减少肉类摄入</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]把好鱼、禽、蛋和瘦肉摄入适量关的途径，不包括 ()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef336f_ubbzOHjD0A53",
+        "type": 0,
+        "sort": 31,
+        "content": "<p>[单选题]《中国居民膳食指南》 (2022) 推荐足量日常生活合理饮水不包括 ()饮水</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ef1148_S0kX"
+          ]
+        ],
+        "analysis": "<p>(1) 日常生活适量喝水: ①温和气候，低身体活动水平成年男性每天总水适宜摄入量3000m，饮水 1700ml，食物获得水 1300ml: 成年女性每天总水适宜摄入量 2700ml，饮水1500ml，食物获得水 1200ml。②孕妇、乳母每天总水适宜摄入量分别为 3000ml、3800ml。③主动喝水少量多次。④1~2h 喝一杯水: 睡前一杯水，预防夜间血液黏稠度增加:清晨空腹一杯水，降低血液黏稠度，增加循环血容量:餐前不要大量喝水。⑤饮水温度: 10~40°C。⑥进行身体活动时，活动前、中、后分别喝水 100~200ml: 运动量较大，时间较长时，酌情补充电解质。(2) 不喝或少喝含糖饮料: ①认识到含糖饮料对健康的危害。②少买、不买、少贮存含糖饮料。日常生活不把饮料当作水分的主要来源。③选购选择低糖或者无糖饮料。（3）不宜大量引用浓茶。（4）咖啡：建议不加糖；健康成人每天不超过 2~3 杯，不建议孕妇和咖啡。故选C.</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef336f_ubbzOHjD0A53",
+            "id": "op_90006900b53ef106b_UMQ2",
+            "content": "<p>温和气候，低身体活动水平成年男性每天饮水 1700ml，成年女性 1500ml</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef336f_ubbzOHjD0A53",
+            "id": "op_90006900b53ef10f6_ABUw",
+            "content": "<p>饮水的适宜温度在 10~40°C</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef336f_ubbzOHjD0A53",
+            "id": "op_90006900b53ef1148_S0kX",
+            "content": "<p>优先选购含糖饮料、加糖咖啡</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef336f_ubbzOHjD0A53",
+            "id": "op_90006900b53ef119d_KFKg",
+            "content": "<p>主动喝水，少量多次，1~2h 喝一杯水</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]《中国居民膳食指南》 (2022) 推荐足量日常生活合理饮水不包括 ()饮水",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef3e69_Xg2z7bui0A16",
+        "type": 0,
+        "sort": 32,
+        "content": "<p>[单选题]制定 0~6 个月 AI 的依据是（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53eebcf8_EjSh"
+          ]
+        ],
+        "analysis": "<p>当某种营养素的个体需要量研究资料不足，没有办法计算出 EAR，因而不能求得 RNI时，可设定适宜摄入量来代替 RNI。AI 是通过观察或实验获得的健康人群某种营养素的摄入量。例如纯母乳喂养的足月产健康婴儿，从出生到 4～6 个月，他们的营养素全部来自母乳。母乳中供给的各种营养素量就是他们的 AI 值。故选 C。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef3e69_Xg2z7bui0A16",
+            "id": "op_90006900b53eebc3c_UKpu",
+            "content": "<p>动物实验研究结果</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3e69_Xg2z7bui0A16",
+            "id": "op_90006900b53eebc9b_lcu7",
+            "content": "<p>随机临床干预研究</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3e69_Xg2z7bui0A16",
+            "id": "op_90006900b53eebcf8_EjSh",
+            "content": "<p>母乳摄入量和各种营养素的含量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3e69_Xg2z7bui0A16",
+            "id": "op_90006900b53eebd58_jagb",
+            "content": "<p>人体代谢研究</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3e69_Xg2z7bui0A16",
+            "id": "op_90006900b53eebdb0_Zebr",
+            "content": "<p>以上都不对</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]制定 0~6 个月 AI 的依据是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef3a91_NTJsNXX70A28",
+        "type": 0,
+        "sort": 33,
+        "content": "<p>[单选题]成年人的健康体重是指体重指数（BMI）为（）kg/m2。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53eed9e9_T1Ye"
+          ]
+        ],
+        "analysis": "<p>基础知识 P314。我国成人 BMI18.5~23.9kg/m2 为正常，24kg/m2≤BMI&lt;；28kg/m2为超重，BMI≥28kg/m2 为肥胖。故选 B。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef3a91_NTJsNXX70A28",
+            "id": "op_90006900b53eed994_zUHM",
+            "content": "<p>16~19.5</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3a91_NTJsNXX70A28",
+            "id": "op_90006900b53eed9e9_T1Ye",
+            "content": "<p>18.5~23.9</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3a91_NTJsNXX70A28",
+            "id": "op_90006900b53eeda32_IOwE",
+            "content": "<p>18~25</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3a91_NTJsNXX70A28",
+            "id": "op_90006900b53eeda79_21ZU",
+            "content": "<p>19~26</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3a91_NTJsNXX70A28",
+            "id": "op_90006900b53eedac5_ESXs",
+            "content": "<p>20~30</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]成年人的健康体重是指体重指数（BMI）为（）kg/m2。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef389d_bEu0ybp10A35",
+        "type": 0,
+        "sort": 34,
+        "content": "<p>[单选题]在膳食中安排全谷、杂豆和薯类，描述不合理的是()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53eee8f5_LzIO"
+          ]
+        ],
+        "analysis": "<p>在膳食中巧安排全谷、杂豆和薯类:①每天吃一次:全谷物或杂豆 50~150g/d，相当于一天谷物的 1/4~1/2;薯类每天 50~100g。②融入主食中:粗细搭配，可以做各种主食，如粥、面条米饭、馅料等。③融入菜看中: 杂豆煮软做成菜看，也可泡发炒菜:薯类可以与蔬菜、肉类搭配烹调。④可以作为零食来使用，如红薯干但不宜油炸。⑤巧用现代炊具: 可用豆浆机、高压锅等做成米糊、粥等。故选 A。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef389d_bEu0ybp10A35",
+            "id": "op_90006900b53eee8f5_LzIO",
+            "content": "<p>不喜欢吃，隔三差五吃一次即可</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef389d_bEu0ybp10A35",
+            "id": "op_90006900b53eee94c_3bVI",
+            "content": "<p>融入主食，粗细搭配</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef389d_bEu0ybp10A35",
+            "id": "op_90006900b53eee99e_yada",
+            "content": "<p>搭配在菜看中或作为零食使用</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef389d_bEu0ybp10A35",
+            "id": "op_90006900b53eee9ee_x991",
+            "content": "<p>巧用高压锅等炊具进行烹饪</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]在膳食中安排全谷、杂豆和薯类，描述不合理的是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef3779_YBFNm3q60A39",
+        "type": 0,
+        "sort": 35,
+        "content": "<p>[单选题]对鸡蛋摄入，描述不合理的有 ()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53eef292_iDvB"
+          ]
+        ],
+        "analysis": "<p>(2022) 推荐每天(1)《中国居民膳食指南》摄入 120~200g 的动物性食物，其中水产品每周至少 2 次或 300~500q;每天一个鸡蛋，每周 300350g:畜禽肉每周 300~500g。 (2) 生蛋清中含有抗生物素蛋白和抗胰蛋白酶物质，影响生物素的吸收，妨碍蛋白质的消化。故不吃生鸡蛋，不喝生蛋清。蛋黄是鸡蛋营养素种类和含量集中部位，弃之浪费，故不弃蛋黄。(3) 烹饪鸡蛋可采用煮、蒸、炒等方法。 (4) 有研究证明，鸡蛋摄入与健康人群血脂异常无关，适量摄入与一般人群心血管疾病的发病风险无明显关联，有心血管疾病病史者应适量摄入。(5)膳食胆固醇的吸收及其对血脂的影响因遗传和代谢状态不同而存在较大的个体差异。部分人胆固醇摄入量高时还反馈抑制自身胆固醇的合成。近年研究表明，人体自身脂肪代谢对血中胆固醇的影响要远大于膳食中胆固醇摄入的影响，另外，脂肪酸的性质对胆固醇的合成速率和血中脂质水平。的影响更明显。但是血液胆固醇与心血管疾病关系是确凿的，对患慢性病、血脂偏高或有家族史的高危人群，仍需注意控制膳食胆固醇摄入量。故选C.</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef3779_YBFNm3q60A39",
+            "id": "op_90006900b53eef1e5_mzpY",
+            "content": "<p>每天 1 个，每周 300~350g</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3779_YBFNm3q60A39",
+            "id": "op_90006900b53eef23d_cGeQ",
+            "content": "<p>不吃生鸡蛋，不喝生蛋清，不弃蛋黄</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3779_YBFNm3q60A39",
+            "id": "op_90006900b53eef292_iDvB",
+            "content": "<p>蛋黄含胆固醇多，心血管疾病患者不吃鸡蛋</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3779_YBFNm3q60A39",
+            "id": "op_90006900b53eef2ee_wleV",
+            "content": "<p>烹饪鸡蛋可采用煮、蒸、炒等方法</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]对鸡蛋摄入，描述不合理的有 ()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef380c_wpq6VHKP0A37",
+        "type": 0,
+        "sort": 36,
+        "content": "<p>[单选题]不同的蔬菜水果营养价值相差很多，合理搭配才能实现食物多样，挑选蔬果错误的是()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53eeee24_Pp4P"
+          ]
+        ],
+        "analysis": "<p>蔬果挑选的方法:①重“鲜”: 选择新鲜应季的蔬果，②选“色”:深色蔬菜和浅色蔬菜互相搭配，每天深色蔬菜摄入量应占到蔬菜总摄入量的 1/2 以上。③多“品”: 每天至少达到 3~5 种。故选C.</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef380c_wpq6VHKP0A37",
+            "id": "op_90006900b53eeed78_JaU4",
+            "content": "<p>选“色</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef380c_wpq6VHKP0A37",
+            "id": "op_90006900b53eeedd0_YVrm",
+            "content": "<p>重“鲜”</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef380c_wpq6VHKP0A37",
+            "id": "op_90006900b53eeee24_Pp4P",
+            "content": "<p>优选价格高的食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef380c_wpq6VHKP0A37",
+            "id": "op_90006900b53eeee78_KSNH",
+            "content": "<p>多“品”</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]不同的蔬菜水果营养价值相差很多，合理搭配才能实现食物多样，挑选蔬果错误的是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef33fd_xu8c3JJ80A51",
+        "type": 0,
+        "sort": 37,
+        "content": "<p>[单选题]过度饮食是一种不良的饮食行为，过度节食的危害，不包括 ()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ef0ca6_xena"
+          ]
+        ],
+        "analysis": "<p>过度节食是指有意识控制食物摄入的饮食行为过度节食会诱发代谢紊乱，导致体重下降、营养不良的发生。故选 B。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef33fd_xu8c3JJ80A51",
+            "id": "op_90006900b53ef0c5a_QdyM",
+            "content": "<p>体重下降</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef33fd_xu8c3JJ80A51",
+            "id": "op_90006900b53ef0ca6_xena",
+            "content": "<p>癌症</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef33fd_xu8c3JJ80A51",
+            "id": "op_90006900b53ef0ced_AfQA",
+            "content": "<p>诱发代谢紊乱</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef33fd_xu8c3JJ80A51",
+            "id": "op_90006900b53ef0d35_5GRd",
+            "content": "<p>营养不良</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]过度饮食是一种不良的饮食行为，过度节食的危害，不包括 ()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef3cd8_fsUKONRO0A21",
+        "type": 0,
+        "sort": 38,
+        "content": "<p>[单选题]下列食物含碳水化合物最多的食物是（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53eec9f1_SyXM"
+          ]
+        ],
+        "analysis": "<p>基础知识 P96。粮谷类食物一般含碳水化合物 60%~80%、薯类含 15%~30%、豆类为40%~60%、蔬菜类相对较低，故选 B。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef3cd8_fsUKONRO0A21",
+            "id": "op_90006900b53eec99a_2F61",
+            "content": "<p>蔬菜类</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3cd8_fsUKONRO0A21",
+            "id": "op_90006900b53eec9f1_SyXM",
+            "content": "<p>谷类</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3cd8_fsUKONRO0A21",
+            "id": "op_90006900b53eeca42_R3YD",
+            "content": "<p>薯类</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3cd8_fsUKONRO0A21",
+            "id": "op_90006900b53eeca8e_5fHY",
+            "content": "<p>豆类</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]下列食物含碳水化合物最多的食物是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef402c_cmQSpAa90A10",
+        "type": 0,
+        "sort": 39,
+        "content": "<p>[单选题]下列哪类食物是最经济的能量来源（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53eea851_xYvX"
+          ]
+        ],
+        "analysis": "<p>基础知识 P161。谷类包括米、面、杂粮等，富含碳水化合物，人体能量的主要来源，我国人民膳食中以谷类为主，约 66%的能量（多来源于碳水化合物），58%蛋白质来源于谷类，是人体最经济的能量来源。故选 E。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef402c_cmQSpAa90A10",
+            "id": "op_90006900b53eea70e_FgJ9",
+            "content": "<p>蔬菜水果类</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef402c_cmQSpAa90A10",
+            "id": "op_90006900b53eea765_TfTx",
+            "content": "<p>油脂类</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef402c_cmQSpAa90A10",
+            "id": "op_90006900b53eea7b5_Q9Id",
+            "content": "<p>畜禽类</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef402c_cmQSpAa90A10",
+            "id": "op_90006900b53eea803_wHi7",
+            "content": "<p>蛋奶类</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef402c_cmQSpAa90A10",
+            "id": "op_90006900b53eea851_xYvX",
+            "content": "<p>粮谷类</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]下列哪类食物是最经济的能量来源（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef351f_OFkqJomF0A47",
+        "type": 0,
+        "sort": 40,
+        "content": "<p>[单选题]在外就餐时应注意的事项不包括 ()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ef0509_206h"
+          ]
+        ],
+        "analysis": "<p>在外就餐应选择食品安全状况良好、卫生信誉度在 B 级及以上的餐饮服务单位，点餐时要注意:①食物多样、荤素搭配。②不铺张浪费，适量而止。③尽量选择蒸、煮、炖，避免煎炸食品和含脂肪高的菜肴。④注意进食顺序，先吃主食，再吃蔬菜和肉类。⑤增加蔬菜摄入，肉类适量。⑥食量适度，不过量。⑦公筷公勺，鼓励分餐。故选 C。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef351f_OFkqJomF0A47",
+            "id": "op_90006900b53ef043f_NLd3",
+            "content": "<p>不铺张浪费，适量而止</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef351f_OFkqJomF0A47",
+            "id": "op_90006900b53ef04a3_Oe9X",
+            "content": "<p>食物多样、荤素搭配</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef351f_OFkqJomF0A47",
+            "id": "op_90006900b53ef0509_206h",
+            "content": "<p>多选择自己喜欢吃的食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef351f_OFkqJomF0A47",
+            "id": "op_90006900b53ef055a_j4sO",
+            "content": "<p>食量适度，不过量</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]在外就餐时应注意的事项不包括 ()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef38e6_jAzL80gG0A34",
+        "type": 0,
+        "sort": 41,
+        "content": "<p>[单选题]食物多样是平衡膳食的基础，实现食物多样化的方法，不包括 ()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53eee76f_mkf2"
+          ]
+        ],
+        "analysis": "<p>实现食物多样化的途径: (1) 小份量选择:(2)同类食物互换，如面饭和面条互换，红薯和马铃薯互换:(3) 不同食物巧搭配: ①粗细搭配: 主食增加全谷物和杂豆类食物。②荤素搭配:动物性食物和植物性食物搭配。③深浅搭配:即颜色搭配，如什锦蔬菜。故选 D。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef38e6_jAzL80gG0A34",
+            "id": "op_90006900b53eee637_v11z",
+            "content": "<p>同类食物互换</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef38e6_jAzL80gG0A34",
+            "id": "op_90006900b53eee6bd_VgJ2",
+            "content": "<p>不同食物搭配</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef38e6_jAzL80gG0A34",
+            "id": "op_90006900b53eee717_HJa8",
+            "content": "<p>小份量选择</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef38e6_jAzL80gG0A34",
+            "id": "op_90006900b53eee76f_mkf2",
+            "content": "<p>优先选择营养补充剂</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]食物多样是平衡膳食的基础，实现食物多样化的方法，不包括 ()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef39c1_DSwTvoUd0A31",
+        "type": 0,
+        "sort": 42,
+        "content": "<p>[单选题]按 WHO 建议标准，体质指数 BMI≥30kg/m2 应判断为（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53eee066_effH"
+          ]
+        ],
+        "analysis": "<p>基础知识 P314。基础知识P314。WHO建议，BMI＜18.5kg/m²为消瘦，18.5kg/m²~24.9kg/m²为正常，25kg/m²~29.9kg/m²为超重，≥30kg/m²为肥胖。亚洲标准为BMI18. 5kg/m²～22.9kg/m²为正常，23.0kg/m²~24.9kg/m2为超重，≥25.0kg/m2为肥胖。我国成人建议，≤18.5kg/m2为消瘦，18.5kg/m²～23.9kg/m²为正常，24. 0kg/m²～27. 9kg/m²为超重，≥28kg/m²为肥胖。故选C。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef39c1_DSwTvoUd0A31",
+            "id": "op_90006900b53eedffa_9CRc",
+            "content": "<p>正常</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef39c1_DSwTvoUd0A31",
+            "id": "op_90006900b53eee049_RunH",
+            "content": "<p>超重</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef39c1_DSwTvoUd0A31",
+            "id": "op_90006900b53eee066_effH",
+            "content": "<p>肥胖</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef39c1_DSwTvoUd0A31",
+            "id": "op_90006900b53eee0af_eelV",
+            "content": "<p>消瘦</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef39c1_DSwTvoUd0A31",
+            "id": "op_90006900b53eee0f8_lLej",
+            "content": "<p>重度肥胖</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]按 WHO 建议标准，体质指数 BMI≥30kg/m2 应判断为（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef3329_6VA47Vp70A54",
+        "type": 0,
+        "sort": 43,
+        "content": "<p>[单选题]关于营养素密度，错误的是 ()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ef12eb_Zl2d"
+          ]
+        ],
+        "analysis": "<p>①营养素密度高的食物多指维生素、矿物质 (钠除外)、膳食纤维和植物化学物或必需脂肪酸含量高的食物，同时也含有相对较少的脂肪、糖和能量。②《中国居民膳食指南》:营养素密度是指食物中某种营养素含量与其能量的比值，折合成每 1000kcal 能量的营养素质量单位数。公式:营养素密度=食物中某营养素含量/该食物能量×1000，③三级公共营养教材：营养素密度=一定量食物提供的营养素含量/相应营养素推荐摄入量。④食物能量密度：100g 食物所含能量值(kJ/100g 或 kcal/100g)，与事物的水分，脂肪含量密切相关。故选A.</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef3329_6VA47Vp70A54",
+            "id": "op_90006900b53ef12eb_Zl2d",
+            "content": "<p>营养素密度是 100g 食物所含能量值 (kJ/100g 或 kcal/100g)</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3329_6VA47Vp70A54",
+            "id": "op_90006900b53ef1349_85XL",
+            "content": "<p>营养素密度=一定量食物提供的营养素含量/相应营养素推荐摄入量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3329_6VA47Vp70A54",
+            "id": "op_90006900b53ef13a4_qx7y",
+            "content": "<p>营养素密度=食物中某营养素含量/该食物能量×1000</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3329_6VA47Vp70A54",
+            "id": "op_90006900b53ef13f8_wK6p",
+            "content": "<p>营养素密度高的食物多指维生素、矿物质 (钠除外)、膳食纤维和植物化学物或必需脂肪<br/>酸含量高的食物</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]关于营养素密度，错误的是 ()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef392e_iEXzRSZO0A33",
+        "type": 0,
+        "sort": 44,
+        "content": "<p>[单选题]按照一日三餐分配食物品种数，建议早餐和零食各 ()种。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53eee4a2_58Uv"
+          ]
+        ],
+        "analysis": "<p>只有一日三餐的食物多样，才有可能达到平衡膳食。按照一日三餐分配食物品种，早餐至少 3~5 种午餐 4~6 种，晚餐 4~5 种，零食 1~2 种。故选 B。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef392e_iEXzRSZO0A33",
+            "id": "op_90006900b53eee44f_Vzgw",
+            "content": "<p>4~6，1~2</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef392e_iEXzRSZO0A33",
+            "id": "op_90006900b53eee4a2_58Uv",
+            "content": "<p>3~5，1~2</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef392e_iEXzRSZO0A33",
+            "id": "op_90006900b53eee4ec_yCEl",
+            "content": "<p>1~2，4~6</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef392e_iEXzRSZO0A33",
+            "id": "op_90006900b53eee537_sApQ",
+            "content": "<p>4~5，3~5</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]按照一日三餐分配食物品种数，建议早餐和零食各 ()种。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef2588_AhkqSDbJ0A58",
+        "type": 0,
+        "sort": 45,
+        "content": "<p>[单选题]珍惜食物、杜绝浪费，不合理的是()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ef2463_jVM8"
+          ]
+        ],
+        "analysis": "<p>珍惜食物、杜绝浪费，对于家庭和个人来说，应做到:①按需选购，合理储存: 购买食物前做好计划，尤其保质期短的食物，要保证新鲜不浪费。②小份量、光盘行动。③合理利用剩菜剩饭:剩饭剩菜弃之浪费，要及时冷藏保存，再次食用前加热，保证安全。④外出就餐，按需点菜不铺张。故选 D。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef2588_AhkqSDbJ0A58",
+            "id": "op_90006900b53ef2320_z3d1",
+            "content": "<p>小份量、光盘行动</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef2588_AhkqSDbJ0A58",
+            "id": "op_90006900b53ef2380_RFSj",
+            "content": "<p>外出就餐，按需点菜不铺张</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef2588_AhkqSDbJ0A58",
+            "id": "op_90006900b53ef2402_7zE7",
+            "content": "<p>按需选购，合理储存</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef2588_AhkqSDbJ0A58",
+            "id": "op_90006900b53ef2463_jVM8",
+            "content": "<p>剩菜剩饭应弃之不食用</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]珍惜食物、杜绝浪费，不合理的是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef35af_HowOEKgy0A45",
+        "type": 0,
+        "sort": 46,
+        "content": "<p>[单选题]高盐饮食的危害有 ()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ef00de_1SHD"
+          ]
+        ],
+        "analysis": "<p>(1)高盐 (钠)摄入可以增加高血压、脑卒中、胃癌的发病风险，降低盐 (钠) 摄入能够降低血压水平。(2)高盐 (钠)摄入可增加全因死亡的风险。故选 D。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef35af_HowOEKgy0A45",
+            "id": "op_90006900b53eeffd8_GRit",
+            "content": "<p>降低高血压发病风险</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef35af_HowOEKgy0A45",
+            "id": "op_90006900b53ef0037_YBJm",
+            "content": "<p>降低脑卒中的发病风险</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef35af_HowOEKgy0A45",
+            "id": "op_90006900b53ef008c_Vlal",
+            "content": "<p>降低胃癌的发病风险</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef35af_HowOEKgy0A45",
+            "id": "op_90006900b53ef00de_1SHD",
+            "content": "<p>增加全因死亡的风险</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]高盐饮食的危害有 ()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef3c70_ZBygW4u60A22",
+        "type": 0,
+        "sort": 47,
+        "content": "<p>[单选题]中国居民平衡膳食宝塔第一层要求（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53eecc06_EErf"
+          ]
+        ],
+        "analysis": "<p>《中国居民平衡膳食宝塔（2022）》谷薯类食物位居第一层，成人每人每天应摄入谷类200-300g，其中全谷物和杂豆 50~150g，薯类 50~100g。故选 C。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef3c70_ZBygW4u60A22",
+            "id": "op_90006900b53eecb6d_fWzp",
+            "content": "<p>蔬菜和水果每天摄入 300~500g</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3c70_ZBygW4u60A22",
+            "id": "op_90006900b53eecbbb_1xRh",
+            "content": "<p>动物性食物 125~225g</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3c70_ZBygW4u60A22",
+            "id": "op_90006900b53eecc06_EErf",
+            "content": "<p>谷类食物 200~300g</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3c70_ZBygW4u60A22",
+            "id": "op_90006900b53eecc4a_0NoS",
+            "content": "<p>奶类食物 300g</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]中国居民平衡膳食宝塔第一层要求（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef36a0_hYvgsAme0A42",
+        "type": 0,
+        "sort": 48,
+        "content": "<p>[单选题]下列含有 15g 酒精的酒是 ()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53eef938_2Yob"
+          ]
+        ],
+        "analysis": "<p>含有 15g 酒精的酒: ①啤酒 (4%计) 450ml。②葡萄酒 (12%计) 150ml。③白酒 (38%计)50ml。④高度白酒 (52%计) 30ml。故选 B。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef36a0_hYvgsAme0A42",
+            "id": "op_90006900b53eef8e1_HmAq",
+            "content": "<p>啤酒 (4%计) 350ml</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef36a0_hYvgsAme0A42",
+            "id": "op_90006900b53eef938_2Yob",
+            "content": "<p>葡萄酒 (12%计) 150ml</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef36a0_hYvgsAme0A42",
+            "id": "op_90006900b53eef98c_YiUR",
+            "content": "<p>白酒 (38%计) 40ml</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef36a0_hYvgsAme0A42",
+            "id": "op_90006900b53eef9df_kwyy",
+            "content": "<p>高度白酒 (52%计) 20m</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]下列含有 15g 酒精的酒是 ()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef36e8_H1IQ7qJJ0A41",
+        "type": 0,
+        "sort": 49,
+        "content": "<p>[单选题]《中国居民膳食指南》 (2022) 推荐“少盐少油，控糖限酒”，对于减少烹调油，描述错误的是 ()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53eef6c7_4loP"
+          ]
+        ],
+        "analysis": "<p>①学会选择用油: 不同的食用油含有的脂肪酸有差异，建议选购时多样化，经常换品种:精炼度高的油会流失维生素</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef36e8_H1IQ7qJJ0A41",
+            "id": "op_90006900b53eef605_cAh3",
+            "content": "<p>烹饪时优选蒸、煮、炖等方法 y</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef36e8_H1IQ7qJJ0A41",
+            "id": "op_90006900b53eef671_sv79",
+            "content": "<p>少吃油炸食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef36e8_H1IQ7qJJ0A41",
+            "id": "op_90006900b53eef6c7_4loP",
+            "content": "<p>多吃酥脆的食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef36e8_H1IQ7qJJ0A41",
+            "id": "op_90006900b53eef71a_rmGr",
+            "content": "<p>使用限油壶定量用油</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef36e8_H1IQ7qJJ0A41",
+            "id": "op_90006900b53eef774_bZS9",
+            "content": "<p>胡萝卜素、角鲨烯和 B-谷固醇:饱和型高的油耐热性较好，<br/>适合煎炸打造酥脆的口感:大豆油、玉米油、葵花籽油等不耐热，经煎炸或反复受热后易氧<br/>化聚合，适合炖煮炒等。②定量巧烹饪: 学会估量用油:蒸煮、炖、焖、水滑、熘、拌等烹<br/>调方法用油少③少吃油炸食物。④动物油脂和饱和脂肪酸:动物油脂富含饱和脂肪酸，应特<br/>别注意限制加工零食和油炸香脆食物摄入，常温下“起酥”和“脆”的产品可能有富含饱和<br/>脂肪酸的油脂制作。日常饱和脂肪酸的摄入量应控制在总脂肪摄入量的 10%以下。故选 C。</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]《中国居民膳食指南》 (2022) 推荐“少盐少油，控糖限酒”，对于减少烹调油，描述错误的是 ()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef3978_O8vo2Jly0A32",
+        "type": 0,
+        "sort": 50,
+        "content": "<p>[单选题]我国已进行（）次全国营养调查。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53eee2fe_FGoB"
+          ]
+        ],
+        "analysis": "<p>营养调查是指运用各种手段准确地了解某人群或特定个体各种营养指标的水平，以判断其营养和健康状况。我国曾于 1959 年、1982 年、1992 年、2002 年和 2012 年，2015-2017年分别进行了六次全国营养调查。故选 D。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef3978_O8vo2Jly0A32",
+            "id": "op_90006900b53eee1ed_vQeR",
+            "content": "<p>3 次</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3978_O8vo2Jly0A32",
+            "id": "op_90006900b53eee24c_pNwT",
+            "content": "<p>4 次</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3978_O8vo2Jly0A32",
+            "id": "op_90006900b53eee2a7_Wq0L",
+            "content": "<p>5 次</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3978_O8vo2Jly0A32",
+            "id": "op_90006900b53eee2fe_FGoB",
+            "content": "<p>6 次</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3978_O8vo2Jly0A32",
+            "id": "op_90006900b53eee34f_OL55",
+            "content": "<p>7 次</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]我国已进行（）次全国营养调查。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef31fa_LcuuR86T0A57",
+        "type": 0,
+        "sort": 51,
+        "content": "<p>[单选题]食物冷冻保存时应注意的事项不包括 ()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ef2155_OmTk"
+          ]
+        ],
+        "analysis": "<p>冷冻条件下大多数微生物处于休眠状态，因此食品冷冻能保存/保鲜较长时间。家庭冷冻食品应注意:①应关注生产日期、保质期，避免反复解冻。②超市/市场选购冷冻冰鲜食物，避免用手直接接触。网购境外冷冻食品，关注海关食品检疫信息，外包装消毒后再食用或保存③储存过程应注意:1) 千燥: 冷冻室内温度反复变化食品会变白变干，应冷冻前密封好。2)颜色:食物颜色不是最初的颜色了，说明可能变干了或出现了油脂氧化。3) 质量: 霜冻太多，质量可能会发生变化。故选C</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef31fa_LcuuR86T0A57",
+            "id": "op_90006900b53ef207f_B38S",
+            "content": "<p>避免用手直接接触超市/市场的冷冻冰鲜食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef31fa_LcuuR86T0A57",
+            "id": "op_90006900b53ef20f9_bDCm",
+            "content": "<p>关注生产日期、保质期</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef31fa_LcuuR86T0A57",
+            "id": "op_90006900b53ef2155_OmTk",
+            "content": "<p>食品反复解冻几次，不影响品质，可以食用</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef31fa_LcuuR86T0A57",
+            "id": "op_90006900b53ef21a9_oYl0",
+            "content": "<p>食品出现干燥，霜冻太多，颜色发生变化时避免使用</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]食物冷冻保存时应注意的事项不包括 ()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef348d_bdorG3Jh0A49",
+        "type": 0,
+        "sort": 52,
+        "content": "<p>[单选题]《中国居民膳食指南》(2022) 推荐规律进餐，防止暴饮暴食措施，不包括 ()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ef096b_sJP8"
+          ]
+        ],
+        "analysis": "<p>暴饮暴食是在较短时间内摄入大量食物或饮料的-种饮食行为。防止暴饮暴食的措施:认识暴饮暴食对健康的危害:调整心理状态，及时疏解压力:积极调整或治疗心理疾病:尽量在家吃饭少聚餐，营造愉悦就餐氛围: 享受美食的同时注意饮食有度有节。故选 D。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef348d_bdorG3Jh0A49",
+            "id": "op_90006900b53ef0888_ruKe",
+            "content": "<p>认识暴饮暴食对健康的危害</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef348d_bdorG3Jh0A49",
+            "id": "op_90006900b53ef08d6_OnwT",
+            "content": "<p>调整心理状态，及时疏解压力</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef348d_bdorG3Jh0A49",
+            "id": "op_90006900b53ef0921_wrBb",
+            "content": "<p>注意饮食有度有节</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef348d_bdorG3Jh0A49",
+            "id": "op_90006900b53ef096b_sJP8",
+            "content": "<p>多聚餐，享受美食</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]《中国居民膳食指南》(2022) 推荐规律进餐，防止暴饮暴食措施，不包括 ()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef3258_e7Abuqq40A56",
+        "type": 0,
+        "sort": 53,
+        "content": "<p>[单选题]家庭储存食物，冰箱使用频率很高，储存时应注意的事项不包括</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ef1d40_t2lI"
+          ]
+        ],
+        "analysis": "<p>冰箱储存食物注意事项: ①生熟食品应独立包装，分格摆放，熟食在上，生食在下。②冰箱不要放的太满，保证冷空气有足够的循环空间达到制冷效果。③定期检查冰箱，清除有腐败变质迹象的食物。④定期清洗冰箱，擦洗冰箱内壁及各个角落。⑤常用冷藏温度 4~8°C，冷冻温度-23~-12°C。⑥不宜冷藏的食物: 热带水果、焙烤食品等。故选 B</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef3258_e7Abuqq40A56",
+            "id": "op_90006900b53ef1bd4_AVVT",
+            "content": "<p>熟食在上，生食在下</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3258_e7Abuqq40A56",
+            "id": "op_90006900b53ef1d40_t2lI",
+            "content": "<p>可以冷藏热带水果、焙烤食品</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3258_e7Abuqq40A56",
+            "id": "op_90006900b53ef1ece_lFZF",
+            "content": "<p>保持冰箱清洁卫生，及时清除腐败变质的食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3258_e7Abuqq40A56",
+            "id": "op_90006900b53ef1f57_4JZg",
+            "content": "<p>常用冷藏温度 4~8°C，冷冻温度-23~-12°C</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]家庭储存食物，冰箱使用频率很高，储存时应注意的事项不包括",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef3a0a_7wkpzeCo0A30",
+        "type": 0,
+        "sort": 54,
+        "content": "<p>[单选题]平衡膳食宝塔共分（）层。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53eede7c_8bvC"
+          ]
+        ],
+        "analysis": "<p>技能操作 P152。平衡膳食宝塔共分五层，包含我们每天应吃的主要食物种类。宝塔各层位置和面积不同，这在一定程度上反映出各类食物在膳食中的地位和应占的比重。①谷薯类食物位居底层，每人每天应摄入谷类 200~300 克，其中全谷物和杂豆类 50~150q;另外薯类 50~100g。②蔬菜类和水果类居第二层，每天应摄入蔬菜类 300~500 克和水果类 200~350克:③鱼、禽、肉、蛋等动物性食物位干第三层，推荐每天摄入量共计 120~200 克(畜禽肉 40~75克，水产品 40~75 克，1 个蛋类 50 克左右):④奶类、大豆和坚果类食物合居第四层，推荐奶类每天摄入 300~500 克，大豆和坚果共计 25~35 克。⑤第五层塔尖是烹调油和盐，推荐平均每天食用油不超过 25~30 克，食盐摄入量不超过 5 克。故选 C。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef3a0a_7wkpzeCo0A30",
+            "id": "op_90006900b53eedde5_LJAh",
+            "content": "<p>3</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3a0a_7wkpzeCo0A30",
+            "id": "op_90006900b53eede31_wwfI",
+            "content": "<p>4</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3a0a_7wkpzeCo0A30",
+            "id": "op_90006900b53eede7c_8bvC",
+            "content": "<p>5</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3a0a_7wkpzeCo0A30",
+            "id": "op_90006900b53eedec4_DRaI",
+            "content": "<p>6</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3a0a_7wkpzeCo0A30",
+            "id": "op_90006900b53eedf0c_TvWN",
+            "content": "<p>7</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]平衡膳食宝塔共分（）层。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef33b6_XYvS51b30A52",
+        "type": 0,
+        "sort": 55,
+        "content": "<p>[单选题]判断机体饮水是否充足简便易行的办法不包括 ()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ef0ed6_rOUE"
+          ]
+        ],
+        "analysis": "<p>体缺水判断:①判断指标: 体重变化、透压、尿液指标 (排尿量、尿液渗透压、尿比重、尿液颜色、排尿次数)、唾液渗透压、泪液渗透压。比较敏感的指标是尿液渗透压和尿比重。②简单易行的办法: 口渴、排尿次数和排尿量、尿液颜色。③一般健康成年人每天排尿次数为 4~8 次，排尿量 500~4000ml/d，每次约 300m。④尿液颜色(尿液比色卡) : 正常，透明黄色，脱水状态色或浅黄色:存在脱水状态，较深黄色或深黄色。故选 B。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef33b6_XYvS51b30A52",
+            "id": "op_90006900b53ef0e7b_PpYe",
+            "content": "<p>排尿次数和排尿量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef33b6_XYvS51b30A52",
+            "id": "op_90006900b53ef0ed6_rOUE",
+            "content": "<p>泪液渗透压</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef33b6_XYvS51b30A52",
+            "id": "op_90006900b53ef0f25_Ggph",
+            "content": "<p>口渴</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef33b6_XYvS51b30A52",
+            "id": "op_90006900b53ef0f46_vKrx",
+            "content": "<p>尿液颜色</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]判断机体饮水是否充足简便易行的办法不包括 ()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef3567_iY3BGd9f0A46",
+        "type": 0,
+        "sort": 56,
+        "content": "<p>[单选题]设计一份好的早餐，不合理的是 ()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ef0256_Accl"
+          ]
+        ],
+        "analysis": "<p>早餐作为每天健康生活方式的开始，对膳食营养摄入、工作效率和健康有很重要的作用。早餐的食物应品种多样、合理搭配，包括谷薯类、蔬菜水果、动物性食物、奶豆坚果等4 类。低身体活动水平成年人的早餐能量应为 600~700kcal。故选 B。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef3567_iY3BGd9f0A46",
+            "id": "op_90006900b53ef01ff_dqOr",
+            "content": "<p>牛奶，鸡蛋，全麦面包，什锦蔬荣</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3567_iY3BGd9f0A46",
+            "id": "op_90006900b53ef0256_Accl",
+            "content": "<p>油条，煎鸡蛋，大米粥</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3567_iY3BGd9f0A46",
+            "id": "op_90006900b53ef02a9_WDmG",
+            "content": "<p>鸡蛋，红薯，八宝粥，黄瓜拌豆腐丝</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef3567_iY3BGd9f0A46",
+            "id": "op_90006900b53ef02fe_I7sv",
+            "content": "<p>坚果豆浆，猪肉大葱包子、拌双耳</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]设计一份好的早餐，不合理的是 ()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ef363f_6t46TpG30A43",
+        "type": 0,
+        "sort": 57,
+        "content": "<p>[单选题] 《中国居民膳食指南》 (2022) 推荐“少盐少油，控糖限酒”，对于控糖，描述错误的是()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53eefafc_MygJ"
+          ]
+        ],
+        "analysis": "<p>(1) 添加糖是人工加入到食品中的糖类，具有甜味特征，包括单糖和双糖，常见的有蔗糖、果糖、葡萄糖、果葡糖浆等。 (2) 含糖饮料指在制作饮料的过程中人工添加糖，且含糖量在 5%以上的饮料。 (3) 控糖要点: ①尽量做到少喝或不喝含糖饮料，更不能用饮料替代饮用水。②少吃甜味食品: 糕点、甜点、冷饮等。③烹饪少放糖。④学会查看食品标签中的营养成分表，选用糖含量低的饮料，注意隐形糖。⑤在外就餐注意控制添加糖的摄入。故选 A。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ef363f_6t46TpG30A43",
+            "id": "op_90006900b53eefafc_MygJ",
+            "content": "<p>控制大米白面的摄入</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef363f_6t46TpG30A43",
+            "id": "op_90006900b53eefb53_u1tA",
+            "content": "<p>少喝或不喝含糖饮料、甜点等</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef363f_6t46TpG30A43",
+            "id": "op_90006900b53eefba8_6EN4",
+            "content": "<p>控制添加糖的摄入</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ef363f_6t46TpG30A43",
+            "id": "op_90006900b53eefc15_2coO",
+            "content": "<p>做饭炒菜少放糖</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题] 《中国居民膳食指南》 (2022) 推荐“少盐少油，控糖限酒”，对于控糖，描述错误的是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ee8dd1_vL6xd4TT1A3",
+        "type": 1,
+        "sort": 58,
+        "content": "<p>[多选题]DRIs 包括（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ee574b_L1XA"
+          ],
+          [
+            "op_90006900b53ee579a_gwvE"
+          ],
+          [
+            "op_90006900b53ee580b_itZU"
+          ],
+          [
+            "op_90006900b53ee5855_CdQ5"
+          ]
+        ],
+        "analysis": "<p>基础知识 P218。膳食营养素参考摄入量（DRIs）是一组每日平均膳食营养素摄入量的参考值，它是在推荐的营养素供给量（RDAs）基础上发展起来的，包括四项内容：平均需要量（EAR）、推荐摄入量（RNI）、适宜摄入量（AI）和可耐受最高摄入量（UL）。故选ABCD。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ee8dd1_vL6xd4TT1A3",
+            "id": "op_90006900b53ee574b_L1XA",
+            "content": "<p>EAR</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8dd1_vL6xd4TT1A3",
+            "id": "op_90006900b53ee579a_gwvE",
+            "content": "<p>RNI</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8dd1_vL6xd4TT1A3",
+            "id": "op_90006900b53ee580b_itZU",
+            "content": "<p>AI</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8dd1_vL6xd4TT1A3",
+            "id": "op_90006900b53ee5855_CdQ5",
+            "content": "<p>UL</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8dd1_vL6xd4TT1A3",
+            "id": "op_90006900b53ee589f_kvXp",
+            "content": "<p>RDA</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "[多选题]DRIs 包括（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ee8cfd_aN6Yfd9S1A6",
+        "type": 1,
+        "sort": 59,
+        "content": "<p>[多选题]三餐分配要合理，指的是（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ee5e20_40p4"
+          ],
+          [
+            "op_90006900b53ee5e83_iKkP"
+          ],
+          [
+            "op_90006900b53ee5fdf_h4BI"
+          ]
+        ],
+        "analysis": "<p>基础知识 P209。合理安排一日三餐的时间和食量，进餐定时定量，适当选择零食，可以作为三餐的补充。早餐提供的能量应占全天总能量的 25%~30%，午餐应占 30%~40%；晚餐应占 30%~35%，可根据职业、劳动强度和生活习惯可进行适当调整。故选 ABE。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ee8cfd_aN6Yfd9S1A6",
+            "id": "op_90006900b53ee5e20_40p4",
+            "content": "<p>早餐提供的能量应占全天总能量的 25%~30%</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8cfd_aN6Yfd9S1A6",
+            "id": "op_90006900b53ee5e83_iKkP",
+            "content": "<p>午餐提供的能量应占全天总能量的 30%~40%</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8cfd_aN6Yfd9S1A6",
+            "id": "op_90006900b53ee5ee8_xPtl",
+            "content": "<p>晚餐提供的能量应占全天总能量的 30%~40%</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8cfd_aN6Yfd9S1A6",
+            "id": "op_90006900b53ee5f58_Y1jl",
+            "content": "<p>零食提供的能量应占全天总能量的 5%左右。</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8cfd_aN6Yfd9S1A6",
+            "id": "op_90006900b53ee5fdf_h4BI",
+            "content": "<p>根据职业、劳动强度和生活习惯可进行适当调整。</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "[多选题]三餐分配要合理，指的是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ee8a48_w212Bglj1A16",
+        "type": 1,
+        "sort": 60,
+        "content": "<p>[多选题]评价一个人营养状况的理想方法是把（）等资料结合起来进行分析。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ee78dd_NNhW"
+          ],
+          [
+            "op_90006900b53ee7923_wuHn"
+          ],
+          [
+            "op_90006900b53ee7967_lWuV"
+          ],
+          [
+            "op_90006900b53ee79aa_H4mF"
+          ]
+        ],
+        "analysis": "<p>操作技能 P68。营养调查是全面了解人群膳食结构和营养状况的重要手段。一般由四部分组成：①膳食调查；②人体测量；③人体营养水平的生化检验；④营养相关疾病临床体征及症状检查。上述四部分内容互相联系、相互验证，一般应同时进行。故选 BCD E。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ee8a48_w212Bglj1A16",
+            "id": "op_90006900b53ee7894_j7hN",
+            "content": "<p>运动能力</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8a48_w212Bglj1A16",
+            "id": "op_90006900b53ee78dd_NNhW",
+            "content": "<p>体格测量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8a48_w212Bglj1A16",
+            "id": "op_90006900b53ee7923_wuHn",
+            "content": "<p>生化检验</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8a48_w212Bglj1A16",
+            "id": "op_90006900b53ee7967_lWuV",
+            "content": "<p>临床观察</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8a48_w212Bglj1A16",
+            "id": "op_90006900b53ee79aa_H4mF",
+            "content": "<p>膳食评价</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "[多选题]评价一个人营养状况的理想方法是把（）等资料结合起来进行分析。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ee8b62_QX55z7ZR1A12",
+        "type": 1,
+        "sort": 61,
+        "content": "<p>[多选题]《中国居民膳食指南》（2022）的特定人群膳食指南包括：（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ee6df3_95jn"
+          ],
+          [
+            "op_90006900b53ee6e49_Sc83"
+          ],
+          [
+            "op_90006900b53ee6ea2_7lXv"
+          ],
+          [
+            "op_90006900b53ee6ef3_n9Sp"
+          ],
+          [
+            "op_90006900b53ee6f20_hgYl"
+          ],
+          [
+            "op_90006900b53ee6f73_88HM"
+          ]
+        ],
+        "analysis": "<p>操作技能 P217。特定人群包括中国孕妇、乳母、婴幼儿、儿童少年、老年人和素食人群，故选 ABCDEF。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ee8b62_QX55z7ZR1A12",
+            "id": "op_90006900b53ee6df3_95jn",
+            "content": "<p>婴幼儿</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8b62_QX55z7ZR1A12",
+            "id": "op_90006900b53ee6e49_Sc83",
+            "content": "<p>老年人</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8b62_QX55z7ZR1A12",
+            "id": "op_90006900b53ee6ea2_7lXv",
+            "content": "<p>儿童青少年</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8b62_QX55z7ZR1A12",
+            "id": "op_90006900b53ee6ef3_n9Sp",
+            "content": "<p>孕妇</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8b62_QX55z7ZR1A12",
+            "id": "op_90006900b53ee6f20_hgYl",
+            "content": "<p>哺乳期</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8b62_QX55z7ZR1A12",
+            "id": "op_90006900b53ee6f73_88HM",
+            "content": "<p>素食人群</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "[多选题]《中国居民膳食指南》（2022）的特定人群膳食指南包括：（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ee8cb7_uD6GjqDY1A7",
+        "type": 1,
+        "sort": 62,
+        "content": "<p>[多选题]每天喝足量水，饮水应（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ee6122_v3A7"
+          ],
+          [
+            "op_90006900b53ee6171_Vjz8"
+          ]
+        ],
+        "analysis": "<p>（1）水的需要量主要受年龄、环境温度、身体活动等因素的影响。一般来说，健康成人每天要水 2500mL 左右。在温和气候条件下生活的轻体力活动的成年人每日最少饮水1500~1700mL。在高温或强体力劳动的条件下，应适当增加。饮水不足或过多都会对人体健康带来危害。饮水应少量多次，要主动，不要感到口渴时再喝水。最好选择白开水。（2）饮料多种多样，需要合理选择，如乳饮料和纯果汁饮料含有一定量的营养素和有益膳食成分，适量饮用可以作为膳食的补充。有些饮料添加了一定的矿物质和维生素，适合热天户外活动和运动后饮用。有些饮料只含糖和香精香料，营养价值不高。多数饮料都含有一定量的糖，大量饮用特别是含糖量高的饮料，会在不经意间摄入过多的能量，造成体内能量过剩。故选AB。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ee8cb7_uD6GjqDY1A7",
+            "id": "op_90006900b53ee6122_v3A7",
+            "content": "<p>少量多次喝</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8cb7_uD6GjqDY1A7",
+            "id": "op_90006900b53ee6171_Vjz8",
+            "content": "<p>主动喝水</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8cb7_uD6GjqDY1A7",
+            "id": "op_90006900b53ee61bc_0rWn",
+            "content": "<p>感到口渴时才喝水</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8cb7_uD6GjqDY1A7",
+            "id": "op_90006900b53ee6207_fqWq",
+            "content": "<p>最好选择茶水</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8cb7_uD6GjqDY1A7",
+            "id": "op_90006900b53ee6252_y4d3",
+            "content": "<p>多选择添加了维生素和矿物质的饮料</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "[多选题]每天喝足量水，饮水应（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ee8854_uxYnYnnd1A23",
+        "type": 1,
+        "sort": 63,
+        "content": "<p>[多选题]《中国居民膳食指南》 (2022) 准则七“会烹会选，会看标签”，其核心推荐包<br/>括()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ee8693_XHRp"
+          ],
+          [
+            "op_90006900b53ee86e6_42Lj"
+          ],
+          [
+            "op_90006900b53ee8733_n3RX"
+          ],
+          [
+            "op_90006900b53ee8780_aG2S"
+          ]
+        ],
+        "analysis": "<p>会烹会选，会看标签”核心推荐: ①在生命的各个阶段都应做好健康膳食规划。②认识食物，选择新鲜的、营养素密度高的食物。③学会阅读食品标签，合理选择预包装食品。④学习烹饪、传承传统饮食，享受食物天然美味。⑤在外就餐不忘适量与平衡。故选ABCD。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ee8854_uxYnYnnd1A23",
+            "id": "op_90006900b53ee8693_XHRp",
+            "content": "<p>在外就餐，不忘适量与平衡</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8854_uxYnYnnd1A23",
+            "id": "op_90006900b53ee86e6_42Lj",
+            "content": "<p>认识食物，选择新鲜的、营养素密度高的食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8854_uxYnYnnd1A23",
+            "id": "op_90006900b53ee8733_n3RX",
+            "content": "<p>学习烹饪、传承传统饮食，享受食物天然美味</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8854_uxYnYnnd1A23",
+            "id": "op_90006900b53ee8780_aG2S",
+            "content": "<p>在生命的各个阶段都应做好健康膳食规划</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "[多选题]《中国居民膳食指南》 (2022) 准则七“会烹会选，会看标签”，其核心推荐包\n括()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ee8a89_UTZwWTFD1A15",
+        "type": 1,
+        "sort": 64,
+        "content": "<p>[多选题]膳食营养指导和管理的工作内容包括（）。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ee75be_rmyy"
+          ],
+          [
+            "op_90006900b53ee7622_zUDy"
+          ],
+          [
+            "op_90006900b53ee7687_pnB8"
+          ],
+          [
+            "op_90006900b53ee7707_OV7n"
+          ]
+        ],
+        "analysis": "<p>基础知识 P217。（1）食物选择：要安排饮食首先是选择食物。食物种类繁多，不同的食物具有不的口味和营养特点，所以选择食物时要包含中国居民平衡膳食宝塔所列举的五大类食物，以便制作出营养全面而又美味可口的膳食。另外，食物在生产、加工、运输和保藏的过程中会发生许多变化，包括食物的污染、变质和营养素的损失等，所以要尽可能选择新鲜、优质的食物。（2）计划膳食：是为个人或团体设计一个食谱，使其能够满足居民的营养需要，同时要能被进餐者愉快地接受。因此，编制食谱要尽量采用多种多样的食物，尽量采用当地生产和供应的食物；同时还要考虑到进餐者的社会经济状况、宗教信仰及饮食文化传统等因素。（3）膳食评价：用适宜的方法收集消费者的膳食资料，与中国居民平衡膳食宝塔建议的各类食物摄入量进行比较，发现其膳食结构的主要偏差。再进一步，可以计算出平均每人每日各类营养素的摄入量，根据进餐者的生理特征和体力活动强度选择适宜的膳食营养素参考摄入量指标，比较二者的差异，发现摄入不足或摄入过多的营养素。这种评价的结果既可作为膳食改善的基础，又可以作为计划膳食的依据。（4）膳食改善：目的是要纠正当前膳食中存在的缺点，使其更加均衡合理，能够提供充足的而又不过多的能量和各种营养素以满足就餐人员的营养需要。简单的方法就是以中国居民平衡膳食宝塔为标准，发现摄入不足和过多的食物种类并进行相应的调整。比较准确的方法是计算出进餐者平均每人每日各类营养素的摄入量，并与相应的膳食营养素参考摄人量指标比较，发现摄入不足或摄入过多的营养素，采取适当干预措施加以改善。故选 ABCD。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ee8a89_UTZwWTFD1A15",
+            "id": "op_90006900b53ee75be_rmyy",
+            "content": "<p>正确地选择食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8a89_UTZwWTFD1A15",
+            "id": "op_90006900b53ee7622_zUDy",
+            "content": "<p>合理地计划膳食</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8a89_UTZwWTFD1A15",
+            "id": "op_90006900b53ee7687_pnB8",
+            "content": "<p>评价膳食的营养价值</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8a89_UTZwWTFD1A15",
+            "id": "op_90006900b53ee7707_OV7n",
+            "content": "<p>提出改进膳食质量的措施</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8a89_UTZwWTFD1A15",
+            "id": "op_90006900b53ee775a_1w4X",
+            "content": "<p>进行营养缺乏病的监测</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "[多选题]膳食营养指导和管理的工作内容包括（）。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ee8a02_ISwsipqA1A17",
+        "type": 1,
+        "sort": 65,
+        "content": "<p>[多选题]下列（）是地中海膳食结构的特点。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ee7a8c_mJBz"
+          ],
+          [
+            "op_90006900b53ee7aea_y9AN"
+          ],
+          [
+            "op_90006900b53ee7b3c_wo9n"
+          ],
+          [
+            "op_90006900b53ee7bcd_Ruzq"
+          ]
+        ],
+        "analysis": "<p>技能操作 P153。地中海膳食结构的特点是居住在地中海地区的居民所特有的，意大利、希腊可作为该种膳食结构的代表。膳食结构的主要特点：（1）膳食富含植物性食物，包括水果、蔬菜、薯类、谷类、豆类、坚果等。（2）食物的加工程度低，新鲜度较高，该地区居民以食用当季、当地产的食物为主。（3）橄榄油是主要的食用油，所占比例较高。（4）每天食用少量、适量奶酪和酸奶。（5）每周食用少量、适量鱼、禽、蛋。（6）以新鲜水果作为典型的每日餐后食品，甜食每周只食用几次。（7）每月食用几次红肉（猪、牛和羊肉及其产品）。（8）大部分成年人有饮用葡萄酒的习惯。故选 ABCE。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ee8a02_ISwsipqA1A17",
+            "id": "op_90006900b53ee7a8c_mJBz",
+            "content": "<p>富含植物性食物，食物新鲜程度高</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8a02_ISwsipqA1A17",
+            "id": "op_90006900b53ee7aea_y9AN",
+            "content": "<p>橄榄油占食用油的比例高</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8a02_ISwsipqA1A17",
+            "id": "op_90006900b53ee7b3c_wo9n",
+            "content": "<p>每天食用适量的奶酪和酸奶</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8a02_ISwsipqA1A17",
+            "id": "op_90006900b53ee7b87_ufaT",
+            "content": "<p>吃大量的红肉</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8a02_ISwsipqA1A17",
+            "id": "op_90006900b53ee7bcd_Ruzq",
+            "content": "<p>饮用葡萄酒</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "[多选题]下列（）是地中海膳食结构的特点。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ee8c6f_j8kmfQlp1A8",
+        "type": 1,
+        "sort": 66,
+        "content": "<p>[多选题]平衡膳食宝塔的每人每日各类食物适宜摄入量适用于一般健康人，应用时要根据<br/>（）进行适当调整。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ee6357_mON6"
+          ],
+          [
+            "op_90006900b53ee63bd_9FbH"
+          ],
+          [
+            "op_90006900b53ee6403_jYQQ"
+          ],
+          [
+            "op_90006900b53ee6448_D9Cj"
+          ],
+          [
+            "op_90006900b53ee648c_108B"
+          ]
+        ],
+        "analysis": "<p>膳食宝塔中建议的每人每日各类食物适宜摄入量范围适用于一般健康成人，在实际应用时要根据个人年龄、性别、身高、体重、劳动强度、季节等情况适当调整。年轻人、身体活动强度大的人需要的能量高，应适当多吃些主食；年老、活动少的人需要的能量少，可少吃些主食。能量是决定食物摄入量的首要因素。故选 ABCDE。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ee8c6f_j8kmfQlp1A8",
+            "id": "op_90006900b53ee6357_mON6",
+            "content": "<p>年龄</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8c6f_j8kmfQlp1A8",
+            "id": "op_90006900b53ee63bd_9FbH",
+            "content": "<p>性别</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8c6f_j8kmfQlp1A8",
+            "id": "op_90006900b53ee6403_jYQQ",
+            "content": "<p>身高和体重</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8c6f_j8kmfQlp1A8",
+            "id": "op_90006900b53ee6448_D9Cj",
+            "content": "<p>季节</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8c6f_j8kmfQlp1A8",
+            "id": "op_90006900b53ee648c_108B",
+            "content": "<p>劳动强度</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "[多选题]平衡膳食宝塔的每人每日各类食物适宜摄入量适用于一般健康人，应用时要根据\n（）进行适当调整。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ee8d46_00pkeTA61A5",
+        "type": 1,
+        "sort": 67,
+        "content": "<p>[多选题]清淡少盐的膳食是指（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ee5c62_5AUs"
+          ],
+          [
+            "op_90006900b53ee5cab_fXFf"
+          ],
+          [
+            "op_90006900b53ee5cf1_MaWw"
+          ],
+          [
+            "op_90006900b53ee5d37_HE9H"
+          ]
+        ],
+        "analysis": "<p>建议我国居民应养成吃清淡少盐膳食的习惯，即膳食不要太油腻，不要太咸，不要摄食过多的动物性食物和油炸、烟熏、腌制食物。建议不同年龄人群组每天烹调油用量不超过25g 或 30g；食盐摄入量不超过 6g，包括酱油、酱菜、酱中的食盐量。动物性食品含脂肪过多，过多的脂肪摄入是超重和肥胖发生的重要危险因素。故选 BCDE。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ee8d46_00pkeTA61A5",
+            "id": "op_90006900b53ee5c18_oVPk",
+            "content": "<p>多吃粥</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8d46_00pkeTA61A5",
+            "id": "op_90006900b53ee5c62_5AUs",
+            "content": "<p>少吃油炸、烟熏和腌制的食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8d46_00pkeTA61A5",
+            "id": "op_90006900b53ee5cab_fXFf",
+            "content": "<p>不摄入过多的动物性食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8d46_00pkeTA61A5",
+            "id": "op_90006900b53ee5cf1_MaWw",
+            "content": "<p>不要太咸</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8d46_00pkeTA61A5",
+            "id": "op_90006900b53ee5d37_HE9H",
+            "content": "<p>膳食不要太油腻</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "[多选题]清淡少盐的膳食是指（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ee8971_gGKBBTJA1A19",
+        "type": 1,
+        "sort": 68,
+        "content": "<p>[多选题]富含蔬菜水果和薯类的膳食在（）等方面起着十分重要的作用。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ee7ec4_TRPr"
+          ],
+          [
+            "op_90006900b53ee7f61_ixCU"
+          ],
+          [
+            "op_90006900b53ee7fab_fvkf"
+          ]
+        ],
+        "analysis": "<p>蔬菜和水果含有丰富的维生素、矿物质和膳食纤维。蔬菜的种类繁多，不同品种所含营养成分不尽相同。红、黄、绿等深色蔬菜和一般水果，它们是胡萝卜素、维生素 B2、叶酸、矿物质（钙、磷、钾、镁、铁）、膳食纤维和天然抗氧化物的主要或重要来源。有些水果中维生素及一些微量元素的含量不如新鲜蔬菜，但水果含有的葡萄糖、果酸、枸橼酸、苹果酸、果胶等物质又比蔬菜丰富。薯类含有丰富的淀粉、膳食纤维以及多种维生素和矿物质。含丰富蔬菜、水果和薯类的膳食在保持心血管健康、增强抗病能力、减少儿童发生眼干燥症的危险及预防某些癌症等方面起着十分重要的作用。故选 ACD。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ee8971_gGKBBTJA1A19",
+            "id": "op_90006900b53ee7ec4_TRPr",
+            "content": "<p>保持心血管健康</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8971_gGKBBTJA1A19",
+            "id": "op_90006900b53ee7f17_lwmY",
+            "content": "<p>预防缺铁性贫血</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8971_gGKBBTJA1A19",
+            "id": "op_90006900b53ee7f61_ixCU",
+            "content": "<p>减少儿童干眼症的危险</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8971_gGKBBTJA1A19",
+            "id": "op_90006900b53ee7fab_fvkf",
+            "content": "<p>预防某些癌症</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8971_gGKBBTJA1A19",
+            "id": "op_90006900b53ee7ff2_jRwZ",
+            "content": "<p>预防热能-蛋白质营养不良</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "[多选题]富含蔬菜水果和薯类的膳食在（）等方面起着十分重要的作用。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ee8d8c_SPaAz0eg1A4",
+        "type": 1,
+        "sort": 69,
+        "content": "<p>[多选题]在制定膳食计划时，应设定能量和营养素的摄入目标为（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ee59a8_IV4S"
+          ],
+          [
+            "op_90006900b53ee5a41_PTK6"
+          ],
+          [
+            "op_90006900b53ee5a97_GCDC"
+          ],
+          [
+            "op_90006900b53ee5adf_yw2x"
+          ]
+        ],
+        "analysis": "<p>基础知识 P220。设定适宜的营养素摄入目标要考虑到已经建立了 DRIs 的所有营养素。应当使各种营养素的摄入量都在安全摄入范围之内，即都能达到各自的 RNI 或 AI，而又不超过它们的 UL。能量的 RNI 等于它的 EAR，所以在计划膳食中能量摄入量时，应当用平均能量需要量（EER）作为唯一参考值。而且要随时检测体重，根据体重的情况适时地调整能量目标，以保持适宜体重。同时要考虑膳食的构成，使能量的来源分布合理。故选 ACDE。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ee8d8c_SPaAz0eg1A4",
+            "id": "op_90006900b53ee59a8_IV4S",
+            "content": "<p>应在安全范围之间</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8d8c_SPaAz0eg1A4",
+            "id": "op_90006900b53ee59f2_8lyb",
+            "content": "<p>要大于 EAR</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8d8c_SPaAz0eg1A4",
+            "id": "op_90006900b53ee5a41_PTK6",
+            "content": "<p>根据体重的情况适时地调整能量目标</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8d8c_SPaAz0eg1A4",
+            "id": "op_90006900b53ee5a97_GCDC",
+            "content": "<p>达到 RNI 和 AI</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8d8c_SPaAz0eg1A4",
+            "id": "op_90006900b53ee5adf_yw2x",
+            "content": "<p>不超过 UL</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "[多选题]在制定膳食计划时，应设定能量和营养素的摄入目标为（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ee8b1e_g1kddvol1A13",
+        "type": 1,
+        "sort": 70,
+        "content": "<p>[多选题]《中国居民膳食指南》（2022），描述正确的是（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ee708e_M3nE"
+          ],
+          [
+            "op_90006900b53ee717e_QFRJ"
+          ]
+        ],
+        "analysis": "<p>操作技能 P217。《中国居民膳食指南》（2022）由一般人群膳食指南、特定人群膳食指南和平衡膳食模式及实践三部分组成。一般人群膳食指南共有 8 条，适合于 2 岁以上的所有人群。特定人群包括孕妇、乳母、婴幼儿、儿童少年、老年人和素食人群。2 岁以上各特定人群的膳食指南在一般人群膳食指南 8 条基础上进行增补形成。故选 AC。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ee8b1e_g1kddvol1A13",
+            "id": "op_90006900b53ee708e_M3nE",
+            "content": "<p>有一般人群膳食指南、特定人群膳食指南和平衡膳食模式及实践组成</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8b1e_g1kddvol1A13",
+            "id": "op_90006900b53ee70f2_nFiR",
+            "content": "<p>一般人群膳食指南共有 6 条，适合于 3 岁以上的所有人群</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8b1e_g1kddvol1A13",
+            "id": "op_90006900b53ee717e_QFRJ",
+            "content": "<p>特定人群包括孕妇、乳母、婴幼儿、儿童少年、老年人和素食人群</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8b1e_g1kddvol1A13",
+            "id": "op_90006900b53ee71bb_FuEJ",
+            "content": "<p>2 岁以上各特定人群的膳食指南在一般人群膳食指南 10 条基础上进行减少</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "[多选题]《中国居民膳食指南》（2022），描述正确的是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ee8ba6_uatsuHwn1A11",
+        "type": 1,
+        "sort": 71,
+        "content": "<p>[多选题]我国膳食指南中，食物选择应遵循的原则包括（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ee6b59_UG0c"
+          ],
+          [
+            "op_90006900b53ee6bb5_KSxN"
+          ],
+          [
+            "op_90006900b53ee6c0c_VLP8"
+          ],
+          [
+            "op_90006900b53ee6c60_pRNr"
+          ]
+        ],
+        "analysis": "<p>每天的膳食应包括谷薯类、蔬菜水果类、畜禽蛋奶类、大豆坚果类等食物。平均每天摄入 12 种以上食物，每周 25 种以上。每天摄入谷薯类食物 200~300g，其中全谷物和杂豆类 50~150g，薯类 50~100g。推荐每天摄入蔬菜 300~500g，其中深色蔬菜占 1/2.鱼禽肉蛋可提供人体所需要的优质蛋白质和多种微量营养素，但有些含有较多的饱和脂肪酸和胆固醇，过多摄入对健康不利，因此建议适量食用。优质蛋白质应占膳食蛋白质总量的 30%~50%。建议不同年龄人群组每天烹调油用量一般在 25~30g；食盐摄入量不超过 5g，包括酱油、酱菜、酱中的食盐量。故选 ABCD。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ee8ba6_uatsuHwn1A11",
+            "id": "op_90006900b53ee6b59_UG0c",
+            "content": "<p>所提供的食物品种多样化，每天最好能吃 12 种以上的食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8ba6_uatsuHwn1A11",
+            "id": "op_90006900b53ee6bb5_KSxN",
+            "content": "<p>谷薯类食物的供给十分重要，摄入量在 200~300g，需要粗细搭配</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8ba6_uatsuHwn1A11",
+            "id": "op_90006900b53ee6c0c_VLP8",
+            "content": "<p>膳食中应有适当比例的动物性食物，如优质蛋白应占一定比例</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8ba6_uatsuHwn1A11",
+            "id": "op_90006900b53ee6c60_pRNr",
+            "content": "<p>蔬菜的品种要多样化，深色蔬菜要占 50%以上</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8ba6_uatsuHwn1A11",
+            "id": "op_90006900b53ee6cb4_2DQn",
+            "content": "<p>清淡少油，油脂类摄入量控制在每天 25~30g 左右，盐摄入量每日在 6g 以内</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "[多选题]我国膳食指南中，食物选择应遵循的原则包括（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ee8e19_uO53ke701A2",
+        "type": 1,
+        "sort": 72,
+        "content": "<p>[多选题]《中国居民膳食指南》的核心思想是（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ee54a3_R17d"
+          ],
+          [
+            "op_90006900b53ee554c_3hrS"
+          ],
+          [
+            "op_90006900b53ee55e1_6Z8h"
+          ]
+        ],
+        "analysis": "<p>基础知识 P216。中国居民膳食指南的核心是提倡平衡膳食与合理营养以达到促进健康的目的，也就是现代生活中提倡均衡营养的概念。故选 ACE。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ee8e19_uO53ke701A2",
+            "id": "op_90006900b53ee54a3_R17d",
+            "content": "<p>平衡膳食</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8e19_uO53ke701A2",
+            "id": "op_90006900b53ee5502_jVr8",
+            "content": "<p>降低相关疾病的风险</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8e19_uO53ke701A2",
+            "id": "op_90006900b53ee554c_3hrS",
+            "content": "<p>合理营养</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8e19_uO53ke701A2",
+            "id": "op_90006900b53ee5596_kpwd",
+            "content": "<p>制定营养素参考摄入量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8e19_uO53ke701A2",
+            "id": "op_90006900b53ee55e1_6Z8h",
+            "content": "<p>促进健康</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "[多选题]《中国居民膳食指南》的核心思想是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ee892b_LmyZ3H1a1A20",
+        "type": 1,
+        "sort": 73,
+        "content": "<p>[多选题]《中国居民膳食指南》中建议每日食用乳类，是因为乳类（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ee80ce_PdaW"
+          ],
+          [
+            "op_90006900b53ee8118_au7i"
+          ],
+          [
+            "op_90006900b53ee81a1_jmqa"
+          ],
+          [
+            "op_90006900b53ee81e7_Ys7X"
+          ]
+        ],
+        "analysis": "<p>（1）动物蛋白质中的蛋、奶、肉、鱼等以及大豆蛋白质的氨基酸组成与人体必需氨基酸需要量模式较接近，所含的必需氨基酸在体内的利用率较高，故称为优质蛋白质。（2）奶类除含丰富的优质蛋白质和维生素外，含钙量较高，且利用率很高，是天然钙质的极好来源，这是任何食物均不可比拟的。（3）乳类中的碳水化合物形式主要是乳糖，在肠道中被乳酸菌利用后产生乳酸，乳酸在肠道内可抑制大肠杆菌的生长，同时也可促进钙的吸收。（4）乳类是贫铁食物，所以不能用来预防缺铁性贫血。故排除 C。故选 ABDE。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ee892b_LmyZ3H1a1A20",
+            "id": "op_90006900b53ee80ce_PdaW",
+            "content": "<p>营养成分齐全，组成比例适宜</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee892b_LmyZ3H1a1A20",
+            "id": "op_90006900b53ee8118_au7i",
+            "content": "<p>含钙较高且利用率也很高</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee892b_LmyZ3H1a1A20",
+            "id": "op_90006900b53ee815d_PAzO",
+            "content": "<p>富含铁可以预防缺铁性贫血</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee892b_LmyZ3H1a1A20",
+            "id": "op_90006900b53ee81a1_jmqa",
+            "content": "<p>必需氨基酸比例符合人体需要</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee892b_LmyZ3H1a1A20",
+            "id": "op_90006900b53ee81e7_Ys7X",
+            "content": "<p>其中的乳糖具有调节胃酸、促进胃肠蠕动和促进消化液分泌的作用。</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "[多选题]《中国居民膳食指南》中建议每日食用乳类，是因为乳类（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ee89b9_0v9VbMUO1A18",
+        "type": 1,
+        "sort": 74,
+        "content": "<p>[多选题]《中国居民膳食指南》中提倡食物粗细搭配，其包含的意思是（）。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ee7cab_4KfD"
+          ],
+          [
+            "op_90006900b53ee7d41_CWHR"
+          ]
+        ],
+        "analysis": "<p></p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ee89b9_0v9VbMUO1A18",
+            "id": "op_90006900b53ee7cab_4KfD",
+            "content": "<p>多吃一些传统上的粗粮</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee89b9_0v9VbMUO1A18",
+            "id": "op_90006900b53ee7cf8_64ie",
+            "content": "<p>多吃一些较老的蔬菜</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee89b9_0v9VbMUO1A18",
+            "id": "op_90006900b53ee7d41_CWHR",
+            "content": "<p>适当增加一些加工精度低的米面</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee89b9_0v9VbMUO1A18",
+            "id": "op_90006900b53ee7d8c_1t0Q",
+            "content": "<p>多吃一些含粗纤维高的食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee89b9_0v9VbMUO1A18",
+            "id": "op_90006900b53ee7dd6_UOeR",
+            "content": "<p>多吃一些含水量较小的食物</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "[多选题]《中国居民膳食指南》中提倡食物粗细搭配，其包含的意思是（）。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ee889c_NMID9E2t1A22",
+        "type": 1,
+        "sort": 75,
+        "content": "<p>[多选题]孩子出现偏食挑食，家长需要做的工作有()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ee84af_ciiS"
+          ],
+          [
+            "op_90006900b53ee8508_JuMm"
+          ],
+          [
+            "op_90006900b53ee8560_LXfa"
+          ],
+          [
+            "op_90006900b53ee85ae_TQl3"
+          ]
+        ],
+        "analysis": "<p>孩子出现偏食挑食，家长需要: ①及早发现，分析原因，并及早纠正:②调整食谱，增加食物的多样性，提高孩子对食物的接受程度，避免容易让孩子产生厌恶情绪的单调食谱:③通过参与食物的选择、购买、准备和烹饪，让孩子了解和认识食物，帮助孩子养成珍惜粮食、不浪费食物的好品质:④当偏食挑食的孩子有了进步，家长要对孩子健康饮食行为及时给予口头表扬和鼓励激发孩子进步的动力:G 家长自己做好孩子的榜样，通过言传身教帮助孩子形成健康的饮食观念和行为。故选 ABCD。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ee889c_NMID9E2t1A22",
+            "id": "op_90006900b53ee84af_ciiS",
+            "content": "<p>家长以身作则，多表扬和鼓励，帮助孩子形成健康的饮食观念和行为</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee889c_NMID9E2t1A22",
+            "id": "op_90006900b53ee8508_JuMm",
+            "content": "<p>调整食谱，增加食物的多样性</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee889c_NMID9E2t1A22",
+            "id": "op_90006900b53ee8560_LXfa",
+            "content": "<p>及早发现，分析原因，并及早纠正</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee889c_NMID9E2t1A22",
+            "id": "op_90006900b53ee85ae_TQl3",
+            "content": "<p>让孩子参与食物选购、准备和烹饪，养成珍惜粮食好品质</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "[多选题]孩子出现偏食挑食，家长需要做的工作有()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ee88e2_qYVyJ1Js1A21",
+        "type": 1,
+        "sort": 76,
+        "content": "<p>[多选题]对乳糖不耐受者，可选择（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ee82ae_lugj"
+          ],
+          [
+            "op_90006900b53ee82fa_XORh"
+          ],
+          [
+            "op_90006900b53ee8344_Zrvk"
+          ],
+          [
+            "op_90006900b53ee838f_eJex"
+          ],
+          [
+            "op_90006900b53ee83d6_E9zd"
+          ]
+        ],
+        "analysis": "<p>基础知识 P177。（1）体内乳糖酶活性过低，大量使用乳及其制品可能因其乳糖不耐受的发生，出现腹痛、腹泻等症状。用固定化乳糖酶将乳糖分解为半乳糖和葡萄糖可以解决乳糖不耐受的问题。酸奶是在消毒鲜奶中接种乳酸杆菌并使其在控制条件下发酵而制成的。牛奶经发酵后，游离的氨基酸和肽增加，因此更易消化吸收。乳糖减少，使乳糖酶活性低的人易于接受。故 A 正确。（2）奶酪也称干酪，为一种营养价值很高的发酵乳制品，是在原料乳中加入适当量的乳酸菌发酵剂或凝乳酶，使蛋白质发生凝固，并加盐、压榨排除乳清之后的产品。故 B 正确。（3）CDE 选项均可缓解饮用乳类后不适。故选 ABCDE。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ee88e2_qYVyJ1Js1A21",
+            "id": "op_90006900b53ee82ae_lugj",
+            "content": "<p>喝酸奶</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee88e2_qYVyJ1Js1A21",
+            "id": "op_90006900b53ee82fa_XORh",
+            "content": "<p>吃奶酪</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee88e2_qYVyJ1Js1A21",
+            "id": "op_90006900b53ee8344_Zrvk",
+            "content": "<p>饮奶时与固体食物搭配食用</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee88e2_qYVyJ1Js1A21",
+            "id": "op_90006900b53ee838f_eJex",
+            "content": "<p>餐后 1~2h 内饮奶</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee88e2_qYVyJ1Js1A21",
+            "id": "op_90006900b53ee83d6_E9zd",
+            "content": "<p>少量多次饮奶</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "[多选题]对乳糖不耐受者，可选择（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ee8ad4_FhoF5GCO1A14",
+        "type": 1,
+        "sort": 77,
+        "content": "<p>[多选题]《中国居民膳食宝塔》关于蔬菜和水果叙述错误的是（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ee7306_xhOK"
+          ],
+          [
+            "op_90006900b53ee736e_wQfM"
+          ],
+          [
+            "op_90006900b53ee73d2_7fmy"
+          ],
+          [
+            "op_90006900b53ee7438_cMfb"
+          ]
+        ],
+        "analysis": "<p>蔬菜类和水果类居第二层；每天至少 300~500g 蔬菜，深色蔬菜占 1/2；保证每天摄入 200~350g 新鲜水果，果汁不能替代鲜果；蔬菜水果不能相互替代。故选 ABCD。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ee8ad4_FhoF5GCO1A14",
+            "id": "op_90006900b53ee7306_xhOK",
+            "content": "<p>蔬菜类和水果类居第三层</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8ad4_FhoF5GCO1A14",
+            "id": "op_90006900b53ee736e_wQfM",
+            "content": "<p>每天至少 300~500g 蔬菜，深色蔬菜占 1/3</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8ad4_FhoF5GCO1A14",
+            "id": "op_90006900b53ee73d2_7fmy",
+            "content": "<p>保证每天摄入 200~350g 新鲜水果，果汁和鲜果可以互相替代</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8ad4_FhoF5GCO1A14",
+            "id": "op_90006900b53ee7438_cMfb",
+            "content": "<p>蔬菜和水果可以互相替代</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "[多选题]《中国居民膳食宝塔》关于蔬菜和水果叙述错误的是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ee8c2a_dxf5XcTQ1A9",
+        "type": 1,
+        "sort": 78,
+        "content": "<p>[多选题]下列叙述正确的是（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ee6573_yZyE"
+          ],
+          [
+            "op_90006900b53ee6613_wlbn"
+          ]
+        ],
+        "analysis": "<p>基础知识 P219。（1）推荐摄入量（RNI）是指可满足某一特定性别、年龄及生理状况群体绝大多数（97%~98%）个体需求的摄入水平。平均需要量（EA R）是可以满足某一特定性别、年龄及生理状况群体中半数个体的需要量的摄入水平。故 A 正确，B 错误。（2）当人群的平均摄人量或中位摄入量等于或大于该人群的营养素适宜摄入量时，可以认为人群中发生摄入不足的概率很低。当平均摄入量或中位摄入量在 AI 以下时，则不可能判断群体摄入不足的程度。营养素的 AI 和 E AR 之间没有肯定的关系，所以不可能从 AI 来推算出EAR。故选 AC。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ee8c2a_dxf5XcTQ1A9",
+            "id": "op_90006900b53ee6573_yZyE",
+            "content": "<p>EAR 是能够满足某一特定人群 50%个体需要量的摄入水平</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8c2a_dxf5XcTQ1A9",
+            "id": "op_90006900b53ee65d3_TNla",
+            "content": "<p>EAR 是能够满足某一特定人群绝大多数个体需要量的摄入水平</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8c2a_dxf5XcTQ1A9",
+            "id": "op_90006900b53ee6613_wlbn",
+            "content": "<p>日常摄入量低于 EAR 的个体在人群中的比例就等于该人群摄入不足个体的比例</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8c2a_dxf5XcTQ1A9",
+            "id": "op_90006900b53ee6684_rg8x",
+            "content": "<p>入量高于 EAR 时，可以认为摄入量是充足的</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8c2a_dxf5XcTQ1A9",
+            "id": "op_90006900b53ee66ff_R1Wj",
+            "content": "<p>可以从 AI 来推测 EAR</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "[多选题]下列叙述正确的是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b53ee8be8_IBhdpyhF1A10",
+        "type": 1,
+        "sort": 79,
+        "content": "<p>[多选题]中国居民膳食指南提倡多吃蔬菜、水果和薯类，主要目的是为人体供给（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b53ee6913_Fvmz"
+          ],
+          [
+            "op_90006900b53ee69b8_unCW"
+          ]
+        ],
+        "analysis": "<p>蔬菜、水果富含维生素、矿物质和膳食纤维。薯类含有丰富的淀粉、膳食纤维以及多种维生素和矿物质。故选 BD。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b53ee8be8_IBhdpyhF1A10",
+            "id": "op_90006900b53ee68bd_it7L",
+            "content": "<p>优质蛋白质</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8be8_IBhdpyhF1A10",
+            "id": "op_90006900b53ee6913_Fvmz",
+            "content": "<p>维生素 C</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8be8_IBhdpyhF1A10",
+            "id": "op_90006900b53ee6966_nkNn",
+            "content": "<p>维生素 D</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8be8_IBhdpyhF1A10",
+            "id": "op_90006900b53ee69b8_unCW",
+            "content": "<p>膳食纤维</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b53ee8be8_IBhdpyhF1A10",
+            "id": "op_90006900b53ee6a0a_PW6B",
+            "content": "<p>脂肪</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "[多选题]中国居民膳食指南提倡多吃蔬菜、水果和薯类，主要目的是为人体供给（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      }
+    ]
+  }
+}

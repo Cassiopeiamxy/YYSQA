@@ -1,0 +1,3130 @@
+{
+  "id": "uexam_69ef36eac3a76_W4Xb4iRtNZ",
+  "title": "基础知识五",
+  "sourceUrl": "https://appa8aiyxhk5189.h5.tcm.xiaoeknow.com/xe.exam.question_list/1.0.0?app_id=appA8AIyXhk5189&content_app_id=&exam_id=ex_66c6ae18dcd6f_i95gvVqd&uexam_id=uexam_69ef36eac3a76_W4Xb4iRtNZ&is_analysis_page=1",
+  "sourceConfUrl": "https://appa8aiyxhk5189.h5.tcm.xiaoeknow.com/xe.exam.result.conf/1.0.0?exam_id=ex_66c6ae18dcd6f_i95gvVqd&app_id=appA8AIyXhk5189",
+  "sourceNote": "import",
+  "importedAt": "2026-04-27T13:37:00.628Z",
+  "questions": [
+    {
+      "id": "qs_66c6adf9ceae7_3JZN1iHw0A2",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 1,
+      "stem": "<p>《食品安全法》是在哪一年会议通过的()</p>",
+      "stemText": "《食品安全法》是在哪一年会议通过的()",
+      "options": [
+        {
+          "id": "op_900066c6adf9c80ef_FRsS",
+          "text": "<p>1993年</p>",
+          "textPlain": "1993年",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c8141_TGP0",
+          "text": "<p>1995年</p>",
+          "textPlain": "1995年",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c818c_r9Sq",
+          "text": "<p>2008年</p>",
+          "textPlain": "2008年",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c81d3_8lNh",
+          "text": "<p>2009年</p>",
+          "textPlain": "2009年",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9c81d3_8lNh"
+      ],
+      "correctAnswer": "op_900066c6adf9c81d3_8lNh",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9ceaa1_7DRphHO40A3",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 2,
+      "stem": "<p>食品安全监督管理工作，建立健全食品安全全程监督管理的工作机制由()部门统一负责、领导、组织、协调</p>",
+      "stemText": "食品安全监督管理工作，建立健全食品安全全程监督管理的工作机制由()部门统一负责、领导、组织、协调",
+      "options": [
+        {
+          "id": "op_900066c6adf9c82f0_pAoz",
+          "text": "<p>辖区人民政府</p>",
+          "textPlain": "辖区人民政府",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c833f_gjvv",
+          "text": "<p>乡镇人民政府</p>",
+          "textPlain": "乡镇人民政府",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c8393_JtWP",
+          "text": "<p>县级以上地方人民政府</p>",
+          "textPlain": "县级以上地方人民政府",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c83e6_aiAe",
+          "text": "<p>县人民政府</p>",
+          "textPlain": "县人民政府",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9c8393_JtWP"
+      ],
+      "correctAnswer": "op_900066c6adf9c8393_JtWP",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9cea5b_WQBQCzhs0A4",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 3,
+      "stem": "<p>食品安全标准不包含以下哪项()</p>",
+      "stemText": "食品安全标准不包含以下哪项()",
+      "options": [
+        {
+          "id": "op_900066c6adf9c8546_07QT",
+          "text": "<p>标签</p>",
+          "textPlain": "标签",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c8593_gsNj",
+          "text": "<p>说明书</p>",
+          "textPlain": "说明书",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c85dd_fPWF",
+          "text": "<p>检验方法</p>",
+          "textPlain": "检验方法",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c8626_AfwH",
+          "text": "<p>采光</p>",
+          "textPlain": "采光",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9c8626_AfwH"
+      ],
+      "correctAnswer": "op_900066c6adf9c8626_AfwH",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9cea14_LaeFDOUB0A5",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 4,
+      "stem": "<p>食品检验机构的资质认定条件和检验规范，由()部门规定</p>",
+      "stemText": "食品检验机构的资质认定条件和检验规范，由()部门规定",
+      "options": [
+        {
+          "id": "op_900066c6adf9c872f_x36a",
+          "text": "<p>市卫生局</p>",
+          "textPlain": "市卫生局",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c877b_zvxg",
+          "text": "<p>省卫生局</p>",
+          "textPlain": "省卫生局",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c87c4_ghZX",
+          "text": "<p>县卫生局</p>",
+          "textPlain": "县卫生局",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c880b_cSfa",
+          "text": "<p>国务院卫生行政</p>",
+          "textPlain": "国务院卫生行政",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9c880b_cSfa"
+      ],
+      "correctAnswer": "op_900066c6adf9c880b_cSfa",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9ce9cd_GqPxFUxV0A6",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 5,
+      "stem": "<p>2011年12月，卫生部颁发了国家标准()(GB28050-2011)，该标准于2013年1月1日起正式实施</p>",
+      "stemText": "2011年12月，卫生部颁发了国家标准()(GB28050-2011)，该标准于2013年1月1日起正式实施",
+      "options": [
+        {
+          "id": "op_900066c6adf9c8919_E0Bc",
+          "text": "<p>《中华人民共和国食品安全法》</p>",
+          "textPlain": "《中华人民共和国食品安全法》",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c8966_zzfe",
+          "text": "<p>《食品营养标签管理规范》</p>",
+          "textPlain": "《食品营养标签管理规范》",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c89af_X5bG",
+          "text": "<p>《食品营养强化剂使用标准》</p>",
+          "textPlain": "《食品营养强化剂使用标准》",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c89f8_IPmX",
+          "text": "<p>《预包装食品营养标签通则》</p>",
+          "textPlain": "《预包装食品营养标签通则》",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9c89f8_IPmX"
+      ],
+      "correctAnswer": "op_900066c6adf9c89f8_IPmX",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9ce987_C7ki2IxE0A7",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 6,
+      "stem": "<p>现行食品营养强化剂使用标准的施行时间是()</p>",
+      "stemText": "现行食品营养强化剂使用标准的施行时间是()",
+      "options": [
+        {
+          "id": "op_900066c6adf9c8afa_Cgb0",
+          "text": "<p>2011\"年\"1\"月\"1\"日\"</p>",
+          "textPlain": "2011\"年\"1\"月\"1\"日\"",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c8b45_T7pm",
+          "text": "<p>2012\"年\"1\"月\"1\"日\"</p>",
+          "textPlain": "2012\"年\"1\"月\"1\"日\"",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c8b8f_9T5D",
+          "text": "<p>2013\"年\"1\"月\"1\"日\"</p>",
+          "textPlain": "2013\"年\"1\"月\"1\"日\"",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c8bd6_fY7A",
+          "text": "<p>2014\"年\"1\"月\"1\"日\"</p>",
+          "textPlain": "2014\"年\"1\"月\"1\"日\"",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9c8b8f_9T5D"
+      ],
+      "correctAnswer": "op_900066c6adf9c8b8f_9T5D",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9ce96d_IT1wW5W90A8",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 7,
+      "stem": "<p>主食强化需要在精白米面中强化，常用强化剂有铁、钙、赖氨酸和()</p>",
+      "stemText": "主食强化需要在精白米面中强化，常用强化剂有铁、钙、赖氨酸和()",
+      "options": [
+        {
+          "id": "op_900066c6adf9c8ced_48Wk",
+          "text": "<p>维生素B1、B2</p>",
+          "textPlain": "维生素B1、B2",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c8d3a_pNab",
+          "text": "<p>维生素D、E</p>",
+          "textPlain": "维生素D、E",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c8d82_rl9r",
+          "text": "<p>维生素A、C</p>",
+          "textPlain": "维生素A、C",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c8dca_lVip",
+          "text": "<p>维生素E、K</p>",
+          "textPlain": "维生素E、K",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9c8ced_48Wk"
+      ],
+      "correctAnswer": "op_900066c6adf9c8ced_48Wk",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9ce926_mXBts9Xs0A9",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 8,
+      "stem": "<p>保健食品功效成分中属于蛋白质和氨基酸类的是()</p>",
+      "stemText": "保健食品功效成分中属于蛋白质和氨基酸类的是()",
+      "options": [
+        {
+          "id": "op_900066c6adf9c8edb_1LCd",
+          "text": "<p>膳食纤维</p>",
+          "textPlain": "膳食纤维",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c8f27_UPw8",
+          "text": "<p>大豆多肽</p>",
+          "textPlain": "大豆多肽",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c8f70_5Hfu",
+          "text": "<p>植物甾醇</p>",
+          "textPlain": "植物甾醇",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c8fb8_Ficr",
+          "text": "<p>中草药中的成分</p>",
+          "textPlain": "中草药中的成分",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9c8f27_UPw8"
+      ],
+      "correctAnswer": "op_900066c6adf9c8f27_UPw8",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9ce8df_JmNvvQNp0A10",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 9,
+      "stem": "<p>2023全民营养周活动口号()</p>",
+      "stemText": "2023全民营养周活动口号()",
+      "options": [
+        {
+          "id": "op_900066c6adf9c90c5_TwKo",
+          "text": "<p>“合理膳食，食养是良医”</p>",
+          "textPlain": "“合理膳食，食养是良医”",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c9111_J5PQ",
+          "text": "<p>“健康中国，营养先行\"</p>",
+          "textPlain": "“健康中国，营养先行\"",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c915b_wNDh",
+          "text": "<p>\"合理膳食，免疫基石\"</p>",
+          "textPlain": "\"合理膳食，免疫基石\"",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c91a2_08Df",
+          "text": "<p>“膳食新指南，健康常相伴</p>",
+          "textPlain": "“膳食新指南，健康常相伴",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9c9111_J5PQ"
+      ],
+      "correctAnswer": "op_900066c6adf9c9111_J5PQ",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9ce890_ncvx3aEn0A11",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 10,
+      "stem": "<p>《餐饮食品营养标识指南》中钠和食盐量的标示()</p>",
+      "stemText": "《餐饮食品营养标识指南》中钠和食盐量的标示()",
+      "options": [
+        {
+          "id": "op_900066c6adf9c92a3_Tqh8",
+          "text": "<p>1毫克(mg)钠相当于3.5毫克(mg)食盐</p>",
+          "textPlain": "1毫克(mg)钠相当于3.5毫克(mg)食盐",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c92f0_aHVp",
+          "text": "<p>以克(g)为单位，标示每份和(或)每100克(g)和(或)每100毫升(ml)餐饮食品中钠的含量</p>",
+          "textPlain": "以克(g)为单位，标示每份和(或)每100克(g)和(或)每100毫升(ml)餐饮食品中钠的含量",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c933c_cZbm",
+          "text": "<p>以毫克(mg)为单位，标示每份和(或)每100克(g)和(或)每100毫升(ml)餐饮食品中食盐量</p>",
+          "textPlain": "以毫克(mg)为单位，标示每份和(或)每100克(g)和(或)每100毫升(ml)餐饮食品中食盐量",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c9387_mf60",
+          "text": "<p>以克(g)为单位，标示每份和(或)每100克(g)和(或)每100毫升(m1)餐饮食品中食盐量</p>",
+          "textPlain": "以克(g)为单位，标示每份和(或)每100克(g)和(或)每100毫升(m1)餐饮食品中食盐量",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9c9387_mf60"
+      ],
+      "correctAnswer": "op_900066c6adf9c9387_mf60",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9ce837_lIEov9l70A12",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 11,
+      "stem": "<p>《餐饮食品营养标识指南》中能量的计算为()</p>",
+      "stemText": "《餐饮食品营养标识指南》中能量的计算为()",
+      "options": [
+        {
+          "id": "op_900066c6adf9c9490_Ax84",
+          "text": "<p>能量(kcal) =蛋白质(g) x9+脂肪(g)x9+碳水化合物(g) x4</p>",
+          "textPlain": "能量(kcal) =蛋白质(g) x9+脂肪(g)x9+碳水化合物(g) x4",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c94de_Q485",
+          "text": "<p>能量(kJ) =蛋白质(g)x17+脂肪(g)x37+碳水化合物(g)x17</p>",
+          "textPlain": "能量(kJ) =蛋白质(g)x17+脂肪(g)x37+碳水化合物(g)x17",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c9528_CcEf",
+          "text": "<p>能量(kcal) =蛋白质(g) x4+脂肪(g)x4+碳水化合物(g)x9</p>",
+          "textPlain": "能量(kcal) =蛋白质(g) x4+脂肪(g)x4+碳水化合物(g)x9",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c9571_8TAo",
+          "text": "<p>能量(kJ) =蛋白质(g) x17+脂肪(g) x37+碳水化合物(g)x37</p>",
+          "textPlain": "能量(kJ) =蛋白质(g) x17+脂肪(g) x37+碳水化合物(g)x37",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9c94de_Q485"
+      ],
+      "correctAnswer": "op_900066c6adf9c94de_Q485",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9ce7f2_3663PfQy0A13",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 12,
+      "stem": "<p>《健康中国行动(2019-2030年)》中，对于超重、肥胖的成年人群，如何采取合理的膳食()</p>",
+      "stemText": "《健康中国行动(2019-2030年)》中，对于超重、肥胖的成年人群，如何采取合理的膳食()",
+      "options": [
+        {
+          "id": "op_900066c6adf9c966a_7ksS",
+          "text": "<p>减少能量摄入，增加新鲜蔬菜和水果在膳食中的<br/>比重</p>",
+          "textPlain": "减少能量摄入，增加新鲜蔬菜和水果在膳食中的 比重",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c96ba_Es2K",
+          "text": "<p>适当选择一些富含脂肪的食物</p>",
+          "textPlain": "适当选择一些富含脂肪的食物",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c9704_HRuZ",
+          "text": "<p>.避免吃油腻食物和油炸食品，适当吃零食、甜食和含糖饮料</p>",
+          "textPlain": ".避免吃油腻食物和油炸食品，适当吃零食、甜食和含糖饮料",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c974e_gchU",
+          "text": "<p>进食有规律，吃饱即可</p>",
+          "textPlain": "进食有规律，吃饱即可",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9c966a_7ksS"
+      ],
+      "correctAnswer": "op_900066c6adf9c966a_7ksS",
+      "analysis": "<p>对于超重、肥胖的成年人群。减少能量摄入，增加新鲜蔬菜和水果在膳食中的比重，适当选择一些富含优质蛋白质(如瘦肉、鱼、蛋白和豆类)的食物。避免吃油腻食物和油炸食品，少吃零食和甜食，不喝或少喝含糖饮料。进食有规律，不要漏餐，不暴饮暴食，七八分饱即可。故选A。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9ce7ae_EYDqkAla0A14",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 13,
+      "stem": "<p>《健康中国行动(2019-2030年)》中，推动营养健康科普宣教活动常态化，鼓励全社会共同参与全民营养周、“三减三健”等宣教活动，推广使用健康“小三件”，提高家庭普及率，鼓励专业行业组织指导家庭正确使用。其中“小三件”不包括()</p>",
+      "stemText": "《健康中国行动(2019-2030年)》中，推动营养健康科普宣教活动常态化，鼓励全社会共同参与全民营养周、“三减三健”等宣教活动，推广使用健康“小三件”，提高家庭普及率，鼓励专业行业组织指导家庭正确使用。其中“小三件”不包括()",
+      "options": [
+        {
+          "id": "op_900066c6adf9c985c_7268",
+          "text": "<p>限量盐勺</p>",
+          "textPlain": "限量盐勺",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c98a6_y0p0",
+          "text": "<p>限量油壶</p>",
+          "textPlain": "限量油壶",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c98ee_ptiE",
+          "text": "<p>体重秤</p>",
+          "textPlain": "体重秤",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c9935_TprO",
+          "text": "<p>健康腰围尺</p>",
+          "textPlain": "健康腰围尺",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9c98ee_ptiE"
+      ],
+      "correctAnswer": "op_900066c6adf9c98ee_ptiE",
+      "analysis": "<p>推动营养健康科普宣教活动常态化，鼓励全社会共同参与全民营养周、“三减三健”(减盐、减油、减糖，健康口腔、健康体重、健康骨骼)等宣教活动。推广使用健康“小三件”(限量盐勺、限量油壶和健康腰围尺)，提高家庭普及率，鼓励专业行业组织指导家庭正确使用。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9ce768_u4eA1FWP0A15",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 14,
+      "stem": "<p>《国民营养计划(2017-2030年)》中提到近年来，我国人民生活水平不断提高，营养供给能力显著增强，国民营养健康状况明显改善。但仍面临居民、营养相关疾病多发、营养健康生活方式尚未普及等问题，成为影响国民健康的重要因素()</p>",
+      "stemText": "《国民营养计划(2017-2030年)》中提到近年来，我国人民生活水平不断提高，营养供给能力显著增强，国民营养健康状况明显改善。但仍面临居民、营养相关疾病多发、营养健康生活方式尚未普及等问题，成为影响国民健康的重要因素()",
+      "options": [
+        {
+          "id": "op_900066c6adf9c9a95_75Rj",
+          "text": "<p>营养缺乏</p>",
+          "textPlain": "营养缺乏",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c9af3_qd5U",
+          "text": "<p>营养比例不协调</p>",
+          "textPlain": "营养比例不协调",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c9b49_uGNM",
+          "text": "<p>过度营养化</p>",
+          "textPlain": "过度营养化",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c9b9d_XVAK",
+          "text": "<p>营养不足与过剩并存</p>",
+          "textPlain": "营养不足与过剩并存",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9c9b9d_XVAK"
+      ],
+      "correctAnswer": "op_900066c6adf9c9b9d_XVAK",
+      "analysis": "<p>营养是人类维持生命、生长发育和健康的重要物质基础，国民营养事关国民素质提高和经济社会发展。近年来，我国人民生活水平不断提高，营养供给能力显著增强，国民营养健康状况明显改善。但仍面临居民营养不足与过剩并存、营养相关疾病多发、营养健康生活方式尚未普及等问题，成为影响国民健康的重要因素。故选D。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9ce717_w2m2XXno0A16",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 15,
+      "stem": "<p>为贯彻落实《“健康中国2030”规划纲要》，提高国民营养健康水平，制定了国民营养计划(2017-2030年)，其基本原则包括()</p>",
+      "stemText": "为贯彻落实《“健康中国2030”规划纲要》，提高国民营养健康水平，制定了国民营养计划(2017-2030年)，其基本原则包括()",
+      "options": [
+        {
+          "id": "op_900066c6adf9c9ccf_ssPd",
+          "text": "<p>坚持政府主导、坚持科学发展、坚持改革创新、<br/>坚持共建共享</p>",
+          "textPlain": "坚持政府主导、坚持科学发展、坚持改革创新、 坚持共建共享",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c9d2b_3Zu1",
+          "text": "<p>坚持政府引导、坚持科学发展、坚持创新融合、<br/>坚持共建共享</p>",
+          "textPlain": "坚持政府引导、坚持科学发展、坚持创新融合、 坚持共建共享",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c9d7c_nmyN",
+          "text": "<p>坚持政府主导、坚持科学发展、坚持创新融合、坚持共建共享</p>",
+          "textPlain": "坚持政府主导、坚持科学发展、坚持创新融合、坚持共建共享",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c9dc8_RbfU",
+          "text": "<p>坚持政府引导、坚持科学发展、坚持改革创新、<br/>坚持共建共享</p>",
+          "textPlain": "坚持政府引导、坚持科学发展、坚持改革创新、 坚持共建共享",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9c9d2b_3Zu1"
+      ],
+      "correctAnswer": "op_900066c6adf9c9d2b_3Zu1",
+      "analysis": "<p>为贯彻落实《“健康中国2030”规划纲要》，提高国民营养健康水平，制定了国民营养计划(2017-2030年)，基本原则包括坚持政府引导、坚持科学发展、坚持创新融合、坚持共建共享、故选B</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9ce6c8_P0yqJBld0A17",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 16,
+      "stem": "<p>《国民营养计划(2017-2030年)》中，到2030年，营养法规标准体系更加健全，营养工作体系更加完善，食物健康产业持续健康发展，传统食养服务更加丰富，()的智能化应用普遍推广，居民健康素养进一步提高，居民健康状况显著改善</p>",
+      "stemText": "《国民营养计划(2017-2030年)》中，到2030年，营养法规标准体系更加健全，营养工作体系更加完善，食物健康产业持续健康发展，传统食养服务更加丰富，()的智能化应用普遍推广，居民健康素养进一步提高，居民健康状况显著改善",
+      "options": [
+        {
+          "id": "op_900066c6adf9c9f24_owAY",
+          "text": "<p>“互联网+医疗健康”</p>",
+          "textPlain": "“互联网+医疗健康”",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c9f74_uZ18",
+          "text": "<p>\"互联网+营养健康\"</p>",
+          "textPlain": "\"互联网+营养健康\"",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c9fc6_J5mx",
+          "text": "<p>“互联网+食养健康”</p>",
+          "textPlain": "“互联网+食养健康”",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9ca01d_kQcS",
+          "text": "<p>“互联网+食品健康'</p>",
+          "textPlain": "“互联网+食品健康'",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9c9f74_uZ18"
+      ],
+      "correctAnswer": "op_900066c6adf9c9f74_uZ18",
+      "analysis": "<p>《国民营养计划(2017-2030年)》中，到2030年，营养法规标准体系更加健全，营养工作体系更加完善，食物健康产业持续健康发展，传统食养服务更加丰富，“互联网+营养健康”的智能化应用普遍推广，居民健康素养进一步提高，居民健康状况显著改善。故选B。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9ce682_sGoxeKzt0A18",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 17,
+      "stem": "<p>《国民营养计划(2017-2030年)》中，到2030年，居民营养健康素养进一步提高，营养健康状况显著改善。实现以下目标:()</p>",
+      "stemText": "《国民营养计划(2017-2030年)》中，到2030年，居民营养健康素养进一步提高，营养健康状况显著改善。实现以下目标:()",
+      "options": [
+        {
+          "id": "op_900066c6adf9ca144_bAIt",
+          "text": "<p>5岁以下儿童贫血率和孕妇贫血率控制在5%以下</p>",
+          "textPlain": "5岁以下儿童贫血率和孕妇贫血率控制在5%以下",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9ca193_pgez",
+          "text": "<p>0~6个月婴儿纯母乳喂养率在2020年的基础上提高10%</p>",
+          "textPlain": "0~6个月婴儿纯母乳喂养率在2020年的基础上提高10%",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9ca1ed_61Ug",
+          "text": "<p>居民营养健康知识知晓率在2020年的基础上继续<br/>提高20%</p>",
+          "textPlain": "居民营养健康知识知晓率在2020年的基础上继续 提高20%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9ca24d_KXKG",
+          "text": "<p>全国人均每日食盐摄入量降低30%，居民超重、肥胖的增长速度明显放缓</p>",
+          "textPlain": "全国人均每日食盐摄入量降低30%，居民超重、肥胖的增长速度明显放缓",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9ca193_pgez"
+      ],
+      "correctAnswer": "op_900066c6adf9ca193_pgez",
+      "analysis": "<p>《国民营养计划(2017-2030年)》中，到2030年，营养法规标准体系更加健全，营养工作体系更加完善，食物营养健康产业持续健康发展，传统食养服务更加丰富，“互联网+营养健康”的智能化应用普遍推广，居民营养健康素养进一步提高，营养健康状况显著改善。实现以下目标:(1)进一步降低重点人群贫血率。5岁以下儿童贫血率和孕妇贫血率控制在10%以下。故A选项错误。(2)5岁以下儿童生长迟缓率下降至5%以下;0-6个月婴儿纯母乳喂养率在2020年的基础上提高10%。故B选项正确。(3)进一步缩小城乡学生身高差别;学生肥胖率上升趋势得到有效控制。(4)进一步提高住院病人营养筛查率和营养不良住院病人的营养治疗比例。(5)居民营养健康知识知晓率在2020年的基础上继续提高10%。故C选项错误。(6)全国人均每日食盐摄入量降低20%，居民超重、肥胖的增长速度明显放缓。故D选项错误。故选B。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9ce63c_kVuEnFgi0A19",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 18,
+      "stem": "<p>《国民营养计划(2017-2030年)》中，建立中国居民碘营养状况数据库，需要强化碘营养监测与碘缺乏病防治，持续开展人群()以及重点食物中的碘调查，逐步扩大覆盖地区和人群，研究制定人群碘营养状况科学评价技术与指标。制定差异化碘干预措施，实施精准补碘</p>",
+      "stemText": "《国民营养计划(2017-2030年)》中，建立中国居民碘营养状况数据库，需要强化碘营养监测与碘缺乏病防治，持续开展人群()以及重点食物中的碘调查，逐步扩大覆盖地区和人群，研究制定人群碘营养状况科学评价技术与指标。制定差异化碘干预措施，实施精准补碘",
+      "options": [
+        {
+          "id": "op_900066c6adf9ca37c_ak7C",
+          "text": "<p>尿碘、水碘、盐碘监测</p>",
+          "textPlain": "尿碘、水碘、盐碘监测",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9ca3de_7PeQ",
+          "text": "<p>尿碘、血液碘、盐碘监测</p>",
+          "textPlain": "尿碘、血液碘、盐碘监测",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9ca428_EM0o",
+          "text": "<p>尿碘、粪便碘、盐碘监测</p>",
+          "textPlain": "尿碘、粪便碘、盐碘监测",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9ca470_XA9U",
+          "text": "<p>尿碘、水碘、土壤碘监测</p>",
+          "textPlain": "尿碘、水碘、土壤碘监测",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9ca37c_ak7C"
+      ],
+      "correctAnswer": "op_900066c6adf9ca37c_ak7C",
+      "analysis": "<p>国民营养计划(2017-2030年)》中，强化碘营养监测与碘缺乏病防治。持续开展人群尿碘、水碘、盐碘监测以及重点食物中的碘调查，逐步扩大覆盖地区和人群，建立中国居民碘营养状况数据库。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9ce5f7_QZGHAyFC0A20",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 19,
+      "stem": "<p>《国民营养计划(2017-2030年)》中，2030年推动营养健康科普宣教活动常态化。以全民营养周、全国食品安全宣传周、()、“5·15”全国碘缺乏病防治日等为契机，大力开展科普宣教活动，带动宣教活动常态化。推动将国民营养、食品安全知识知晓率纳入健康城市和健康村镇考核指标</p>",
+      "stemText": "《国民营养计划(2017-2030年)》中，2030年推动营养健康科普宣教活动常态化。以全民营养周、全国食品安全宣传周、()、“5·15”全国碘缺乏病防治日等为契机，大力开展科普宣教活动，带动宣教活动常态化。推动将国民营养、食品安全知识知晓率纳入健康城市和健康村镇考核指标",
+      "options": [
+        {
+          "id": "op_900066c6adf9ca57c_jVxW",
+          "text": "<p>5.21全国学生营养日</p>",
+          "textPlain": "5.21全国学生营养日",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9ca5d6_0bT5",
+          "text": "<p>5.12全国学生营养日</p>",
+          "textPlain": "5.12全国学生营养日",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9ca632_Mv8l",
+          "text": "<p>2.15全国学生营养日</p>",
+          "textPlain": "2.15全国学生营养日",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9ca67e_DBtx",
+          "text": "<p>5.20全国学生营养日</p>",
+          "textPlain": "5.20全国学生营养日",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9ca67e_DBtx"
+      ],
+      "correctAnswer": "op_900066c6adf9ca67e_DBtx",
+      "analysis": "<p>《国民营养计划(2017-2030年)》中，2030年推动营养健康科普宣教活动常态化。以全民营养周、全国食品安全宣传周、5.20全国学生营养日、“5.15”全国碘缺乏病防治日等为契机，大力开展科普宣教活动，带动宣教活动常态化。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9ce5b0_txSYEj340A21",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 20,
+      "stem": "<p>《国民营养计划(2017-2030年)》中提到2030年建立、完善临床营养工作制度。通过试点示范，进一步全面推进临床营养工作，加强临床营养科室建设，使临床营养师和床位比例达到()，增加多学科诊疗模式，组建营养支持团队，开展营养治疗，并逐步扩大试点范围</p>",
+      "stemText": "《国民营养计划(2017-2030年)》中提到2030年建立、完善临床营养工作制度。通过试点示范，进一步全面推进临床营养工作，加强临床营养科室建设，使临床营养师和床位比例达到()，增加多学科诊疗模式，组建营养支持团队，开展营养治疗，并逐步扩大试点范围",
+      "options": [
+        {
+          "id": "op_900066c6adf9ca789_IX5Q",
+          "text": "<p>1：50</p>",
+          "textPlain": "1：50",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9ca7d7_xrve",
+          "text": "<p>1：100</p>",
+          "textPlain": "1：100",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9ca829_fe1V",
+          "text": "<p>1：150</p>",
+          "textPlain": "1：150",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9ca883_WQWy",
+          "text": "<p>1：200</p>",
+          "textPlain": "1：200",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9ca829_fe1V"
+      ],
+      "correctAnswer": "op_900066c6adf9ca829_fe1V",
+      "analysis": "<p>2030年建立、完善临床营养工作制度。通过试点示范，进一步全面推进临床营养工作，加强临床营养科室建设，使临床营养师和床位比例达到1:150，增加多学科诊疗模式，组建营养支持团队，开展营养治疗，并逐步扩大试点范围。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9ce568_7tg3j26m0A22",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 21,
+      "stem": "<p>《国民营养计划(2017-2030年)》中，推进全民健康生活方式行动，广泛开展以“三减三健”为重点的专项行动，其中提到的三减是指减盐、减油、减糖;三健是指()</p>",
+      "stemText": "《国民营养计划(2017-2030年)》中，推进全民健康生活方式行动，广泛开展以“三减三健”为重点的专项行动，其中提到的三减是指减盐、减油、减糖;三健是指()",
+      "options": [
+        {
+          "id": "op_900066c6adf9ca9e0_UEGw",
+          "text": "<p>健康口腔、健康体重、健康骨骼</p>",
+          "textPlain": "健康口腔、健康体重、健康骨骼",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9caa39_XMLZ",
+          "text": "<p>健康牙齿、健康体重、健康躯体</p>",
+          "textPlain": "健康牙齿、健康体重、健康躯体",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9caa8d_MwXh",
+          "text": "<p>健康口腔、健康体重、健康躯体</p>",
+          "textPlain": "健康口腔、健康体重、健康躯体",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9caaf1_3t3j",
+          "text": "<p>健康牙齿、健康体重、健康骨骼</p>",
+          "textPlain": "健康牙齿、健康体重、健康骨骼",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9ca9e0_UEGw"
+      ],
+      "correctAnswer": "op_900066c6adf9ca9e0_UEGw",
+      "analysis": "<p>《国民营养计划(2017-2030年)》中，推进全民健康生活方式行动，广泛开展以“三减三健”为重点的专项行动，其中提到的三减是指减盐、减油、减糖;三健是指健康口腔、健康体重、健康骨骼。故选A。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9ce522_jHiFZR4b0A23",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 22,
+      "stem": "<p>健康中国行动(2019-2030年)中提到随着工业化、城镇化、人口老龄化发展及生态环境、生活行为方式变化，()已成为居民的主要死亡原因和疾病负担</p>",
+      "stemText": "健康中国行动(2019-2030年)中提到随着工业化、城镇化、人口老龄化发展及生态环境、生活行为方式变化，()已成为居民的主要死亡原因和疾病负担",
+      "options": [
+        {
+          "id": "op_900066c6adf9cac29_ZSoO",
+          "text": "<p>不良生活方式</p>",
+          "textPlain": "不良生活方式",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cac7a_FBum",
+          "text": "<p>空气污染</p>",
+          "textPlain": "空气污染",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cacd0_DLgE",
+          "text": "<p>癌症</p>",
+          "textPlain": "癌症",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cad26_gx2Z",
+          "text": "<p>慢性病</p>",
+          "textPlain": "慢性病",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9cad26_gx2Z"
+      ],
+      "correctAnswer": "op_900066c6adf9cad26_gx2Z",
+      "analysis": "<p>随着工业化、城镇化、人口老龄化发展及生态环境、生活行为方式变化，慢性病已成为居民的主要死亡原因和疾病负担。故选D。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9ce4db_ARl2ndpX0A24",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 23,
+      "stem": "<p>《健康中国行动(2019-2030年)》的基本路径，正确的有()</p>",
+      "stemText": "《健康中国行动(2019-2030年)》的基本路径，正确的有()",
+      "options": [
+        {
+          "id": "op_900066c6adf9cae43_VXg9",
+          "text": "<p>合理膳食</p>",
+          "textPlain": "合理膳食",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cae94_qBFa",
+          "text": "<p>普及健康知识</p>",
+          "textPlain": "普及健康知识",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9caee2_if1S",
+          "text": "<p>早诊早治早康复</p>",
+          "textPlain": "早诊早治早康复",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9caf2b_CerE",
+          "text": "<p>戒烟限酒</p>",
+          "textPlain": "戒烟限酒",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9cae94_qBFa"
+      ],
+      "correctAnswer": "op_900066c6adf9cae94_qBFa",
+      "analysis": "<p>(1)普及健康知识。把提升健康素养作为增进全民健康的前提，根据不同人群特点有针对性地加强健康教育与促进，让健康知识、行为和技能成为全民普遍具备的素质和能力，实现健康素养人人有。(2)参与健康行动。倡导每个人是自己健康第一责任人的理念，激发居民热爱健康、追求健康的热情，养成符合自身和家庭特点的健康生活方式，合理膳食、科学运动、戒烟限酒、心理平衡，实现健康生活少生病。(3)提供健康服务。推动健康服务供给侧结构性改革，完善防治策略、制度安排和保障政策，加强医疗保障政策与公共卫生政策衔接，提供系统连续的预防、治疗、康复、健康促进一体化服务，提升健康服务的公平性、可及性、有效性，实现早诊早治早康复。(4)延长健康寿命。强化跨部门协作，鼓励和引导单位、社区、家庭、居民个人行动起来，对主要健康问题及影响因素采取有效干预，形成政府积极主导、社会广泛参与、个人自主自律的良好局面，持续提高健康预期寿命。故选B。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9ce496_Phov2Qln0A25",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 24,
+      "stem": "<p>健康中国行动(2019-2030年)中提到合理膳食是保证健康的基础。提倡人均每日食盐摄入量不高于()g,&nbsp; 成人人均每日食用油摄入量不高于25~30g，人均每日添加糖摄入量不高于25g，蔬菜和水果每日摄入量不低于()g，每日摄入食物种类不少于12种，每周不少于25种;成年人维持健康体重，将体重指数(BMI)控制在18.5~24kg/m2;成人男性腰围小于85cm，女性小于80cm</p>",
+      "stemText": "健康中国行动(2019-2030年)中提到合理膳食是保证健康的基础。提倡人均每日食盐摄入量不高于()g,&nbsp; 成人人均每日食用油摄入量不高于25~30g，人均每日添加糖摄入量不高于25g，蔬菜和水果每日摄入量不低于()g，每日摄入食物种类不少于12种，每周不少于25种;成年人维持健康体重，将体重指数(BMI)控制在18.5~24kg/m2;成人男性腰围小于85cm，女性小于80cm",
+      "options": [
+        {
+          "id": "op_900066c6adf9cb053_1rAQ",
+          "text": "<p>6300 mg</p>",
+          "textPlain": "6300 mg",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cb09f_vOwB",
+          "text": "<p>5000 mg</p>",
+          "textPlain": "5000 mg",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9cb0e8_XCON",
+          "text": "<p>5400 mg</p>",
+          "textPlain": "5400 mg",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cb12f_MNTe",
+          "text": "<p>6500 mg</p>",
+          "textPlain": "6500 mg",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9cb09f_vOwB"
+      ],
+      "correctAnswer": "op_900066c6adf9cb09f_vOwB",
+      "analysis": "<p>根据《健康中国行动（2019-2030年）》，蔬菜和水果每日摄入量不低于500g（其中蔬菜300-500g,水果200-350g&nbsp;</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9ce450_z9sf9k5T0A26",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 25,
+      "stem": "<p>健康中国行动(2019-2030年)中提到合理膳食是保证健康的基础，一般人群学习中国居民膳食科学知识,使用中国居民平衡膳食宝塔、平衡膳食餐盘等支持性工具，根据个人特点合理搭配食物。每天的膳食包括谷薯类、蔬菜水果类、畜禽鱼蛋奶类、大豆坚果类等食物，平均每天摄入()种以上食物，每周()种以上</p>",
+      "stemText": "健康中国行动(2019-2030年)中提到合理膳食是保证健康的基础，一般人群学习中国居民膳食科学知识,使用中国居民平衡膳食宝塔、平衡膳食餐盘等支持性工具，根据个人特点合理搭配食物。每天的膳食包括谷薯类、蔬菜水果类、畜禽鱼蛋奶类、大豆坚果类等食物，平均每天摄入()种以上食物，每周()种以上",
+      "options": [
+        {
+          "id": "op_900066c6adf9cb255_ytk9",
+          "text": "<p>15,20</p>",
+          "textPlain": "15,20",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cb2a1_muiD",
+          "text": "<p>12,20</p>",
+          "textPlain": "12,20",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cb2f0_FxB0",
+          "text": "<p>15,25</p>",
+          "textPlain": "15,25",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cb342_f529",
+          "text": "<p>12,25</p>",
+          "textPlain": "12,25",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9cb342_f529"
+      ],
+      "correctAnswer": "op_900066c6adf9cb342_f529",
+      "analysis": "<p>合理膳食是保证健康的基础，对于一般人群，要学习中国居民膳食科学知识，使用中国居民平衡膳食宝塔、平衡膳食餐盘等支持性工具，根据个人特点合理搭配食物。每天的膳食包括谷薯类、蔬菜水果类、畜禽鱼蛋奶类、大豆坚果类等食物，平均每天摄入12种以上食物，每周25种以上。故选D。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9ce40b_gCaf0GXt0A27",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 26,
+      "stem": "<p>健康中国行动(2019-2030年)中提到合理膳食是保证健康的基础，对于贫血、消瘦等营养不良人群，建议要在合理膳食的基础上，适当增加()的摄入，保持膳食的多样性，满足身体对蛋白质、钙、铁、维生素A、维生素D、维生素B12、叶酸等营养素的需求</p>",
+      "stemText": "健康中国行动(2019-2030年)中提到合理膳食是保证健康的基础，对于贫血、消瘦等营养不良人群，建议要在合理膳食的基础上，适当增加()的摄入，保持膳食的多样性，满足身体对蛋白质、钙、铁、维生素A、维生素D、维生素B12、叶酸等营养素的需求",
+      "options": [
+        {
+          "id": "op_900066c6adf9cb46a_t9pt",
+          "text": "<p>蔬菜类、奶蛋类、大豆和豆制品</p>",
+          "textPlain": "蔬菜类、奶蛋类、大豆和豆制品",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cb4b7_Mxh5",
+          "text": "<p>瘦肉类、奶蛋类、谷物及其制品</p>",
+          "textPlain": "瘦肉类、奶蛋类、谷物及其制品",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cb502_nNtm",
+          "text": "<p>瘦肉类、奶蛋类、大豆和豆制品</p>",
+          "textPlain": "瘦肉类、奶蛋类、大豆和豆制品",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9cb54a_5SDO",
+          "text": "<p>蔬菜类、奶蛋类、谷物及其制品</p>",
+          "textPlain": "蔬菜类、奶蛋类、谷物及其制品",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9cb502_nNtm"
+      ],
+      "correctAnswer": "op_900066c6adf9cb502_nNtm",
+      "analysis": "<p>合理膳食是保证健康的基础，对于贫血、消瘦等营养不良人群，建议要在合理膳食的基础上，适当增加瘦肉类、奶蛋类、大豆和豆制品的摄入，保持膳食的多样性，满足身体对蛋白质、钙、铁、维生素A、维生素D、维生素 B12、叶酸等营养素的需求。故选C。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9ce3c7_SpOVmEHP0A28",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 27,
+      "stem": "<p>健康中国行动(2019-2030年)中提到对于孕产妇和家有婴幼儿的人群，建议学习了解孕期妇女膳食、哺乳期妇女膳食和婴幼儿喂养等相关知识，特别关注生命早期()天的营养</p>",
+      "stemText": "健康中国行动(2019-2030年)中提到对于孕产妇和家有婴幼儿的人群，建议学习了解孕期妇女膳食、哺乳期妇女膳食和婴幼儿喂养等相关知识，特别关注生命早期()天的营养",
+      "options": [
+        {
+          "id": "op_900066c6adf9cb66a_hYuQ",
+          "text": "<p>600</p>",
+          "textPlain": "600",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cb6b8_1Z4H",
+          "text": "<p>800</p>",
+          "textPlain": "800",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cb703_Txio",
+          "text": "<p>1000</p>",
+          "textPlain": "1000",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9cb727_Oehy",
+          "text": "<p>1200</p>",
+          "textPlain": "1200",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9cb703_Txio"
+      ],
+      "correctAnswer": "op_900066c6adf9cb703_Txio",
+      "analysis": "<p>对于孕产妇和家有婴幼儿的人群。建议学习了解孕期妇女膳食、哺乳期妇女膳食和婴幼儿喂养等相关知识，特别关注生命早期1000天(从怀孕开始到婴儿出生后的2周岁)的营养。故选C。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9ce383_LkVg6vcH0A29",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 28,
+      "stem": "<p>健康中国行动(2019-2030年)中提到纯母乳喂养()个月，为()个月的婴幼儿合理添加辅食</p>",
+      "stemText": "健康中国行动(2019-2030年)中提到纯母乳喂养()个月，为()个月的婴幼儿合理添加辅食",
+      "options": [
+        {
+          "id": "op_900066c6adf9cb832_GoAs",
+          "text": "<p>6,6-12</p>",
+          "textPlain": "6,6-12",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cb87d_fa6P",
+          "text": "<p>6,6-24</p>",
+          "textPlain": "6,6-24",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9cb8d2_myjN",
+          "text": "<p>8,8-12</p>",
+          "textPlain": "8,8-12",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cb92a_qi1i",
+          "text": "<p>8,8-24</p>",
+          "textPlain": "8,8-24",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9cb87d_fa6P"
+      ],
+      "correctAnswer": "op_900066c6adf9cb87d_fa6P",
+      "analysis": "<p>孕妇常吃含铁丰富的食物，增加富含优质蛋白质及维生素A的动物性食物和海产品，选用碘盐，确保怀孕期间铁、碘、叶酸等的足量摄入。尽量纯母乳喂养6个月，为6~24个月的婴幼儿合理添加辅食。故选B。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9ce33f_afhfwAWN0A30",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 29,
+      "stem": "<p>健康中国行动(2019-2030年)中提到妇幼健康是全民健康的基础，出生缺陷不仅严重影响儿童的生命健康和生活质量，而且影响人口健康素质。积极参加婚前、孕前健康检查，选择最佳的生育年龄，孕前()个月至孕后个月补充叶酸</p>",
+      "stemText": "健康中国行动(2019-2030年)中提到妇幼健康是全民健康的基础，出生缺陷不仅严重影响儿童的生命健康和生活质量，而且影响人口健康素质。积极参加婚前、孕前健康检查，选择最佳的生育年龄，孕前()个月至孕后个月补充叶酸",
+      "options": [
+        {
+          "id": "op_900066c6adf9cba4e_S6Rv",
+          "text": "<p>2,2</p>",
+          "textPlain": "2,2",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cba9a_Jt1Z",
+          "text": "<p>3,3</p>",
+          "textPlain": "3,3",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9cbae2_xVnL",
+          "text": "<p>4,4</p>",
+          "textPlain": "4,4",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cbb0e_L7Gy",
+          "text": "<p>6,6</p>",
+          "textPlain": "6,6",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9cba9a_Jt1Z"
+      ],
+      "correctAnswer": "op_900066c6adf9cba9a_Jt1Z",
+      "analysis": "<p>积极准备，孕育健康新生命。主动了解妇幼保健和出生缺陷防治知识，充分认识怀孕和分娩是人类繁衍的正常生理过程，建议做到有计划、有准备。积极参加婚前、孕前健康检查，选择最佳的生育年龄，孕前3个月至孕后3个月补充叶酸。预防感染、戒烟戒酒、避免接触有毒有害物质和放射线。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9ce2fa_O87vAydJ0A31",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 30,
+      "stem": "<p>健康中国行动(2019-2030年)中提到科学养育，促进儿童健康成长。强化儿童家长为儿童健康第一责任人的理念，提高儿童家长健康素养。母乳是婴儿理想的天然食物，尽量纯母乳喂养6个月，6个月后逐渐给婴儿补充富含铁的泥糊状食物，()岁以下婴儿不宜食用鲜奶</p>",
+      "stemText": "健康中国行动(2019-2030年)中提到科学养育，促进儿童健康成长。强化儿童家长为儿童健康第一责任人的理念，提高儿童家长健康素养。母乳是婴儿理想的天然食物，尽量纯母乳喂养6个月，6个月后逐渐给婴儿补充富含铁的泥糊状食物，()岁以下婴儿不宜食用鲜奶",
+      "options": [
+        {
+          "id": "op_900066c6adf9cbc25_0049",
+          "text": "<p>2</p>",
+          "textPlain": "2",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cbc84_boav",
+          "text": "<p>1</p>",
+          "textPlain": "1",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9cbce2_SGWi",
+          "text": "<p>4</p>",
+          "textPlain": "4",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cbd42_JqK2",
+          "text": "<p>0.5</p>",
+          "textPlain": "0.5",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9cbc84_boav"
+      ],
+      "correctAnswer": "op_900066c6adf9cbc84_boav",
+      "analysis": "<p>科学养育，促进儿童健康成长。强化儿童家长为儿童健康第一责任人的理念，提高儿童家长健康素养。母乳是婴儿理想的天然食物，孩子出生后尽早开始母乳喂养，尽量纯母乳喂养6个月，6个月后逐渐给婴儿补充富含铁的泥糊状食物，1岁以下婴儿不宜食用鲜奶。故选B。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9ce2b5_wZrDFfA00A32",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 31,
+      "stem": "<p>中国营养学会确定每年的5月第()周为“全民营养周”</p>",
+      "stemText": "中国营养学会确定每年的5月第()周为“全民营养周”",
+      "options": [
+        {
+          "id": "op_900066c6adf9cbeb6_XUQ4",
+          "text": "<p>四</p>",
+          "textPlain": "四",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cbf05_tCu8",
+          "text": "<p>三</p>",
+          "textPlain": "三",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9cbf51_9Frc",
+          "text": "<p>二</p>",
+          "textPlain": "二",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cbfa4_0IfO",
+          "text": "<p>一</p>",
+          "textPlain": "一",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9cbf05_tCu8"
+      ],
+      "correctAnswer": "op_900066c6adf9cbf05_tCu8",
+      "analysis": "<p>中国营养学会确定每年的5月第三周为“全民营养周”。故选B。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9ce271_iaCDSiuX0A33",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 32,
+      "stem": "<p>营养周标志以()为原型，表达()，标志由蓝色和绿色两种颜色组成，表达青出于蓝，健康来自营养;众人携手向前、面向健康未来的含义</p>",
+      "stemText": "营养周标志以()为原型，表达()，标志由蓝色和绿色两种颜色组成，表达青出于蓝，健康来自营养;众人携手向前、面向健康未来的含义",
+      "options": [
+        {
+          "id": "op_900066c6adf9cc0f7_HPFc",
+          "text": "<p>“人”，人人营养，全民健康</p>",
+          "textPlain": "“人”，人人营养，全民健康",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cc147_XGlr",
+          "text": "<p>\"从”，人人营养，大众健康</p>",
+          "textPlain": "\"从”，人人营养，大众健康",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cc191_OMUA",
+          "text": "<p>“众”，人人营养，全民健康</p>",
+          "textPlain": "“众”，人人营养，全民健康",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9cc1db_Hj3Y",
+          "text": "<p>“大”，大众营养，民众健康</p>",
+          "textPlain": "“大”，大众营养，民众健康",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9cc191_OMUA"
+      ],
+      "correctAnswer": "op_900066c6adf9cc191_OMUA",
+      "analysis": "<p>营养周标志以“众”为原型，表达人人营养，全民健康，标志由蓝色和绿色两种颜色组成，表达青出于蓝，健康来自营养;众人携手向前、面向健康未来的含义。故选C。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9ce22d_Sk6Cv2dK0A34",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 33,
+      "stem": "<p>中国学生营养日是()</p>",
+      "stemText": "中国学生营养日是()",
+      "options": [
+        {
+          "id": "op_900066c6adf9cc2e3_fTgn",
+          "text": "<p>5月20日</p>",
+          "textPlain": "5月20日",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9cc332_OZyX",
+          "text": "<p>5月21日</p>",
+          "textPlain": "5月21日",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cc37a_pidw",
+          "text": "<p>5月15日<br/></p>",
+          "textPlain": "5月15日",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cc3c2_OSVf",
+          "text": "<p>5月25日</p>",
+          "textPlain": "5月25日",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9cc2e3_fTgn"
+      ],
+      "correctAnswer": "op_900066c6adf9cc2e3_fTgn",
+      "analysis": "<p>中国学生营养日在5月20日这一天。故选A。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9ce1e3_vRkLLBBW0A35",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 34,
+      "stem": "<p>《营养与健康学校建设指南》依托()等重要时间节点和活动，多渠道、多形式对学生、教师和家长开展主题健康教育活动</p>",
+      "stemText": "《营养与健康学校建设指南》依托()等重要时间节点和活动，多渠道、多形式对学生、教师和家长开展主题健康教育活动",
+      "options": [
+        {
+          "id": "op_900066c6adf9cc4d7_Aprc",
+          "text": "<p>“5.21\"中国学生营养日</p>",
+          "textPlain": "“5.21\"中国学生营养日",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cc523_MtJp",
+          "text": "<p>\"学生健康中国健康”</p>",
+          "textPlain": "\"学生健康中国健康”",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cc570_g7V5",
+          "text": "<p>全民食品安全宣传周</p>",
+          "textPlain": "全民食品安全宣传周",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cc5bc_zK6C",
+          "text": "<p>“5.20”中国学生营养日、“师生健康中国健康”</p>",
+          "textPlain": "“5.20”中国学生营养日、“师生健康中国健康”",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9cc5bc_zK6C"
+      ],
+      "correctAnswer": "op_900066c6adf9cc5bc_zK6C",
+      "analysis": "<p>《营养与健康学校建设指南》依托“5.20”中国学生营养日、“师生健康中国健康”主题健康教育等重要时间节点和活动，多渠道、多形式对学生、教师和家长开展主题健康教育活动。故选D。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9ce19c_tgPxwtvo0A36",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 35,
+      "stem": "<p>《营养与健康学校建设指南》鼓励学校设立健康社团，班(年)级设立健康兴趣小组，开展健康讲座和实践活动，每年至少组织()次相关活动</p>",
+      "stemText": "《营养与健康学校建设指南》鼓励学校设立健康社团，班(年)级设立健康兴趣小组，开展健康讲座和实践活动，每年至少组织()次相关活动",
+      "options": [
+        {
+          "id": "op_900066c6adf9cc776_ti2Q",
+          "text": "<p>一</p>",
+          "textPlain": "一",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9cc7d3_r9sE",
+          "text": "<p>二</p>",
+          "textPlain": "二",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cc820_lJNe",
+          "text": "<p>三</p>",
+          "textPlain": "三",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cc869_3erY",
+          "text": "<p>四</p>",
+          "textPlain": "四",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9cc776_ti2Q"
+      ],
+      "correctAnswer": "op_900066c6adf9cc776_ti2Q",
+      "analysis": "<p>《营养与健康学校建设指南》鼓励学校设立健康社团，班(年)级设立健康兴趣小组，开展健康讲座和实践活动，每年至少组织一次相关活动。故选A。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9ce156_JVguAWnm0A37",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 36,
+      "stem": "<p>《营养健康餐厅建设指南》要求建设营养健康餐厅，应当连续()年未发生食品安全事故，连续()年未受过食品安全相关的行政处罚</p>",
+      "stemText": "《营养健康餐厅建设指南》要求建设营养健康餐厅，应当连续()年未发生食品安全事故，连续()年未受过食品安全相关的行政处罚",
+      "options": [
+        {
+          "id": "op_900066c6adf9cc980_6WEI",
+          "text": "<p>3、2</p>",
+          "textPlain": "3、2",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9cc9cc_7JqU",
+          "text": "<p>2、3</p>",
+          "textPlain": "2、3",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cca14_Rrag",
+          "text": "<p>2、2</p>",
+          "textPlain": "2、2",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cca5c_MWdt",
+          "text": "<p>3、3</p>",
+          "textPlain": "3、3",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9cc980_6WEI"
+      ],
+      "correctAnswer": "op_900066c6adf9cc980_6WEI",
+      "analysis": "<p>营养健康餐厅建设指南要求建设营养健康餐厅，应当连续3年未发生食品安全事故，连续2年未受过食品安全相关的行政处罚。故选A。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9ce110_nLGkRBRJ0A38",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 37,
+      "stem": "<p>建设营养健康餐厅，需要配备有资质的专(兼)职()</p>",
+      "stemText": "建设营养健康餐厅，需要配备有资质的专(兼)职()",
+      "options": [
+        {
+          "id": "op_900066c6adf9ccb75_fqec",
+          "text": "<p>医护人员</p>",
+          "textPlain": "医护人员",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9ccbc0_L1tO",
+          "text": "<p>保健人员</p>",
+          "textPlain": "保健人员",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9ccc09_4gH7",
+          "text": "<p>营养指导人员</p>",
+          "textPlain": "营养指导人员",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9ccc50_qIBp",
+          "text": "<p>健康管理人员</p>",
+          "textPlain": "健康管理人员",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9ccc09_4gH7"
+      ],
+      "correctAnswer": "op_900066c6adf9ccc09_4gH7",
+      "analysis": "<p>建设营养健康餐厅，需要配备有资质的专(兼)职营养指导人员。故选C。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9ce0c6_fSulc01l0A39",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 38,
+      "stem": "<p>建设营养健康餐厅，应当定期组织餐厅负责人、营养指导人员和厨师等进行()技能培训</p>",
+      "stemText": "建设营养健康餐厅，应当定期组织餐厅负责人、营养指导人员和厨师等进行()技能培训",
+      "options": [
+        {
+          "id": "op_900066c6adf9ccd4e_Udq6",
+          "text": "<p>营养健康知识和防控传染病</p>",
+          "textPlain": "营养健康知识和防控传染病",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9ccd99_lqof",
+          "text": "<p>疾病预防和营养操作</p>",
+          "textPlain": "疾病预防和营养操作",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9ccde7_5HJW",
+          "text": "<p>营养健康知识和疾病救护</p>",
+          "textPlain": "营养健康知识和疾病救护",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cce47_sZ05",
+          "text": "<p>营养健康和防火</p>",
+          "textPlain": "营养健康和防火",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9ccd4e_Udq6"
+      ],
+      "correctAnswer": "op_900066c6adf9ccd4e_Udq6",
+      "analysis": "<p>应当定期组织餐厅负责人、营养指导人员和厨师等进行营养健康知识和防控传染病技能培训。故选A。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9ce06d_pXPkD76M0A40",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 39,
+      "stem": "<p>《营养健康餐厅建设指南》中“低油”和“低脂”的区别()</p>",
+      "stemText": "《营养健康餐厅建设指南》中“低油”和“低脂”的区别()",
+      "options": [
+        {
+          "id": "op_900066c6adf9ccf8e_EU23",
+          "text": "<p>“低油”是指烹饪过程中减少油的使用</p>",
+          "textPlain": "“低油”是指烹饪过程中减少油的使用",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9ccfdc_TM09",
+          "text": "<p>“低脂”是指选择油脂含量适中的食材</p>",
+          "textPlain": "“低脂”是指选择油脂含量适中的食材",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cd026_42Kl",
+          "text": "<p>“低油”是指烹饪过程中减少含油脂食材的使用</p>",
+          "textPlain": "“低油”是指烹饪过程中减少含油脂食材的使用",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cd06f_s2Jo",
+          "text": "<p>“低脂\"是指在菜品制作减少油的使用</p>",
+          "textPlain": "“低脂\"是指在菜品制作减少油的使用",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9ccf8e_EU23"
+      ],
+      "correctAnswer": "op_900066c6adf9ccf8e_EU23",
+      "analysis": "<p>《营养健康餐厅建设指南》中的“低油”是指烹饪过程中减少油的使用;“低脂”是指在菜品制作和改良中优先选择油脂含量较低的食材。故选A。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9ce011_bC9sC1Ff0A41",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 40,
+      "stem": "<p>营养健康食堂建设应当围绕()制定工作计划及实施方案，明确营养健康食堂工作的组织管理、人员培训和考核、营养健康教育、配餐和烹饪、供餐服务等具体事宜，并开展自查</p>",
+      "stemText": "营养健康食堂建设应当围绕()制定工作计划及实施方案，明确营养健康食堂工作的组织管理、人员培训和考核、营养健康教育、配餐和烹饪、供餐服务等具体事宜，并开展自查",
+      "options": [
+        {
+          "id": "op_900066c6adf9cd17e_xAjx",
+          "text": "<p>合理膳食和减盐、减油、减糖(“三减”)</p>",
+          "textPlain": "合理膳食和减盐、减油、减糖(“三减”)",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9cd1cf_rP1j",
+          "text": "<p>合理膳食和健康体重、健康骨骼、健康口腔(\"三健”)</p>",
+          "textPlain": "合理膳食和健康体重、健康骨骼、健康口腔(\"三健”)",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cd219_8pS3",
+          "text": "<p>“三减”)和健康体重、健康骨骼、健康口腔(“三健”)</p>",
+          "textPlain": "“三减”)和健康体重、健康骨骼、健康口腔(“三健”)",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cd263_Oz8I",
+          "text": "<p>全正确</p>",
+          "textPlain": "全正确",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9cd17e_xAjx"
+      ],
+      "correctAnswer": "op_900066c6adf9cd17e_xAjx",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9cdfc8_dHCkbOtK0A42",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 41,
+      "stem": "<p>营养健康食堂建设，食物种类应当符合《中国居民膳食指南》的推荐要求。每一餐食谱中应当提供至少()类食物(不包括调味品和植物油)，同类食物之间可进行品种互换</p>",
+      "stemText": "营养健康食堂建设，食物种类应当符合《中国居民膳食指南》的推荐要求。每一餐食谱中应当提供至少()类食物(不包括调味品和植物油)，同类食物之间可进行品种互换",
+      "options": [
+        {
+          "id": "op_900066c6adf9cd37e_ny4S",
+          "text": "<p>3</p>",
+          "textPlain": "3",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9cd3c9_DCt4",
+          "text": "<p>4</p>",
+          "textPlain": "4",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cd412_7mP3",
+          "text": "<p>5</p>",
+          "textPlain": "5",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cd459_6eHT",
+          "text": "<p>6</p>",
+          "textPlain": "6",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9cd37e_ny4S"
+      ],
+      "correctAnswer": "op_900066c6adf9cd37e_ny4S",
+      "analysis": "<p>营养健康食堂建设，食物种类应当符合《中国居民膳食指南》的推荐要求。每一餐食谱中应当提供至少3类食物(不包括调味品和植物油)，同类食物之间可进行品种互换。故选A。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9cdf85_Rmq4wy1w0A43",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 42,
+      "stem": "<p>营养健康食堂建设指南中有关术语描述,正确的是( )</p>",
+      "stemText": "营养健康食堂建设指南中有关术语描述,正确的是( )",
+      "options": [
+        {
+          "id": "op_900066c6adf9cd5f1_1Toc",
+          "text": "<p>食谱:以餐次为单位提供的含有主食和副食名称、原辅料品种、供餐时间和烹调方式等的一组食物搭配组合</p>",
+          "textPlain": "食谱:以餐次为单位提供的含有主食和副食名称、原辅料品种、供餐时间和烹调方式等的一组食物搭配组合",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cd678_aGA7",
+          "text": "<p>带量食谱:包含主食、副食、原辅料等重量的食谱。</p>",
+          "textPlain": "带量食谱:包含主食、副食、原辅料等重量的食谱。",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cd6de_I45p",
+          "text": "<p>分餐:在用餐过程中，实现餐具、菜(饮)品等的不交叉、无混用的餐饮方式</p>",
+          "textPlain": "分餐:在用餐过程中，实现餐具、菜(饮)品等的不交叉、无混用的餐饮方式",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cd745_mQa7",
+          "text": "<p>以上描述都正确</p>",
+          "textPlain": "以上描述都正确",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9cd745_mQa7"
+      ],
+      "correctAnswer": "op_900066c6adf9cd745_mQa7",
+      "analysis": "<p>本指南的有关术语:食谱:以餐次为单位提供的含有主食和副食名称、原辅料品种、供餐时间和烹调方式等的一组食物搭配组合。带量食谱:包含主食、副食、原辅料等重量的食谱。分餐:在用餐过程中，实现餐具、菜(饮)品等的不交叉、无混用的餐饮方式。故选D.</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9cdf42_BIpppsbo0A44",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 43,
+      "stem": "<p>餐饮食品营养标识指南规定基本标示内容包括()</p>",
+      "stemText": "餐饮食品营养标识指南规定基本标示内容包括()",
+      "options": [
+        {
+          "id": "op_900066c6adf9cd8a2_6JYi",
+          "text": "<p>能量、脂肪、钠含量和相当于钠的食盐量</p>",
+          "textPlain": "能量、脂肪、钠含量和相当于钠的食盐量",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9cd8f5_BjYX",
+          "text": "<p>蛋白质、碳水化合物、糖</p>",
+          "textPlain": "蛋白质、碳水化合物、糖",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cd953_bsnC",
+          "text": "<p>蛋白质、碳水化合物、糖、维生素及矿物质等</p>",
+          "textPlain": "蛋白质、碳水化合物、糖、维生素及矿物质等",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cd9ad_ft9N",
+          "text": "<p>能量、脂肪、蛋白质、碳水化合物、钠</p>",
+          "textPlain": "能量、脂肪、蛋白质、碳水化合物、钠",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9cd8a2_6JYi"
+      ],
+      "correctAnswer": "op_900066c6adf9cd8a2_6JYi",
+      "analysis": "<p>餐饮食品营养标识指南规定基本标示内容包括能量、脂肪、钠含量和相当于钠的食盐量，1毫克(mg)钠相当于2.5毫克(mg)食盐。故选A。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9cdefe_em5DiNWo0A45",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 44,
+      "stem": "<p>《餐饮食品营养标识指南》规定可选择标示内容，错误的是()</p>",
+      "stemText": "《餐饮食品营养标识指南》规定可选择标示内容，错误的是()",
+      "options": [
+        {
+          "id": "op_900066c6adf9cdaf6_X7Xa",
+          "text": "<p>能量和营养素占营养素参考值(NRV)的百分比</p>",
+          "textPlain": "能量和营养素占营养素参考值(NRV)的百分比",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cdb46_AIKe",
+          "text": "<p>成年人每日能量需要量为2000kcal</p>",
+          "textPlain": "成年人每日能量需要量为2000kcal",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cdb91_NrJi",
+          "text": "<p>成年人每日食盐摄入量不超过6g</p>",
+          "textPlain": "成年人每日食盐摄入量不超过6g",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9cdbdb_Zhh9",
+          "text": "<p>蛋白质、碳水化合物、糖、维生素及矿物质等</p>",
+          "textPlain": "蛋白质、碳水化合物、糖、维生素及矿物质等",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9cdb91_NrJi"
+      ],
+      "correctAnswer": "op_900066c6adf9cdb91_NrJi",
+      "analysis": "<p>《餐饮食品营养标识指南》规定可选择标示内容包括:(1)蛋白质、碳水化合物、糖、维生素及矿物质等。(2)鼓励在标示能量和营养素含量的同时标示出其占营养素参考值(NRV)的百分比，NRV数值参照《食品安全国家标准预包装食品营养标签通则》(GB28050)中相关规定。(3)鼓励在菜单上声明“成年人每日能量需要量为2000kcal”和“成年人每日食盐摄入量不超过5g(相当于钠摄入量不超过2000mg)”。故选C。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9cdeb6_71S6OMsp0A46",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 45,
+      "stem": "<p>《营养与健康学校建设指南》中学生餐要采用合理的烹调方法，逐步降低盐、油和糖的用量，学校食堂和校外供餐单位提供自制饮料或甜品时，要标示()含量</p>",
+      "stemText": "《营养与健康学校建设指南》中学生餐要采用合理的烹调方法，逐步降低盐、油和糖的用量，学校食堂和校外供餐单位提供自制饮料或甜品时，要标示()含量",
+      "options": [
+        {
+          "id": "op_900066c6adf9cdd03_qE5A",
+          "text": "<p>添加糖</p>",
+          "textPlain": "添加糖",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9cdd50_Fyz6",
+          "text": "<p>反式脂肪酸</p>",
+          "textPlain": "反式脂肪酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cdd9a_VROv",
+          "text": "<p>食用油</p>",
+          "textPlain": "食用油",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9cddca_AS2K",
+          "text": "<p>盐</p>",
+          "textPlain": "盐",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9cdd03_qE5A"
+      ],
+      "correctAnswer": "op_900066c6adf9cdd03_qE5A",
+      "analysis": "<p>《营养与健康学校建设指南》中学生餐要采用合理的烹调方法，逐步降低盐、油和糖的用量，学校食堂和校外供餐单位提供自制饮料或甜品时，要标示添加糖含量。故选A。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9c7f82_EqLhrte21A2",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 46,
+      "stem": "<p>营养强化的主要目的有()</p>",
+      "stemText": "营养强化的主要目的有()",
+      "options": [
+        {
+          "id": "op_900066c6adf9c4dcc_CWlm",
+          "text": "<p>弥补食品在加工和储存时造成的营养素损失</p>",
+          "textPlain": "弥补食品在加工和储存时造成的营养素损失",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c4e31_BkMs",
+          "text": "<p>调整特殊膳食品中营养素的成分的含量</p>",
+          "textPlain": "调整特殊膳食品中营养素的成分的含量",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c4e8a_XzC6",
+          "text": "<p>改善摄入水平高的</p>",
+          "textPlain": "改善摄入水平高的",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c4ee9_waaT",
+          "text": "<p>改善摄入水平低的</p>",
+          "textPlain": "改善摄入水平低的",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c4f36_DO6c",
+          "text": "<p>更好的储存</p>",
+          "textPlain": "更好的储存",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9c4dcc_CWlm",
+        "op_900066c6adf9c4e31_BkMs",
+        "op_900066c6adf9c4ee9_waaT"
+      ],
+      "correctAnswer": [
+        "op_900066c6adf9c4dcc_CWlm",
+        "op_900066c6adf9c4e31_BkMs",
+        "op_900066c6adf9c4ee9_waaT"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9c7f3e_0kaA4SmL1A3",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 47,
+      "stem": "<p>预包装食品的包装上标签包含内容有()</p>",
+      "stemText": "预包装食品的包装上标签包含内容有()",
+      "options": [
+        {
+          "id": "op_900066c6adf9c50b2_3QP3",
+          "text": "<p>规格</p>",
+          "textPlain": "规格",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c510d_04rD",
+          "text": "<p>名称</p>",
+          "textPlain": "名称",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c517f_xwkD",
+          "text": "<p>净含量</p>",
+          "textPlain": "净含量",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c51d2_LFIF",
+          "text": "<p>生产日期</p>",
+          "textPlain": "生产日期",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c521f_KVsJ",
+          "text": "<p>保质期</p>",
+          "textPlain": "保质期",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9c50b2_3QP3",
+        "op_900066c6adf9c510d_04rD",
+        "op_900066c6adf9c517f_xwkD",
+        "op_900066c6adf9c51d2_LFIF",
+        "op_900066c6adf9c521f_KVsJ"
+      ],
+      "correctAnswer": [
+        "op_900066c6adf9c50b2_3QP3",
+        "op_900066c6adf9c510d_04rD",
+        "op_900066c6adf9c517f_xwkD",
+        "op_900066c6adf9c51d2_LFIF",
+        "op_900066c6adf9c521f_KVsJ"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9c7efa_JwEnqbF81A4",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 48,
+      "stem": "<p>所有预包装食品强制性标示的内容包括()</p>",
+      "stemText": "所有预包装食品强制性标示的内容包括()",
+      "options": [
+        {
+          "id": "op_900066c6adf9c535d_PKlY",
+          "text": "<p>能量</p>",
+          "textPlain": "能量",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c53ab_VZd4",
+          "text": "<p>蛋白质</p>",
+          "textPlain": "蛋白质",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c53ff_eZrk",
+          "text": "<p>碳水化合物</p>",
+          "textPlain": "碳水化合物",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c5448_uWkM",
+          "text": "<p>脂肪</p>",
+          "textPlain": "脂肪",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c5491_GyLX",
+          "text": "<p>营养素参考值%</p>",
+          "textPlain": "营养素参考值%",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9c535d_PKlY",
+        "op_900066c6adf9c53ab_VZd4",
+        "op_900066c6adf9c53ff_eZrk",
+        "op_900066c6adf9c5448_uWkM",
+        "op_900066c6adf9c5491_GyLX"
+      ],
+      "correctAnswer": [
+        "op_900066c6adf9c535d_PKlY",
+        "op_900066c6adf9c53ab_VZd4",
+        "op_900066c6adf9c53ff_eZrk",
+        "op_900066c6adf9c5448_uWkM",
+        "op_900066c6adf9c5491_GyLX"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9c7eb6_KPBrigNG1A5",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 49,
+      "stem": "<p>食品安全法配套措施的规定有哪些内容()</p>",
+      "stemText": "食品安全法配套措施的规定有哪些内容()",
+      "options": [
+        {
+          "id": "op_900066c6adf9c55bb_Yb2s",
+          "text": "<p>细化了食品复检制度</p>",
+          "textPlain": "细化了食品复检制度",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c5608_9Fqn",
+          "text": "<p>明确了食品安全日常监管信息的内容</p>",
+          "textPlain": "明确了食品安全日常监管信息的内容",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c5653_HF6d",
+          "text": "<p>进一步明确了“病毒性肝炎”的范围</p>",
+          "textPlain": "进一步明确了“病毒性肝炎”的范围",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c569e_dqA1",
+          "text": "<p>强化政府及部门的食品安全监督责任的规定</p>",
+          "textPlain": "强化政府及部门的食品安全监督责任的规定",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c56e8_I8C4",
+          "text": "<p>规定了应当启动食品安全风险评估工作的情形</p>",
+          "textPlain": "规定了应当启动食品安全风险评估工作的情形",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9c55bb_Yb2s",
+        "op_900066c6adf9c5608_9Fqn",
+        "op_900066c6adf9c5653_HF6d",
+        "op_900066c6adf9c56e8_I8C4"
+      ],
+      "correctAnswer": [
+        "op_900066c6adf9c55bb_Yb2s",
+        "op_900066c6adf9c5608_9Fqn",
+        "op_900066c6adf9c5653_HF6d",
+        "op_900066c6adf9c56e8_I8C4"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9c7e70_UDJWRIOU1A6",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 50,
+      "stem": "<p>营养监测应该包括的内容有()</p>",
+      "stemText": "营养监测应该包括的内容有()",
+      "options": [
+        {
+          "id": "op_900066c6adf9c5800_dJzZ",
+          "text": "<p>超重、肥胖及营养相关疾病状况</p>",
+          "textPlain": "超重、肥胖及营养相关疾病状况",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c584d_BgQo",
+          "text": "<p>不同人群的食物摄入、膳食结构变化状况</p>",
+          "textPlain": "不同人群的食物摄入、膳食结构变化状况",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c5898_G2Vs",
+          "text": "<p>宏量营养素、微量营养素的营养状况</p>",
+          "textPlain": "宏量营养素、微量营养素的营养状况",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c58e3_RAvr",
+          "text": "<p>钙缺乏的监测</p>",
+          "textPlain": "钙缺乏的监测",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c58fb_UMOX",
+          "text": "<p>贫血</p>",
+          "textPlain": "贫血",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9c5800_dJzZ",
+        "op_900066c6adf9c584d_BgQo",
+        "op_900066c6adf9c5898_G2Vs",
+        "op_900066c6adf9c58e3_RAvr",
+        "op_900066c6adf9c58fb_UMOX"
+      ],
+      "correctAnswer": [
+        "op_900066c6adf9c5800_dJzZ",
+        "op_900066c6adf9c584d_BgQo",
+        "op_900066c6adf9c5898_G2Vs",
+        "op_900066c6adf9c58e3_RAvr",
+        "op_900066c6adf9c58fb_UMOX"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9c7e2e_P7XB64eB1A7",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 51,
+      "stem": "<p>对食品营养强化的基本要求包括()</p>",
+      "stemText": "对食品营养强化的基本要求包括()",
+      "options": [
+        {
+          "id": "op_900066c6adf9c5a11_2F3F",
+          "text": "<p>有明确的针对性</p>",
+          "textPlain": "有明确的针对性",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c5a68_EteL",
+          "text": "<p>符合营养学原理</p>",
+          "textPlain": "符合营养学原理",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c5ab3_VYA9",
+          "text": "<p>符合国家卫生标准</p>",
+          "textPlain": "符合国家卫生标准",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c5afc_QTCk",
+          "text": "<p>保持食品原有的感官性状</p>",
+          "textPlain": "保持食品原有的感官性状",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c5b46_76hS",
+          "text": "<p>能尽量减少食品营养强化剂的损失</p>",
+          "textPlain": "能尽量减少食品营养强化剂的损失",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9c5a11_2F3F",
+        "op_900066c6adf9c5a68_EteL",
+        "op_900066c6adf9c5ab3_VYA9",
+        "op_900066c6adf9c5afc_QTCk",
+        "op_900066c6adf9c5b46_76hS"
+      ],
+      "correctAnswer": [
+        "op_900066c6adf9c5a11_2F3F",
+        "op_900066c6adf9c5a68_EteL",
+        "op_900066c6adf9c5ab3_VYA9",
+        "op_900066c6adf9c5afc_QTCk",
+        "op_900066c6adf9c5b46_76hS"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9c7dea_stkne8Gh1A8",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 52,
+      "stem": "<p>目前比较常见的保健食品主要涉及的功能包括( )</p>",
+      "stemText": "目前比较常见的保健食品主要涉及的功能包括( )",
+      "options": [
+        {
+          "id": "op_900066c6adf9c5c58_gauW",
+          "text": "<p>改善生长发育</p>",
+          "textPlain": "改善生长发育",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c5ca5_Cabj",
+          "text": "<p>增强免疫力</p>",
+          "textPlain": "增强免疫力",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c5cfc_Yxrg",
+          "text": "<p>抗氧化</p>",
+          "textPlain": "抗氧化",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c5d4b_bVwE",
+          "text": "<p>辅助抗肿瘤</p>",
+          "textPlain": "辅助抗肿瘤",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c5d93_IlcW",
+          "text": "<p>增加骨密度</p>",
+          "textPlain": "增加骨密度",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9c5c58_gauW",
+        "op_900066c6adf9c5ca5_Cabj",
+        "op_900066c6adf9c5cfc_Yxrg",
+        "op_900066c6adf9c5d93_IlcW"
+      ],
+      "correctAnswer": [
+        "op_900066c6adf9c5c58_gauW",
+        "op_900066c6adf9c5ca5_Cabj",
+        "op_900066c6adf9c5cfc_Yxrg",
+        "op_900066c6adf9c5d93_IlcW"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9c7da8_0qnvmr9R1A9",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 53,
+      "stem": "<p>《营养健康餐厅建设指南》中配餐和烹饪要求包括()</p>",
+      "stemText": "《营养健康餐厅建设指南》中配餐和烹饪要求包括()",
+      "options": [
+        {
+          "id": "op_900066c6adf9c5e8e_1tif",
+          "text": "<p>食物烹饪方法应当符合营养健康原则</p>",
+          "textPlain": "食物烹饪方法应当符合营养健康原则",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c5edb_hI5A",
+          "text": "<p>鼓励食物多样、合理膳食，菜单中提供全谷物、奶类、新鲜水果、低糖或无糖饮料等供消费者选择。</p>",
+          "textPlain": "鼓励食物多样、合理膳食，菜单中提供全谷物、奶类、新鲜水果、低糖或无糖饮料等供消费者选择。",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c5f2e_H8xR",
+          "text": "<p>鼓励提供的套餐符合“能量平衡、营养均衡”原则，并逐步实行标准化</p>",
+          "textPlain": "鼓励提供的套餐符合“能量平衡、营养均衡”原则，并逐步实行标准化",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c5f80_QuSK",
+          "text": "<p>鼓励不断创新改良菜品，对于低盐、低脂、低糖菜品进行醒目标示，增加菜单中低盐、低脂、低糖菜品比例</p>",
+          "textPlain": "鼓励不断创新改良菜品，对于低盐、低脂、低糖菜品进行醒目标示，增加菜单中低盐、低脂、低糖菜品比例",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9c5e8e_1tif",
+        "op_900066c6adf9c5edb_hI5A",
+        "op_900066c6adf9c5f2e_H8xR",
+        "op_900066c6adf9c5f80_QuSK"
+      ],
+      "correctAnswer": [
+        "op_900066c6adf9c5e8e_1tif",
+        "op_900066c6adf9c5edb_hI5A",
+        "op_900066c6adf9c5f2e_H8xR",
+        "op_900066c6adf9c5f80_QuSK"
+      ],
+      "analysis": "<p>《营养健康餐厅建设指南》中的配餐和烹饪要求:(1)食物烹饪方法应当符合营养健康原则。(2)鼓励食物多样、合理膳食，菜单中提供全谷物、奶类、新鲜水果、低糖或无糖饮料等供消费者选择。(3)鼓励提供的套餐符合“能量平衡、营养均衡”原则，并逐步实行标准化。(4)鼓励不断创新改良菜品，对于低盐、低脂、低糖菜品进行醒目标示，增加菜单中低盐、低脂、低糖菜品比例。(5)鼓励推出适合老年人、提交童、肥胖者、高血压、糖尿病等特殊人群的菜品，并进行营养特点描述和说明。故选ABCD。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9c7d66_LAwbPzhb1A10",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 54,
+      "stem": "<p>《健康中国行动(2019-2030年)》中，老年人要改善营养状况，鼓励()</p>",
+      "stemText": "《健康中国行动(2019-2030年)》中，老年人要改善营养状况，鼓励()",
+      "options": [
+        {
+          "id": "op_900066c6adf9c609d_giOl",
+          "text": "<p>主动学习膳食知识，精心设计膳食，选择营养食品</p>",
+          "textPlain": "主动学习膳食知识，精心设计膳食，选择营养食品",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c60cd_E0I6",
+          "text": "<p>保证食物摄入量充足，吃足量的鱼、虾、瘦肉、鸡蛋、牛奶、大豆及豆制品</p>",
+          "textPlain": "保证食物摄入量充足，吃足量的鱼、虾、瘦肉、鸡蛋、牛奶、大豆及豆制品",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c6128_cFZY",
+          "text": "<p>多晒太阳，适量运动</p>",
+          "textPlain": "多晒太阳，适量运动",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c6172_jQst",
+          "text": "<p>消化能力明显降低的老年人宜制作细软食物，少量多餐</p>",
+          "textPlain": "消化能力明显降低的老年人宜制作细软食物，少量多餐",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9c609d_giOl",
+        "op_900066c6adf9c60cd_E0I6",
+        "op_900066c6adf9c6128_cFZY",
+        "op_900066c6adf9c6172_jQst"
+      ],
+      "correctAnswer": [
+        "op_900066c6adf9c609d_giOl",
+        "op_900066c6adf9c60cd_E0I6",
+        "op_900066c6adf9c6128_cFZY",
+        "op_900066c6adf9c6172_jQst"
+      ],
+      "analysis": "<p>老年人改善营养状况，主动学习老年人膳食知识，精心设计膳食，选择营养食品，保证食物摄入量充足，吃足量的鱼、虾、瘦肉、鸡蛋、牛奶、大豆及豆制品，多晒太阳，适量运动，有意识地预防营养缺乏，延缓肌肉衰减和骨质疏松。老年人的体重指数(BMI)在全人群正常值偏高的一侧为宜，消瘦的老年人可采用多种方法增加食欲和进食量，吃好三餐，合理加餐。消化能力明显降低的老年人宜制作细软食物，少量多餐。故选ABCD。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9c7d22_XRhIbitX1A11",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 55,
+      "stem": "<p>《健康中国行动(2019-2030年)》中，中小学生处于成长发育的关键阶段，每天在校外接触自然光时间1小时以上，保持健康体重。在合理膳食方面学会()</p>",
+      "stemText": "《健康中国行动(2019-2030年)》中，中小学生处于成长发育的关键阶段，每天在校外接触自然光时间1小时以上，保持健康体重。在合理膳食方面学会()",
+      "options": [
+        {
+          "id": "op_900066c6adf9c6287_9yga",
+          "text": "<p>选择食物和合理搭配食物的生活技能</p>",
+          "textPlain": "选择食物和合理搭配食物的生活技能",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c62d9_YlHX",
+          "text": "<p>每天吃早餐</p>",
+          "textPlain": "每天吃早餐",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c6331_K40J",
+          "text": "<p>合理选择零食，在两餐之间可选择适量水果、坚果或酸奶等食物作为零食</p>",
+          "textPlain": "合理选择零食，在两餐之间可选择适量水果、坚果或酸奶等食物作为零食",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c637e_lwle",
+          "text": "<p>足量饮水，首选白开水，少喝或不喝含糖饮料</p>",
+          "textPlain": "足量饮水，首选白开水，少喝或不喝含糖饮料",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9c6287_9yga",
+        "op_900066c6adf9c62d9_YlHX",
+        "op_900066c6adf9c6331_K40J",
+        "op_900066c6adf9c637e_lwle"
+      ],
+      "correctAnswer": [
+        "op_900066c6adf9c6287_9yga",
+        "op_900066c6adf9c62d9_YlHX",
+        "op_900066c6adf9c6331_K40J",
+        "op_900066c6adf9c637e_lwle"
+      ],
+      "analysis": "<p>中小学生保持健康体重，学会选择食物和合理搭配食物的生活技能。每天吃早餐，合理选择零食，在两餐之间可选择适量水果、坚果或酸奶等食物作为零食。足量饮水，首选白开水，少喝或不喝含糖饮料。自我监测身高、体重等生长发育指标，及早发现、科学判断是否出现超重、肥胖等健康问题。故选ABCD。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9c7cde_G0g69iF71A12",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 56,
+      "stem": "<p>《健康中国行动(2019-2030年)》中，鼓励企业生产、销售低钠盐，并在专家指导下推广使用，低钠盐慎用人群有()</p>",
+      "stemText": "《健康中国行动(2019-2030年)》中，鼓励企业生产、销售低钠盐，并在专家指导下推广使用，低钠盐慎用人群有()",
+      "options": [
+        {
+          "id": "op_900066c6adf9c6494_GG7v",
+          "text": "<p>高温作业者</p>",
+          "textPlain": "高温作业者",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c64b4_HtNC",
+          "text": "<p>重体力劳动强度工作者</p>",
+          "textPlain": "重体力劳动强度工作者",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c6504_u4u5",
+          "text": "<p>肾功能障碍者</p>",
+          "textPlain": "肾功能障碍者",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c654d_HMBA",
+          "text": "<p>服用降压药物的高血压患者</p>",
+          "textPlain": "服用降压药物的高血压患者",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9c6494_GG7v",
+        "op_900066c6adf9c64b4_HtNC",
+        "op_900066c6adf9c6504_u4u5",
+        "op_900066c6adf9c654d_HMBA"
+      ],
+      "correctAnswer": [
+        "op_900066c6adf9c6494_GG7v",
+        "op_900066c6adf9c64b4_HtNC",
+        "op_900066c6adf9c6504_u4u5",
+        "op_900066c6adf9c654d_HMBA"
+      ],
+      "analysis": "<p>鼓励生产、销售低钠盐，并在专家指导下推广使用。做好低钠盐慎用人群(高温作业者、重体力劳动强度工作者、肾功能障碍者及服用降压药物的高血压患者等不适宜高钾摄入人群)提示预警。故选ABCD。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9c7c97_DbOZR6aJ1A13",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 57,
+      "stem": "<p>《健康中国行动(2019-2030年)》中，糖尿病患者注重膳食营养，糖尿病患者的饮食可参照《中国糖尿病膳食指南》，做到()</p>",
+      "stemText": "《健康中国行动(2019-2030年)》中，糖尿病患者注重膳食营养，糖尿病患者的饮食可参照《中国糖尿病膳食指南》，做到()",
+      "options": [
+        {
+          "id": "op_900066c6adf9c6655_9ejd",
+          "text": "<p>合理饮食，建议选择低血糖生成指数(GI)食物</p>",
+          "textPlain": "合理饮食，建议选择低血糖生成指数(GI)食物",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c66a1_g0St",
+          "text": "<p>建议餐餐有蔬菜，两餐之间适量选择低</p>",
+          "textPlain": "建议餐餐有蔬菜，两餐之间适量选择低",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c66ea_w7pR",
+          "text": "<p>水果</p>",
+          "textPlain": "水果",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c6731_aZQ8",
+          "text": "<p>吃鸡蛋丢弃蛋黄，烹调注意少油少盐</p>",
+          "textPlain": "吃鸡蛋丢弃蛋黄，烹调注意少油少盐",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6adf9c6780_l1vW",
+          "text": "<p>进餐顺序宜为先吃蔬菜、再吃肉类、最后吃主食</p>",
+          "textPlain": "进餐顺序宜为先吃蔬菜、再吃肉类、最后吃主食",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9c6655_9ejd",
+        "op_900066c6adf9c66a1_g0St",
+        "op_900066c6adf9c6780_l1vW"
+      ],
+      "correctAnswer": [
+        "op_900066c6adf9c6655_9ejd",
+        "op_900066c6adf9c66a1_g0St",
+        "op_900066c6adf9c6780_l1vW"
+      ],
+      "analysis": "<p>注重膳食营养。糖尿病患者的饮食可参照《中国糖尿病膳食指南》，做到:合理饮食，主食定量(摄入量因人而异)，建议选择低血糖生成指数(GI)食物，全谷物、杂豆类占主食摄入量的三分之一;建议餐餐有蔬菜，两餐之间适量选择低GI水果;每周不超过4个鸡蛋或每两天1个鸡蛋，不弃蛋黄;奶类豆类天天有，零食加餐可选择少许坚果;烹调注意少油少盐;推荐饮用白开水，不饮酒;进餐定时定量，控制进餐速度，细嚼慢咽。进餐顺序宜为先吃蔬菜、再吃肉类、最后吃主食。故选ABE。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9c7c4d_jaR5c0wZ1A14",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 58,
+      "stem": "<p>《健康中国行动(2019-2030年)》中，心脑血管疾病具有高患病率、高致残率、高复发率和高死亡率的特点，患心脑血管疾病的人群要注重合理膳食。建议高血压高危人群及患者()</p>",
+      "stemText": "《健康中国行动(2019-2030年)》中，心脑血管疾病具有高患病率、高致残率、高复发率和高死亡率的特点，患心脑血管疾病的人群要注重合理膳食。建议高血压高危人群及患者()",
+      "options": [
+        {
+          "id": "op_900066c6adf9c6887_Uqfd",
+          "text": "<p>注意膳食盐的摄入，每日食盐摄入量不超过5g</p>",
+          "textPlain": "注意膳食盐的摄入，每日食盐摄入量不超过5g",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c68e1_YPjk",
+          "text": "<p>戒酒</p>",
+          "textPlain": "戒酒",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c6930_B3tO",
+          "text": "<p>减少摄入富含油脂和高糖的食物，限量食用烹调油</p>",
+          "textPlain": "减少摄入富含油脂和高糖的食物，限量食用烹调油",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c697e_HUdT",
+          "text": "<p>认真遵医嘱服药，经常测量血压和复诊</p>",
+          "textPlain": "认真遵医嘱服药，经常测量血压和复诊",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9c6887_Uqfd",
+        "op_900066c6adf9c68e1_YPjk",
+        "op_900066c6adf9c6930_B3tO",
+        "op_900066c6adf9c697e_HUdT"
+      ],
+      "correctAnswer": [
+        "op_900066c6adf9c6887_Uqfd",
+        "op_900066c6adf9c68e1_YPjk",
+        "op_900066c6adf9c6930_B3tO",
+        "op_900066c6adf9c697e_HUdT"
+      ],
+      "analysis": "<p>在未使用降压药物的情况下，非同日3次测量收缩压≥140mmHg和(或)舒张压90mmHg，可诊断为高血压。高血压患者要学会自我健康管理，认真遵医嘱服药，经常测量血压和复诊。建议高血压高危人群及患者注意膳食盐的摄入，每日食盐摄入量不超过5g并戒酒，减少摄入富含油脂和高糖的食物，限量食用烹调油。故选ABCD。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9c7c09_1EaIm7kZ1A15",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 59,
+      "stem": "<p>《营养与健康学校建设指南》中为明确膳食营养保障规定()</p>",
+      "stemText": "《营养与健康学校建设指南》中为明确膳食营养保障规定()",
+      "options": [
+        {
+          "id": "op_900066c6adf9c6b5f_4XJZ",
+          "text": "<p>不得在校内设置小卖部、超市等食品经营场所</p>",
+          "textPlain": "不得在校内设置小卖部、超市等食品经营场所",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c6bad_LG0X",
+          "text": "<p>不得售卖高盐、高糖及高脂的食品和酒精饮料</p>",
+          "textPlain": "不得售卖高盐、高糖及高脂的食品和酒精饮料",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c6bfc_8yqM",
+          "text": "<p>不得对含糖饮料、调味面制品等零食进行广告宣传</p>",
+          "textPlain": "不得对含糖饮料、调味面制品等零食进行广告宣传",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c6c56_uXYk",
+          "text": "<p>全部正确</p>",
+          "textPlain": "全部正确",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9c6b5f_4XJZ",
+        "op_900066c6adf9c6bad_LG0X",
+        "op_900066c6adf9c6bfc_8yqM",
+        "op_900066c6adf9c6c56_uXYk"
+      ],
+      "correctAnswer": [
+        "op_900066c6adf9c6b5f_4XJZ",
+        "op_900066c6adf9c6bad_LG0X",
+        "op_900066c6adf9c6bfc_8yqM",
+        "op_900066c6adf9c6c56_uXYk"
+      ],
+      "analysis": "<p>《营养与健康学校建设指南》中为明确膳食营养保障规定不得在校内设置小卖部、超市等食品经营场所;不得售卖高盐、高糖及高脂的食品和酒精饮料;不得对含糖饮料、调味面制品等零食进行广告宣传。故选ABCD。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9c7bc6_BJVlWW6L1A16",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 60,
+      "stem": "<p>《营养健康餐厅建设指南》的制定遵循以下三个原则()</p>",
+      "stemText": "《营养健康餐厅建设指南》的制定遵循以下三个原则()",
+      "options": [
+        {
+          "id": "op_900066c6adf9c6dbb_XGIR",
+          "text": "<p>科学性原则</p>",
+          "textPlain": "科学性原则",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c6e0a_D0zw",
+          "text": "<p>协调一致性原则</p>",
+          "textPlain": "协调一致性原则",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c6e62_vdM6",
+          "text": "<p>前瞻性与可行性相结合的原则</p>",
+          "textPlain": "前瞻性与可行性相结合的原则",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c6eb4_jNhA",
+          "text": "<p>针对性原则</p>",
+          "textPlain": "针对性原则",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9c6dbb_XGIR",
+        "op_900066c6adf9c6e0a_D0zw",
+        "op_900066c6adf9c6e62_vdM6"
+      ],
+      "correctAnswer": [
+        "op_900066c6adf9c6dbb_XGIR",
+        "op_900066c6adf9c6e0a_D0zw",
+        "op_900066c6adf9c6e62_vdM6"
+      ],
+      "analysis": "<p>《营养健康餐厅建设指南》的制定遵循以下三个原则，一是科学性原则。二是协调一致性原则。三是前瞻性与可行性相结合的原则。故选ABC。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9c7b83_wPh1aEs61A17",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 61,
+      "stem": "<p>《营养健康餐厅建设指南》的主要内容是()</p>",
+      "stemText": "《营养健康餐厅建设指南》的主要内容是()",
+      "options": [
+        {
+          "id": "op_900066c6adf9c7036_puKy",
+          "text": "<p>建设营养健康餐厅的基本要求、组织管理、人员培训和考核</p>",
+          "textPlain": "建设营养健康餐厅的基本要求、组织管理、人员培训和考核",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c7080_8lSX",
+          "text": "<p>营造营养健康环境</p>",
+          "textPlain": "营造营养健康环境",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c70cd_rpzy",
+          "text": "<p>配餐和烹饪</p>",
+          "textPlain": "配餐和烹饪",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c711f_wxFC",
+          "text": "<p>供餐服务</p>",
+          "textPlain": "供餐服务",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9c7036_puKy",
+        "op_900066c6adf9c7080_8lSX",
+        "op_900066c6adf9c70cd_rpzy",
+        "op_900066c6adf9c711f_wxFC"
+      ],
+      "correctAnswer": [
+        "op_900066c6adf9c7036_puKy",
+        "op_900066c6adf9c7080_8lSX",
+        "op_900066c6adf9c70cd_rpzy",
+        "op_900066c6adf9c711f_wxFC"
+      ],
+      "analysis": "<p>《指南》规定了建设营养健康餐厅在基本要求、组织管理、人员培训和考核、营造营养健康环境、配餐和烹饪、供餐服务六个方面应满足的要求。故选ABCD。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9c7b41_f4nTn77W1A18",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 62,
+      "stem": "<p>《营养与健康学校建设指南》要求学生餐每餐供应的食物中，包括()等4类食物中的3类及以上</p>",
+      "stemText": "《营养与健康学校建设指南》要求学生餐每餐供应的食物中，包括()等4类食物中的3类及以上",
+      "options": [
+        {
+          "id": "op_900066c6adf9c7279_N53B",
+          "text": "<p>蔬菜水果类</p>",
+          "textPlain": "蔬菜水果类",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c72dc_52h6",
+          "text": "<p>谷薯杂豆类</p>",
+          "textPlain": "谷薯杂豆类",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c7348_JYhX",
+          "text": "<p>奶及大豆类</p>",
+          "textPlain": "奶及大豆类",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c7394_6D8I",
+          "text": "<p>水产畜禽蛋类</p>",
+          "textPlain": "水产畜禽蛋类",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9c7279_N53B",
+        "op_900066c6adf9c72dc_52h6",
+        "op_900066c6adf9c7348_JYhX",
+        "op_900066c6adf9c7394_6D8I"
+      ],
+      "correctAnswer": [
+        "op_900066c6adf9c7279_N53B",
+        "op_900066c6adf9c72dc_52h6",
+        "op_900066c6adf9c7348_JYhX",
+        "op_900066c6adf9c7394_6D8I"
+      ],
+      "analysis": "<p>学生餐每餐供应的食物要包括谷薯杂豆类、蔬菜水果类、水产畜禽蛋类、奶及大豆类等4类食物中的3类及以上。食物种类每天至少达到12种，每周至少25种。故选ABCD。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9c7afd_Dw8vzoUZ1A19",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 63,
+      "stem": "<p>《营养与健康学校建设指南》要求建立健全健康教育制度，拓展健康教育课程资源。将()等纳入健康教育教学内容，完善并实施教学评价与质量监控</p>",
+      "stemText": "《营养与健康学校建设指南》要求建立健全健康教育制度，拓展健康教育课程资源。将()等纳入健康教育教学内容，完善并实施教学评价与质量监控",
+      "options": [
+        {
+          "id": "op_900066c6adf9c74bf_wEOp",
+          "text": "<p>食品安全、合理膳食</p>",
+          "textPlain": "食品安全、合理膳食",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c750e_zVNA",
+          "text": "<p>卫生防疫、科学运动</p>",
+          "textPlain": "卫生防疫、科学运动",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c7559_LMSq",
+          "text": "<p>口腔健康、视力保护</p>",
+          "textPlain": "口腔健康、视力保护",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c75a2_pbJg",
+          "text": "<p>心理健康</p>",
+          "textPlain": "心理健康",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9c74bf_wEOp",
+        "op_900066c6adf9c750e_zVNA",
+        "op_900066c6adf9c7559_LMSq",
+        "op_900066c6adf9c75a2_pbJg"
+      ],
+      "correctAnswer": [
+        "op_900066c6adf9c74bf_wEOp",
+        "op_900066c6adf9c750e_zVNA",
+        "op_900066c6adf9c7559_LMSq",
+        "op_900066c6adf9c75a2_pbJg"
+      ],
+      "analysis": "<p>《营养与健康学校建设指南》要求建立健全健康教育制度，拓展健康教育课程资源。将食品安全、合理膳食、卫生防疫、科学运动、口腔健康、视力保护、心理健康等纳入健康教育教学内容，完善并实施教学评价与质量<br/>监控。故选ABCD。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9c7ab8_unGcH9cC1A20",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 64,
+      "stem": "<p>营养健康食堂建设，食物种类应当符合《中国居民膳食指南》的推荐要求。食谱中提供食物类别及品种要求正确的是()</p>",
+      "stemText": "营养健康食堂建设，食物种类应当符合《中国居民膳食指南》的推荐要求。食谱中提供食物类别及品种要求正确的是()",
+      "options": [
+        {
+          "id": "op_900066c6adf9c76bb_WRLs",
+          "text": "<p>谷薯杂豆类:每周应当至少5种，注意粗细搭配</p>",
+          "textPlain": "谷薯杂豆类:每周应当至少5种，注意粗细搭配",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c770a_xpqK",
+          "text": "<p>蔬菜水果类:每周应当至少10种新鲜蔬菜，兼顾不同品种，深色蔬菜宜占蔬菜总量一半以上，鼓励提供水果</p>",
+          "textPlain": "蔬菜水果类:每周应当至少10种新鲜蔬菜，兼顾不同品种，深色蔬菜宜占蔬菜总量一半以上，鼓励提供水果",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c7758_WfBS",
+          "text": "<p>水产禽畜蛋类:每周应当至少5种，鼓励优选水产类、蛋类和禽类，畜肉类应当以瘦肉为主</p>",
+          "textPlain": "水产禽畜蛋类:每周应当至少5种，鼓励优选水产类、蛋类和禽类，畜肉类应当以瘦肉为主",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c77a3_ebsA",
+          "text": "<p>奶及大豆类:每周应当至少5种。</p>",
+          "textPlain": "奶及大豆类:每周应当至少5种。",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9c76bb_WRLs",
+        "op_900066c6adf9c770a_xpqK",
+        "op_900066c6adf9c7758_WfBS",
+        "op_900066c6adf9c77a3_ebsA"
+      ],
+      "correctAnswer": [
+        "op_900066c6adf9c76bb_WRLs",
+        "op_900066c6adf9c770a_xpqK",
+        "op_900066c6adf9c7758_WfBS",
+        "op_900066c6adf9c77a3_ebsA"
+      ],
+      "analysis": "<p>食谱中提供食物类别及品种要求:谷薯杂豆类:每周应当至少5种，注意粗细搭配。蔬菜水果类:每周应当至少10种新鲜蔬菜，兼顾不同品种，深色蔬菜宜占蔬菜总量一半以上;鼓励提供水果。水产禽畜蛋类:每周应当至少5种，鼓励优选水产类、蛋类和禽类，畜肉类应当以瘦肉为主。奶及大豆类:每周应当至少5种。植物油:使用多种植物油。不用或少用氢化植物油。故选ABCD。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6adf9c7a71_HC0TApTC1A21",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 65,
+      "stem": "<p>实施《营养健康餐厅建设指南》的目的和意义是()</p>",
+      "stemText": "实施《营养健康餐厅建设指南》的目的和意义是()",
+      "options": [
+        {
+          "id": "op_900066c6adf9c789b_FyOJ",
+          "text": "<p>是以餐饮服务经营者为对象，通过示范建设和推广，引导餐饮业不断增强营养健康意识，提升营养健康服务水平</p>",
+          "textPlain": "是以餐饮服务经营者为对象，通过示范建设和推广，引导餐饮业不断增强营养健康意识，提升营养健康服务水平",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c78eb_5Hyy",
+          "text": "<p>鼓励、引导餐饮服务经营者实现以“三减\"、合理膳食、杜绝浪费为目标的营养转型升级</p>",
+          "textPlain": "鼓励、引导餐饮服务经营者实现以“三减\"、合理膳食、杜绝浪费为目标的营养转型升级",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c7938_j4Fz",
+          "text": "<p>通过营养健康餐厅这一示范窗口，向广大消费者，尤其是众多的外出就餐者提供营养健康的菜品、传递正确的营养知识和行为，从而加快全社会形成有利于健康的生活方式</p>",
+          "textPlain": "通过营养健康餐厅这一示范窗口，向广大消费者，尤其是众多的外出就餐者提供营养健康的菜品、传递正确的营养知识和行为，从而加快全社会形成有利于健康的生活方式",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6adf9c7985_nIrc",
+          "text": "<p>全部正确</p>",
+          "textPlain": "全部正确",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6adf9c789b_FyOJ",
+        "op_900066c6adf9c78eb_5Hyy",
+        "op_900066c6adf9c7938_j4Fz",
+        "op_900066c6adf9c7985_nIrc"
+      ],
+      "correctAnswer": [
+        "op_900066c6adf9c789b_FyOJ",
+        "op_900066c6adf9c78eb_5Hyy",
+        "op_900066c6adf9c7938_j4Fz",
+        "op_900066c6adf9c7985_nIrc"
+      ],
+      "analysis": "<p>营养健康餐厅建设指南》(以下简称《指南》)的制定将促进健康的理念融入公共政策制定实施的全过程，其目的和意义在于:一是以餐饮服务经营者为对象，通过示范建设和推广，引导餐饮业不断增强营养健康意识，提升营养健康服务水平;二是鼓励、引导餐饮服务经营者实现以“三减”、合理膳食、杜绝浪费为目标的营养转型升级;三是通过营养健康餐厅这一示范窗口，向广大消费者，尤其是众多的外出就餐者提供营养健康的菜品、传递正确的营养知识和行为，从而加快全社会形成有利于健康的生活方式。故选ABCD。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    }
+  ],
+  "scoring": {
+    "exam": {
+      "fullScore": null,
+      "passScore": null
+    },
+    "fromQuestions": {
+      "leafQuestionCount": 65,
+      "totalConfiguredScore": 65
+    }
+  },
+  "_stats": {
+    "questionCount": 65,
+    "leafQuestionCount": 65,
+    "totalConfiguredScore": 65
+  }
+}

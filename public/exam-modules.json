@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "defaultModuleId": "sim",
+  "modules": [
+    {
+      "id": "chapter",
+      "label": "跟章练习",
+      "keywords": ["跟章", "章节", "章测", "单元", "分章"]
+    },
+    {
+      "id": "basic",
+      "label": "基础知识",
+      "keywords": ["基础", "公基", "综合知识", "知识要点"]
+    },
+    {
+      "id": "skill",
+      "label": "职业技能",
+      "keywords": ["职业", "技能", "实务", "操作", "应用"]
+    },
+    {
+      "id": "sprint",
+      "label": "考前冲刺",
+      "keywords": ["冲刺", "密卷", "预测", "押题", "考前", "模拟考场"]
+    },
+    {
+      "id": "sim",
+      "label": "历年真题",
+      "keywords": []
+    }
+  ]
+}

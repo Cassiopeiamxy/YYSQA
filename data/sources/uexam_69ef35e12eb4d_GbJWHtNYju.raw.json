@@ -1,0 +1,1320 @@
+{
+  "code": 0,
+  "msg": "success",
+  "data": {
+    "question_list": [
+      {
+        "id": "qs_67d28f80303e2_pJ4c6E280A2",
+        "type": 0,
+        "sort": 1,
+        "content": "<p>一女孩儿十岁，身高140cm，体重25kg，面色苍白，疲乏无力，心慌，指甲变形，偏食，食素，体重偏瘦，记忆力减退，血清铁偏低。可以判断小女孩儿是（）缺乏</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d28f802db03_lfJQ"
+          ]
+        ],
+        "analysis": "<p>该儿童面色苍白,疲乏无力，心慌，消瘦血清铁偏低，故判断为缺铁性贫血，可能会存在铁的缺乏。故选 C。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d28f80303e2_pJ4c6E280A2",
+            "id": "op_900067d28f802da55_X1dz",
+            "content": "<p>蛋白质缺</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f80303e2_pJ4c6E280A2",
+            "id": "op_900067d28f802daae_37LV",
+            "content": "<p>营养素缺乏</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f80303e2_pJ4c6E280A2",
+            "id": "op_900067d28f802db03_lfJQ",
+            "content": "<p>缺铁性贫血</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f80303e2_pJ4c6E280A2",
+            "id": "op_900067d28f802db5a_Pe40",
+            "content": "<p>脂肪缺乏</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "一女孩儿十岁，身高140cm，体重25kg，面色苍白，疲乏无力，心慌，指甲变形，偏食，食素，体重偏瘦，记忆力减退，血清铁偏低。可以判断小女孩儿是（）缺乏",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d28f803039e_xTvVgPTr0A3",
+        "type": 0,
+        "sort": 2,
+        "content": "<p>一女孩儿十岁，身高140cm，体重25kg，面色苍白，疲乏无力，心慌，指甲变形，偏食，食素，体重偏瘦，记忆力减退，血清铁偏低。造成小女孩铁缺乏的主要原因（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d28f802dc94_rTrp"
+          ]
+        ],
+        "analysis": "<p>铁缺乏的原因:(1)膳食铁摄入不足。 (2) 机体对铁的需要量增加。(3)铁吸收减少，如萎缩性胃炎、胃酸缺乏或服用过多抗酸药等均可影响铁吸收。 (4) 铁的消耗增加，如大出血、月经过多或钩虫感染等。因该儿童挑食偏食，喜欢素食，综合起来导致其贫血的主要原因是膳食铁摄入不足。故选 A。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d28f803039e_xTvVgPTr0A3",
+            "id": "op_900067d28f802dc94_rTrp",
+            "content": "<p>含铁类食物摄入不足</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f803039e_xTvVgPTr0A3",
+            "id": "op_900067d28f802dce4_nlth",
+            "content": "<p>铁需要量增加</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f803039e_xTvVgPTr0A3",
+            "id": "op_900067d28f802dd2e_9PiC",
+            "content": "<p>铁的消耗增加</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f803039e_xTvVgPTr0A3",
+            "id": "op_900067d28f802dd76_3ykk",
+            "content": "<p>铁吸收减少</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "一女孩儿十岁，身高140cm，体重25kg，面色苍白，疲乏无力，心慌，指甲变形，偏食，食素，体重偏瘦，记忆力减退，血清铁偏低。造成小女孩铁缺乏的主要原因（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d28f8030358_gZnH6S8b0A4",
+        "type": 0,
+        "sort": 3,
+        "content": "<p>一女孩儿十岁，身高140cm，体重25kg，面色苍白，疲乏无力，心慌，指甲变形，偏食，食素，体重偏瘦，记忆力减退，血清铁偏低。下列能促进铁吸收的是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d28f802de57_oYjX"
+          ]
+        ],
+        "analysis": "<p>(1)铁在食物中主要以三价铁形式存在，少数为还原铁(亚铁)。肉类等食物中的铁40%左右是血红素铁，其他为非血红素铁。(2) 非血红素铁明显受膳食因素影响在吸收前，必须与结合的有机物分离，而且必须在转化为亚铁后方可被吸收。有很多因素可影响其吸收。①粮谷和蔬菜中的植酸盐、草酸盐以及茶叶和咖啡中的多酚类物质均可影响铁的吸收。故排除 CD。②胃中胃酸缺乏或服用过多的抗酸药物，不利于铁离子的释出，也阻碍铁吸收。③维生素 C、某些单糖、有机酸以及动物肉类有促进非血红素铁吸收的作用。故 A正确。④肉、禽、鱼类食物中铁的吸收率较高，与动物肉中一种叫肉因子 (Meat Factor)或肉鱼禽因子(MFP Factor) 有关。近年来的研究表明核黄素对铁的吸收、转运与储存均有良好影响。当核黄素缺乏时，铁吸收、转运与肝、脾储铁均受阻。 (3)血红素铁在体内吸收时不受膳食中植酸、磷酸等的影响，作与非血红素铁一样都受体内铁需要量与储存量的影响。(4)钙是唯一被证实对血红素和非血红素铁的吸收都有抑制作用的膳食因子，但原因尚不明确。有学者认为是小肠黏膜细胞上钙与铁的竞争性结合，影响了铁的吸收，排除B。故选 A。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d28f8030358_gZnH6S8b0A4",
+            "id": "op_900067d28f802de57_oYjX",
+            "content": "<p>维生素C</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f8030358_gZnH6S8b0A4",
+            "id": "op_900067d28f802dea3_9dxj",
+            "content": "<p>钙</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f8030358_gZnH6S8b0A4",
+            "id": "op_900067d28f802deec_eqjy",
+            "content": "<p>多酚</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f8030358_gZnH6S8b0A4",
+            "id": "op_900067d28f802df33_EznD",
+            "content": "<p>植酸</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "一女孩儿十岁，身高140cm，体重25kg，面色苍白，疲乏无力，心慌，指甲变形，偏食，食素，体重偏瘦，记忆力减退，血清铁偏低。下列能促进铁吸收的是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d28f803030c_Hwo0p6pV0A5",
+        "type": 0,
+        "sort": 4,
+        "content": "<p>一女孩儿十岁，身高140cm，体重25kg，面色苍白，疲乏无力，心慌，指甲变形，偏食，食素，体重偏瘦，记忆力减退，血清铁偏低。向小女孩儿推荐补充铁的膳食（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d28f802e030_ViT1"
+          ]
+        ],
+        "analysis": "<p>铁广泛存在于各种食物中，但分布极不均衡，吸收率相差也极大。一般动物性食物铁的含量和吸收率均较高，因此膳食中铁的良好来源，主要为动物肝脏、动物全血、畜禽肉类、鱼类。故选 A.</p>",
+        "option": [
+          {
+            "question_id": "qs_67d28f803030c_Hwo0p6pV0A5",
+            "id": "op_900067d28f802e030_ViT1",
+            "content": "<p>动物肝脏，血和红肉</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f803030c_Hwo0p6pV0A5",
+            "id": "op_900067d28f802e07b_WRye",
+            "content": "<p>奶和奶制品</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f803030c_Hwo0p6pV0A5",
+            "id": "op_900067d28f802e0c3_WSYe",
+            "content": "<p>蔬菜水果</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f803030c_Hwo0p6pV0A5",
+            "id": "op_900067d28f802e109_S4jT",
+            "content": "<p>大豆制品</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "一女孩儿十岁，身高140cm，体重25kg，面色苍白，疲乏无力，心慌，指甲变形，偏食，食素，体重偏瘦，记忆力减退，血清铁偏低。向小女孩儿推荐补充铁的膳食（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d28f80302bf_ox7GMVkw0A6",
+        "type": 0,
+        "sort": 5,
+        "content": "<p>小明，成人。身体力活动成年男性每日能量摄入2200kcal，每日营养摄入如下图，回答以下问题。营养教育是（）重要组成部分</p><p><br/></p><table width=\"100%\"><tbody><tr class=\"firstRow\"><td width=\"143\" valign=\"top\" class=\"\">营养素</td><td width=\"143\" valign=\"top\" class=\"\">实际摄入量</td><td width=\"143\" valign=\"top\" class=\"\">需要量</td><td width=\"143\" valign=\"top\" class=\"\"><br/></td></tr><tr><td width=\"143\" valign=\"top\" class=\"\">蛋白质 g</td><td width=\"143\" valign=\"top\" class=\"\">70</td><td width=\"143\" valign=\"top\" class=\"\">86</td><td width=\"143\" valign=\"top\" class=\"\"><br/></td></tr><tr><td width=\"143\" valign=\"top\" class=\"\">钙 mg</td><td width=\"143\" valign=\"top\" class=\"\">330</td><td width=\"143\" valign=\"top\" class=\"\">850</td><td width=\"143\" valign=\"top\" class=\"\"><br/></td></tr><tr><td width=\"143\" valign=\"top\" class=\"\">铁 mg</td><td width=\"143\" valign=\"top\" class=\"\">10</td><td width=\"143\" valign=\"top\" class=\"\">21</td><td width=\"143\" valign=\"top\" class=\"\"><br/></td></tr></tbody></table><p></p><p><br/></p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d28f802e263_ZA26"
+          ]
+        ],
+        "analysis": "<p>营养教育是健康教育的一个分支和组成部分。营养教育是通过营养问题的倾向因素、促成因素和强化因素，而直接或者间接地改善个体与群体的知、信、行的各种方法、技术和途径的组合。故选 C.</p>",
+        "option": [
+          {
+            "question_id": "qs_67d28f80302bf_ox7GMVkw0A6",
+            "id": "op_900067d28f802e1cf_4uxl",
+            "content": "<p>德育教育</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f80302bf_ox7GMVkw0A6",
+            "id": "op_900067d28f802e21a_z4qx",
+            "content": "<p>素质教育</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f80302bf_ox7GMVkw0A6",
+            "id": "op_900067d28f802e263_ZA26",
+            "content": "<p>健康教育</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f80302bf_ox7GMVkw0A6",
+            "id": "op_900067d28f802e2aa_HVdt",
+            "content": "<p>价值观教</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "小明，成人。身体力活动成年男性每日能量摄入2200kcal，每日营养摄入如下图，回答以下问题。营养教育是（）重要组成部分\n\n营养素实际摄入量需要量\n蛋白质 g7086\n钙 mg330850\n铁 mg1021\n\n\n\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d28f8030268_fnbKuACe0A7",
+        "type": 0,
+        "sort": 6,
+        "content": "<p>社区开展中年男性的营养调查，男性，170cm,80Kg，平日饮食多肉少菜，体检指标，甘油三酯 4.8mmol/L，低密度脂蛋白 5.5mmol/L， 胆固醇 7.8mmol/L，高密度脂蛋白 0.89mmol/L，血糖 6.1mmol/L。回答下列问题。该男子体质属于（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d28f802e454_qSZ7"
+          ]
+        ],
+        "analysis": "<p>BMI＝体重(kg)/身高²(m²)=80/1.7²=27.7，属于超重。故选 D。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d28f8030268_fnbKuACe0A7",
+            "id": "op_900067d28f802e35e_8cNs",
+            "content": "<p>正常</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f8030268_fnbKuACe0A7",
+            "id": "op_900067d28f802e3b7_BZKE",
+            "content": "<p>偏瘦</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f8030268_fnbKuACe0A7",
+            "id": "op_900067d28f802e407_y1QW",
+            "content": "<p>肥胖</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f8030268_fnbKuACe0A7",
+            "id": "op_900067d28f802e454_qSZ7",
+            "content": "<p>超重</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "社区开展中年男性的营养调查，男性，170cm,80Kg，平日饮食多肉少菜，体检指标，甘油三酯 4.8mmol/L，低密度脂蛋白 5.5mmol/L， 胆固醇 7.8mmol/L，高密度脂蛋白 0.89mmol/L，血糖 6.1mmol/L。回答下列问题。该男子体质属于（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d28f8030216_y0bWmBwb0A8",
+        "type": 0,
+        "sort": 7,
+        "content": "<p>社区开展中年男性的营养调查，男性，170cm,80Kg，平日饮食多肉少菜，体检指标，甘油三酯 4.8mmol/L，低密度脂蛋白 5.5mmol/L， 胆固醇 7.8mmol/L，高密度脂蛋白 0.89mmol/L，血糖 6.1mmol/L。回答下列问题。根据题干数据，可以发现该男子（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d28f802e572_88XA"
+          ]
+        ],
+        "analysis": "<p>(1)根据高脂血症诊断标准，由此可以判断血脂异常。<br/>（2）糖尿病诊断标准：空腹血糖≥7.0mmol/L，OGTT 试验中，餐后 2h 血糖值≥11.1mmol/L，糖尿病症状＋任意时间血糖值≥11.1mmol/L；符合任意一项即可诊断为糖尿病。由此可以排除糖尿病，故选 B.</p>",
+        "option": [
+          {
+            "question_id": "qs_67d28f8030216_y0bWmBwb0A8",
+            "id": "op_900067d28f802e527_tN0T",
+            "content": "<p>血脂正常</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f8030216_y0bWmBwb0A8",
+            "id": "op_900067d28f802e572_88XA",
+            "content": "<p>血脂异常</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f8030216_y0bWmBwb0A8",
+            "id": "op_900067d28f802e5ba_nzcf",
+            "content": "<p>糖尿病</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f8030216_y0bWmBwb0A8",
+            "id": "op_900067d28f802e604_i3mx",
+            "content": "<p>0未回忆完整</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "社区开展中年男性的营养调查，男性，170cm,80Kg，平日饮食多肉少菜，体检指标，甘油三酯 4.8mmol/L，低密度脂蛋白 5.5mmol/L， 胆固醇 7.8mmol/L，高密度脂蛋白 0.89mmol/L，血糖 6.1mmol/L。回答下列问题。根据题干数据，可以发现该男子（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d28f80301a9_D8cdpM5B0A9",
+        "type": 0,
+        "sort": 8,
+        "content": "<p>社区开展中年男性的营养调查，男性，170cm,80Kg，平日饮食多肉少菜，体检指标，甘油三酯 4.8mmol/L，低密度脂蛋白 5.5mmol/L， 胆固醇 7.8mmol/L，高密度脂蛋白 0.89mmol/L，血糖 6.1mmol/L。回答下列问题。血脂异常的指标属于（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d28f802e6f5_Vbo5"
+          ]
+        ],
+        "analysis": "<p>甘油三酯 4.8mmol/L，低密度脂蛋白 5.5mmol/L， 胆固醇 7.8mmol/L，都异常，所以是混合型。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d28f80301a9_D8cdpM5B0A9",
+            "id": "op_900067d28f802e6f5_Vbo5",
+            "content": "<p>混合型，都升高</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f80301a9_D8cdpM5B0A9",
+            "id": "op_900067d28f802e73c_Wk3U",
+            "content": "<p>TG 高</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f80301a9_D8cdpM5B0A9",
+            "id": "op_900067d28f802e7b2_7kWZ",
+            "content": "<p>正常血脂</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f80301a9_D8cdpM5B0A9",
+            "id": "op_900067d28f802e803_HPkS",
+            "content": "<p>胆固醇升高</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "社区开展中年男性的营养调查，男性，170cm,80Kg，平日饮食多肉少菜，体检指标，甘油三酯 4.8mmol/L，低密度脂蛋白 5.5mmol/L， 胆固醇 7.8mmol/L，高密度脂蛋白 0.89mmol/L，血糖 6.1mmol/L。回答下列问题。血脂异常的指标属于（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d28f8030157_ZHhjDqvd0A10",
+        "type": 0,
+        "sort": 9,
+        "content": "<p>社区开展中年男性的营养调查，男性，170cm,80Kg，平日饮食多肉少菜，体检指标，甘油三酯 4.8mmol/L，低密度脂蛋白 5.5mmol/L， 胆固醇 7.8mmol/L，高密度脂蛋白 0.89mmol/L，血糖 6.1mmol/L。回答下列问题。了解该男子的膳食，可以选用哪种调查法（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d28f802e9ca_7QHo"
+          ]
+        ],
+        "analysis": "<p>食物频率法：根据调查对象在一定时期内摄入食物的频率情况，分析在一定时期（过去一个月或一年等）内膳食中各种食物的摄入频次和每次摄入量，以研究既往饮食行为与某些慢性疾病的关系.故选 D。<br/>24h 回顾法是通过询问被调查对象过去 24h 实际的膳食摄入，对其食物摄入量进行计算和评价的一种方法，是目前获得个人膳食摄入量资料最常用的一种方法。<br/>称重法也是常规的膳食调查方法，比24h回忆准确<br/>记账法适用于有账本的集体</p>",
+        "option": [
+          {
+            "question_id": "qs_67d28f8030157_ZHhjDqvd0A10",
+            "id": "op_900067d28f802e8e5_IeP2",
+            "content": "<p>称重法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f8030157_ZHhjDqvd0A10",
+            "id": "op_900067d28f802e934_i2Ve",
+            "content": "<p>记账法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f8030157_ZHhjDqvd0A10",
+            "id": "op_900067d28f802e97f_ykis",
+            "content": "<p>24 小时回顾法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f8030157_ZHhjDqvd0A10",
+            "id": "op_900067d28f802e9ca_7QHo",
+            "content": "<p>食物频率法</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "社区开展中年男性的营养调查，男性，170cm,80Kg，平日饮食多肉少菜，体检指标，甘油三酯 4.8mmol/L，低密度脂蛋白 5.5mmol/L， 胆固醇 7.8mmol/L，高密度脂蛋白 0.89mmol/L，血糖 6.1mmol/L。回答下列问题。了解该男子的膳食，可以选用哪种调查法（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d28f8030105_zyqBvG0B0A11",
+        "type": 0,
+        "sort": 10,
+        "content": "<p>社区开展中年男性的营养调查，男性，170cm,80Kg，平日饮食多肉少菜，体检指标，甘油三酯 4.8mmol/L，低密度脂蛋白 5.5mmol/L， 胆固醇 7.8mmol/L，高密度脂蛋白 0.89mmol/L，血糖 6.1mmol/L。回答下列问题。该男子的标准体重是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d28f802eb6f_3YMV"
+          ]
+        ],
+        "analysis": "<p>标准体重=身高-105=170-105＝65kg.故选 C。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d28f8030105_zyqBvG0B0A11",
+            "id": "op_900067d28f802eafc_K5ve",
+            "content": "<p>75Kg</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f8030105_zyqBvG0B0A11",
+            "id": "op_900067d28f802eb25_LPMM",
+            "content": "<p>70Kg</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f8030105_zyqBvG0B0A11",
+            "id": "op_900067d28f802eb6f_3YMV",
+            "content": "<p>65Kg</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f8030105_zyqBvG0B0A11",
+            "id": "op_900067d28f802ebb8_04kY",
+            "content": "<p>60Kg</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "社区开展中年男性的营养调查，男性，170cm,80Kg，平日饮食多肉少菜，体检指标，甘油三酯 4.8mmol/L，低密度脂蛋白 5.5mmol/L， 胆固醇 7.8mmol/L，高密度脂蛋白 0.89mmol/L，血糖 6.1mmol/L。回答下列问题。该男子的标准体重是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d28f802d778_TRpTSN791A2",
+        "type": 1,
+        "sort": 11,
+        "content": "<p>社区准备对老年居民开展针对心脑血管疾病的营养教育。经过营养教育，老年居民会（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d28f802c26f_ooND"
+          ],
+          [
+            "op_900067d28f802c2d3_vXQ2"
+          ],
+          [
+            "op_900067d28f802c320_8Hkp"
+          ]
+        ],
+        "analysis": "<p>（1）在健康信念模式中，采纳有利于健康的行为因素包括：感知疾病的威胁；感知健康行为的益处和障碍；自我效能（效能期待）；社会人口学因素；提示因素。其中感知疾病的威胁由疾病易感性的感知和疾病严重性的感知构成。感知健康行为的益处和障碍由感知健康行为的益处和感知行为健康的障碍构成。故 AC 正确。(2）在社区进行营养教育计划，教育内容和形式根据不同的项目选择。例如，可以通过举办营养培训班、散发营养教育材料及组织生动活泼的讨论会，使社区人群了解\" 中国居民膳食指南\"和\"中国居民平衡膳食宝塔\"；知道如何调节膳食结构，做到科学饮食、合理营养；认识某些疾病的营养防治措施以及如何纠正不良的饮食习惯等。故 B 正确。(3)在教育实践中，常常遇到\" 知而不信\"、\"信而不行\"的情况。\"知而不信\"的可能原因在于所传播信息的可信性、权威性受到质疑、感染力不强，不足以激发人们的信念；\"信而不行\"的可能原因在于人们在建立行为或改变行为中存在一些不易克服的障碍，或者需要付出较大的代价，这些障碍和代价抵消了行为的益处，因而不产生行动。故排除 D。故选 ABC.</p>",
+        "option": [
+          {
+            "question_id": "qs_67d28f802d778_TRpTSN791A2",
+            "id": "op_900067d28f802c26f_ooND",
+            "content": "<p>感知行为改变疾病的影响及其他益处</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f802d778_TRpTSN791A2",
+            "id": "op_900067d28f802c2d3_vXQ2",
+            "content": "<p>了解平衡膳食结构</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f802d778_TRpTSN791A2",
+            "id": "op_900067d28f802c320_8Hkp",
+            "content": "<p>感知疾病的风险和易感性</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f802d778_TRpTSN791A2",
+            "id": "op_900067d28f802c36a_hEg9",
+            "content": "<p>有效改变行为</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "社区准备对老年居民开展针对心脑血管疾病的营养教育。经过营养教育，老年居民会（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d28f802d72b_jp58uVkf1A3",
+        "type": 1,
+        "sort": 12,
+        "content": "<p>社区准备对老年居民开展针对心脑血管疾病的营养教育。社区人员应做哪些工作（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d28f802c4dc_lZdz"
+          ],
+          [
+            "op_900067d28f802c52c_1OTs"
+          ],
+          [
+            "op_900067d28f802c5be_YPzo"
+          ]
+        ],
+        "analysis": "<p>(1）营养教育是有计划、有组织、有系统和有评价的干预活动，需要各级政府、有关部门以及全社会共同参与，故 A 正确。(2）一个完善的营养教育项目首先应了解教育对象，充分认识教育对象特别需要的营养健康信息，为制订计划提供可靠数据。在进行膳食调查时主要针对具有心血管代谢危险因素的居民进行。对待教育的目标人群进行调查和评估，可以了解和分析主要营养和健康问题，同时了解营养相关疾病，以及影响社区人群营养状况以及疾病发生的各种因素，如年龄、职业、教育程度、食物生产、家庭收入、饮食行为、生活习惯、社会心理、生态环境等，为有针对性地采取防治对策提供科学依据。故排除 C。BD 正确。故选 ABD.</p>",
+        "option": [
+          {
+            "question_id": "qs_67d28f802d72b_jp58uVkf1A3",
+            "id": "op_900067d28f802c4dc_lZdz",
+            "content": "<p>改善社区活动场所，使老年居民乐于参加体力活动</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f802d72b_jp58uVkf1A3",
+            "id": "op_900067d28f802c52c_1OTs",
+            "content": "<p>开展活动教授老年人制作营养低脂食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f802d72b_jp58uVkf1A3",
+            "id": "op_900067d28f802c576_afUN",
+            "content": "<p>利用社区权利对不配合的老人实施变相惩罚</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f802d72b_jp58uVkf1A3",
+            "id": "op_900067d28f802c5be_YPzo",
+            "content": "<p>广泛动员社区老年居民参加营养教育活动</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "社区准备对老年居民开展针对心脑血管疾病的营养教育。社区人员应做哪些工作（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d28f802d6df_7KACEP241A4",
+        "type": 1,
+        "sort": 13,
+        "content": "<p>社区准备对老年居民开展针对心脑血管疾病的营养教育。此次营养教育的对象主要是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d28f802c6b4_KZz3"
+          ],
+          [
+            "op_900067d28f802c701_U3If"
+          ],
+          [
+            "op_900067d28f802c74a_WORC"
+          ],
+          [
+            "op_900067d28f802c792_O0Dc"
+          ]
+        ],
+        "analysis": "<p>营养教育的主要对象有：个体、群体、社区。<br/>(1）营养教育的主要对象有：①个体层，指公共营养和临床营养工作者的工作对象。故包括 A。②各类组织机构层，包括学校、部队或企业。③社区层，包括餐馆、食品店、医院、诊所等各种社会职能机构。④政策和传媒层，包括政府部门的有关领导和工作人员、大众传播媒介等。(2）家庭是组成社区的基本细胞，利用家庭内的血缘关系和家庭中不同角色成员，使教育活动更有操作性和现实性。(3）社区工作人员是社区营养工作的具体执行者，也是社区营养工作计划、实施和评价的技术力量。故选 ABCD.</p>",
+        "option": [
+          {
+            "question_id": "qs_67d28f802d6df_7KACEP241A4",
+            "id": "op_900067d28f802c6b4_KZz3",
+            "content": "<p>心脑血管疾病患者</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f802d6df_7KACEP241A4",
+            "id": "op_900067d28f802c701_U3If",
+            "content": "<p>社区管理者</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f802d6df_7KACEP241A4",
+            "id": "op_900067d28f802c74a_WORC",
+            "content": "<p>家庭成员</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f802d6df_7KACEP241A4",
+            "id": "op_900067d28f802c792_O0Dc",
+            "content": "<p>社区工作人员</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "社区准备对老年居民开展针对心脑血管疾病的营养教育。此次营养教育的对象主要是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d28f802d696_sGgSFaV61A5",
+        "type": 1,
+        "sort": 14,
+        "content": "<p>社区准备对老年居民开展针对心脑血管疾病的营养教育。为了更好的了解社区老年居民疾病状况，（）调查方法比较适合</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d28f802c897_9Mft"
+          ],
+          [
+            "op_900067d28f802c8e2_cZi1"
+          ],
+          [
+            "op_900067d28f802c92b_NufC"
+          ],
+          [
+            "op_900067d28f802c972_AOQf"
+          ]
+        ],
+        "analysis": "<p>社区调查的具体方法：观察法、访谈法、自填问卷法、专题小组讨论法。故选 ABCD</p>",
+        "option": [
+          {
+            "question_id": "qs_67d28f802d696_sGgSFaV61A5",
+            "id": "op_900067d28f802c897_9Mft",
+            "content": "<p>专题小组讨论</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f802d696_sGgSFaV61A5",
+            "id": "op_900067d28f802c8e2_cZi1",
+            "content": "<p>观察法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f802d696_sGgSFaV61A5",
+            "id": "op_900067d28f802c92b_NufC",
+            "content": "<p>自填式问卷</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f802d696_sGgSFaV61A5",
+            "id": "op_900067d28f802c972_AOQf",
+            "content": "<p>访谈法</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "社区准备对老年居民开展针对心脑血管疾病的营养教育。为了更好的了解社区老年居民疾病状况，（）调查方法比较适合",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d28f802d64a_qHtmiq731A6",
+        "type": 1,
+        "sort": 15,
+        "content": "<p>社区准备对老年居民开展针对心脑血管疾病的营养教育。引起心脑血管疾病的原因（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d28f802ca3d_MN3W"
+          ],
+          [
+            "op_900067d28f802ca8c_dLrZ"
+          ],
+          [
+            "op_900067d28f802cad5_TR3L"
+          ],
+          [
+            "op_900067d28f802cb1d_v6Xs"
+          ]
+        ],
+        "analysis": "<p>与膳食营养密切相关的心血管代谢性疾病主要有高血压、血脂异常、冠心病等。(1)钠：人群调查发现，随着食盐摄入量的增加，可引起血压升高。(2）脂类：过多脂肪可引起血脂异常和动脉粥样硬化，相继引起高血压。脂肪和心血管的关系包括摄入总脂肪量和脂肪酸的结构。(3）长期高脂肪高碳水化合物高蛋白质等高能量膳食可引起超重肥胖，也是高血压、血脂异常、糖尿病、胰岛素抵抗的危险因素。(4）膳食纤维：膳食纤维能减少脂肪吸收，减轻体重，间接辅助降压，调节血脂。故选ABCD。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d28f802d64a_qHtmiq731A6",
+            "id": "op_900067d28f802ca3d_MN3W",
+            "content": "<p>低膳食纤维</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f802d64a_qHtmiq731A6",
+            "id": "op_900067d28f802ca8c_dLrZ",
+            "content": "<p>高脂肪</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f802d64a_qHtmiq731A6",
+            "id": "op_900067d28f802cad5_TR3L",
+            "content": "<p>高能量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f802d64a_qHtmiq731A6",
+            "id": "op_900067d28f802cb1d_v6Xs",
+            "content": "<p>高钠</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "社区准备对老年居民开展针对心脑血管疾病的营养教育。引起心脑血管疾病的原因（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d28f802d602_E2iHktzA1A7",
+        "type": 1,
+        "sort": 16,
+        "content": "<p>一女孩儿十岁，身高140cm，体重25kg，面色苍白，疲乏无力，心慌，指甲变形，偏食，食素，体重偏瘦，记忆力减退，血清铁偏低。要对小女孩进行哪些体格检测（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d28f802cbee_K2eQ"
+          ],
+          [
+            "op_900067d28f802cc3f_kjt5"
+          ],
+          [
+            "op_900067d28f802cc88_ZLYF"
+          ],
+          [
+            "op_900067d28f802ccd4_V78H"
+          ]
+        ],
+        "analysis": "<p>缺铁性贫血判断的工作程序:①获得相关信息: 1) 个人般情况:年龄、性别、籍贯等；2) 膳食史； 3) 个人健康状况基本资料:疾病史、手术史、月经史、用药史、减肥史、喂养史等；4) 症状: 疲倦、头晕、心慌等。②体格检查: 1)一般检查: 身高、体重、血压等；2) 观察体型，是否有消瘦，发育不良；3) 观察外貌、表情、活动、精神状态等，是否存在精神萎靡、反应冷淡等情况；4)检查口唇、甲床、黏膜是否苍白；5) 让检查者做一定的运动，如蹲站，看其是否出现头晕、心慌等。③实验室检查。④询问病史，获得病因和危险因素。⑤膳食调整建议。故选 ABCD.</p>",
+        "option": [
+          {
+            "question_id": "qs_67d28f802d602_E2iHktzA1A7",
+            "id": "op_900067d28f802cbee_K2eQ",
+            "content": "<p>让小女孩儿做一定量的活动，看其是否头晕心慌</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f802d602_E2iHktzA1A7",
+            "id": "op_900067d28f802cc3f_kjt5",
+            "content": "<p>观察小女孩是否口唇甲床苍白</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f802d602_E2iHktzA1A7",
+            "id": "op_900067d28f802cc88_ZLYF",
+            "content": "<p>观察小女孩儿是否神情呆滞，面色冷淡，注意力不集中</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f802d602_E2iHktzA1A7",
+            "id": "op_900067d28f802ccd4_V78H",
+            "content": "<p>观察小女孩是否有食欲降低，偏食</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "一女孩儿十岁，身高140cm，体重25kg，面色苍白，疲乏无力，心慌，指甲变形，偏食，食素，体重偏瘦，记忆力减退，血清铁偏低。要对小女孩进行哪些体格检测（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d28f802d5bf_ThWLKPau1A8",
+        "type": 1,
+        "sort": 17,
+        "content": "<p>小明，成人。身体力活动成年男性每日能量摄入2200kcal，每日营养摄入如下图，回答以下问题，下列营养素摄入情况评价正确的是（）</p><p><img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/3q4cc7mj77vu1u.png\" data-material-id=\"\" title=\"630fa382-405e-46ac-a169-2203d1346fb7.png\" alt=\"image/png\" width=\"351\" height=\"130\" style=\"width: 351px; height: 130.043px;\"/></p><br/><p></p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d28f802cdba_x4FC"
+          ],
+          [
+            "op_900067d28f802ce05_KEzk"
+          ]
+        ],
+        "analysis": "<p>根据题干信息，蛋白质、钙、铁的实际摄入量均小于需要量。故选 AB</p>",
+        "option": [
+          {
+            "question_id": "qs_67d28f802d5bf_ThWLKPau1A8",
+            "id": "op_900067d28f802cdba_x4FC",
+            "content": "<p>蛋白质摄入不足</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f802d5bf_ThWLKPau1A8",
+            "id": "op_900067d28f802ce05_KEzk",
+            "content": "<p>钙入不足</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f802d5bf_ThWLKPau1A8",
+            "id": "op_900067d28f802ce4f_DGLq",
+            "content": "<p>蛋白质摄入充足</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f802d5bf_ThWLKPau1A8",
+            "id": "op_900067d28f802ce97_Vksk",
+            "content": "<p>铁摄入充足</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "小明，成人。身体力活动成年男性每日能量摄入2200kcal，每日营养摄入如下图，回答以下问题，下列营养素摄入情况评价正确的是（）\n<img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/3q4cc7mj77vu1u.png\" data-material-id=\"\" title=\"630fa382-405e-46ac-a169-2203d1346fb7.png\" alt=\"image/png\" width=\"351\" height=\"130\" style=\"width: 351px; height: 130.043px;\"/>\n\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d28f802d57c_hmsFEtqd1A9",
+        "type": 1,
+        "sort": 18,
+        "content": "<p>小明，成人。身体力活动成年男性每日能量摄入2200kcal，每日营养摄入如下图，回答以下问题，营养教育的方法（）</p><p><img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/0rx2j6mj78y2cf.png\" data-material-id=\"\" title=\"1a43effcd419004889a6a918f1446fc4.png\" alt=\"image/png\" width=\"279\" height=\"97\" style=\"width: 279px; height: 97.0707px;\"/></p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d28f802cf5b_noVo"
+          ],
+          [
+            "op_900067d28f802cfa8_1SVA"
+          ],
+          [
+            "op_900067d28f802cfd6_PFX2"
+          ],
+          [
+            "op_900067d28f802d023_Suqf"
+          ]
+        ],
+        "analysis": "<p>(1）参与教育是所有的参与者都有同等的机会表达各自意见、感受及经验等。可实现双向交流。(2）要使受众记住核心内容，提高教育效果，影响态度和行为的手段包括：①美化法：把某一种观点或事物与一个褒义词联结在一起，利用渗透作用的手法，以使人们接受、赞许该事物或观点。②丑化法： 把某一种观点或事物与一个贬义词联结在一起，贴上坏标签，利用渗透作用的手法，以使人们对该事物或观点持反感并加以谴责。③号召法。④假借法： 以某种受人尊敬的权威、公认性和信誉加之于某一事物之上，通过联想造成信赖与好感，使其更易于被人接受。⑤加以倾向性法。⑥以平民自居法。⑦现身说法。⑧隐喻法。⑨其他方法。故选 ABCD。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d28f802d57c_hmsFEtqd1A9",
+            "id": "op_900067d28f802cf5b_noVo",
+            "content": "<p>隐喻法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f802d57c_hmsFEtqd1A9",
+            "id": "op_900067d28f802cfa8_1SVA",
+            "content": "<p>号召法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f802d57c_hmsFEtqd1A9",
+            "id": "op_900067d28f802cfd6_PFX2",
+            "content": "<p>参与式教育</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f802d57c_hmsFEtqd1A9",
+            "id": "op_900067d28f802d023_Suqf",
+            "content": "<p>现身说法</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "小明，成人。身体力活动成年男性每日能量摄入2200kcal，每日营养摄入如下图，回答以下问题，营养教育的方法（）\n<img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/0rx2j6mj78y2cf.png\" data-material-id=\"\" title=\"1a43effcd419004889a6a918f1446fc4.png\" alt=\"image/png\" width=\"279\" height=\"97\" style=\"width: 279px; height: 97.0707px;\"/>\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d28f802d538_Wp6Rechk1A10",
+        "type": 1,
+        "sort": 19,
+        "content": "<p>小明，成人。身体力活动成年男性每日能量摄入2200kcal，每日营养摄入如下图，回答以下问题，增加膳食纤维摄入，鼓励采取的方法包括（）</p><p><img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/2yk3wamn48xqk4.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\"/></p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d28f802d103_wJNH"
+          ],
+          [
+            "op_900067d28f802d14d_Ea26"
+          ],
+          [
+            "op_900067d28f802d196_JgHh"
+          ],
+          [
+            "op_900067d28f802d1dd_y9eC"
+          ]
+        ],
+        "analysis": "<p>可通过下列途径帮助达到每天摄入 25~35g 膳食纤维的目标。（1）早餐多吃高膳食纤维食物。家庭可以用小米、绿豆等富含膳食纤维的食物做全谷物早餐，还可摄食用燕麦片、全麦饼干或全麦膨化食品。（2）多吃全谷类食品。午餐或晚餐多吃全谷类食品，如全麦面点、米饭等。（3）食品多样化。要吃多种食品，这样既可吃到可溶性膳食纤维，也可吃到不溶性膳食纤维。（4）多吃水果、蔬菜。有些水果如浆果、猕猴桃、无花果等可带籽吃，籽中含膳食纤维较高。（5）多吃整果，少喝果汁。水果中的膳食纤维主要存在于皮和果肉中，而加工果汁时，果皮和果肉已被去掉。所以，果汁几乎不含膳食纤维。（6）按照食品标签提示，选择高膳食纤维食品。故选 ABCD。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d28f802d538_Wp6Rechk1A10",
+            "id": "op_900067d28f802d103_wJNH",
+            "content": "<p>多吃全谷类食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f802d538_Wp6Rechk1A10",
+            "id": "op_900067d28f802d14d_Ea26",
+            "content": "<p>食物多样化</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f802d538_Wp6Rechk1A10",
+            "id": "op_900067d28f802d196_JgHh",
+            "content": "<p>水果蔬菜连皮带籽一起吃</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f802d538_Wp6Rechk1A10",
+            "id": "op_900067d28f802d1dd_y9eC",
+            "content": "<p>多吃粗杂粮</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "小明，成人。身体力活动成年男性每日能量摄入2200kcal，每日营养摄入如下图，回答以下问题，增加膳食纤维摄入，鼓励采取的方法包括（）\n<img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/2yk3wamn48xqk4.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\"/>\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d28f802d4f2_P2Foysq21A11",
+        "type": 1,
+        "sort": 20,
+        "content": "<p>小明，成人。身体力活动成年男性每日能量摄入2200kcal，每日营养摄入如下图，回答以下问题评价身体活动水平包括（）</p><p><img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/i81d0xmj78zk5h.png\" data-material-id=\"\" title=\"1a43effcd419004889a6a918f1446fc4.png\" alt=\"image/png\" width=\"298\" height=\"103\" style=\"width: 298px; height: 103.681px;\"/></p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d28f802d3b4_Vafb"
+          ],
+          [
+            "op_900067d28f802d445_Urzv"
+          ]
+        ],
+        "analysis": "<p>身体活动水平的高低取决于身体活动量和基础代谢率；身体活动量是个体活动强度、频度、每次活动的持续时间以及该活动的计划历时长度的综合度量。故选 BD.</p>",
+        "option": [
+          {
+            "question_id": "qs_67d28f802d4f2_P2Foysq21A11",
+            "id": "op_900067d28f802d390_Xrce",
+            "content": "<p>运动类型</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f802d4f2_P2Foysq21A11",
+            "id": "op_900067d28f802d3b4_Vafb",
+            "content": "<p>运动强度</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f802d4f2_P2Foysq21A11",
+            "id": "op_900067d28f802d3fd_tCTb",
+            "content": "<p>身体状态</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d28f802d4f2_P2Foysq21A11",
+            "id": "op_900067d28f802d445_Urzv",
+            "content": "<p>运动持续时间</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "小明，成人。身体力活动成年男性每日能量摄入2200kcal，每日营养摄入如下图，回答以下问题评价身体活动水平包括（）\n<img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/i81d0xmj78zk5h.png\" data-material-id=\"\" title=\"1a43effcd419004889a6a918f1446fc4.png\" alt=\"image/png\" width=\"298\" height=\"103\" style=\"width: 298px; height: 103.681px;\"/>\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      }
+    ]
+  }
+}

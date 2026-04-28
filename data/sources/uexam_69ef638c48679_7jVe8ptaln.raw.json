@@ -1,0 +1,5368 @@
+{
+  "code": 0,
+  "msg": "success",
+  "data": {
+    "question_list": [
+      {
+        "id": "qs_67d3902b2a869_WfACe6WH0A2",
+        "type": 0,
+        "sort": 1,
+        "content": "<p>公共营养师职业道德中不包括（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b22021_d7oh"
+          ]
+        ],
+        "analysis": "<p>公共营养师职业守则是对从事公共营养师职业的人员的职业品德、职业纪律、职业责任、职业义务、专业技术胜任能力以及与同行、社会关系等方面的要求，是每一个从事公共营养师职业的人员必须遵守和履行的。(1）遵纪守法，诚实守信，团结协作。(2）忠于职守，爱岗敬业，钻研业务。(3）认真负责，服务于民，平等待人。(4）科学求实，精益求精，开拓创新。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b2a869_WfACe6WH0A2",
+            "id": "op_900067d3902b21f41_UY8C",
+            "content": "<p>遵纪守法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a869_WfACe6WH0A2",
+            "id": "op_900067d3902b21f8f_V2mA",
+            "content": "<p>诚实守信</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a869_WfACe6WH0A2",
+            "id": "op_900067d3902b21fd8_IFvV",
+            "content": "<p>团结协作</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a869_WfACe6WH0A2",
+            "id": "op_900067d3902b22021_d7oh",
+            "content": "<p>科学发展</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "公共营养师职业道德中不包括（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b2a821_PEqLkFl30A3",
+        "type": 0,
+        "sort": 2,
+        "content": "<p>胆汁主要是对（）进行消化和吸收</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b220fc_VEux"
+          ]
+        ],
+        "analysis": "<p>胆汁中没有消化酶，但胆汁对脂肪的消化和吸收具有重要作用。故选A</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b2a821_PEqLkFl30A3",
+            "id": "op_900067d3902b220fc_VEux",
+            "content": "<p>脂肪</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a821_PEqLkFl30A3",
+            "id": "op_900067d3902b22147_uwmn",
+            "content": "<p>蛋白质</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a821_PEqLkFl30A3",
+            "id": "op_900067d3902b22194_ojfQ",
+            "content": "<p>矿物质</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a821_PEqLkFl30A3",
+            "id": "op_900067d3902b221db_CJY8",
+            "content": "<p>维生素</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "胆汁主要是对（）进行消化和吸收",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b2a7d8_bTr6W5zZ0A4",
+        "type": 0,
+        "sort": 3,
+        "content": "<p>大肠主要吸收（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b22347_yv4a"
+          ]
+        ],
+        "analysis": "<p>大肠是消化管的末端，人类的大肠内没有重要的消化活动，主要是吸收水分和盐类。故选C。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b2a7d8_bTr6W5zZ0A4",
+            "id": "op_900067d3902b222b1_wcgl",
+            "content": "<p>蛋白质</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a7d8_bTr6W5zZ0A4",
+            "id": "op_900067d3902b222fe_V8TK",
+            "content": "<p>脂肪</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a7d8_bTr6W5zZ0A4",
+            "id": "op_900067d3902b22347_yv4a",
+            "content": "<p>水和盐类</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a7d8_bTr6W5zZ0A4",
+            "id": "op_900067d3902b2238f_4YhZ",
+            "content": "<p>碳水化合物</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "大肠主要吸收（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b2a790_DJGWx2880A5",
+        "type": 0,
+        "sort": 4,
+        "content": "<p>胃分泌的内因子不足时，则（）吸收不良，影响红细胞的生成，造成巨幼红细胞性贫血。</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b2255e_0rBd"
+          ]
+        ],
+        "analysis": "<p>内因子和食入的维生素B12结合，形成一种复合物，可保护维生素B12不被小肠内水解酶破坏。当复合物移行到回肠，与回肠粘膜的特殊受体结合，从而促进回肠上皮细胞吸收维生素B12。若机体缺乏内因子，则维生素B12吸收不良，影响红细胞的生成，造成巨幼红细胞贫血。故选D。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b2a790_DJGWx2880A5",
+            "id": "op_900067d3902b22483_pYHl",
+            "content": "<p>维生素A</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a790_DJGWx2880A5",
+            "id": "op_900067d3902b224cf_TsrE",
+            "content": "<p>维生素B1</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a790_DJGWx2880A5",
+            "id": "op_900067d3902b22518_6iOt",
+            "content": "<p>维生素B2</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a790_DJGWx2880A5",
+            "id": "op_900067d3902b2255e_0rBd",
+            "content": "<p>维生素B12</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "胃分泌的内因子不足时，则（）吸收不良，影响红细胞的生成，造成巨幼红细胞性贫血。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b2a748_kLPQVukH0A6",
+        "type": 0,
+        "sort": 5,
+        "content": "<p>进行气体交换的场所是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b226be_fNXh"
+          ]
+        ],
+        "analysis": "<p>机体从外界环境中摄取氧气并将二氧化碳排除体外的过程称气体交换，而完成气体交换功能的是呼吸系统。呼吸系统由呼吸道和肺两部分组成。①呼吸道是气体进出肺的通道，由鼻、咽、喉、气管、支气管及其分支组成；呼吸道分为上、下呼吸道，上呼吸道包括鼻、咽、喉，下呼吸道包括气管、支气管及其在肺内的分支。②肺是气体交换的场所。故选C。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b2a748_kLPQVukH0A6",
+            "id": "op_900067d3902b2262c_rPLV",
+            "content": "<p>鼻</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a748_kLPQVukH0A6",
+            "id": "op_900067d3902b22676_22qp",
+            "content": "<p>气管</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a748_kLPQVukH0A6",
+            "id": "op_900067d3902b226be_fNXh",
+            "content": "<p>肺</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a748_kLPQVukH0A6",
+            "id": "op_900067d3902b22704_oqLS",
+            "content": "<p>咽</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "进行气体交换的场所是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b2a702_LK8oZOm70A7",
+        "type": 0,
+        "sort": 6,
+        "content": "<p>脂肪酸碳链为8个碳原子的脂肪酸为（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b22816_eRiC"
+          ]
+        ],
+        "analysis": "<p>脂肪酸的常见分类包括：①按脂肪酸碳链长度，分为长链脂肪酸（含14碳以上）、中链脂肪酸（含8~12碳）和短链脂肪酸（含2~6碳）。②按脂肪酸饱和程度，分为饱和脂肪酸、单不饱和脂肪酸和多不饱和脂肪酸。③按脂肪酸的空间结构分为顺式脂肪酸和反式脂肪酸。④按不饱和脂肪酸第一个双键的位置分类有两种，一是Δ编号系统从羧基碳原子算起；二是n或w编号系统从甲基端碳原子算起，如果第一个不饱和键所在的n碳原子的序号为3，则为n-3或ω-3系脂肪酸。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b2a702_LK8oZOm70A7",
+            "id": "op_900067d3902b227ca_TQ9l",
+            "content": "<p>长链脂肪酸</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a702_LK8oZOm70A7",
+            "id": "op_900067d3902b22816_eRiC",
+            "content": "<p>中链脂肪酸</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a702_LK8oZOm70A7",
+            "id": "op_900067d3902b2286b_j1OR",
+            "content": "<p>短链脂肪酸</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a702_LK8oZOm70A7",
+            "id": "op_900067d3902b228b3_tme2",
+            "content": "<p>超短脂肪酸</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "脂肪酸碳链为8个碳原子的脂肪酸为（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b2a6bc_EewpFwwZ0A8",
+        "type": 0,
+        "sort": 7,
+        "content": "<p>维持人体基本生命活动的能量消耗是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b229c9_lfpP"
+          ]
+        ],
+        "analysis": "<p>基础代谢是指人体在维持呼吸、心跳等最基本生命活动情况下的能量代谢。即在清晨而又极端安静的状态下，不受精神紧张、肌肉活动、食物和环境温度等因素影响时的能量代谢。而单位时间、单位体表面积的基础代谢，称为基础代谢率（basal metabolic rate，BMR），一般是以每小时、每平方米体表面积所发散的热量来表示[kJ/(m²·h）或kcal/(m²·h）]。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b2a6bc_EewpFwwZ0A8",
+            "id": "op_900067d3902b2297d_z7Hx",
+            "content": "<p>体力活动耗能</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a6bc_EewpFwwZ0A8",
+            "id": "op_900067d3902b229c9_lfpP",
+            "content": "<p>基础代谢</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a6bc_EewpFwwZ0A8",
+            "id": "op_900067d3902b22a12_6FRS",
+            "content": "<p>非体力活动耗能</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a6bc_EewpFwwZ0A8",
+            "id": "op_900067d3902b22a59_KOZe",
+            "content": "<p>食物热效应耗能</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "维持人体基本生命活动的能量消耗是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b2a675_mUg9W4Z50A9",
+        "type": 0,
+        "sort": 8,
+        "content": "<p>能促进钙吸收的措施是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b22b1d_ojSx"
+          ]
+        ],
+        "analysis": "<p>晒太阳有助于合成维生素D，维生素D促进钙的吸收。<br/>（1）影响钙吸收的有利因素包括适量维生素D、某些氨基酸（赖氨酸、精氨酸、色氨酸）、乳糖和适当的钙、磷比例。膳食中不利于钙吸收的因素包括谷物中的植酸、某些蔬菜（菠菜、苋菜、竹笋等）中的草酸、过多的膳食纤维、脂肪、碱性磷酸盐、酗酒等；抗酸药、四环素、肝素也不利于钙的吸收。蛋白质摄入多高，增加肾小球滤过率，降低肾小管对钙的再吸收，使钙排出增加。（2）因谷物中的植酸、某些蔬菜（菠菜、苋菜、竹笋等）中的草酸、过多的膳食纤维不利于钙的吸收，多吃谷类食物、蔬菜和水果会影响钙的吸收，所以适量即可，故排除CD。（3）维生素D3促进小肠黏膜对钙吸收，原因在于运至小肠的1,25-二羟基维生素D3进入小肠黏膜细胞，并在该处诱发一种特异的钙结合蛋白的合成，这种蛋白质的作用是能把钙从刷状缘处主动转运，透过黏膜细胞进入血液循环。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b2a675_mUg9W4Z50A9",
+            "id": "op_900067d3902b22b1d_ojSx",
+            "content": "<p>常在户外晒太阳</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a675_mUg9W4Z50A9",
+            "id": "op_900067d3902b22b69_dLkb",
+            "content": "<p>经常做理疗（热敷）</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a675_mUg9W4Z50A9",
+            "id": "op_900067d3902b22bb3_qBof",
+            "content": "<p>多吃谷类食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a675_mUg9W4Z50A9",
+            "id": "op_900067d3902b22bfa_9C24",
+            "content": "<p>多吃蔬菜、水果</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "能促进钙吸收的措施是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b2a62e_E39lD4gm0A10",
+        "type": 0,
+        "sort": 9,
+        "content": "<p>蛋白质生物价的计算公式是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b22dc1_FrFb"
+          ]
+        ],
+        "analysis": "<p>生物价（BV）反映食物蛋白质消化吸收后，被机体利用的程度，最高值为100，计算公式为（储留氮÷吸收氮）×100.故选D。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b2a62e_E39lD4gm0A10",
+            "id": "op_900067d3902b22ce1_o9TM",
+            "content": "<p>生物价＝吸收氮×100%</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a62e_E39lD4gm0A10",
+            "id": "op_900067d3902b22d2e_16vz",
+            "content": "<p>生物价=食物氮-（粪便-粪代谢氮）</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a62e_E39lD4gm0A10",
+            "id": "op_900067d3902b22d78_PLAc",
+            "content": "<p>生物价=吸收氮-（尿氮-尿内源氮）</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a62e_E39lD4gm0A10",
+            "id": "op_900067d3902b22dc1_FrFb",
+            "content": "<p>生物价=(储留氮/吸收氮)x100</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "蛋白质生物价的计算公式是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b2a5e8_PAqGPWTl0A11",
+        "type": 0,
+        "sort": 10,
+        "content": "<p>硒在人体组织与器官中含量相对最低的是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b22f5b_70hj"
+          ]
+        ],
+        "analysis": "<p>成人体内硒总量在3~20 mg，广泛分布于人体各组织器官和体液中，肾中硒浓度最高，肝脏次之，血液中相对低些，脂肪组织中含量最低。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b2a5e8_PAqGPWTl0A11",
+            "id": "op_900067d3902b22e81_0QNc",
+            "content": "<p>肝脏</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a5e8_PAqGPWTl0A11",
+            "id": "op_900067d3902b22ecc_D1A3",
+            "content": "<p>胰脏</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a5e8_PAqGPWTl0A11",
+            "id": "op_900067d3902b22f14_AOoZ",
+            "content": "<p>肾脏</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a5e8_PAqGPWTl0A11",
+            "id": "op_900067d3902b22f5b_70hj",
+            "content": "<p>脂肪</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "硒在人体组织与器官中含量相对最低的是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b2a5a2_K0c36BWt0A12",
+        "type": 0,
+        "sort": 11,
+        "content": "<p>膳食蛋白质中条件必需氨基酸（）具有节约苯丙氨酸的作用</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b23046_zlrp"
+          ]
+        ],
+        "analysis": "<p>半胱氨酸和酪氨酸在体内可分别由蛋氨酸和苯丙氨酸转变而成，如果膳食中能直接提供这两种氨基酸，则人体对蛋氨酸和苯丙氨酸的需要量可分别减少30%和50%。所以半胱氨酸和酪氨酸称为条件必需氨基酸或半必需氨基酸。<br/>【口诀：半个鸡蛋烙张饼，半个(半胱氨酸)鸡蛋(蛋氨酸)，烙(酪氨酸)饼(苯丙氨酸)】</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b2a5a2_K0c36BWt0A12",
+            "id": "op_900067d3902b22ffb_tDPB",
+            "content": "<p>半胱氨酸</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a5a2_K0c36BWt0A12",
+            "id": "op_900067d3902b23046_zlrp",
+            "content": "<p>酪氨酸</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a5a2_K0c36BWt0A12",
+            "id": "op_900067d3902b2308e_vZav",
+            "content": "<p>丙氨酸</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a5a2_K0c36BWt0A12",
+            "id": "op_900067d3902b230d5_1lYk",
+            "content": "<p>丝氨酸</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "膳食蛋白质中条件必需氨基酸（）具有节约苯丙氨酸的作用",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b2a55d_7UNKxTwT0A13",
+        "type": 0,
+        "sort": 12,
+        "content": "<p>抑制土豆发芽采用（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b2327d_doh0"
+          ]
+        ],
+        "analysis": "<p>辐照保藏是利用放射性核素或低能加速器放出射线对食品进行辐射处理，达到长期保藏食品的目的。波长在200nm以下的电磁波均可用于辐照，主要用60Co和137Cs产生的γ射线以及电子加速器产生的电子束，使生物体内能引起分子和原子的激发和电离，杀灭微生物并影响产品内的生物化学过程，抑制发芽（土豆、洋葱等食品原料）、延缓生长和成熟（蘑菇及水果）。故选D。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b2a55d_7UNKxTwT0A13",
+            "id": "op_900067d3902b231a4_D5TX",
+            "content": "<p>腌渍保藏</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a55d_7UNKxTwT0A13",
+            "id": "op_900067d3902b231ee_injS",
+            "content": "<p>高温杀菌法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a55d_7UNKxTwT0A13",
+            "id": "op_900067d3902b23236_io5O",
+            "content": "<p>熏制法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a55d_7UNKxTwT0A13",
+            "id": "op_900067d3902b2327d_doh0",
+            "content": "<p>辐射保藏法</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "抑制土豆发芽采用（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b2a518_QumRusSb0A14",
+        "type": 0,
+        "sort": 13,
+        "content": "<p>和肉类相比较，鱼类中（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b23424_W98x"
+          ]
+        ],
+        "analysis": "<p>鱼类脂肪含量在1～10%，平均为5%左右，呈不均匀分布，主要存在于皮下和脏器周围，肌肉组织中含量甚少。鱼类脂肪多由不饱和脂肪酸组成，一般占60%以上，熔点较低，通常呈液态，消化率为95%左右。不饱和脂肪酸的碳链较长，其碳原子数14~22个，不饱和双键有1~6个，多为n-3系列。故选D。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b2a518_QumRusSb0A14",
+            "id": "op_900067d3902b2333f_IE1W",
+            "content": "<p>脂肪含量较高，且多为饱和脂肪酸</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a518_QumRusSb0A14",
+            "id": "op_900067d3902b2338c_XYse",
+            "content": "<p>脂肪含量较低，且多为饱和脂肪酸</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a518_QumRusSb0A14",
+            "id": "op_900067d3902b233da_vi65",
+            "content": "<p>脂肪含量较高，且多为不饱和脂肪酸</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a518_QumRusSb0A14",
+            "id": "op_900067d3902b23424_W98x",
+            "content": "<p>脂肪含量较低，且多为不饱和脂肪酸</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "和肉类相比较，鱼类中（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b2a4d2_UWQf7JpM0A15",
+        "type": 0,
+        "sort": 14,
+        "content": "<p>减少烹调油用量是指每天烹调油摄入量不宜超过（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b235c7_UZem"
+          ]
+        ],
+        "analysis": "<p>《中国居民膳食指南2022》平衡膳食宝塔共分5层，包含人们每天应吃的主要食物种类。宝塔各层位置和面积不同，在一定程度上反映出各类食物在膳食中的地位和应占的比重。谷薯类食物位居底层，每人每天应吃谷类200~300g（含全谷物和杂豆50~150g），薯类50~100g；蔬菜和水果占第二层，每天分别吃300~500g和200~350g；鱼、禽、肉、蛋等动物性食物位于第三层，每天应吃120~200g（水产品40~75g，畜、禽肉40~75g，蛋类40~50g）；奶类和豆类食物合占第四层，每天应吃奶类及奶制品300g和大豆及坚果类25~35g；第五层塔尖是油脂类和盐，油每天25~30g，盐每天不超过5g。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b2a4d2_UWQf7JpM0A15",
+            "id": "op_900067d3902b234ed_eKK1",
+            "content": "<p>60g~85g</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a4d2_UWQf7JpM0A15",
+            "id": "op_900067d3902b23539_xIk7",
+            "content": "<p>45g~60g</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a4d2_UWQf7JpM0A15",
+            "id": "op_900067d3902b23580_iF8M",
+            "content": "<p>30g~45g</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a4d2_UWQf7JpM0A15",
+            "id": "op_900067d3902b235c7_UZem",
+            "content": "<p>25g~30g</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "减少烹调油用量是指每天烹调油摄入量不宜超过（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b2a48b_WUm1EFgd0A16",
+        "type": 0,
+        "sort": 15,
+        "content": "<p>（）的人群的主要营养问题是营养缺乏病</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b236de_NVeC"
+          ]
+        ],
+        "analysis": "<p>（1）以动植物食物为主的平衡膳食结构：膳食中动物性食物与植物性食物比例比较适当。日本人的膳食可以作为该类型的代表。该类型膳食的特点是：能量能够满足人体需要，又不至过剩。蛋白质、脂肪和碳水化合物的供能比例合理。来自于植物性食物的膳食纤维和来自于动物性食物的营养素（如铁、钙等）均比较充足，同时动物脂肪又不高，有利于避免营养缺乏病和营养过剩性疾病，促进健康。此类膳食结构已经成为世界各国调整膳食结构的参考。（2）以植物性食物为主的膳食结构：膳食构成以植物性食物为主，动物性食物为辅。大多数发展中国家的膳食属此类型。其特点是：谷物食品消费量大，动物性食品消数量小。动物性蛋白质一般占蛋白质总量的10%~20%，植物性食物提供的能量占总能量90%。该类型的膳食能量基本可满足人体需要，但蛋白质、脂肪摄入量均低，主要来自动物性食物的营养素（如铁、钙、维生素A等）摄入不足。营养缺乏病是这些国家人群的主要营养问题。但从另一方面看，以植物性食物为主的膳食结构，膳食纤维充足、动物性脂肪较低，有利于冠心病和高脂血症的预防。（3）以动物性食物为主的膳食结构：这种膳食结构是多数欧美发达国家的典型膳食结构，属于营养过剩型的膳食。主要特点是提供高能量、高脂肪、高蛋白质而含有膳食纤较低。与植物性为主的膳食结构相比，营养过剩是此类膳食结构国家人群所面临的主要健康问题。（4）地中海膳食结构：该膳食结构的特点是居住在地中海地区的居民所特有的，意大利希腊可作为该种膳食结构的代表。故选B。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b2a48b_WUm1EFgd0A16",
+            "id": "op_900067d3902b23691_S3pB",
+            "content": "<p>以动植物食物为主的平衡膳食结构</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a48b_WUm1EFgd0A16",
+            "id": "op_900067d3902b236de_NVeC",
+            "content": "<p>以植物性食物为主的膳食结构</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a48b_WUm1EFgd0A16",
+            "id": "op_900067d3902b23729_VkZ7",
+            "content": "<p>以动物性食物为主的膳食结构</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a48b_WUm1EFgd0A16",
+            "id": "op_900067d3902b23773_zzDH",
+            "content": "<p>地中海膳食结构</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "（）的人群的主要营养问题是营养缺乏病",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b2a443_ARb9wL4L0A17",
+        "type": 0,
+        "sort": 16,
+        "content": "<p>下列关于孕期能量摄入量增加的说法正确的是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b238f2_LJoZ"
+          ]
+        ],
+        "analysis": "<p>(1）孕期合理摄取能量是成功妊娠的基础，与非孕相比，孕期的能量消耗还包括母体生殖器官及胎儿的生长发育，以及母体用于产后泌乳的脂肪储备。《中国居民膳食营养素参考摄入量》推荐孕早期能量需要量维持孕前水平，孕中、末期在非孕基础上分别增加250kal/d、400kcal/d。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b2a443_ARb9wL4L0A17",
+            "id": "op_900067d3902b2385d_dApn",
+            "content": "<p>从妊娠开始即应增加能量的摄入</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a443_ARb9wL4L0A17",
+            "id": "op_900067d3902b238a9_6fGV",
+            "content": "<p>从计划妊娠开始即应增加能量的摄入</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a443_ARb9wL4L0A17",
+            "id": "op_900067d3902b238f2_LJoZ",
+            "content": "<p>从妊娠中期开始增加能量的摄入</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a443_ARb9wL4L0A17",
+            "id": "op_900067d3902b23942_u1Kh",
+            "content": "<p>从妊娠晚期开始增加能量的摄入</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "下列关于孕期能量摄入量增加的说法正确的是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b2a3fd_Zx9EDtFK0A18",
+        "type": 0,
+        "sort": 17,
+        "content": "<p>婴儿膳食中碳水化合物的主要来源是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b23ade_zK3K"
+          ]
+        ],
+        "analysis": "<p>母乳是0-6个月婴儿营养的来源。母乳中的碳水化合物主要是乳糖。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b2a3fd_Zx9EDtFK0A18",
+            "id": "op_900067d3902b23a05_PAjk",
+            "content": "<p>糖原</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a3fd_Zx9EDtFK0A18",
+            "id": "op_900067d3902b23a4f_r4mC",
+            "content": "<p>葡糖</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a3fd_Zx9EDtFK0A18",
+            "id": "op_900067d3902b23a96_GMiL",
+            "content": "<p>淀粉</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a3fd_Zx9EDtFK0A18",
+            "id": "op_900067d3902b23ade_zK3K",
+            "content": "<p>乳糖</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "婴儿膳食中碳水化合物的主要来源是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b2a3b6_TFL0dgRd0A19",
+        "type": 0,
+        "sort": 18,
+        "content": "<p>下列哪种措施可安全有效地预防学龄前儿童维生素A缺乏（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b23b96_IHre"
+          ]
+        ],
+        "analysis": "<p>学龄前儿童可考虑每周摄入1次含维生素A丰富的动物肝脏，每天摄入一定量蛋黄、牛奶，或在医生指导下补充鱼肝油获得可直接利用的视黄醇，也可每日摄入一定量的深绿色或黄红色蔬菜补充维生素A原（胡萝卜素）。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b2a3b6_TFL0dgRd0A19",
+            "id": "op_900067d3902b23b96_IHre",
+            "content": "<p>每周进食1次猪肝，每天进食牛奶和鸡蛋</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a3b6_TFL0dgRd0A19",
+            "id": "op_900067d3902b23baf_O4Uw",
+            "content": "<p>每天补充大剂量鱼肝油</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a3b6_TFL0dgRd0A19",
+            "id": "op_900067d3902b23bfb_MuST",
+            "content": "<p>每周补充1次红黄色蔬菜</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a3b6_TFL0dgRd0A19",
+            "id": "op_900067d3902b23c44_3FVs",
+            "content": "<p>每天进食新鲜水果</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "下列哪种措施可安全有效地预防学龄前儿童维生素A缺乏（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b2a370_C6508N870A20",
+        "type": 0,
+        "sort": 19,
+        "content": "<p>下列关于老年人的蛋白质代谢的描述正确的是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b23d07_XHhM"
+          ]
+        ],
+        "analysis": "<p>（1）老年期的代谢功能降低：①合成代谢降低，分解代谢增高，尤其是蛋白质的分解代谢大于合成代谢，致器官、肌肉细胞及多种蛋白类酶的合成降低，而导致器官、肌肉及物质代谢功能下降，体成分发生改变。很容易发生负氮平衡。②基础代谢降低。P269（2）由于体内细胞衰亡和体内各种代谢不可避免丢失蛋白质，以及随机体老化，体内分解代谢的加强，氮的负平衡就难以避免，若再加上蛋白质摄入不足，组织器官蛋白质合成代谢与更新就会受到更大影响，老年人因种种原因，使摄入的蛋白质的质与量较难满足需求，更加重了组织器官的衰老。故选A.</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b2a370_C6508N870A20",
+            "id": "op_900067d3902b23d07_XHhM",
+            "content": "<p>易发生负氮平衡</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a370_C6508N870A20",
+            "id": "op_900067d3902b23d54_CqHi",
+            "content": "<p>处于零氮平衡</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a370_C6508N870A20",
+            "id": "op_900067d3902b23d9e_gUbL",
+            "content": "<p>易发生正氮平衡</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a370_C6508N870A20",
+            "id": "op_900067d3902b23de9_U4fb",
+            "content": "<p>老年人体内蛋白质合成与分解没有太大变化</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "下列关于老年人的蛋白质代谢的描述正确的是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b2a32b_s7lo2Ics0A21",
+        "type": 0,
+        "sort": 20,
+        "content": "<p>为预防高血压的发生，食盐的摄入量应控制在（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b23f4d_ptWy"
+          ]
+        ],
+        "analysis": "<p>《中国居民膳食指南》推荐每天食盐摄入量不超过5g。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b2a32b_s7lo2Ics0A21",
+            "id": "op_900067d3902b23eb5_RHUu",
+            "content": "<p>每天8g</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a32b_s7lo2Ics0A21",
+            "id": "op_900067d3902b23f03_eOCN",
+            "content": "<p>每天7g</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a32b_s7lo2Ics0A21",
+            "id": "op_900067d3902b23f4d_ptWy",
+            "content": "<p>每天5g</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a32b_s7lo2Ics0A21",
+            "id": "op_900067d3902b23f95_J6Xg",
+            "content": "<p>每天6g</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "为预防高血压的发生，食盐的摄入量应控制在（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b2a2e6_xafCdeCo0A22",
+        "type": 0,
+        "sort": 21,
+        "content": "<p>（）是开展社区营养工作的基本场所</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b240f7_FKYV"
+          ]
+        ],
+        "analysis": "<p>要促使社区个人和家庭有意识地关注营养问题，主动参与项目，包括讨论计划、项目实施及评价等过程。社区是开展社区营养工作的基本场所，社区的基层组织（居委会或村委会）是社区动员的主要对象。家庭是组成社区的基本细胞，利用家庭内的血缘关系和家庭中不同角色成员，使社区营养工作的参与更有操作性和现实性。故选C</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b2a2e6_xafCdeCo0A22",
+            "id": "op_900067d3902b24058_veHL",
+            "content": "<p>诊所</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a2e6_xafCdeCo0A22",
+            "id": "op_900067d3902b240ab_VaiJ",
+            "content": "<p>居委会</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a2e6_xafCdeCo0A22",
+            "id": "op_900067d3902b240f7_FKYV",
+            "content": "<p>社区</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a2e6_xafCdeCo0A22",
+            "id": "op_900067d3902b24141_6KVP",
+            "content": "<p>家庭</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "（）是开展社区营养工作的基本场所",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b2a2a0_WrKR1Tn60A23",
+        "type": 0,
+        "sort": 22,
+        "content": "<p>下列哪项属于社会主义道德的首要规范（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b24235_HqoA"
+          ]
+        ],
+        "analysis": "<p>社会主义职业道德的基本规范包括爱岗敬业、诚实守信、办事公道、服务群众、奉献社会。故选A。<br/>社会主义职业道德的基本规范（1）爱岗敬业。爱岗敬业是为人民服务和集体主义精神的具体体现，是社会主义职业道德一切基本规范的基础。2）诚实守信。诚实，就是忠诚老实，不讲假话。诚实的人能忠实于事物的本来面目，不歪曲、不篡改事实，同时也不隐瞒自己的真是思想，光明磊落、言语真切，处事实在。诚实的人反对投机取巧，趋炎附势，弄虚作假，口是心非。守信，就是信守承诺，说话算数，讲信誉，重信用，履行自己应承担的义务。（3）办事公道是指从业人员在办事情处理问题时，要站在公正的立场上，按照同一标准和同一原则办事的职业道德规范。（4）服务群众。服务群众是为人民服务精神的集中表现。（5）奉献社会。奉献社会是全心全意为社会作贡献，是为人民服务精神的最高体现。故选A。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b2a2a0_WrKR1Tn60A23",
+            "id": "op_900067d3902b24235_HqoA",
+            "content": "<p>爱岗敬业</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a2a0_WrKR1Tn60A23",
+            "id": "op_900067d3902b24285_Omig",
+            "content": "<p>职业道德</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a2a0_WrKR1Tn60A23",
+            "id": "op_900067d3902b242d1_NFlG",
+            "content": "<p>实用主义</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a2a0_WrKR1Tn60A23",
+            "id": "op_900067d3902b2431c_AIWm",
+            "content": "<p>个人利益为先</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "下列哪项属于社会主义道德的首要规范（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b2a25a_m3TW94GG0A24",
+        "type": 0,
+        "sort": 23,
+        "content": "<p>在某食堂的调查中，早餐有40名员工进餐、午餐有50名、晚餐有30名，三餐的能量分配比例为早餐30%、午餐40%、晚餐30%，则总人日数为（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b2445c_AnQH"
+          ]
+        ],
+        "analysis": "<p>人日数=早餐餐次总数×早餐餐次比+中餐餐次总数x中餐餐次比+晚餐餐次总数×晚餐餐次比=40×30%+50×40%+30×30%=41</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b2a25a_m3TW94GG0A24",
+            "id": "op_900067d3902b2440f_9G7E",
+            "content": "<p>40</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a25a_m3TW94GG0A24",
+            "id": "op_900067d3902b2445c_AnQH",
+            "content": "<p>41</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a25a_m3TW94GG0A24",
+            "id": "op_900067d3902b244a5_MTu1",
+            "content": "<p>43</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a25a_m3TW94GG0A24",
+            "id": "op_900067d3902b244ef_kXTa",
+            "content": "<p>45</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "在某食堂的调查中，早餐有40名员工进餐、午餐有50名、晚餐有30名，三餐的能量分配比例为早餐30%、午餐40%、晚餐30%，则总人日数为（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b2a215_vfUJRg3T0A25",
+        "type": 0,
+        "sort": 24,
+        "content": "<p>膳食调查报告主体内容不包括（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b2464f_DIE0"
+          ]
+        ],
+        "analysis": "<p>膳食调查是调查目标人群一定内通过膳食所摄取的能量和各种营养素的数量和质量，以此来评定该调查对象正常营养需要能得到满足的程度。膳食调查报告的主体内容应包括：（1）居民食物摄入状况；（2）居民膳食能量和主要营养素摄入状况；（3）居民能量、蛋白质、脂肪的来源；（4）居民膳食结构状况与膳食指南比较。故选C。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b2a215_vfUJRg3T0A25",
+            "id": "op_900067d3902b245b5_9WoJ",
+            "content": "<p>居民食物摄入状况</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a215_vfUJRg3T0A25",
+            "id": "op_900067d3902b24603_XyBa",
+            "content": "<p>居民能量和主要营养素摄入状况</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a215_vfUJRg3T0A25",
+            "id": "op_900067d3902b2464f_DIE0",
+            "content": "<p>居民的体格状况</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a215_vfUJRg3T0A25",
+            "id": "op_900067d3902b2469a_6shH",
+            "content": "<p>居民膳食结构的评价</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "膳食调查报告主体内容不包括（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b2a1d0_eIssnrZJ0A26",
+        "type": 0,
+        "sort": 25,
+        "content": "<p>膳食结构评价的依据是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b24844_IuwL"
+          ]
+        ],
+        "analysis": "<p>膳食结构评价的依据是《平衡膳食宝塔》。评价方法是根据24h膳食调查结果将食物按9类进行分类，统计各类食物的摄入总量。将调查对象的劳动强度按低、中、高的不同水平与《平衡膳食宝塔》建议的不同能量膳食的各类食物参考摄入量进行比较，分析判断各类食物摄入量是否满足人体需要。故选D。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b2a1d0_eIssnrZJ0A26",
+            "id": "op_900067d3902b24762_9eiy",
+            "content": "<p>中国居民膳食营养素参考摄入量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a1d0_eIssnrZJ0A26",
+            "id": "op_900067d3902b247af_Xgzh",
+            "content": "<p>健康人群的膳食模式</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a1d0_eIssnrZJ0A26",
+            "id": "op_900067d3902b247fa_SSQ5",
+            "content": "<p>地中海膳食模式</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a1d0_eIssnrZJ0A26",
+            "id": "op_900067d3902b24844_IuwL",
+            "content": "<p>中国居民平衡膳食宝塔</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "膳食结构评价的依据是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b2a18b_gGObMtr30A27",
+        "type": 0,
+        "sort": 26,
+        "content": "<p>记账法的优点为（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b249a8_gk2O"
+          ]
+        ],
+        "analysis": "<p>记账法的操作较简单，费用低，所需人力少，适用于大样本膳食调查，且易于为膳食管理人员掌握，使调查单位能定期地自行调查计算，并可作为改善膳食质量的参考。适合于家庭调查，也适合于幼儿园、中小学校或部队的调查。缺点是调查结果只能得到全家或集体中人均的膳食摄入量，难以分析个体膳食摄入情况。故选C。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b2a18b_gGObMtr30A27",
+            "id": "op_900067d3902b24911_HBNt",
+            "content": "<p>较称重法更为精确</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a18b_gGObMtr30A27",
+            "id": "op_900067d3902b2495e_1zzI",
+            "content": "<p>只能得到人均摄入量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a18b_gGObMtr30A27",
+            "id": "op_900067d3902b249a8_gk2O",
+            "content": "<p>可调查长时期的膳食摄入</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a18b_gGObMtr30A27",
+            "id": "op_900067d3902b249f3_rpNP",
+            "content": "<p>能分析个人膳食摄入状况</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "记账法的优点为（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b2a146_tJtcMLd70A28",
+        "type": 0,
+        "sort": 27,
+        "content": "<p>通过标准化使体格测量的精确度和准确度尽量接近</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b24b53_ynt2"
+          ]
+        ],
+        "analysis": "<p>体格测量工作可以进行标准化，通过标准化使体格测量的精确度和准确度均尽量接近真值。真值又叫真实值，是最能反映被测个体体格的值。故选C</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b2a146_tJtcMLd70A28",
+            "id": "op_900067d3902b24aba_16lM",
+            "content": "<p>估计值</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a146_tJtcMLd70A28",
+            "id": "op_900067d3902b24b09_B8Ap",
+            "content": "<p>计算值</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a146_tJtcMLd70A28",
+            "id": "op_900067d3902b24b53_ynt2",
+            "content": "<p>真值</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a146_tJtcMLd70A28",
+            "id": "op_900067d3902b24b9d_UJvH",
+            "content": "<p>国际标准值</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "通过标准化使体格测量的精确度和准确度尽量接近",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b2a101_Lf9D5CwV0A29",
+        "type": 0,
+        "sort": 28,
+        "content": "<p>下列不是WHO推荐选用皮褶厚度的测量点为（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b24c5d_hjlV"
+          ]
+        ],
+        "analysis": "<p>皮褶厚度是衡量个体营养状况和肥胖程度的较好指标，主要表示皮下脂肪厚度，可间接评价人体肥胖与否。WHO推荐选用肩胛下角、肱三头肌和脐旁三个测量点；瘦、中等和肥胖的界限，男性分别为小于10mm、10-40mm和大于40mm，女性分别为小于20mm,20-50mm和大于50mm.故选A。<br/>【口诀：宫崎骏，谐音肱三头肌、脐旁、肩胛下角】</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b2a101_Lf9D5CwV0A29",
+            "id": "op_900067d3902b24c5d_hjlV",
+            "content": "<p>肩峰</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a101_Lf9D5CwV0A29",
+            "id": "op_900067d3902b24cab_Fruk",
+            "content": "<p>肩胛下角</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a101_Lf9D5CwV0A29",
+            "id": "op_900067d3902b24cf5_13ck",
+            "content": "<p>肱三头肌</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a101_Lf9D5CwV0A29",
+            "id": "op_900067d3902b24d3f_o4U5",
+            "content": "<p>脐旁</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "下列不是WHO推荐选用皮褶厚度的测量点为（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b2a0bd_WTs7AHQ70A30",
+        "type": 0,
+        "sort": 29,
+        "content": "<p>科普文章的准确性不包括（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b24e59_xabp"
+          ]
+        ],
+        "analysis": "<p>科普文章的准确性包括（1）概念要准。有一篇文章写一名乡村医生对骨折复位完好率达100%，事实上从他当医生起，只为两名骨折患者做过复位处理，充其量，也只能是2/2，2/2在数学中可以化为100%，但在科学中是不行的。实验方法一定要科学合理，抽样方法等也要如此，得出来的结果要实事求是，不能滥用率的概念。（2）数据要准。这方面不准确产生的后果将更严重。例如，乘晕宁是用来防治晕车、晕船的药物，常用量是每次50mg，每4h服1次。如果数据不准确，把50写成5，那么就达不到预期的防治效果；如果把50写成500，则有可能引起不良反应，发生呕吐、眩晕，甚至昏迷。<br/>（3）事实要准。有些作者在创作时不注意弄清准确的事实，凭想象估计个大概，往往会产生误导。（4）语言要准。例如寒战、颤抖、抽搐都含有四肢不由自主运动的意思，但语意轻重不同，表达意思也不一样。使用准确的语言，除应有文学语言修养外，还应注意专业术语。特别是在把较难懂的医学术语改写为通俗的词时，一定要注意不能望文生义，滥造词语，更不能想当然地信手捡一词来替代。不能简化的词语不要硬性简化。故选B。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b2a0bd_WTs7AHQ70A30",
+            "id": "op_900067d3902b24e0c_Ny6T",
+            "content": "<p>概念准确</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a0bd_WTs7AHQ70A30",
+            "id": "op_900067d3902b24e59_xabp",
+            "content": "<p>字数准确</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a0bd_WTs7AHQ70A30",
+            "id": "op_900067d3902b24ea6_dWCk",
+            "content": "<p>数据准确</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a0bd_WTs7AHQ70A30",
+            "id": "op_900067d3902b24eef_July",
+            "content": "<p>事实准确</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "科普文章的准确性不包括（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b2a075_7YSUuk3B0A31",
+        "type": 0,
+        "sort": 30,
+        "content": "<p>为使面食中的营养素少受损失，下列做法不正确的是</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b250e3_Xkg8"
+          ]
+        ],
+        "analysis": "<p>（1）煮面条时可以使一些水溶性维生素及矿物质溶于水中，连汤一起喝可以减少营养素损失。（2）高温油炸会使所有营养素都有不同程度的破坏，使蛋白质严重变性，同时油脂热聚合物和过氧化脂质含量升高，产生丙烯醛。油炸食品时应降低油温，控制在170~200℃，避免陈油反复使用。（2）烙饼时，缩短所用时间可以降低营养素的损失率。（4）碱会破坏蛋白质、维生素等多种营养素，在制作面食等烹调过程中，最好避免用碱（苏打）。故选D。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b2a075_7YSUuk3B0A31",
+            "id": "op_900067d3902b24fe5_jSrB",
+            "content": "<p>吃面条时连汤一起喝</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a075_7YSUuk3B0A31",
+            "id": "op_900067d3902b25033_GHhR",
+            "content": "<p>做油炸食品时，油温不宜过高</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a075_7YSUuk3B0A31",
+            "id": "op_900067d3902b25089_Ux4b",
+            "content": "<p>烙饼时，缩短所用时间</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a075_7YSUuk3B0A31",
+            "id": "op_900067d3902b250e3_Xkg8",
+            "content": "<p>煮大米时，在大米中加碱</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "为使面食中的营养素少受损失，下列做法不正确的是",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b2a030_zfqyGmhb0A32",
+        "type": 0,
+        "sort": 31,
+        "content": "<p>有“哈喇”味是（）特有的气味</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b2520a_YwPs"
+          ]
+        ],
+        "analysis": "<p>脂肪酸败所特有的刺激性的“哈喇”味、脂肪变黄等，是鉴定油脂酸败较好的感官指标。故选B。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b2a030_zfqyGmhb0A32",
+            "id": "op_900067d3902b251ba_fsu9",
+            "content": "<p>蛋白质变质</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a030_zfqyGmhb0A32",
+            "id": "op_900067d3902b2520a_YwPs",
+            "content": "<p>脂肪酸败</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a030_zfqyGmhb0A32",
+            "id": "op_900067d3902b25256_pN1q",
+            "content": "<p>碳水化合物变质</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2a030_zfqyGmhb0A32",
+            "id": "op_900067d3902b252a2_UhJM",
+            "content": "<p>蔬菜腐烂</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "有“哈喇”味是（）特有的气味",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b29fe9_19kbOHrD0A33",
+        "type": 0,
+        "sort": 32,
+        "content": "<p>下列烹调方法中，肉中维生素损失最少的是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b25402_27d3"
+          ]
+        ],
+        "analysis": "<p>煎、炸、炒相比，炒比较好。（1）红烧、清炖时，水溶性维生素和矿物质溶于汤内，部分维生素遭到破坏。（2）菜不但要做熟，而且加热时间要短，烹调时尽量采用旺火急炒的方法。原料通过旺火急炒，能缩短菜肴成熟时间，从而降低营养素的损失率。猪肉切成丝，用旺火急炒，其维生素B1的损失率只有13%，而切成块用慢火炖，维生素损失率则达到65%。故选C。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b29fe9_19kbOHrD0A33",
+            "id": "op_900067d3902b2536c_9gPe",
+            "content": "<p>红烧</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29fe9_19kbOHrD0A33",
+            "id": "op_900067d3902b253b8_BIig",
+            "content": "<p>清炖</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29fe9_19kbOHrD0A33",
+            "id": "op_900067d3902b25402_27d3",
+            "content": "<p>爆炒</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29fe9_19kbOHrD0A33",
+            "id": "op_900067d3902b2544b_qfPx",
+            "content": "<p>煎炸</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "下列烹调方法中，肉中维生素损失最少的是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b29fa4_0KFfq3lB0A34",
+        "type": 0,
+        "sort": 33,
+        "content": "<p>关于学龄前儿童/幼儿儿童膳食碳水化合物的特点不正确的是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b255b5_mst5"
+          ]
+        ],
+        "analysis": "<p>学龄前儿童的膳食基本完成了从以奶和奶制品为主到以谷类为主的过渡，谷类所含有的丰富碳水化合物是其能量的主要来源。但不宜食用过多的糖和甜食，而应以含有复杂碳水化合物的谷类为主，如大米、面粉及红豆、绿豆等各种豆类。适量的膳食纤维是学龄前儿童肠道所必需的。全麦面包、麦片粥、蔬菜、水果是膳食纤维的主要来源。但过量的膳食纤维在肠道易膨胀，引起肠胃胀气、不适或腹泻，影响食欲和营养素的吸收。膳食纤维的来源包括谷类、豆类、水果和蔬菜。故C。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b29fa4_0KFfq3lB0A34",
+            "id": "op_900067d3902b2551b_9GHY",
+            "content": "<p>从以奶和奶制品为主到以谷类主的过渡</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29fa4_0KFfq3lB0A34",
+            "id": "op_900067d3902b25569_Om2v",
+            "content": "<p>不宜用过多的糖和甜食</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29fa4_0KFfq3lB0A34",
+            "id": "op_900067d3902b255b5_mst5",
+            "content": "<p>不应以含有复杂碳水化合物的谷物为主</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29fa4_0KFfq3lB0A34",
+            "id": "op_900067d3902b25600_B98q",
+            "content": "<p>适量的膳食纤维</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "关于学龄前儿童/幼儿儿童膳食碳水化合物的特点不正确的是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b29f5f_eDBYnBpH0A35",
+        "type": 0,
+        "sort": 34,
+        "content": "<p>儿童是对碘缺乏敏感的人群，除必需使用含碘强化盐外，还建议经常安排（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b256ef_jQKP"
+          ]
+        ],
+        "analysis": "<p>儿童是对缺碘敏感的人群。为减少因碘缺乏导致的儿童生长发育障碍，《中国居民膳食营养素参考摄入量》提出学龄前儿童碘的RNI为90ug/天。含碘较高的食物主要是海产品，如海带、紫菜、海鱼、虾、贝类。为保证这一摄入水平，除必须使用碘强化食盐烹调食物外，还建议每周膳食至少安排1次海产品。故A。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b29f5f_eDBYnBpH0A35",
+            "id": "op_900067d3902b256ef_jQKP",
+            "content": "<p>海产品</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29f5f_eDBYnBpH0A35",
+            "id": "op_900067d3902b25746_RPM4",
+            "content": "<p>淡水鱼</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29f5f_eDBYnBpH0A35",
+            "id": "op_900067d3902b25792_jPPA",
+            "content": "<p>奶类</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29f5f_eDBYnBpH0A35",
+            "id": "op_900067d3902b257db_dlaV",
+            "content": "<p>豆类</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "儿童是对碘缺乏敏感的人群，除必需使用含碘强化盐外，还建议经常安排（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b29f1a_XwKryKsG0A36",
+        "type": 0,
+        "sort": 35,
+        "content": "<p>儿童生长发育迟缓，食欲减退或有异食癖，最可能缺乏的营养素是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b25946_6IOy"
+          ]
+        ],
+        "analysis": "<p>锌缺乏表现：①生长发育障碍（包括骨骼、内脏器官和脑的生长发育。孕期严重锌缺乏可导致胎儿侏儒症）。②性发育障碍与性功能低下；③味觉及嗅觉障碍（异食癖和食欲缺乏）。④皮肤表现：（面色苍白，具有明显贫血面貌）⑤其他危害：如伤口愈合不良、神经精神障碍、免疫功能减退、胎儿生长障碍。故选C。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b29f1a_XwKryKsG0A36",
+            "id": "op_900067d3902b258ae_TeLn",
+            "content": "<p>蛋白质和热能两种</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29f1a_XwKryKsG0A36",
+            "id": "op_900067d3902b258fb_bXmu",
+            "content": "<p>钙和维生素D</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29f1a_XwKryKsG0A36",
+            "id": "op_900067d3902b25946_6IOy",
+            "content": "<p>锌</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29f1a_XwKryKsG0A36",
+            "id": "op_900067d3902b25990_KNz1",
+            "content": "<p>维生素A</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "儿童生长发育迟缓，食欲减退或有异食癖，最可能缺乏的营养素是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b29ed5_7Yw9mglB0A37",
+        "type": 0,
+        "sort": 36,
+        "content": "<p>学龄前儿童以一日“三餐两点”制为宜，最主要原因是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b25a5a_qa0V"
+          ]
+        ],
+        "analysis": "<p>学龄前儿童营养需要特点：（1）儿童时期生长发育快，活泼好动，但胃的容量小，容易饥饿。所以能量需要量比成人高，并应适当增加餐次以适应学龄前儿童的消化能力。因此，学龄前儿童以一日三餐两点制为宜。各餐营养素和能量适宜分配，早、中、晚正餐之间加适量点心。既保证营养需要，又不增加胃肠道过多的负担。（2）儿童需要的蛋白质较多，不但需要蛋白质来补充消耗，还需要用来增长和构成组织，并且应注意择优质蛋白质和摄入足够的能量以保证蛋白质能在体内被有效利用。（3）生长发育期的儿童需要充足的矿物质及维生素，尤其是钙、锌和维生素A。这三种营养素对儿童的生长发育尤其重要，多食用奶制品、海产品和肝脏，可以提高这些营养素的摄入量。故选A</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b29ed5_7Yw9mglB0A37",
+            "id": "op_900067d3902b25a5a_qa0V",
+            "content": "<p>胃的容量小</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29ed5_7Yw9mglB0A37",
+            "id": "op_900067d3902b25aa8_Wyt6",
+            "content": "<p>肝脏中糖原储存量小</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29ed5_7Yw9mglB0A37",
+            "id": "op_900067d3902b25b0f_FkdT",
+            "content": "<p>增加胃张力</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29ed5_7Yw9mglB0A37",
+            "id": "op_900067d3902b25b61_DVT8",
+            "content": "<p>活泼好动，容易饥饿</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "学龄前儿童以一日“三餐两点”制为宜，最主要原因是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b29e87_yMjAd2xb0A38",
+        "type": 0,
+        "sort": 37,
+        "content": "<p>大豆中含有的亚油酸可以在体内合成（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b25cee_pXrT"
+          ]
+        ],
+        "analysis": "<p>亚油酸及其代谢产物γ-亚麻酸及花生四烯酸（ARA）是n-6系多不饱和脂肪酸的主要成分，α-亚麻酸及其代谢产物二十碳五烯酸（EPA）和二十二碳六烯酸（DHA）是n-3系多不饱和脂肪酸的主要成分，这些脂肪酸对婴儿神经、智力及认知功能发育有促进作用。故选C。<br/>【口诀：麻辣花生，富得流油。富得流(n-6)油(亚油酸)，麻(γ-亚麻酸)辣花生(花生四烯酸ARA)富得流油】<br/>【口诀：亚军之后是第三。亚(α-亚麻酸)军之后是第三(n-3)】<br/>【口诀：博士考试排前三。EPA、DHA→提取PHD博士，博士（EPA、DHA）考试排前三(n-3)】</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b29e87_yMjAd2xb0A38",
+            "id": "op_900067d3902b25c43_a8N0",
+            "content": "<p>卵磷脂</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29e87_yMjAd2xb0A38",
+            "id": "op_900067d3902b25ca2_6bvI",
+            "content": "<p>EPA</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29e87_yMjAd2xb0A38",
+            "id": "op_900067d3902b25cee_pXrT",
+            "content": "<p>花生四烯酸</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29e87_yMjAd2xb0A38",
+            "id": "op_900067d3902b25d39_J8Q2",
+            "content": "<p>DHA</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "大豆中含有的亚油酸可以在体内合成（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b29e42_TI2CbitX0A39",
+        "type": 0,
+        "sort": 38,
+        "content": "<p>一般来说，一日三餐餐次能量分配上平均应为（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b25efa_EZQT"
+          ]
+        ],
+        "analysis": "<p>我国多数地区居民习惯于一天吃三餐，三餐食物的分配及间隔时间应与作息时间和劳动状况相匹配，一般早餐30%，中餐和晚餐各占30-40%为宜，特殊情况课适当调整，可一日四餐或者五餐。<br/>合理分配一日三餐的食物量。通常以能量作为分配一日三餐进食量的标准。早餐提供的能量应占全天总能量的25%~30%，午餐占30%~40%,晚餐占30%~35%。每人每天摄入的能量应根据职业、劳动强度和生活习惯进行相应调整，中、高身体活动水平者应分别比低身体活动水平者每天多摄入300kcal、800kcal的能量。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b29e42_TI2CbitX0A39",
+            "id": "op_900067d3902b25e17_15dk",
+            "content": "<p>10%~20%,60%,30%~35%</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29e42_TI2CbitX0A39",
+            "id": "op_900067d3902b25e66_nlyP",
+            "content": "<p>20%~25%,30%~35%,30%~35%</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29e42_TI2CbitX0A39",
+            "id": "op_900067d3902b25eb1_XlYS",
+            "content": "<p>20%~30%,40%~50%,20%~30%</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29e42_TI2CbitX0A39",
+            "id": "op_900067d3902b25efa_EZQT",
+            "content": "<p>25%~30%,30%~40%,30%~35%</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "一般来说，一日三餐餐次能量分配上平均应为（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b29dfd_qN6BUJsr0A40",
+        "type": 0,
+        "sort": 39,
+        "content": "<p>对食谱进行调整，是指根据（）调整</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b260af_e5wM"
+          ]
+        ],
+        "analysis": "<p>对食谱进行营养评价是一个分析、调整和更合理化的过程。评价该食谱能否满足其营养需求，并发现某些营养素的缺乏，以便及时进行调整和纠正是其主要目的。故D。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b29dfd_qN6BUJsr0A40",
+            "id": "op_900067d3902b25fcb_5Wqr",
+            "content": "<p>食谱的设计目标</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29dfd_qN6BUJsr0A40",
+            "id": "op_900067d3902b2601a_20H3",
+            "content": "<p>食谱的价格问题</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29dfd_qN6BUJsr0A40",
+            "id": "op_900067d3902b26065_9Cgt",
+            "content": "<p>食谱的口味</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29dfd_qN6BUJsr0A40",
+            "id": "op_900067d3902b260af_e5wM",
+            "content": "<p>食谱评价中发现的营养问题</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "对食谱进行调整，是指根据（）调整",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b29db8_yWk0VTPP0A41",
+        "type": 0,
+        "sort": 40,
+        "content": "<p>赖氨酸在（）中含量较高</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b2626a_r46x"
+          ]
+        ],
+        "analysis": "<p>不同食物来源得蛋白质的营养价值不同，取决于该蛋白质中必需氨基酸的含量与比值。玉米、面粉、小米、大米的蛋白质中赖氨酸含量较低，蛋氨酸相对较高；而大豆中的蛋白质恰恰相反，混合食用时赖氨酸和蛋氨酸两者可相互补充；若在植物性食物的基础上再添加少量动物性食物，蛋白质的生物价还会提高。故选B。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b29db8_yWk0VTPP0A41",
+            "id": "op_900067d3902b26171_kv9q",
+            "content": "<p>面粉</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29db8_yWk0VTPP0A41",
+            "id": "op_900067d3902b261bf_X8WK",
+            "content": "<p>大米</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29db8_yWk0VTPP0A41",
+            "id": "op_900067d3902b26213_tu6n",
+            "content": "<p>鸡蛋/牛奶</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29db8_yWk0VTPP0A41",
+            "id": "op_900067d3902b2626a_r46x",
+            "content": "<p>牛肉</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "赖氨酸在（）中含量较高",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b29d6b_d51UVt2P0A42",
+        "type": 0,
+        "sort": 41,
+        "content": "<p>如果当地的食物供应以大米、面粉为主，为了提高食物的蛋白质生物价，应在配餐中注意补充（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b263a1_Ba68"
+          ]
+        ],
+        "analysis": "<p>不同食物来源得蛋白质的营养价值不同，取决于该蛋白质中必需氨基酸的含量与比值。玉米、面粉、小米、大米的蛋白质中赖氨酸含量较低，蛋氨酸相对较高；而大豆中的蛋白质恰恰相反，混合食用时赖氨酸和蛋氨酸两者可相互补充；若在植物性食物的基础上再添加少量动物性食物，蛋白质的生物价还会提高。故选B。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b29d6b_d51UVt2P0A42",
+            "id": "op_900067d3902b2634b_ALmI",
+            "content": "<p>赤小豆</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29d6b_d51UVt2P0A42",
+            "id": "op_900067d3902b263a1_Ba68",
+            "content": "<p>大豆</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29d6b_d51UVt2P0A42",
+            "id": "op_900067d3902b263ec_pOI5",
+            "content": "<p>芝麻</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29d6b_d51UVt2P0A42",
+            "id": "op_900067d3902b26441_WiaP",
+            "content": "<p>玉米</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "如果当地的食物供应以大米、面粉为主，为了提高食物的蛋白质生物价，应在配餐中注意补充（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b29d2a_6DMICczU0A43",
+        "type": 0,
+        "sort": 42,
+        "content": "<p>居民营养健康信息调查表编制的准备工作不包括（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b265fa_Ew4U"
+          ]
+        ],
+        "analysis": "<p>居民营养健康信息调查表编制<br/>_x000b_1、工作准备：(1)确定调查主题(2)确定变量(3)探索性工作；<br/>_x000b_2、工作程序：(1)确定表头(2)设计封面信(3)确定调查变量和分类(4)设计调查表初稿(5)修订调查表(6)调查表格式设计；<br/>_x000b_3、注意事项</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b29d2a_6DMICczU0A43",
+            "id": "op_900067d3902b2650c_s3Pu",
+            "content": "<p>确定调查主题</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29d2a_6DMICczU0A43",
+            "id": "op_900067d3902b2655c_lIm0",
+            "content": "<p>确定变量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29d2a_6DMICczU0A43",
+            "id": "op_900067d3902b265a9_bjH0",
+            "content": "<p>探索性工作</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29d2a_6DMICczU0A43",
+            "id": "op_900067d3902b265fa_Ew4U",
+            "content": "<p>调查表修订</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "居民营养健康信息调查表编制的准备工作不包括（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b29ce7_lp0LY02p0A44",
+        "type": 0,
+        "sort": 43,
+        "content": "<p>常见的社区营养问题有（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b267b1_D9HJ"
+          ]
+        ],
+        "analysis": "<p>社区常见的营养问包括：（1）营养不良：①营养缺乏病：由于营养素摄入不足所导致的疾病，目前世界上流行的四大营养缺乏病是蛋白质-能量营养不良、缺铁性贫血、碘缺乏病、维生素A缺乏病。②营养过剩性疾病：由于营养素摄入过多所产生的疾病。如肥胖症、血脂异常、冠心病、糖尿病等。（2）铁缺乏和缺铁性贫血。（3）钙与维生素D缺乏症。（4）锌缺乏。（5）维生素A缺乏。（6）超重和肥胖。（7）骨质疏松症。（8）其他与营养有关的慢性疾病。故选D。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b29ce7_lp0LY02p0A44",
+            "id": "op_900067d3902b266ce_PkH5",
+            "content": "<p>营养不良</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29ce7_lp0LY02p0A44",
+            "id": "op_900067d3902b2671b_HoSt",
+            "content": "<p>铁缺乏和缺铁性贫血</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29ce7_lp0LY02p0A44",
+            "id": "op_900067d3902b26767_4gKX",
+            "content": "<p>超重和肥胖</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29ce7_lp0LY02p0A44",
+            "id": "op_900067d3902b267b1_D9HJ",
+            "content": "<p>以上均是</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "常见的社区营养问题有（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b29ca5_iUaEh0eP0A45",
+        "type": 0,
+        "sort": 44,
+        "content": "<p>营养干预的步骤是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b26944_ayfU"
+          ]
+        ],
+        "analysis": "<p>营养干预的步骤包括：（1）社区诊断：通过社区咨询、收集现有资料、专小组讨论和深度访谈等定性研究方法以及问卷调查等收集社区资料并进行分析，了解需要优先解决的卫生问、健康问、资源问等，了解干预的可行性和障碍、主要策略以及如何开始等。（2）制定目标：①总目标：即总的长期目标。②分目标：通过一定时间干预能达到的可测的目标。应包括5个W（When,Where,Who,What,How much），即何时、何地、对谁、达到什么变化、变化多少。（3）确定目标人群：①一级目标人群：指建议健康行为改变的实施对象，即受影响最大或处于该营养问的高危人群。②二级目标人群：指对一级目标人群有重要影响（如能激发、教育、支持和加强一级目标人群的信念和行为）的人，如卫生保健人员、家庭成员等。③三级目标人群：包括决策者、领导、提供资助者等。分类列出目标人群，包括年龄分类、职业分类、经济水平、民族、文化程度、居住情况等。（4）营养干预计划和选择：择适当的干预措施是解决营养问的先决条件，应针对社区不同的营养问，采取不同的营养干预措施。由于受人力、物力等许多条件的限制，择的干预措施不宜过多，一般只需择主要的干预措施。故C。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b29ca5_iUaEh0eP0A45",
+            "id": "op_900067d3902b268a8_ZYR0",
+            "content": "<p>制定目标，社区诊断，确定目标人群，营养干预计划</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29ca5_iUaEh0eP0A45",
+            "id": "op_900067d3902b268f8_gwZe",
+            "content": "<p>确定目标人群，制定目标，社区诊断，营养干预计划</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29ca5_iUaEh0eP0A45",
+            "id": "op_900067d3902b26944_ayfU",
+            "content": "<p>社区诊断，制定目标，确定目标人群，营养干预计划</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29ca5_iUaEh0eP0A45",
+            "id": "op_900067d3902b26991_QTXJ",
+            "content": "<p>社区诊断，制定目标，营养干预计划和选择，确定目标人群</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "营养干预的步骤是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b29c63_31Zf7W1X0A46",
+        "type": 0,
+        "sort": 45,
+        "content": "<p>评价体内维生素D最可靠的指标是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b26b09_0DuA"
+          ]
+        ],
+        "analysis": "<p>血清25-(OH)D3的水平是敏感而可靠的生化指标。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b29c63_31Zf7W1X0A46",
+            "id": "op_900067d3902b26a6e_961o",
+            "content": "<p>维生素D结合蛋白DBP</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29c63_31Zf7W1X0A46",
+            "id": "op_900067d3902b26abb_rqfO",
+            "content": "<p>1,25-(OH)2D3</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29c63_31Zf7W1X0A46",
+            "id": "op_900067d3902b26b09_0DuA",
+            "content": "<p>25-(OH)D3</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29c63_31Zf7W1X0A46",
+            "id": "op_900067d3902b26b53_ZJKh",
+            "content": "<p>维生素D受体VDR</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "评价体内维生素D最可靠的指标是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b29c21_SRi27N1f0A47",
+        "type": 0,
+        "sort": 46,
+        "content": "<p>癞皮病主要是由于（）缺乏引起的</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b26d05_oIMB"
+          ]
+        ],
+        "analysis": "<p>烟酸又名维生素PP（维生素B3）、尼克酸、抗赖皮因子。烟酸缺乏可引起癞皮病（pellagra），此病起病缓慢，常有前驱症状，如体重减轻、疲劳乏力、记忆力差、失眠等。如不及时治疗，则可出现：皮炎（Dermatitis，裸露皮肤及易摩擦部位，对称性晒斑样损伤；杨梅舌）、腹泻（Diarrhea）、痴呆（Depression），即典型的“三D”症状。故选D。<br/>【口诀：\"3D携带屁眼”,谐音：皮炎→屁眼，腹泻、痴呆→携带】</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b29c21_SRi27N1f0A47",
+            "id": "op_900067d3902b26c20_feFY",
+            "content": "<p>维生素B1</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29c21_SRi27N1f0A47",
+            "id": "op_900067d3902b26c6e_vsiL",
+            "content": "<p>维生素B2</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29c21_SRi27N1f0A47",
+            "id": "op_900067d3902b26cb8_9zK7",
+            "content": "<p>维生素B6</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29c21_SRi27N1f0A47",
+            "id": "op_900067d3902b26d05_oIMB",
+            "content": "<p>烟酸</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "癞皮病主要是由于（）缺乏引起的",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b29bdf_yzmuX7cB0A48",
+        "type": 0,
+        "sort": 47,
+        "content": "<p>人体能量代谢的最佳状态是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b26ea2_mDNf"
+          ]
+        ],
+        "analysis": "<p>能量从一种形式转化为另一种形式的过程中,既不增加也不减少,这是所有形式的能量互相转化的一般规律,即能量守恒定律。人体的能量代谢也遵循这一普遍规律,在整个能量代谢过程中,人体的能量需要与消耗是一致的。在理想的平衡状态下,个体的能量需要量等于其消耗量。故选C。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b29bdf_yzmuX7cB0A48",
+            "id": "op_900067d3902b26e07_DFnD",
+            "content": "<p>摄入能量大于消耗能量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29bdf_yzmuX7cB0A48",
+            "id": "op_900067d3902b26e59_NHOR",
+            "content": "<p>摄入能量小于消耗能量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29bdf_yzmuX7cB0A48",
+            "id": "op_900067d3902b26ea2_mDNf",
+            "content": "<p>摄入能量等于消耗能量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29bdf_yzmuX7cB0A48",
+            "id": "op_900067d3902b26efc_y1Td",
+            "content": "<p>机体动用自身储备的能量以满足生命活动的需要</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "人体能量代谢的最佳状态是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b29b9d_4yvs47580A49",
+        "type": 0,
+        "sort": 48,
+        "content": "<p>消瘦型蛋白质-能量营养不良的主要特征为（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b27026_fYXY"
+          ]
+        ],
+        "analysis": "<p>蛋白质-能量营养不良可分为三个类型：（1）水肿型营养不良：以蛋白质缺乏为主，而能量供给尚能适应机体需要，以水肿为主要特征。凹陷性水肿常见于腹部、腿部，也可能遍及全身，包括面部，最明显的是下肢。腹水和胸膜渗出通常较轻，如果临床上检查出来，则提示有感染存在。（2）消瘦型营养不良：能量不足为主，主要表现为皮下脂肪和骨骼肌显著消耗及内在器官萎缩。四肢犹如“皮包骨”，腹部因无脂肪呈舟状腹或因胀气呈蛙状腹，腹壁薄甚至可见肠蠕动或触摸到大便包块。病人体重长低于其标准体重的60%。（3）混合型营养不良：蛋白质和能量均有不同程度的缺乏，常同时伴有维生素和其他营养素缺乏。故选B</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b29b9d_4yvs47580A49",
+            "id": "op_900067d3902b26fd8_ffRp",
+            "content": "<p>以蛋白质缺乏为主</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29b9d_4yvs47580A49",
+            "id": "op_900067d3902b27026_fYXY",
+            "content": "<p>以能量缺乏为主</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29b9d_4yvs47580A49",
+            "id": "op_900067d3902b27070_RMIP",
+            "content": "<p>以矿物质缺乏为主</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29b9d_4yvs47580A49",
+            "id": "op_900067d3902b270b8_8fLi",
+            "content": "<p>蛋白质和能量同时缺乏</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "消瘦型蛋白质-能量营养不良的主要特征为（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b29b5c_tirUPlgo0A50",
+        "type": 0,
+        "sort": 49,
+        "content": "<p>牙龈出血、皮肤与内脏皆出血的原因可能是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b2721f_dPlK"
+          ]
+        ],
+        "analysis": "<p>长期维生素C缺乏引起的营养缺乏病，称坏血病，临床上典型的表现为牙龈肿胀、出血，皮肤瘀点、瘀斑，以及全身广泛出血为特征。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b29b5c_tirUPlgo0A50",
+            "id": "op_900067d3902b2718a_GhHG",
+            "content": "<p>蛋白质缺乏</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29b5c_tirUPlgo0A50",
+            "id": "op_900067d3902b271d6_a0Zf",
+            "content": "<p>维生素A缺乏</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29b5c_tirUPlgo0A50",
+            "id": "op_900067d3902b2721f_dPlK",
+            "content": "<p>维生素C缺乏</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29b5c_tirUPlgo0A50",
+            "id": "op_900067d3902b27267_OMp0",
+            "content": "<p>铁缺乏</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "牙龈出血、皮肤与内脏皆出血的原因可能是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b29b1a_pB9P58410A51",
+        "type": 0,
+        "sort": 50,
+        "content": "<p>为了预防胎儿先天性神经管畸形的发生，常给孕妇补（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b273cb_RBuB"
+          ]
+        ],
+        "analysis": "<p>叶酸缺乏可引起巨幼红细胞贫血和高同型半胱氨酸血症，另外，会引起胎儿神经管畸形。<br/>神经管形成开始于胚胎发育的早期（受精卵植入子宫的第16天），因此叶酸的补充需从计划怀孕或可能怀孕前开始。《中国居民膳食营养素参考摄入》建议围孕期妇女应多摄入富含叶酸的食物，孕期叶酸的RNI为0.6mg/日。叶酸可来源于肝脏、豆类和深绿色叶菜。由于食物叶酸的生物利用率仅为补充剂的50%，因此补充400ug/天叶酸或食用叶酸强化食物更为有效。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b29b1a_pB9P58410A51",
+            "id": "op_900067d3902b27337_hcbm",
+            "content": "<p>铁</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29b1a_pB9P58410A51",
+            "id": "op_900067d3902b27382_3uB1",
+            "content": "<p>锌</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29b1a_pB9P58410A51",
+            "id": "op_900067d3902b273cb_RBuB",
+            "content": "<p>叶酸</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29b1a_pB9P58410A51",
+            "id": "op_900067d3902b27414_ceNc",
+            "content": "<p>四氢叶酸</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "为了预防胎儿先天性神经管畸形的发生，常给孕妇补（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b29ad8_37fh4SLl0A52",
+        "type": 0,
+        "sort": 51,
+        "content": "<p>维生素A缺乏时出现最早的体征是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b27579_DkxY"
+          ]
+        ],
+        "analysis": "<p>（1）维生素A缺乏病以儿童及青年较多见，男性多于女性，其病变可累及视网膜、上皮、骨骼等组织以及免疫、生殖功能。（2）眼部症状（眼部症状出现最早）：①眼干燥症。患者常感眼部不适、发干、有烧灼感并伴畏光、流泪；球结膜干燥时，失去正常光泽和弹性，透亮度减低，并可见毕脱斑Bitot's spot），当眼球向左右转动时可出现球结膜的皱褶。②夜盲症。由于维生素A缺乏，视网膜上维持暗视觉的视紫红质生成障碍，影响视网膜对暗光的敏感度，导致暗适应能力降低以致夜盲。病人多在黎明及黄昏时看物不清，病情较重者则为夜盲。③角膜软化。维生素A缺乏严重时，可引起角膜出现软化、溃疡、穿孔，导致失明。（3）皮肤症状：轻者仅较正常干燥，严重时出现毛囊上皮角化，毛囊性丘疹，因其外表与蟾蜍的皮肤相似，又称“蟾皮症”。（4）骨骼系统：维生素A缺乏时，在儿童可表现为骨组织停止生长，发育迟缓。出现齿龈增生角化，牙齿生长延缓，其表面可出现裂纹并容易发生龋齿。（5）生殖功能：维生素A缺乏，可影响女性受孕和怀胎，或导致胎儿畸形和死亡；男性精子减少，性激素合成障碍，从而影响生殖功能。（6）免疫功能：维生素A缺乏可使机体细胞免疫功能低下，患儿易发生反复呼吸道感染及腹泻等。故选C。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b29ad8_37fh4SLl0A52",
+            "id": "op_900067d3902b274e5_Z5mD",
+            "content": "<p>皮肤反应</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29ad8_37fh4SLl0A52",
+            "id": "op_900067d3902b27530_s0at",
+            "content": "<p>免疫功能下降</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29ad8_37fh4SLl0A52",
+            "id": "op_900067d3902b27579_DkxY",
+            "content": "<p>眼部反应</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29ad8_37fh4SLl0A52",
+            "id": "op_900067d3902b275c3_hduA",
+            "content": "<p>骨骼发育迟缓</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "维生素A缺乏时出现最早的体征是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b29a94_F4QLp3Yr0A53",
+        "type": 0,
+        "sort": 52,
+        "content": "<p>亚硝酸钠属于（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b27737_NuXC"
+          ]
+        ],
+        "analysis": "<p>肉、鱼类食品加工时，常用硝酸盐做防腐剂、发色剂，食品中的硝酸盐在细菌硝基还原酶的作用下，可形成亚硝酸盐。<br/>【拓展知识】护色剂也叫做发色剂，是指能与肉及肉制品中呈色物质作用，使之在食品加工、保藏过程中不致分解、破坏、呈现良好色泽的物质。我国允许使用的护色剂有硝酸钠（钾）、亚硝酸钠（钾）、葡萄糖酸亚铁、D-异抗坏血酸及其钠盐7种。故选C。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b29a94_F4QLp3Yr0A53",
+            "id": "op_900067d3902b276a6_rb2w",
+            "content": "<p>抗氧化剂</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29a94_F4QLp3Yr0A53",
+            "id": "op_900067d3902b276f0_8bvt",
+            "content": "<p>防腐剂</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29a94_F4QLp3Yr0A53",
+            "id": "op_900067d3902b27737_NuXC",
+            "content": "<p>发色剂</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29a94_F4QLp3Yr0A53",
+            "id": "op_900067d3902b27784_erOf",
+            "content": "<p>着色剂</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "亚硝酸钠属于（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b29a53_uX2OOR9H0A54",
+        "type": 0,
+        "sort": 53,
+        "content": "<p>青少年生长发育所需能量为总能量的（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b27899_e3TR"
+          ]
+        ],
+        "analysis": "<p>青少年对能量的需要与生长速度成正比，生长发育需要能量为总能量的20%～30%，青少年能量需要超过从事轻体力劳动的成人。与此同时，青少年对蛋白质的需要量也大大增加，以满足迅速生长发育的需要，来源于动物性食物和大豆的蛋白质应占50%。故选B。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b29a53_uX2OOR9H0A54",
+            "id": "op_900067d3902b2784e_aKiD",
+            "content": "<p>10%~20%</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29a53_uX2OOR9H0A54",
+            "id": "op_900067d3902b27899_e3TR",
+            "content": "<p>20%~30%</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29a53_uX2OOR9H0A54",
+            "id": "op_900067d3902b278e1_NQ7w",
+            "content": "<p>30%~40%</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29a53_uX2OOR9H0A54",
+            "id": "op_900067d3902b27928_LQqP",
+            "content": "<p>40%~50%</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "青少年生长发育所需能量为总能量的（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b29a11_DwPQDJH40A55",
+        "type": 0,
+        "sort": 54,
+        "content": "<p>健康成年人膳食中蛋白质、脂肪、碳水化合物三大营养素供能适宜的比例是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b27a34_pXVR"
+          ]
+        ],
+        "analysis": "<p>老版本DRIs2013：蛋白质10-15%脂肪20-30%碳水化合物50-65%，新版本DRIs2023：蛋白质改成10-20%。<br/>【DRIs2023数据，老师总结三大产能营养素供能比】<br/>脂肪供能比：0岁～48%(AI)，0.5岁～40%(AI)，1岁～35%(AI)，3岁～35%(AI)，4岁以上所有人群包括孕妇母乳老年人：20~30%。<br/>蛋白质供能比：4岁～：8~20%，5岁～：8~20%，6岁～65岁：10~20%。65岁以上：15~20%<br/>碳水化合物：1岁以上所有人群包括孕妇乳母：50~65%</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b29a11_DwPQDJH40A55",
+            "id": "op_900067d3902b279e9_wLWP",
+            "content": "<p>10%-13%，20%-30%，60%-70%</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29a11_DwPQDJH40A55",
+            "id": "op_900067d3902b27a34_pXVR",
+            "content": "<p>10%-15%，20%-25%，55%-60%</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29a11_DwPQDJH40A55",
+            "id": "op_900067d3902b27a4c_ciPF",
+            "content": "<p>10%-14%，25%-35%，55%-60%</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29a11_DwPQDJH40A55",
+            "id": "op_900067d3902b27a95_LU8k",
+            "content": "<p>10%-12%，25%-30%，60%-70%</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "健康成年人膳食中蛋白质、脂肪、碳水化合物三大营养素供能适宜的比例是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b299cf_fgSoxxn10A56",
+        "type": 0,
+        "sort": 55,
+        "content": "<p>膳食中的植物化学物质主要来源于（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b27bfd_HQ0r"
+          ]
+        ],
+        "analysis": "<p>植物化学物主要来源于蔬菜水果</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b299cf_fgSoxxn10A56",
+            "id": "op_900067d3902b27b68_17U7",
+            "content": "<p>乳类</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b299cf_fgSoxxn10A56",
+            "id": "op_900067d3902b27bb4_TmQT",
+            "content": "<p>肉</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b299cf_fgSoxxn10A56",
+            "id": "op_900067d3902b27bfd_HQ0r",
+            "content": "<p>蔬菜</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b299cf_fgSoxxn10A56",
+            "id": "op_900067d3902b27c45_RGz8",
+            "content": "<p>精制谷类</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "膳食中的植物化学物质主要来源于（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b2998d_MPjjCezJ0A57",
+        "type": 0,
+        "sort": 56,
+        "content": "<p>题职业道德不包括的职能是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b27ddc_AdOY"
+          ]
+        ],
+        "analysis": "<p>职业道德是从事一定职业的人们在职业活动中所应遵循的职业行为规范的总和【规范性】。它既是对本职人员在职业活动中行为的要求，同时又是职业对社会所负的道德责任与义务。它属于自律范围，它通过公约、守则等对职业生活中的某些方面加以规范。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b2998d_MPjjCezJ0A57",
+            "id": "op_900067d3902b27cff_khiF",
+            "content": "<p>规范职能</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2998d_MPjjCezJ0A57",
+            "id": "op_900067d3902b27d4a_JMeW",
+            "content": "<p>调节职能</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2998d_MPjjCezJ0A57",
+            "id": "op_900067d3902b27d94_W0t8",
+            "content": "<p>认识职能</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2998d_MPjjCezJ0A57",
+            "id": "op_900067d3902b27ddc_AdOY",
+            "content": "<p>惩罚职能</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "题职业道德不包括的职能是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b2996d_K5flKLGI0A58",
+        "type": 0,
+        "sort": 57,
+        "content": "<p>9-11岁儿童少年碘的UL为（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b27ef9_emh5"
+          ]
+        ],
+        "analysis": "<p>根据DRIs2023，碘的UL值：4~6岁200ug，7~8岁250ug，9~11岁250ug，12~14岁300ug；15~18岁500ug，18岁以上600ug，孕妇乳母UL：500ug。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b2996d_K5flKLGI0A58",
+            "id": "op_900067d3902b27eae_yrfu",
+            "content": "<p>110ug</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2996d_K5flKLGI0A58",
+            "id": "op_900067d3902b27ef9_emh5",
+            "content": "<p>250ug</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2996d_K5flKLGI0A58",
+            "id": "op_900067d3902b27f41_a00u",
+            "content": "<p>500ug</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2996d_K5flKLGI0A58",
+            "id": "op_900067d3902b27f91_xj7j",
+            "content": "<p>600ug</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "9-11岁儿童少年碘的UL为（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b2992b_qAtGMhnX0A59",
+        "type": 0,
+        "sort": 58,
+        "content": "<p>最新《中国居民膳食指南》颁布时间是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b280e0_YEjn"
+          ]
+        ],
+        "analysis": "<p>此题不解析，太简单了</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b2992b_qAtGMhnX0A59",
+            "id": "op_900067d3902b2804d_Gen3",
+            "content": "<p>2007</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2992b_qAtGMhnX0A59",
+            "id": "op_900067d3902b28098_UUw6",
+            "content": "<p>1997</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2992b_qAtGMhnX0A59",
+            "id": "op_900067d3902b280e0_YEjn",
+            "content": "<p>2022</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2992b_qAtGMhnX0A59",
+            "id": "op_900067d3902b28127_elL3",
+            "content": "<p>2023</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "最新《中国居民膳食指南》颁布时间是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b298e8_xXE3pFcE0A60",
+        "type": 0,
+        "sort": 59,
+        "content": "<p>4-5岁儿童每日食用蔬菜水果参考摄入量（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b282b2_yKfY"
+          ]
+        ],
+        "analysis": "<p>学龄前儿童的食物选择特点和注意事项：蔬菜和水果是维生素、矿物质和膳食纤维的主要来源，每日应摄入150~200g，可多选择深色的蔬菜。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b298e8_xXE3pFcE0A60",
+            "id": "op_900067d3902b281e0_kGVs",
+            "content": "<p>100-150</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b298e8_xXE3pFcE0A60",
+            "id": "op_900067d3902b28221_7lM4",
+            "content": "<p>200-250</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b298e8_xXE3pFcE0A60",
+            "id": "op_900067d3902b2826a_vVw9",
+            "content": "<p>250-300</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b298e8_xXE3pFcE0A60",
+            "id": "op_900067d3902b282b2_yKfY",
+            "content": "<p>150-200</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "4-5岁儿童每日食用蔬菜水果参考摄入量（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b298a6_4faf6zC40A61",
+        "type": 0,
+        "sort": 60,
+        "content": "<p>天然色素的优势（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b28376_jFMd"
+          ]
+        ],
+        "analysis": "<p>天然色素一般是从天然资源（如植物、动物、微生物等）中提取得到的。这些来源通常是人们日常饮食或自然界常见的物质，例如从菠菜中提取叶绿素、从辣椒中提取辣椒红素等。在正常使用范围内，由于其本身就是天然存在且人们在日常饮食等场景中已有一定接触，相对来说安全性较高，较少出现因食用天然色素而引发严重不良反应或健康危害的情况。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b298a6_4faf6zC40A61",
+            "id": "op_900067d3902b28376_jFMd",
+            "content": "<p>安全性高</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b298a6_4faf6zC40A61",
+            "id": "op_900067d3902b283c0_UUtD",
+            "content": "<p>稳定性高</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b298a6_4faf6zC40A61",
+            "id": "op_900067d3902b28408_Lbgl",
+            "content": "<p>色泽艳丽</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b298a6_4faf6zC40A61",
+            "id": "op_900067d3902b28450_aYIB",
+            "content": "<p>易着色</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "天然色素的优势（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b29864_oWxxtg9P0A62",
+        "type": 0,
+        "sort": 61,
+        "content": "<p>社区营养干预重点人群是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b28561_DqXG"
+          ]
+        ],
+        "analysis": "<p>【解析】【口诀：重点人群老少妇】卫生行政部门应当将营养干预纳入地震、水灾、旱灾等自然灾害和突发公共卫生事件的应急预案，对营养食物的供给和储备提供专业技术指导，预防与减少急性营养不良的发生。对灾区居民进行营养干预应当优先照顾儿童、孕产妇、老年人等。结合临床需要，对救治的伤病员进行营养干预。鼓励社会力量资助贫困地区中小学校改善学生营养状况。<br/>社区营养工作涉及各类人群，其中婴幼儿、青少年、孕产妇、乳母、老年人、慢性病患者等特殊人群是主要的工作对象。_x000b_B选选项比较完整，A选项没有老年人，C选项青年人不是，D选项没有孕产妇。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b29864_oWxxtg9P0A62",
+            "id": "op_900067d3902b28515_q8OE",
+            "content": "<p>婴幼儿、儿童少年和妇幼人群</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29864_oWxxtg9P0A62",
+            "id": "op_900067d3902b28561_DqXG",
+            "content": "<p>儿童少年、妇幼人群和老年人群</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29864_oWxxtg9P0A62",
+            "id": "op_900067d3902b285aa_4FZ2",
+            "content": "<p>老年人、青年人和学龄前儿童</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29864_oWxxtg9P0A62",
+            "id": "op_900067d3902b285f3_wX8w",
+            "content": "<p>婴幼儿、老年人和少年</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "社区营养干预重点人群是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b29823_VTxQ5sOy0A63",
+        "type": 0,
+        "sort": 62,
+        "content": "<p>2022版《中国居民膳食指南》参考摄入量的身体活动分级是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b28734_5oHl"
+          ]
+        ],
+        "analysis": "<p>身体活动水平（physical activity level，PAL）分为三个级别。<br/>低身体活动水平：休息、静态生活方式、坐位工作者（PAL≤1.69）；<br/>高强度身体活动水平：建筑工人、农民、矿工、运动员等（PAL≥2.0)；<br/>其他为中等身体活动水平。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b29823_VTxQ5sOy0A63",
+            "id": "op_900067d3902b286e6_vhpx",
+            "content": "<p>极低强度、低强度、中度、高强度4个等级</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29823_VTxQ5sOy0A63",
+            "id": "op_900067d3902b28734_5oHl",
+            "content": "<p>低强度、中度、高强度3个等级</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29823_VTxQ5sOy0A63",
+            "id": "op_900067d3902b2877f_USVE",
+            "content": "<p>中度、高强度2个等级</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29823_VTxQ5sOy0A63",
+            "id": "op_900067d3902b287c8_unnH",
+            "content": "<p>未分级</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "2022版《中国居民膳食指南》参考摄入量的身体活动分级是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b297e1_FIVdESPa0A64",
+        "type": 0,
+        "sort": 63,
+        "content": "<p>在进行膳食结构评价计算奶类的摄入量时，是按蛋白质的含量折算成（）的量进行计算的</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b288da_b3Zf"
+          ]
+        ],
+        "analysis": "<p>在进行食物归类时应注意，有些食物要进行折算才能相加。例如，计算乳类摄入量时，不能将鲜奶与奶粉的消费量直接相加，应按蛋白质含量将奶粉量折算成鲜奶量后再相加；各种豆制品也同样需要折算成大豆的量，然后才能相加。故选B。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b297e1_FIVdESPa0A64",
+            "id": "op_900067d3902b2888f_bvF2",
+            "content": "<p>奶粉</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b297e1_FIVdESPa0A64",
+            "id": "op_900067d3902b288da_b3Zf",
+            "content": "<p>鲜牛乳</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b297e1_FIVdESPa0A64",
+            "id": "op_900067d3902b28923_vx7y",
+            "content": "<p>配方奶粉</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b297e1_FIVdESPa0A64",
+            "id": "op_900067d3902b2896b_T4pP",
+            "content": "<p>母乳</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "在进行膳食结构评价计算奶类的摄入量时，是按蛋白质的含量折算成（）的量进行计算的",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b2979e_YNX7kbdu0A65",
+        "type": 0,
+        "sort": 64,
+        "content": "<p>下列关于24h回顾法说法正确的是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b28acf_Teha"
+          ]
+        ],
+        "analysis": "<p>（1）24小时回顾法的主要优点是所用时间短、调查对象不需要具备较高文化水平，就能得到个体的膳食摄入状况，便于与其他相关因素进行分析比较，这种膳食调查结果对于人群营养状况的原因分析也是非常有价值的。所以C正确<br/>（2）遇老人和儿童回忆不清楚时，可以询问其看护人。A也算正确（虽然没那么合理）<br/>（3）3日24小时回顾法的调查时间原则上是从周一到周日随机抽选3天，但是在实际生活中，工作日和休息日的膳食常常有很大差异。因此，为了使调查结果能更好地反映调查对象的一般膳食情况，通常选择两个工作日和一个休息日。所以B错误<br/>D选项错误，比如在调查一个家庭或一个群体在一段时间内的膳食情况时，需要根据不同个体参与调查的天数等情况来计算人日数，以便准确分析群体的膳食摄入状况。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b2979e_YNX7kbdu0A65",
+            "id": "op_900067d3902b28a38_daX7",
+            "content": "<p>婴幼儿膳食调查不能用24h回顾法，因婴幼儿无法准确回忆前一天所吃的食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2979e_YNX7kbdu0A65",
+            "id": "op_900067d3902b28a86_rKFZ",
+            "content": "<p>3天24h回顾法不必包括休息日</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2979e_YNX7kbdu0A65",
+            "id": "op_900067d3902b28acf_Teha",
+            "content": "<p>24h回顾法既可用来评价人群的膳食摄入量，也适合描述不同个体的膳食平均摄入量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2979e_YNX7kbdu0A65",
+            "id": "op_900067d3902b28b1b_gNCY",
+            "content": "<p>24h回顾法不存在人日数计算的问题</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "下列关于24h回顾法说法正确的是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b2975b_4s8PYb2x0A66",
+        "type": 0,
+        "sort": 65,
+        "content": "<p>下列膳食调查中常用的公式描述正确的是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b28cdd_mj3y"
+          ]
+        ],
+        "analysis": "<p>家庭每种食物实际消费量=结存量+食物总量-废弃总量-剩余总量，所以A错<br/>家庭平均每人每日每种食物摄入量=实际消费量÷家庭总人日数，所以C错<br/>食物中某营养素含量=食物量（g）÷100×可食部分比例×每百克食物中营养素含量，所以B错<br/>D正确</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b2975b_4s8PYb2x0A66",
+            "id": "op_900067d3902b28bf9_GMVU",
+            "content": "<p>家庭每种食物实际消耗量=食物结存量+购进食物总量-剩余总量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2975b_4s8PYb2x0A66",
+            "id": "op_900067d3902b28c47_GyoD",
+            "content": "<p>食物中某营养素含量=食物量(g)x每百克食物中营养素含量/100</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2975b_4s8PYb2x0A66",
+            "id": "op_900067d3902b28c92_ANKL",
+            "content": "<p>家庭平均每人每日每种食物摄入量=实际消耗量/家庭总人数</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2975b_4s8PYb2x0A66",
+            "id": "op_900067d3902b28cdd_mj3y",
+            "content": "<p>标准人日=标准人系数x人日数</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "下列膳食调查中常用的公式描述正确的是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b29714_md9VVSmS0A67",
+        "type": 0,
+        "sort": 66,
+        "content": "<p>下列关于影响食品被容器和包装材料污染因素的描述不正确的有（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b28dac_VYfp"
+          ]
+        ],
+        "analysis": "<p>A选项错误，应该是酸性而不是碱性。影响食品被容器和包装材料污染的因素<br/>1）食品本身的性质。酸性食品如醋、果汁等可溶解金属、搪瓷、陶瓷等容器中的铅、镉等有害金属而造成食品污染；食品中的酒精、油脂等可溶解容器和包装材料中的某些脂溶性有机物。<br/>2）时间。食品接触容器和包装材料的时间越长，污染的可能性越大。<br/>3）温度。通常温度越高，食品容器和包装材料中的有害物质越易溶出。<br/>4）食品容器和包装材料的理化性质和完整性。理化性质不稳定和杂质含量较高的容器和包装材料易使食品受到污染；不完整或受损的容器，如表层脱落的搪瓷容器、罐头盒内皮镀锡不完整或不均匀等，均易造成食品污染。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b29714_md9VVSmS0A67",
+            "id": "op_900067d3902b28dac_VYfp",
+            "content": "<p>碱性食品容易溶解金属、持瓷和陶瓷等容器中的铅、镉有害金属，从而造成污染</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29714_md9VVSmS0A67",
+            "id": "op_900067d3902b28dd8_lhzc",
+            "content": "<p>食品接触容器和包装材料的时间越长，污染的可能性越大</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29714_md9VVSmS0A67",
+            "id": "op_900067d3902b28e24_XhY4",
+            "content": "<p>理化性质不稳定的容器和包装材料，易使食品受到污染</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29714_md9VVSmS0A67",
+            "id": "op_900067d3902b28e6d_Ault",
+            "content": "<p>不完整或受损的容器易造成食品污染</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "下列关于影响食品被容器和包装材料污染因素的描述不正确的有（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b296d1_S9fgM6vo0A68",
+        "type": 0,
+        "sort": 67,
+        "content": "<p>下列哪项不属于社区居民营养与健康资料的收集徐径（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b28f51_eAsW"
+          ]
+        ],
+        "analysis": "<p>（1）收集现有的统计资料：可从政府行政部门（卫生、财政、统计、环境、交通等）、卫生服务机构（医院、疾病控制中心、妇幼保健院等）、科研学术部门（院校、研究所等）及其他部门现有的相应的统计报表、体检资料、学术研究报告或调查数据中获得所需的信息。在利用现有资料时应注意对所获得的资料进行质量评价，要注意发表的时间是否符合客观实际，经确定资料可靠后再进一步分析数据。并且要明确表述各项资料的来源、重原著作者或调查者的知识产权。（2）访谈：访谈的对象包括领导者、社区居民、医务人员及专家等。访谈前题制定访谈提纲。（3）专题讨论：是调查对象在一定时间内，围绕主题进行讨论并由记录员现场记录讨论内容的活动。专题讨论的对象可以是本社区的居民代表、行政管理人员、卫生人员。主持人应有一定的人际交流技能和经验，并了解当地的基本情况，鼓励和启发大家讨论，有较好的组织能力，会调整和控制讨论的内容与进度。此种方法能够比较充分地进行信息交流，可以得到较好的沟通效果，从而获得丰富的信息资料。（4）调查问卷：要获得人群发生某种事件的数量指标，如膳食营养状况、患病率或探讨各种因素与疾病、营养间的数量依存关系，可以采用现场调查、信函调查、电话调查等方法。现场调查可通过面对面调查和自填式调查两种方式进行。面对面调查形式比较灵活，对调查对象文化程度要求不高，问卷回收率较高，准确性也比较高；自填式调查一般较节省时间、人力及物力，但问卷回收率较低，内容也不够准确；信函调查和电话调查覆盖面比较广，但回收率较低。故选A。<br/>【老师总结】注意区分<br/>【资料获得的途径：(1)收集现有的统计资料、(2)访谈、(3)专题讨论、(4)调查问卷】【口诀：专辑访问】<br/>【调查的具体方法：(1)观察法、(2)访谈法、(3)自填问卷法、(4)专题小组讨论法】【口诀：小官访问。各取一个字：(小)组讨论、(观)察法、(访)谈法、自填(问)卷法】<br/>【健康数据收集方式有：(1)利用现存资料、(2)经常性工作记录、(3)社区调查、(4)健康筛查】【口诀：筛掉现金→筛、掉(调)、现、金(经)】</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b296d1_S9fgM6vo0A68",
+            "id": "op_900067d3902b28f51_eAsW",
+            "content": "<p>营养知识讲座</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b296d1_S9fgM6vo0A68",
+            "id": "op_900067d3902b28f9d_kfqA",
+            "content": "<p>收集现在的统计资料</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b296d1_S9fgM6vo0A68",
+            "id": "op_900067d3902b28fe7_yLqr",
+            "content": "<p>访谈</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b296d1_S9fgM6vo0A68",
+            "id": "op_900067d3902b2902e_P5Qs",
+            "content": "<p>小组专题讨论</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "下列哪项不属于社区居民营养与健康资料的收集徐径（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b2968d_NFtUffck0A69",
+        "type": 0,
+        "sort": 68,
+        "content": "<p>能够通过晒太阳获得充裕的维生素是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b29182_H72P"
+          ]
+        ],
+        "analysis": "<p>维生素D的来源一个为外源性，依靠食物来源；另一个为内源性，通过阳光照射由人体皮肤产生。其他维生素都不能通过晒太阳获得。故选B。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b2968d_NFtUffck0A69",
+            "id": "op_900067d3902b29136_o3d5",
+            "content": "<p>维生素A</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2968d_NFtUffck0A69",
+            "id": "op_900067d3902b29182_H72P",
+            "content": "<p>维生素D</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2968d_NFtUffck0A69",
+            "id": "op_900067d3902b291c2_vQRJ",
+            "content": "<p>维生素B2</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2968d_NFtUffck0A69",
+            "id": "op_900067d3902b2920a_IEeG",
+            "content": "<p>维生素E</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "能够通过晒太阳获得充裕的维生素是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b2964a_0pGjs2yE0A70",
+        "type": 0,
+        "sort": 69,
+        "content": "<p>缺乏可影响性成熟的营养素为（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b2931e_uV1N"
+          ]
+        ],
+        "analysis": "<p>锌缺乏表现：①生长发育障碍（包括骨骼、内脏器官和脑的生长发育。孕期严重锌缺乏可导致胎儿侏儒症）。②性发育障碍与性功能低下；③味觉及嗅觉障碍（异食癖和食欲缺乏）。④皮肤表现：（面色苍白，具有明显贫血面貌）⑤其他危害：如伤口愈合不良、神经精神障碍、免疫功能减退、胎儿生长障碍。故选B。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b2964a_0pGjs2yE0A70",
+            "id": "op_900067d3902b292ca_37CX",
+            "content": "<p>维生素C</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2964a_0pGjs2yE0A70",
+            "id": "op_900067d3902b2931e_uV1N",
+            "content": "<p>锌</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2964a_0pGjs2yE0A70",
+            "id": "op_900067d3902b29366_3xYq",
+            "content": "<p>维生素D</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b2964a_0pGjs2yE0A70",
+            "id": "op_900067d3902b293ae_Dmdn",
+            "content": "<p>铁</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "缺乏可影响性成熟的营养素为（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b29602_JMVjSKt50A71",
+        "type": 0,
+        "sort": 70,
+        "content": "<p>影响人体健康且可为调控的因素是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b29504_i7JX"
+          ]
+        ],
+        "analysis": "<p>（1）慢性非传染病成为影响人类健康和生命的主要疾病，而慢性病的发生与生活方式密切相关。（2）研究表明，建立健康的生活方式，可以使高血压发病率减少55%，脑卒中减少75%，糖尿病减少50%，恶性肿瘤减少1/3.健康的生活方式能使危害人体健康的慢性非传染性疾病减少一半以上。故选C。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b29602_JMVjSKt50A71",
+            "id": "op_900067d3902b29472_R3eI",
+            "content": "<p>遗传因素</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29602_JMVjSKt50A71",
+            "id": "op_900067d3902b294bc_vBZC",
+            "content": "<p>社会条件</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29602_JMVjSKt50A71",
+            "id": "op_900067d3902b29504_i7JX",
+            "content": "<p>个人生活方式</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b29602_JMVjSKt50A71",
+            "id": "op_900067d3902b2954e_mKlm",
+            "content": "<p>自然环境</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "影响人体健康且可为调控的因素是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b21bef_OOUggILs1A2",
+        "type": 1,
+        "sort": 71,
+        "content": "<p>在果蔬罐头的生产中用亚硫酸及其盐类处理果蔬，可以产生（）作用</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b1fd1b_KW5c"
+          ],
+          [
+            "op_900067d3902b1fd97_SDvP"
+          ],
+          [
+            "op_900067d3902b1fde8_9YJX"
+          ],
+          [
+            "op_900067d3902b1fe37_Llot"
+          ]
+        ],
+        "analysis": "<p>GB 2760-2014 食品添加剂使用标准：亚硫酸及其盐类可作为漂白剂、防腐剂、抗氧化剂。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b21bef_OOUggILs1A2",
+            "id": "op_900067d3902b1fd1b_KW5c",
+            "content": "<p>防腐</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b21bef_OOUggILs1A2",
+            "id": "op_900067d3902b1fd97_SDvP",
+            "content": "<p>抑酶</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b21bef_OOUggILs1A2",
+            "id": "op_900067d3902b1fde8_9YJX",
+            "content": "<p>减少褐变</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b21bef_OOUggILs1A2",
+            "id": "op_900067d3902b1fe37_Llot",
+            "content": "<p>漂白</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "在果蔬罐头的生产中用亚硫酸及其盐类处理果蔬，可以产生（）作用",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b21bab_M6LHIcwR1A3",
+        "type": 1,
+        "sort": 72,
+        "content": "<p>（）缺乏可引起伤口愈合不良</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b1ff63_bNlC"
+          ],
+          [
+            "op_900067d3902b20040_0BTR"
+          ]
+        ],
+        "analysis": "<p>长期维生素C缺乏引起的营养缺乏病，称坏血病，临床上典型的表现为牙龈肿胀、出血，皮肤瘀点、瘀斑，以及全身广泛出血为特征。<br/>锌缺乏表现：①生长发育障碍（包括骨骼、内脏器官和脑的生长发育。孕期严重锌缺乏可导致胎儿侏儒症）。②性发育障碍与性功能低下；③味觉及嗅觉障碍（异食癖和食欲缺乏）。④皮肤表现：（面色苍白，具有明显贫血面貌）⑤其他危害：如伤口愈合不良、神经精神障碍、免疫功能减退、胎儿生长障碍。故选AD</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b21bab_M6LHIcwR1A3",
+            "id": "op_900067d3902b1ff63_bNlC",
+            "content": "<p>维生素C</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b21bab_M6LHIcwR1A3",
+            "id": "op_900067d3902b1ffb0_sNIc",
+            "content": "<p>碘</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b21bab_M6LHIcwR1A3",
+            "id": "op_900067d3902b1fff9_hXnN",
+            "content": "<p>维生素B1</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b21bab_M6LHIcwR1A3",
+            "id": "op_900067d3902b20040_0BTR",
+            "content": "<p>锌</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "（）缺乏可引起伤口愈合不良",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b21b67_10RTvXSG1A4",
+        "type": 1,
+        "sort": 73,
+        "content": "<p>社区健康调查统计资料可分为（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b2016c_nGUu"
+          ],
+          [
+            "op_900067d3902b201b6_WA8C"
+          ],
+          [
+            "op_900067d3902b201fe_wcj1"
+          ]
+        ],
+        "analysis": "<p>社区健康调查统计资料通常可分为数值变量和分类变量。各种资料可根据需要进行相互转化。不同类型的资料应采用不同的统计分析方法。（1）数值变量资料：是对每个观察位用定量的方法测定某项指标（特征）的是指大小所得的变量，一般带有度量衡位。故亦称计量资料，定量变量。如身高175cm，体重80kg等。（2）分类变量资料：一般无度量衡位，是将观察位按某种属性或类别进行分组，清点各组观察位所得的资料。又称定性变量，计数资料。如性别、血型等资料。（3）等级资料：将观察位按某种属性或类别的等级顺序进行分组，清点各组观察位，有等级顺序。如清点病人接受治疗后分别为治愈、好转、无效的人数。【口诀：等分数；数值、分类、等级】</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b21b67_10RTvXSG1A4",
+            "id": "op_900067d3902b2011f_DVvq",
+            "content": "<p>分析资料</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b21b67_10RTvXSG1A4",
+            "id": "op_900067d3902b2016c_nGUu",
+            "content": "<p>数值变量资料</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b21b67_10RTvXSG1A4",
+            "id": "op_900067d3902b201b6_WA8C",
+            "content": "<p>分类变量资料</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b21b67_10RTvXSG1A4",
+            "id": "op_900067d3902b201fe_wcj1",
+            "content": "<p>等级资料</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "社区健康调查统计资料可分为（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b21b23_bxYKbGRH1A5",
+        "type": 1,
+        "sort": 74,
+        "content": "<p>描述学龄前儿童饮食特点正确的是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b202de_pJqr"
+          ],
+          [
+            "op_900067d3902b2032d_BZRc"
+          ],
+          [
+            "op_900067d3902b2037a_QnbL"
+          ],
+          [
+            "op_900067d3902b203c4_OJ62"
+          ]
+        ],
+        "analysis": "<p>（1）学龄前儿童随着年龄增长，咀嚼能力和消化功能逐渐增强，他们的饮食逐渐由软到硬、由半流质到接近成人食物，完成从奶类食物为主到谷类食物为主的过渡，而且食物的种类也逐渐增多。但无论如何，不能和成人的饮食同样对待，以免导致消化功能紊乱，造成营养不良。（2）3～6岁的孩子胃容量尚小，大约为600~700mL。需选择营养丰富、容量小、密度高的食物，正餐时少用汤类代替炒菜、稀饭代替米饭；尽量避免纯能量食物，如白糖、粉丝、凉粉、藕粉等。少吃零食，饮用清淡饮料，尽量给孩子蛋白质、能量比值和微量营养素、能量比值高的食物，适量进食动物肝脏、鱼、禽、肉、奶和大豆制品等，以满足孩子的需要。（3）有些食物不适合学龄前儿童，如油煎、油炸食物，刺激性的酸辣食物，刺多的小鱼，腌制、熏制食物等。儿童应尽量食用新鲜食品。另外，还应注意培养儿童良好的饮食习惯，如不挑食、不偏食、不暴饮暴食，定时定量进食，细嚼慢咽，不乱吃零食。<br/>学龄前儿童摄入的食物种类和膳食结构已开始接近成人，形成的良好饮食习惯仍需要巩固与逐步完善。与成人相比，学龄前儿童对各种营养素需要量较高，消化系统尚未完全成熟，咀嚼能力仍较差，因此其食物的加工烹调应与成人有一定的差异。学龄前儿童膳食指南：每天饮奶，足量饮水，正确选择零食<br/>学龄前儿童营养需要特点：儿童时期生长发育快，活泼好动，但胃的容量小，容易饥饿。所以能量需要量比成人高，并应适当增加餐次以适应学龄前儿童的消化能力。因此，学龄前儿童以一日三餐两点制为宜。各餐营养素和能量适宜分配，早、中、晚正餐之间加适量点心。既保证营养需要，又不增加胃肠道过多的负担。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b21b23_bxYKbGRH1A5",
+            "id": "op_900067d3902b202de_pJqr",
+            "content": "<p>咀嚼和消化能力逐渐加强，他们的饮食逐渐由软到硬、由半流质到接近成人食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b21b23_bxYKbGRH1A5",
+            "id": "op_900067d3902b2032d_BZRc",
+            "content": "<p>不能和成人同样饮食，以免导致消化功能紊乱，造成营养不良</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b21b23_bxYKbGRH1A5",
+            "id": "op_900067d3902b2037a_QnbL",
+            "content": "<p>胃容量较小，需要择营养丰富、容量小、能量高的食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b21b23_bxYKbGRH1A5",
+            "id": "op_900067d3902b203c4_OJ62",
+            "content": "<p>少吃零食，饮用清淡饮料</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "描述学龄前儿童饮食特点正确的是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b21ae0_9eFREs8N1A6",
+        "type": 1,
+        "sort": 75,
+        "content": "<p>测量皮褶厚度的意义包括（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b204c6_F7VC"
+          ],
+          [
+            "op_900067d3902b20500_MjE4"
+          ],
+          [
+            "op_900067d3902b205a3_3j59"
+          ]
+        ],
+        "analysis": "<p>（1）皮褶厚度是衡量个体营养状况和肥胖程度的较好指标，主要表示皮下脂肪厚度，可间接评价人体肥胖与否。（2）皮褶厚度反映人体皮下脂肪含量，它与全身脂肪含量具有一定的线性关系，可以通过测量人体不同部位皮褶厚度推算全身的脂肪含量。（3）由于皮下脂肪厚度随不同部位、性别、年龄而异，通过测量不同部位得皮褶厚度，可以反映人体皮下脂肪的分布情况。故选ABD。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b21ae0_9eFREs8N1A6",
+            "id": "op_900067d3902b204c6_F7VC",
+            "content": "<p>反映机体营养状况，与体重无关</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b21ae0_9eFREs8N1A6",
+            "id": "op_900067d3902b20500_MjE4",
+            "content": "<p>是衡量肥胖程度较好的指标</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b21ae0_9eFREs8N1A6",
+            "id": "op_900067d3902b20554_hGx7",
+            "content": "<p>反映人体皮下脂肪含量，与全身脂肪含量无关</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b21ae0_9eFREs8N1A6",
+            "id": "op_900067d3902b205a3_3j59",
+            "content": "<p>反映机体皮下脂肪的分布情况</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "测量皮褶厚度的意义包括（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b21a9e_1MlF9Nq21A7",
+        "type": 1,
+        "sort": 76,
+        "content": "<p>新生儿低出生体重与下列哪些成年期疾病发生率有关（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b2067e_lOD0"
+          ],
+          [
+            "op_900067d3902b206c8_uhz9"
+          ],
+          [
+            "op_900067d3902b20710_77tI"
+          ]
+        ],
+        "analysis": "<p>（1）近年来新生儿低出生体重特别受到关注，研究证实低出生体重新生儿与成年后高血压、糖耐量异常发生率有关，是除吸烟、饮酒和其他危险因素外的独立危险因素：①低出生体重儿成年后易发生糖耐量减低、高胰岛素血症和胰岛素素抵抗。②血压与出生体重负相关出现在儿童期、青年期以及成年期阶段。③出生体重小于2500g者的可导致成年冠心病发病率增高，而出生体重正常者，则冠心病发病率较低。（2）调查还显示，新生儿低出生体重的相关因素与母体营养状况有关，包括孕前母体体重和身高不够、母体孕期蛋白质-能量营养不良、孕期增重不够、孕期血浆总蛋白和白蛋白水平低下、孕期贫血、孕妇吸烟或酗酒等。（3）神经管畸形与孕早期叶酸不足有关，故排除D。故选ABC。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b21a9e_1MlF9Nq21A7",
+            "id": "op_900067d3902b2067e_lOD0",
+            "content": "<p>糖耐量减低</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b21a9e_1MlF9Nq21A7",
+            "id": "op_900067d3902b206c8_uhz9",
+            "content": "<p>胰岛素抵抗</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b21a9e_1MlF9Nq21A7",
+            "id": "op_900067d3902b20710_77tI",
+            "content": "<p>高胰岛素血症</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b21a9e_1MlF9Nq21A7",
+            "id": "op_900067d3902b20758_DYup",
+            "content": "<p>神经管畸形</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "新生儿低出生体重与下列哪些成年期疾病发生率有关（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b21a5c_GA8LqHiw1A8",
+        "type": 1,
+        "sort": 77,
+        "content": "<p>孕期母体（）供给不足，会影响胎儿脑发育</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b20864_u0L0"
+          ],
+          [
+            "op_900067d3902b208b0_nQVN"
+          ],
+          [
+            "op_900067d3902b208e6_E5fe"
+          ],
+          [
+            "op_900067d3902b2092f_LqC0"
+          ]
+        ],
+        "analysis": "<p>（1）孕20周开始，胎儿脑细胞分裂加速，作为脑细胞结构和功能成分的磷脂增加是脑细胞分裂加速的前体，而长链多不饱和脂肪酸如ARA和DHA为脑磷脂合成所必需。ARA是亚油酸转变而来，DHA由α-亚麻酸转变而来。故AB正确。（2）在脑发育阶段，神经元的迁移及分化、神经突起的分化和发育，尤其是树突、树突棘、触突、神经微管以及神经元联系的建立、髓鞘的形成和发育都需要甲状腺激素的参与。妊娠前及整个妊娠期缺碘或甲状腺素缺乏均可导致脑蛋白合成障碍，使脑蛋白质含量减少，细胞体积缩小，脑重量减轻，直接影响智力发育。而碘是甲状腺素合成所必需的营养素。故C正确。（3）神经管形成开始于胚胎发育的早期，因此叶酸的补充需从计划怀孕或可能怀孕前开始。叶酸摄入不足对妊娠结局的影响包括出生低体重、胎盘早剥和神经管畸形。故选ABCD。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b21a5c_GA8LqHiw1A8",
+            "id": "op_900067d3902b20864_u0L0",
+            "content": "<p>亚油酸</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b21a5c_GA8LqHiw1A8",
+            "id": "op_900067d3902b208b0_nQVN",
+            "content": "<p>α-亚麻酸</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b21a5c_GA8LqHiw1A8",
+            "id": "op_900067d3902b208e6_E5fe",
+            "content": "<p>碘</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b21a5c_GA8LqHiw1A8",
+            "id": "op_900067d3902b2092f_LqC0",
+            "content": "<p>叶酸</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "孕期母体（）供给不足，会影响胎儿脑发育",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b21a1a_0s2OPEC61A9",
+        "type": 1,
+        "sort": 78,
+        "content": "<p>下列保藏方式属于物理保藏的是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b20a0a_RyZ6"
+          ],
+          [
+            "op_900067d3902b20a5b_neWQ"
+          ],
+          [
+            "op_900067d3902b20aa5_OR8T"
+          ]
+        ],
+        "analysis": "<p>传统的腌渍保藏，实际上也是化学保藏的一部分。<br/>【拓展知识】（1）食品保藏技术按保藏性质分为化学保藏和物理保藏两种。（2）化学保藏是指食品生产、储藏过程中利用腌渍、烟熏等化学方法抑制和阻止微生物生长，防止由于微生物等不利因素引起食品变质的食品保藏方法。包含腌渍保藏（盐渍和糖渍）、烟熏保藏（冷熏法、热熏法和液熏法）。（3）物理保藏是通过控制环境温度、气体或利用电磁波等物理手段来实现的安全和长期保藏。包括冷冻保藏（冷却保藏、冻结保藏）、辐照保藏和高压保藏。<br/>故选ABC。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b21a1a_0s2OPEC61A9",
+            "id": "op_900067d3902b20a0a_RyZ6",
+            "content": "<p>冷冻保藏</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b21a1a_0s2OPEC61A9",
+            "id": "op_900067d3902b20a5b_neWQ",
+            "content": "<p>冻结保藏</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b21a1a_0s2OPEC61A9",
+            "id": "op_900067d3902b20aa5_OR8T",
+            "content": "<p>辐照保藏</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b21a1a_0s2OPEC61A9",
+            "id": "op_900067d3902b20aed_uKEX",
+            "content": "<p>盐渍保藏</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "下列保藏方式属于物理保藏的是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b219d8_X5NX2TVs1A10",
+        "type": 1,
+        "sort": 79,
+        "content": "<p>下列编制食谱的原则中，哪项是正确的（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b20bc7_KCFN"
+          ],
+          [
+            "op_900067d3902b20c5c_mxj0"
+          ],
+          [
+            "op_900067d3902b20ca4_mRwf"
+          ]
+        ],
+        "analysis": "<p>计划膳食是为个人或团体设计一个食谱，使其能够满足居民的营养需要，同时要能被进餐者愉快地接受。因此，编制食谱要尽量采用多种多样的食物，尽量采用当地生产和供应的食物；同时还要考虑到进餐者的社会经济状况、宗教信仰及饮食文化传统等因素。故选ACD。<br/>“成人膳食——食物选择原则设计”部分内容：程序3：平衡膳食平衡膳食是指膳食食物种类多种多样，所供给的能量适当，营养素种类齐全、数量充足、比例合理，能满足人体正常生理需要的一种膳食结构。所以A选择正确<br/>注意事项：要综合考虑用餐者的饮食习惯、当地不同季节的食物供应情况、食堂的设备条件和厨师的烹饪技术及经济条件等来进行膳食调配。考虑饮食习惯所以CD选项正确。考虑当地不同季节食物的供应，采用全国各地食物不方便，所以B错误，选择ACD。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b219d8_X5NX2TVs1A10",
+            "id": "op_900067d3902b20bc7_KCFN",
+            "content": "<p>尽量采用多种多样的食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b219d8_X5NX2TVs1A10",
+            "id": "op_900067d3902b20c13_WZRI",
+            "content": "<p>尽量采用全国各地生产的食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b219d8_X5NX2TVs1A10",
+            "id": "op_900067d3902b20c5c_mxj0",
+            "content": "<p>考虑宗教信仰因素</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b219d8_X5NX2TVs1A10",
+            "id": "op_900067d3902b20ca4_mRwf",
+            "content": "<p>考虑饮食文化传统因素</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "下列编制食谱的原则中，哪项是正确的（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b21994_Kz08XDbH1A11",
+        "type": 1,
+        "sort": 80,
+        "content": "<p>蛋白质互补应遵循的原则是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b20d92_Z0rg"
+          ],
+          [
+            "op_900067d3902b20e28_vzZi"
+          ],
+          [
+            "op_900067d3902b20e70_o2Bc"
+          ]
+        ],
+        "analysis": "<p>《公共营养师(基础知识)》P84：为充分发挥食物蛋白质的互补作用，在调配膳食时，应遵循以下三个原则。第一，食物的生物学种属越远越好，如动物性和植物性食物之间的混合比单纯植物性食物之间的混合要好。第二，搭配的种类越多越好。第三，食用时间越近越好，同时食用最好，因为单个氨基酸在血液中的停留时间约4h，然后到达组织器官，再合成组织器官的蛋白质，而合成组织器官蛋白质的氨基酸必须同时到达才能发挥互补作用，合成组织器官蛋白质。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b21994_Kz08XDbH1A11",
+            "id": "op_900067d3902b20d92_Z0rg",
+            "content": "<p>食物的生物学种属越远越好</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b21994_Kz08XDbH1A11",
+            "id": "op_900067d3902b20dde_Y0Fh",
+            "content": "<p>动物性食物之间的混合较好</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b21994_Kz08XDbH1A11",
+            "id": "op_900067d3902b20e28_vzZi",
+            "content": "<p>搭配的种类越多越好</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b21994_Kz08XDbH1A11",
+            "id": "op_900067d3902b20e70_o2Bc",
+            "content": "<p>食用时间越近越好</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "蛋白质互补应遵循的原则是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b21952_IA7EyHKc1A12",
+        "type": 1,
+        "sort": 81,
+        "content": "<p>下列关于膳食调查数据库建立的描述正确的是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b20f3b_CL9T"
+          ],
+          [
+            "op_900067d3902b20f86_jNSu"
+          ],
+          [
+            "op_900067d3902b20fd0_1cef"
+          ]
+        ],
+        "analysis": "<p>调查数据的建立-3.注意事项：（1）不同的膳食调查方法有相应的膳食调查表，应该根据各种膳食调查表特有的结构建立数据库结构。（2）数据录入软件允许限定变量的取值范围，这也需要在建立数据库结构的过程中加以设定，设定取值范围可以避免数据录入错误，提高数据质量。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b21952_IA7EyHKc1A12",
+            "id": "op_900067d3902b20f3b_CL9T",
+            "content": "<p>不同膳食调查方法的数据库结构是不同的</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b21952_IA7EyHKc1A12",
+            "id": "op_900067d3902b20f86_jNSu",
+            "content": "<p>变量的取值范围应在建立数据库过程中加以设定</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b21952_IA7EyHKc1A12",
+            "id": "op_900067d3902b20fd0_1cef",
+            "content": "<p>设定取值范围可以避免数据录入错误</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b21952_IA7EyHKc1A12",
+            "id": "op_900067d3902b21018_uQRX",
+            "content": "<p>设定取值范围是为了使调查数据更加真实</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "下列关于膳食调查数据库建立的描述正确的是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b21910_D3sHqulS1A13",
+        "type": 1,
+        "sort": 82,
+        "content": "<p>职业道德的含义包括以下方面（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b21117_BKTN"
+          ],
+          [
+            "op_900067d3902b21164_hVH9"
+          ],
+          [
+            "op_900067d3902b211f7_CjNo"
+          ]
+        ],
+        "analysis": "<p>普遍性：绝大多数人都要从事职业活动，从事职业的人数众多，这使得职业道德带有普遍性。职业道德有所有从业者必须共同遵守的基本行为规范，如爱岗敬业、诚实守信、服务群众、奉献社会等。所以D正确。<br/>继承性：在长期发展中，职业中的一些行为规范作为经验和传统继承下来，有些优良的经验和传统作为人类精神文明被传承下来，成为该职业从业人员普遍遵守的职业道德，这就是职业道德的继承性。所以B正确。<br/>约束性：职业道德的约束性体现在自律性和他律性两方面。自律性体现在从业者在将职业道德内化后对自己的职业活动进行的自我约束。所以A对，C错。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b21910_D3sHqulS1A13",
+            "id": "op_900067d3902b21117_BKTN",
+            "content": "<p>职业道德依靠文化，内心信念和习惯，通过员工的自律实现</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b21910_D3sHqulS1A13",
+            "id": "op_900067d3902b21164_hVH9",
+            "content": "<p>职业道德是长期自然形成的</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b21910_D3sHqulS1A13",
+            "id": "op_900067d3902b211ad_ys8D",
+            "content": "<p>职业道德大多没有实质的约束力和强制力</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b21910_D3sHqulS1A13",
+            "id": "op_900067d3902b211f7_CjNo",
+            "content": "<p>职业道德是一种职业规范，受社会普遍认可</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "职业道德的含义包括以下方面（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b218cd_gKPBVM8B1A14",
+        "type": 1,
+        "sort": 83,
+        "content": "<p>哪些食物通过折算后才能相加（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b2134d_o8fv"
+          ],
+          [
+            "op_900067d3902b21398_StCd"
+          ]
+        ],
+        "analysis": "<p>在进行食物归类时应注意，有些食物要进行折算才能相加。例如，计算乳类摄入量时，不能将鲜奶与奶粉的消费量直接相加，应按蛋白质含量将奶粉量折算成鲜奶量后再相加；各种豆制品也同样需要折算成大豆的量，然后才能相加。故选AB。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b218cd_gKPBVM8B1A14",
+            "id": "op_900067d3902b2134d_o8fv",
+            "content": "<p>大豆及豆制品</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b218cd_gKPBVM8B1A14",
+            "id": "op_900067d3902b21398_StCd",
+            "content": "<p>奶及其制品</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b218cd_gKPBVM8B1A14",
+            "id": "op_900067d3902b213e3_2G6C",
+            "content": "<p>谷类及其制品</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b218cd_gKPBVM8B1A14",
+            "id": "op_900067d3902b2142b_0p2r",
+            "content": "<p>鱼类</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "哪些食物通过折算后才能相加（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b21889_u9vkVnQP1A15",
+        "type": 1,
+        "sort": 84,
+        "content": "<p>大蒜内含的大蒜素对以下哪些部位的细菌有很好的杀灭或抑制作用（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b21501_OsQJ"
+          ],
+          [
+            "op_900067d3902b215dc_s7eO"
+          ]
+        ],
+        "analysis": "<p>（1）经肠道吸收进入肝脏的大蒜素，会被肝脏转化为其他代谢产物，主要包括二噻烯(dithiins）和阿霍烯(ajoene)等。同时，肠上皮细胞本身可以分解大蒜素。这也提示大蒜素本身的吸收率并不高，即使被吸收进入肝脏，也无法以大蒜素本身的形式到达靶器官。故大蒜素并不是发挥作用的有效形态，也无法到达靶器官。所以C排除。<br/>（2）在磺胺、抗生素出现之前，蒜曾广泛用于防治急性胃肠道传染病、白喉、肺结核、流感和脊髓灰质炎。大蒜素对细菌具有明显的抑菌杀菌功能，对革兰阳性和革兰阴性细菌，如大肠杆菌、痢疾杆菌、伤寒杆菌等均能起到明显的杀菌和抑菌作用。所以AD正确</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b21889_u9vkVnQP1A15",
+            "id": "op_900067d3902b21501_OsQJ",
+            "content": "<p>肠道上</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b21889_u9vkVnQP1A15",
+            "id": "op_900067d3902b2154d_MpwF",
+            "content": "<p>皮肤上</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b21889_u9vkVnQP1A15",
+            "id": "op_900067d3902b21594_BfaF",
+            "content": "<p>血液中</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b21889_u9vkVnQP1A15",
+            "id": "op_900067d3902b215dc_s7eO",
+            "content": "<p>呼吸道内</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "大蒜内含的大蒜素对以下哪些部位的细菌有很好的杀灭或抑制作用（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3902b21850_mblhau0F1A16",
+        "type": 1,
+        "sort": 85,
+        "content": "<p>社区营养管理的主要工作内容有（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3902b216b4_9V9g"
+          ],
+          [
+            "op_900067d3902b21749_RQp0"
+          ],
+          [
+            "op_900067d3902b21791_019f"
+          ]
+        ],
+        "analysis": "<p>社区营养管理的主要工作内容包括：（1）了解社区人群营养和健康状况及其影响因素：开展社区人群营养和健康调查是社区营养工作的重要内容，目的是为了全面了解被调查社区人群的食物消费水平、营养素的摄入量，评价膳食结构是否合理、营养是否平衡等；同时了解营养相关疾病，如缺铁性贫血、夜盲症、糖尿病、肥胖、肿瘤、骨质疏松等常见慢性疾病的发生情况；还要应用营养流行病学调查和统计学方法，了解影响社区人群营养状况以及疾病发生的各种因素，如年龄、职业、教育程度、食物生产、家庭收入、饮食行为、生活习惯、社会心理、生态环境等，为有针对性地采取防治对策提供科学依据。（2）社区营养监测、干预和评价：通过对有关营养状况指标的定期监测、分析和评价，掌握人群营养状况的动态变化趋势，及时发现人群中存在的营养问题及其产生的原因、认识营养与疾病的联系，以便采取特定的营养干预措施改善营养及有关健康问题。（3）社区营养改善：可以采取多种措施改善社区居民的营养与健康状况，如普及营养知识，改善卫生条件，推行食品强化和补充营养素防治营养缺乏病，推广家庭养殖业，调整膳食结构预防慢性疾病等。其中进行营养教育和咨询服务是一项主要而经常性的工作。故选ACD。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3902b21850_mblhau0F1A16",
+            "id": "op_900067d3902b216b4_9V9g",
+            "content": "<p>了解社区人群营养和健康状况及其影响因素</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b21850_mblhau0F1A16",
+            "id": "op_900067d3902b21700_UOrc",
+            "content": "<p>动员社区人群积极参与营养工作</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b21850_mblhau0F1A16",
+            "id": "op_900067d3902b21749_RQp0",
+            "content": "<p>社区营养监测、干预和评价</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3902b21850_mblhau0F1A16",
+            "id": "op_900067d3902b21791_019f",
+            "content": "<p>社区营养改善</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "社区营养管理的主要工作内容有（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      }
+    ]
+  }
+}

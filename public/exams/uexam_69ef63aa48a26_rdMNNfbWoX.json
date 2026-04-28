@@ -1,0 +1,1273 @@
+{
+  "id": "uexam_69ef63aa48a26_rdMNNfbWoX",
+  "title": "（2024年9月）中国营养学会三级真题-技能",
+  "sourceUrl": "https://appa8aiyxhk5189.h5.tcm.xiaoeknow.com/xe.exam.question_list/1.0.0?app_id=appA8AIyXhk5189&content_app_id=&exam_id=ex_67d390ca10e64_77ZCc15Q&uexam_id=uexam_69ef63aa48a26_rdMNNfbWoX&is_analysis_page=1",
+  "sourceConfUrl": "https://appa8aiyxhk5189.h5.tcm.xiaoeknow.com/xe.exam.result.conf/1.0.0?exam_id=ex_67d390ca10e64_77ZCc15Q&app_id=appA8AIyXhk5189",
+  "sourceNote": "import",
+  "importedAt": "2026-04-27T14:04:19.582Z",
+  "questions": [
+    {
+      "id": "qs_67d390ab24a7a_lpucoAzv0A2",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 1,
+      "stem": "<p>某男性65岁，确诊高血压，用24小时膳食记录法对其过去一周的食谱记录，如下：（）</p><p><img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/1xgx8gmn46jlm5.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\"/></p>",
+      "stemText": "某男性65岁，确诊高血压，用24小时膳食记录法对其过去一周的食谱记录，如下：（）",
+      "options": [
+        {
+          "id": "op_900067d390ab22863_aiR0",
+          "text": "<p>210g</p>",
+          "textPlain": "210g",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab228b3_u2N0",
+          "text": "<p>200g</p>",
+          "textPlain": "200g",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d390ab228fc_CxQj",
+          "text": "<p>100g</p>",
+          "textPlain": "100g",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d390ab22943_pkn4",
+          "text": "<p>150g</p>",
+          "textPlain": "150g",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900067d390ab22863_aiR0"
+      ],
+      "correctAnswer": "op_900067d390ab22863_aiR0",
+      "analysis": "<p>谷物摄入量等于三餐谷物相加：玉米面粉100g+面粉50g+面粉60g=210g</p>",
+      "questionScore": 1,
+      "omitScoreRule": [],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d390ab24a37_EJabjYQy0A3",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 2,
+      "stem": "<p>经常坐办公室的李女士，工作繁忙，大部分在室内，特别注意防晒，很少机会户外活动，近期感到疲劳，伴有肌肉酸痛和关节酸痛，去医院检查：25-（OH）D3=10nmol/L根据血检：25-（OH）D3结果判断（）</p>",
+      "stemText": "经常坐办公室的李女士，工作繁忙，大部分在室内，特别注意防晒，很少机会户外活动，近期感到疲劳，伴有肌肉酸痛和关节酸痛，去医院检查：25-（OH）D3=10nmol/L根据血检：25-（OH）D3结果判断（）",
+      "options": [
+        {
+          "id": "op_900067d390ab22a1b_26bF",
+          "text": "<p>维生素D不足</p>",
+          "textPlain": "维生素D不足",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d390ab22a65_ioHt",
+          "text": "<p>维生素D正常</p>",
+          "textPlain": "维生素D正常",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d390ab22aa9_BZCc",
+          "text": "<p>维生素D过量</p>",
+          "textPlain": "维生素D过量",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d390ab22aed_l1vS",
+          "text": "<p>维生素D缺乏</p>",
+          "textPlain": "维生素D缺乏",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900067d390ab22aed_l1vS"
+      ],
+      "correctAnswer": "op_900067d390ab22aed_l1vS",
+      "analysis": "<p>《公共营养师(三级技能)》P41，表2-11，成人维生素D缺乏（骨软化症）血清25-（OH）D3＜20nmol/L，可以判定维生素D缺乏。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d390ab249f3_7uVmjw3L0A4",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 3,
+      "stem": "<p>王女士，26岁，165cm,孕前58KG，两周前生一女婴，生前体重68KG，现在体重63KG，身体活动强度低，纯母乳喂养，现在向营养师寻求哺乳期建议按目前体重算，王女士属于（）</p>",
+      "stemText": "王女士，26岁，165cm,孕前58KG，两周前生一女婴，生前体重68KG，现在体重63KG，身体活动强度低，纯母乳喂养，现在向营养师寻求哺乳期建议按目前体重算，王女士属于（）",
+      "options": [
+        {
+          "id": "op_900067d390ab22baa_SRqy",
+          "text": "<p>肥胖</p>",
+          "textPlain": "肥胖",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d390ab22bf0_K3KA",
+          "text": "<p>正常</p>",
+          "textPlain": "正常",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab22c34_dUG8",
+          "text": "<p>超重</p>",
+          "textPlain": "超重",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d390ab22c86_CzfY",
+          "text": "<p>消瘦</p>",
+          "textPlain": "消瘦",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900067d390ab22bf0_K3KA"
+      ],
+      "correctAnswer": "op_900067d390ab22bf0_K3KA",
+      "analysis": "<p>《公共营养师(基础知识)》P314.BMI＝体重（kg）÷身高 ²（m²）=58÷1.65²=21.3 属于正常</p>",
+      "questionScore": 1,
+      "omitScoreRule": [],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d390ab249ae_u9VU2Ako0A5",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 4,
+      "stem": "<p>王女士，26岁，165cm,孕前58KG，两周前生一女婴，生前体重68KG，现在体重63KG，身体活动强度低，纯母乳喂养，现在向营养师寻求哺乳期建议根据膳食营养参考摄入量（2023），能量摄入推荐（）kcal</p>",
+      "stemText": "王女士，26岁，165cm,孕前58KG，两周前生一女婴，生前体重68KG，现在体重63KG，身体活动强度低，纯母乳喂养，现在向营养师寻求哺乳期建议根据膳食营养参考摄入量（2023），能量摄入推荐（）kcal",
+      "options": [
+        {
+          "id": "op_900067d390ab22d3f_VQ7Y",
+          "text": "<p>2100</p>",
+          "textPlain": "2100",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab22d84_7ToO",
+          "text": "<p>1900</p>",
+          "textPlain": "1900",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d390ab22dc8_Ng42",
+          "text": "<p>2900</p>",
+          "textPlain": "2900",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d390ab22e0b_WvgC",
+          "text": "<p>2600</p>",
+          "textPlain": "2600",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900067d390ab22d3f_VQ7Y"
+      ],
+      "correctAnswer": "op_900067d390ab22d3f_VQ7Y",
+      "analysis": "<p>26岁女性轻体力是1700kcal，孕早/中/晚/母乳能量分别加：0/+250/+400/+400。所以该女性的能量摄入推荐，1700+400=2100kcal</p>",
+      "questionScore": 1,
+      "omitScoreRule": [],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d390ab2496a_Smq2X9h00A6",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 5,
+      "stem": "<p>王女士，26岁，165cm,孕前58KG，两周前生一女婴，生前体重68KG，现在体重63KG，身体活动强度低，纯母乳喂养，现在向营养师寻求哺乳期建议餐次比合适的是（）</p>",
+      "stemText": "王女士，26岁，165cm,孕前58KG，两周前生一女婴，生前体重68KG，现在体重63KG，身体活动强度低，纯母乳喂养，现在向营养师寻求哺乳期建议餐次比合适的是（）",
+      "options": [
+        {
+          "id": "op_900067d390ab22ec6_yP98",
+          "text": "<p>早餐早点35%-40%，午餐午点40%，晚餐晚点15%-20%</p>",
+          "textPlain": "早餐早点35%-40%，午餐午点40%，晚餐晚点15%-20%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d390ab22f0e_TWPg",
+          "text": "<p>早餐早点25%-30%，午餐午点40%，晚餐晚点30%-35%</p>",
+          "textPlain": "早餐早点25%-30%，午餐午点40%，晚餐晚点30%-35%",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab22f54_lmfe",
+          "text": "<p>早餐25%-30%，午餐40%，晚餐30%-35%</p>",
+          "textPlain": "早餐25%-30%，午餐40%，晚餐30%-35%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d390ab22f99_wtDi",
+          "text": "<p>早餐早点10%-15%，午餐午点40%-45%，晚餐晚点40%-45%</p>",
+          "textPlain": "早餐早点10%-15%，午餐午点40%-45%，晚餐晚点40%-45%",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900067d390ab22f0e_TWPg"
+      ],
+      "correctAnswer": "op_900067d390ab22f0e_TWPg",
+      "analysis": "<p>一般三餐餐次比3：4：3，早餐会略微少一点；《中国居民膳食指南2022版》P118，早餐25%-30%，午餐30-40%，晚餐30%-35%；所以三餐比例25%-30%，40%，30%-35%是合理的。<br/>乳母一天膳食一般采用三餐三点，有三餐三点的食谱，所以不选C。故选择B</p>",
+      "questionScore": 1,
+      "omitScoreRule": [],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d390ab24922_j0xMxLM80A7",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 6,
+      "stem": "<p>王女士，26岁，165cm,孕前58KG，两周前生一女婴，生前体重68KG，现在体重63KG，身体活动强度低，纯母乳喂养，现在向营养师寻求哺乳期建议王女士在哪类营养素不足可能影响其在母乳的含量（）</p>",
+      "stemText": "王女士，26岁，165cm,孕前58KG，两周前生一女婴，生前体重68KG，现在体重63KG，身体活动强度低，纯母乳喂养，现在向营养师寻求哺乳期建议王女士在哪类营养素不足可能影响其在母乳的含量（）",
+      "options": [
+        {
+          "id": "op_900067d390ab2306e_JEES",
+          "text": "<p>铁</p>",
+          "textPlain": "铁",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d390ab230b4_MZxq",
+          "text": "<p>钙</p>",
+          "textPlain": "钙",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d390ab230f8_jCwh",
+          "text": "<p>维生素A</p>",
+          "textPlain": "维生素A",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab2313c_FlpA",
+          "text": "<p>其他选项都影响</p>",
+          "textPlain": "其他选项都影响",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900067d390ab230f8_jCwh"
+      ],
+      "correctAnswer": "op_900067d390ab230f8_jCwh",
+      "analysis": "<p>铁不能通过乳腺进入乳汁，乳汁中钙得含量稳定，维生素A的摄入量可以影响乳汁中维生素的A的量。所以选C<br/>【拓展知识】【总结：乳糖、磷、镁、钾、钠不受膳食影响，钙比较稳定；维生素D、铁不通过乳腺】</p>",
+      "questionScore": 1,
+      "omitScoreRule": [],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d390ab248d4_Wzp0Sr5a0A8",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 7,
+      "stem": "<p>女孩，4岁3个月，身高95CM,体重13.2kg，挑食严重，不爱吃肉，不爱吃大块的蔬菜，喜欢吃主食，每日1-2个鸡蛋，几乎不喝奶。给出以下三个表（）</p><p><img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/0bz6ebmn47kefh.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\" width=\"427\" height=\"418\" style=\"width: 427px; height: 418.081px;\"/></p>",
+      "stemText": "女孩，4岁3个月，身高95CM,体重13.2kg，挑食严重，不爱吃肉，不爱吃大块的蔬菜，喜欢吃主食，每日1-2个鸡蛋，几乎不喝奶。给出以下三个表（）",
+      "options": [
+        {
+          "id": "op_900067d390ab23201_KGdm",
+          "text": "<p>低体重营养不良</p>",
+          "textPlain": "低体重营养不良",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab2325a_rCg0",
+          "text": "<p>肥胖和超重</p>",
+          "textPlain": "肥胖和超重",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d390ab232ac_b5cK",
+          "text": "<p>生长发育迟缓</p>",
+          "textPlain": "生长发育迟缓",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d390ab232f6_O3CE",
+          "text": "<p>铁缺乏</p>",
+          "textPlain": "铁缺乏",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900067d390ab23201_KGdm"
+      ],
+      "correctAnswer": "op_900067d390ab23201_KGdm",
+      "analysis": "<p>该女孩，身高95cm，体重13.2kg，<br/>对照表格二、体重在-3SD≤且＜-2SD之间，利用表一可以判定：低体重<br/>对照表格三、身高在-3SD≤且＜-2SD之间，利用表一可以判定：生长迟缓。<br/>但题目问的是女孩体重，所以就选A，不选C</p>",
+      "questionScore": 1,
+      "omitScoreRule": [],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d390ab24886_IcMtJHWw0A9",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 8,
+      "stem": "<p>女孩，4岁3个月，身高95CM,体重13.2kg，挑食严重，不爱吃肉，不爱吃大块的蔬菜，喜欢吃主食，每日1-2个鸡蛋，几乎不喝奶。给出以下三个表女孩身高（）</p><p><img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/macr1jmn47n8xy.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\"/></p>",
+      "stemText": "女孩，4岁3个月，身高95CM,体重13.2kg，挑食严重，不爱吃肉，不爱吃大块的蔬菜，喜欢吃主食，每日1-2个鸡蛋，几乎不喝奶。给出以下三个表女孩身高（）",
+      "options": [
+        {
+          "id": "op_900067d390ab233e1_JrGQ",
+          "text": "<p>生长发育迟缓</p>",
+          "textPlain": "生长发育迟缓",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab2341a_Vdbg",
+          "text": "<p>肥胖和超重</p>",
+          "textPlain": "肥胖和超重",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d390ab23469_4MlY",
+          "text": "<p>营养不良</p>",
+          "textPlain": "营养不良",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d390ab234af_O4Ft",
+          "text": "<p>铁缺乏</p>",
+          "textPlain": "铁缺乏",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900067d390ab233e1_JrGQ"
+      ],
+      "correctAnswer": "op_900067d390ab233e1_JrGQ",
+      "analysis": "<p>这题问的是身高，该女孩，身高95cm，对照表格三、身高在-3SD≤且＜-2SD之间，利用表一可以判定：生长迟缓，选A</p>",
+      "questionScore": 1,
+      "omitScoreRule": [],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d390ab24839_qpk0RcQj0A10",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 9,
+      "stem": "<p>某大学对全校学生体检，结果是大部分体能较差，超重肥胖23%消瘦7%，学校请营养师为这两类人群制定营养与运动相结合的体重管理方案针对肥胖的大学生每周中度以上身体活动至少（）</p>",
+      "stemText": "某大学对全校学生体检，结果是大部分体能较差，超重肥胖23%消瘦7%，学校请营养师为这两类人群制定营养与运动相结合的体重管理方案针对肥胖的大学生每周中度以上身体活动至少（）",
+      "options": [
+        {
+          "id": "op_900067d390ab2356f_vcAu",
+          "text": "<p>120分钟</p>",
+          "textPlain": "120分钟",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d390ab235b5_kZDC",
+          "text": "<p>210分钟</p>",
+          "textPlain": "210分钟",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d390ab235f8_n33J",
+          "text": "<p>150分钟</p>",
+          "textPlain": "150分钟",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab2363b_G9C2",
+          "text": "<p>180分钟</p>",
+          "textPlain": "180分钟",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900067d390ab235f8_n33J"
+      ],
+      "correctAnswer": "op_900067d390ab235f8_n33J",
+      "analysis": "<p>成年人每周至少进行5天中等强度身体活动，累计150分钟以上，肥胖的人就要中等以上强度。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d390ab247e7_WrZ7me4A0A11",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 10,
+      "stem": "<p>某大学对全校学生体检，结果是大部分体能较差，超重肥胖23%消瘦7%，学校请营养师为这两类人群制定营养与运动相结合的体重管理方案减重过程自我检测内容是（）</p>",
+      "stemText": "某大学对全校学生体检，结果是大部分体能较差，超重肥胖23%消瘦7%，学校请营养师为这两类人群制定营养与运动相结合的体重管理方案减重过程自我检测内容是（）",
+      "options": [
+        {
+          "id": "op_900067d390ab236f6_9jaq",
+          "text": "<p>身体活动</p>",
+          "textPlain": "身体活动",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d390ab2373d_7hT1",
+          "text": "<p>食物摄入量</p>",
+          "textPlain": "食物摄入量",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d390ab23781_rZW9",
+          "text": "<p>体重变化</p>",
+          "textPlain": "体重变化",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab237c5_XoLM",
+          "text": "<p>体成分（肌肉脂肪）变化</p>",
+          "textPlain": "体成分（肌肉脂肪）变化",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900067d390ab23781_rZW9"
+      ],
+      "correctAnswer": "op_900067d390ab23781_rZW9",
+      "analysis": "<p>体重变化是减重过程中最为直观且能相对简单直接反映减重成效的一个指标。虽然身体活动（选项 A）、食物摄入量（选项 B）以及体成分（肌肉脂肪）变化（选项 D）也都是减重过程中非常重要的监测内容，但它们相对而言没有体重变化那么直观地体现减重的整体效果。此题是单选，选C最合适</p>",
+      "questionScore": 1,
+      "omitScoreRule": [],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d390ab22672_MMWslgdo1A2",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 11,
+      "stem": "<p>某男性65岁，确诊高血压，用24小时膳食记录法对其过去一周的食谱记录，如下：对其膳食调查应关注（）</p><p><img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/dpz5f0mn46nbx3.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\"/></p>",
+      "stemText": "某男性65岁，确诊高血压，用24小时膳食记录法对其过去一周的食谱记录，如下：对其膳食调查应关注（）",
+      "options": [
+        {
+          "id": "op_900067d390ab2088f_SQ7J",
+          "text": "<p>每日盐的摄入量</p>",
+          "textPlain": "每日盐的摄入量",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab208ef_Iz5i",
+          "text": "<p>三大营养素的供能比</p>",
+          "textPlain": "三大营养素的供能比",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab20921_ZWat",
+          "text": "<p>铁的摄入量和来源</p>",
+          "textPlain": "铁的摄入量和来源",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab2096f_wPOR",
+          "text": "<p>蛋白质的摄入量和来源</p>",
+          "textPlain": "蛋白质的摄入量和来源",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900067d390ab2088f_SQ7J",
+        "op_900067d390ab208ef_Iz5i",
+        "op_900067d390ab20921_ZWat",
+        "op_900067d390ab2096f_wPOR"
+      ],
+      "correctAnswer": [
+        "op_900067d390ab2088f_SQ7J",
+        "op_900067d390ab208ef_Iz5i",
+        "op_900067d390ab20921_ZWat",
+        "op_900067d390ab2096f_wPOR"
+      ],
+      "analysis": "<p>膳食调查就是为了评价膳食结构和营养素摄入是否合理。三大产能营养素、维生素矿物质，包括油盐的摄入量，都需要关注。膳食调查结果的计算与评价包括膳食结构分析、营养素摄入分析、能量和营养素来源分析。所以ABCD都选<br/>膳食调查结果的计算与分析工作程序包括：<br/>（1）核对膳食摄入记录表；（2）计算食物摄入量计算：食物归类合并，计算实际摄入量，与《平衡膳食宝塔》建议量比较。（3）计算各类营养素摄入量：按照食物实际名称查找《食物成分表》对应数值，计算能量和各营养素的摄入量。（4）计算能量食物来源：了解食物能量比例。（5）计算三大产能营养素供能比。（6）计算蛋白质的食物来源分配。（7）计算脂肪的食物来源分配。（8）初步结果分析和记录。（9）储存计算结果。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d390ab22632_SRGpqXEy1A3",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 12,
+      "stem": "<p>某男性65岁，确诊高血压，用24小时膳食记录法对其过去一周的食谱记录，如下：通过上述表格，该人可知的营养素问题（）</p><p><img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/z1kzhqmn46ovrc.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\"/></p>",
+      "stemText": "某男性65岁，确诊高血压，用24小时膳食记录法对其过去一周的食谱记录，如下：通过上述表格，该人可知的营养素问题（）",
+      "options": [
+        {
+          "id": "op_900067d390ab20ada_c01b",
+          "text": "<p>优质蛋白质不足</p>",
+          "textPlain": "优质蛋白质不足",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab20b2c_twbr",
+          "text": "<p>摄入盐偏高</p>",
+          "textPlain": "摄入盐偏高",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab20b76_8TBo",
+          "text": "<p>摄入蔬菜水果较少</p>",
+          "textPlain": "摄入蔬菜水果较少",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab20bbc_ehqD",
+          "text": "<p>食物多样性较差</p>",
+          "textPlain": "食物多样性较差",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900067d390ab20ada_c01b",
+        "op_900067d390ab20b2c_twbr",
+        "op_900067d390ab20b76_8TBo",
+        "op_900067d390ab20bbc_ehqD"
+      ],
+      "correctAnswer": [
+        "op_900067d390ab20ada_c01b",
+        "op_900067d390ab20b2c_twbr",
+        "op_900067d390ab20b76_8TBo",
+        "op_900067d390ab20bbc_ehqD"
+      ],
+      "analysis": "<p>膳食结构分析要与膳食宝塔做对比：A选项：优质蛋白只有牛肉20g（目标120-200g），酸奶100g（目标300-500g），所以不足。B选项：三餐盐摄入量2+3+3=8g（目标＜5g），还有豆瓣酱里面也有盐，所以偏高。C选项：水果没有，蔬菜只有小白菜100g（目标300~500g），所以偏少。D选项：食物种类不足12种，优质蛋白、蔬菜水果种类偏少，盐及含盐食品偏多，所以食物多样性较差。所以ABCD都选<br/>【膳食宝塔2022数据：谷类200-300克(含全谷物和杂豆50~150克)、薯类50-100克；蔬菜类300~500克，水果类200-350克；动物性食物120-200克每周至少2次水产品每天一个鸡蛋；奶及奶制品300~500克；大豆及坚果类25~35克；盐&lt;5克油25-30克；水1500-1700毫升】</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d390ab225f3_URqfSzSP1A4",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 13,
+      "stem": "<p>某男性65岁，确诊高血压，用24小时膳食记录法对其过去一周的食谱记录，如下：为了降低盐的措施，建议（）</p><p><img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/k4rx1vmn46qnh2.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\"/></p>",
+      "stemText": "某男性65岁，确诊高血压，用24小时膳食记录法对其过去一周的食谱记录，如下：为了降低盐的措施，建议（）",
+      "options": [
+        {
+          "id": "op_900067d390ab20ca5_WC6q",
+          "text": "<p>降低绿色蔬菜的摄入</p>",
+          "textPlain": "降低绿色蔬菜的摄入",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d390ab20cee_zMTh",
+          "text": "<p>尽量选择精加工米面制品作为主食</p>",
+          "textPlain": "尽量选择精加工米面制品作为主食",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d390ab20d45_TAb7",
+          "text": "<p>减少食盐用量</p>",
+          "textPlain": "减少食盐用量",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab20d8f_1Nds",
+          "text": "<p>减少酱菜酱菜咸菜</p>",
+          "textPlain": "减少酱菜酱菜咸菜",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900067d390ab20d45_TAb7",
+        "op_900067d390ab20d8f_1Nds"
+      ],
+      "correctAnswer": [
+        "op_900067d390ab20d45_TAb7",
+        "op_900067d390ab20d8f_1Nds"
+      ],
+      "analysis": "<p>该男性用盐量过多2g+3g+3g=8g，已经超过5g，且酱菜咸菜含盐量较高。AB选项不能降低盐的摄入量，且不符合合理的膳食结构。故选CD</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d390ab225b3_zpuXD7NR1A5",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 14,
+      "stem": "<p>某男性65岁，确诊高血压，用24小时膳食记录法对其过去一周的食谱记录，如下作为营养师应建议给予的指导建议（）</p><p><img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/ufn0txmn46s29y.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\"/></p>",
+      "stemText": "某男性65岁，确诊高血压，用24小时膳食记录法对其过去一周的食谱记录，如下作为营养师应建议给予的指导建议（）",
+      "options": [
+        {
+          "id": "op_900067d390ab20e79_M33I",
+          "text": "<p>增加新鲜蔬菜的摄入量</p>",
+          "textPlain": "增加新鲜蔬菜的摄入量",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab20ec4_ET57",
+          "text": "<p>摄入盐少于5g</p>",
+          "textPlain": "摄入盐少于5g",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab20f07_DXmg",
+          "text": "<p>增加食用油</p>",
+          "textPlain": "增加食用油",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d390ab20f4a_7n7U",
+          "text": "<p>增加奶及其制品</p>",
+          "textPlain": "增加奶及其制品",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900067d390ab20e79_M33I",
+        "op_900067d390ab20ec4_ET57",
+        "op_900067d390ab20f4a_7n7U"
+      ],
+      "correctAnswer": [
+        "op_900067d390ab20e79_M33I",
+        "op_900067d390ab20ec4_ET57",
+        "op_900067d390ab20f4a_7n7U"
+      ],
+      "analysis": "<p>C选项不正确，该男士摄入花生油20g，还有20g油炸花生米也有一定量的油，油已经不需要增加。而ABD都是前面分析偏少的，所以要增加。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d390ab22574_BKXz1gKy1A6",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 15,
+      "stem": "<p>经常坐办公室的李女士，工作繁忙，大部分在室内，特别注意防晒，很少机会户外活动，近期感到疲劳，伴有肌肉酸痛和关节酸痛，去医院检查：25-（OH）D3=10nmol/L根据症状和检查结果，进一步判断骨健康情况，还需进行哪些检查（）</p>",
+      "stemText": "经常坐办公室的李女士，工作繁忙，大部分在室内，特别注意防晒，很少机会户外活动，近期感到疲劳，伴有肌肉酸痛和关节酸痛，去医院检查：25-（OH）D3=10nmol/L根据症状和检查结果，进一步判断骨健康情况，还需进行哪些检查（）",
+      "options": [
+        {
+          "id": "op_900067d390ab2100a_5SL0",
+          "text": "<p>微量元素</p>",
+          "textPlain": "微量元素",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d390ab21051_LVUJ",
+          "text": "<p>血清钙水平</p>",
+          "textPlain": "血清钙水平",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab21095_pVMu",
+          "text": "<p>双能X线骨密度</p>",
+          "textPlain": "双能X线骨密度",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab210da_3LLL",
+          "text": "<p>血清磷水平</p>",
+          "textPlain": "血清磷水平",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900067d390ab21051_LVUJ",
+        "op_900067d390ab21095_pVMu",
+        "op_900067d390ab210da_3LLL"
+      ],
+      "correctAnswer": [
+        "op_900067d390ab21051_LVUJ",
+        "op_900067d390ab21095_pVMu",
+        "op_900067d390ab210da_3LLL"
+      ],
+      "analysis": "<p>需要检查是否有：X射线检查改变、低血钙、低血磷、血清碱性磷酸酶活性升高。所以选BCD</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d390ab22535_oPbLAZGe1A7",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 16,
+      "stem": "<p>经常坐办公室的李女士，工作繁忙，大部分在室内，特别注意防晒，很少机会户外活动，近期感到疲劳，伴有肌肉酸痛和关节酸痛，去医院检查：25-（OH）D3=10nmol/L为了防止骨质疏松，要增加以下药哪些的摄入（）</p>",
+      "stemText": "经常坐办公室的李女士，工作繁忙，大部分在室内，特别注意防晒，很少机会户外活动，近期感到疲劳，伴有肌肉酸痛和关节酸痛，去医院检查：25-（OH）D3=10nmol/L为了防止骨质疏松，要增加以下药哪些的摄入（）",
+      "options": [
+        {
+          "id": "op_900067d390ab211a9_oDDo",
+          "text": "<p>维生素K</p>",
+          "textPlain": "维生素K",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab211f0_uELs",
+          "text": "<p>膳食纤维</p>",
+          "textPlain": "膳食纤维",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d390ab21234_2TOc",
+          "text": "<p>钙</p>",
+          "textPlain": "钙",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab21277_gRiZ",
+          "text": "<p>铁</p>",
+          "textPlain": "铁",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900067d390ab211a9_oDDo",
+        "op_900067d390ab21234_2TOc"
+      ],
+      "correctAnswer": [
+        "op_900067d390ab211a9_oDDo",
+        "op_900067d390ab21234_2TOc"
+      ],
+      "analysis": "<p>钙是构成骨骼的主要成分，所以需要补钙；维生素 K 在骨骼健康中起着重要作用。它参与骨钙素的羧化，骨钙素是一种由成骨细胞合成的非胶原蛋白，对维持正常的骨矿化和骨骼强度有帮助，能够促进钙在骨骼中的沉积，在一定程度上有助于防止骨质疏松，所以增加维生素 K 的摄入对预防骨质疏松是有益的。所以选AC。<br/>铁主要参与人体的造血过程，是合成血红蛋白的关键原料，主要负责氧气的运输等功能，与骨骼的形成和防止骨质疏松没有直接的关系；膳食纤维与防止骨质疏松并无紧密关联，并且还会影响钙吸收。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d390ab224f6_FiySwDUv1A8",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 17,
+      "stem": "<p>经常坐办公室的李女士，工作繁忙，大部分在室内，特别注意防晒，很少机会户外活动，近期感到疲劳，伴有肌肉酸痛和关节酸痛，去医院检查：25-（OH）D3=10nmol/L你给她指导，要建议哪些摄入（)</p>",
+      "stemText": "经常坐办公室的李女士，工作繁忙，大部分在室内，特别注意防晒，很少机会户外活动，近期感到疲劳，伴有肌肉酸痛和关节酸痛，去医院检查：25-（OH）D3=10nmol/L你给她指导，要建议哪些摄入（)",
+      "options": [
+        {
+          "id": "op_900067d390ab21361_hhfo",
+          "text": "<p>鱼类</p>",
+          "textPlain": "鱼类",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab213ad_HdQW",
+          "text": "<p>肝脏</p>",
+          "textPlain": "肝脏",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab213f5_hA4M",
+          "text": "<p>绿叶蔬菜</p>",
+          "textPlain": "绿叶蔬菜",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab21439_pVqa",
+          "text": "<p>奶制品</p>",
+          "textPlain": "奶制品",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900067d390ab21361_hhfo",
+        "op_900067d390ab213ad_HdQW",
+        "op_900067d390ab213f5_hA4M",
+        "op_900067d390ab21439_pVqa"
+      ],
+      "correctAnswer": [
+        "op_900067d390ab21361_hhfo",
+        "op_900067d390ab213ad_HdQW",
+        "op_900067d390ab213f5_hA4M",
+        "op_900067d390ab21439_pVqa"
+      ],
+      "analysis": "<p>选项 A：鱼类是优质蛋白质的良好来源，同时一些鱼类还富含维生素 D 等营养物质。选项 B：肝脏富维生素 A、维生素 D等。选项 C：绿叶蔬菜：绿叶蔬菜通常富含维生素 K、钙等营养成分。利于改善骨软化病状况。选项 D：奶制品：奶制品是钙的优质来源。以上都有利于改善骨软化病状况，故选ABCD</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d390ab224b7_aVozo2XO1A9",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 18,
+      "stem": "<p>经常坐办公室的李女士，工作繁忙，大部分在室内，特别注意防晒，很少机会户外活动，近期感到疲劳，伴有肌肉酸痛和关节酸痛，去医院检查：25-（OH）D3=10nmol/L生活饮食及补充建议（）</p>",
+      "stemText": "经常坐办公室的李女士，工作繁忙，大部分在室内，特别注意防晒，很少机会户外活动，近期感到疲劳，伴有肌肉酸痛和关节酸痛，去医院检查：25-（OH）D3=10nmol/L生活饮食及补充建议（）",
+      "options": [
+        {
+          "id": "op_900067d390ab21539_h9zC",
+          "text": "<p>增加日照</p>",
+          "textPlain": "增加日照",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab21586_Wtru",
+          "text": "<p>加强运动</p>",
+          "textPlain": "加强运动",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab215d0_q3J4",
+          "text": "<p>补充维生素D</p>",
+          "textPlain": "补充维生素D",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab21618_rdNY",
+          "text": "<p>合理膳食，增加富含钙食物的摄入</p>",
+          "textPlain": "合理膳食，增加富含钙食物的摄入",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900067d390ab21539_h9zC",
+        "op_900067d390ab21586_Wtru",
+        "op_900067d390ab215d0_q3J4",
+        "op_900067d390ab21618_rdNY"
+      ],
+      "correctAnswer": [
+        "op_900067d390ab21539_h9zC",
+        "op_900067d390ab21586_Wtru",
+        "op_900067d390ab215d0_q3J4",
+        "op_900067d390ab21618_rdNY"
+      ],
+      "analysis": "<p>骨质疏松症的营养防治：1）绝经后妇女钙的RNI为1000mg/d，钙来源应以饮食为主，当从饮食中不易达到上述推荐量时，可选用钙强化食品和钙补充剂。2)适度体力活动，负重运动有利于骨骼发育及骨量增加，同时户外活动接受日光照射可增加维生素D的合成。3）适量食用大豆或大豆制品（豆浆），或补充大豆异黄酮（80mg/d或以上)有可能减少骨量的丢失。4）补充维生素D。注意每日有一定时间的户外活动，并适当补充维生素D，尤其是缺乏户外活动的老人。5）摒弃不良习惯，如吸烟、过量饮酒和咖啡都不利于提高骨峰值，在更年期更会增加骨钙的丢失。6）治疗骨质疏松症的药物，有雌激素类、双磷酸盐类、活性维生素D类等可减低骨折的发生率，应在医生指导下使用。故选ABCD。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d390ab22475_LBcB44Ia1A10",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 19,
+      "stem": "<p>王女士，26岁，165cm,孕前58KG，两周前生一女婴，生前体重68KG，现在体重63KG，身体活动强度低，纯母乳喂养，现在向营养师寻求哺乳期建议以下是该女士摄入的情况表,请问应该增加哪些食物（）</p><p><img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/b72mpymn47j7f2.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\"/></p>",
+      "stemText": "王女士，26岁，165cm,孕前58KG，两周前生一女婴，生前体重68KG，现在体重63KG，身体活动强度低，纯母乳喂养，现在向营养师寻求哺乳期建议以下是该女士摄入的情况表,请问应该增加哪些食物（）",
+      "options": [
+        {
+          "id": "op_900067d390ab216f0_vlnB",
+          "text": "<p>适量增加青菜</p>",
+          "textPlain": "适量增加青菜",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab2173c_kjup",
+          "text": "<p>适量增加奶类</p>",
+          "textPlain": "适量增加奶类",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab21784_wP77",
+          "text": "<p>适量增加动物肝脏</p>",
+          "textPlain": "适量增加动物肝脏",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab217c8_tnUl",
+          "text": "<p>适量增加猪蹄</p>",
+          "textPlain": "适量增加猪蹄",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900067d390ab216f0_vlnB",
+        "op_900067d390ab2173c_kjup",
+        "op_900067d390ab21784_wP77"
+      ],
+      "correctAnswer": [
+        "op_900067d390ab216f0_vlnB",
+        "op_900067d390ab2173c_kjup",
+        "op_900067d390ab21784_wP77"
+      ],
+      "analysis": "<p>摄入值与目标值对比，可以看出维生素A、钙、铁摄入量偏少，青菜是深色蔬菜含β胡萝卜素，是维生素A原，奶类钙含量比较高，动物肝脏可以补维生素AD和铁。故选ABC。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d390ab2242e_z2OaDj8I1A11",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 20,
+      "stem": "<p>女孩，4岁3个月，身高95CM,体重13.2kg，挑食严重，不爱吃肉，不爱吃大块的蔬菜，喜欢吃主食，每日1-2个鸡蛋，几乎不喝奶。给出以下三个表还需要进一步了解什么信息（）</p><p><img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/7420jwmn47ot1m.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\" width=\"382\" height=\"373\" style=\"width: 382px; height: 373.44px;\"/></p>",
+      "stemText": "女孩，4岁3个月，身高95CM,体重13.2kg，挑食严重，不爱吃肉，不爱吃大块的蔬菜，喜欢吃主食，每日1-2个鸡蛋，几乎不喝奶。给出以下三个表还需要进一步了解什么信息（）",
+      "options": [
+        {
+          "id": "op_900067d390ab21891_ZKws",
+          "text": "<p>疾病史</p>",
+          "textPlain": "疾病史",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab218b9_pb4a",
+          "text": "<p>父母身高</p>",
+          "textPlain": "父母身高",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab21906_LSXD",
+          "text": "<p>生命早期喂养</p>",
+          "textPlain": "生命早期喂养",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab21950_ut7D",
+          "text": "<p>出生身高体重</p>",
+          "textPlain": "出生身高体重",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900067d390ab21891_ZKws",
+        "op_900067d390ab218b9_pb4a",
+        "op_900067d390ab21906_LSXD",
+        "op_900067d390ab21950_ut7D"
+      ],
+      "correctAnswer": [
+        "op_900067d390ab21891_ZKws",
+        "op_900067d390ab218b9_pb4a",
+        "op_900067d390ab21906_LSXD",
+        "op_900067d390ab21950_ut7D"
+      ],
+      "analysis": "<p>疾病史，许多疾病都可能影响孩子的生长发育，导致低体重和生长迟缓。许多疾病都可能影响孩子的生长发育，导致低体重和生长迟缓。生命早期的喂养情况对孩子的生长发育影响极大。出生时的身高和体重是孩子生长发育的初始数据，是后续评估其生长情况的重要基础，将孩子当前的身高、体重与出生时的数据进行对比，可以直观地看出孩子在一段时间内的生长趋势，可以进一步分析出导致这种生长异常的具体原因。ABCD全选</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d390ab223ef_uCtoMWwO1A12",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 21,
+      "stem": "<p>女孩，4岁3个月，身高95CM,体重13.2kg，挑食严重，不爱吃肉，不爱吃大块的蔬菜，喜欢吃主食，每日1-2个鸡蛋，几乎不喝奶。给出以下三个表导致生长迟缓的原因可能是（）</p><p><img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/sdjxwbmn47q900.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\" width=\"382\" height=\"373\" style=\"width: 382px; height: 373.44px;\"/></p>",
+      "stemText": "女孩，4岁3个月，身高95CM,体重13.2kg，挑食严重，不爱吃肉，不爱吃大块的蔬菜，喜欢吃主食，每日1-2个鸡蛋，几乎不喝奶。给出以下三个表导致生长迟缓的原因可能是（）",
+      "options": [
+        {
+          "id": "op_900067d390ab21a3c_kK4R",
+          "text": "<p>主食过量</p>",
+          "textPlain": "主食过量",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d390ab21a82_1nMA",
+          "text": "<p>奶类不足</p>",
+          "textPlain": "奶类不足",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab21ac6_bFGg",
+          "text": "<p>肉不足</p>",
+          "textPlain": "肉不足",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab21b09_Bk3L",
+          "text": "<p>蛋类不足</p>",
+          "textPlain": "蛋类不足",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900067d390ab21a82_1nMA",
+        "op_900067d390ab21ac6_bFGg"
+      ],
+      "correctAnswer": [
+        "op_900067d390ab21a82_1nMA",
+        "op_900067d390ab21ac6_bFGg"
+      ],
+      "analysis": "<p>主食过量不会导致生长迟缓，而会导致能量过多，排除A。BCD虽然都可能导致生长发育迟缓，该小孩不爱吃肉、不爱喝奶，每天吃1-2个鸡蛋，可以排除D，选BC</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d390ab223b0_1TfHKooH1A13",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 22,
+      "stem": "<p>女孩，4岁3个月，身高95CM,体重13.2kg，挑食严重，不爱吃肉，不爱吃大块的蔬菜，喜欢吃主食，每日1-2个鸡蛋，几乎不喝奶。给出以下三个表&nbsp;为纠正挑食，可采取哪些（）</p><p><img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/inlhsymn47r7x4.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\" width=\"416\" height=\"406\" style=\"width: 416px; height: 406.497px;\"/></p>",
+      "stemText": "女孩，4岁3个月，身高95CM,体重13.2kg，挑食严重，不爱吃肉，不爱吃大块的蔬菜，喜欢吃主食，每日1-2个鸡蛋，几乎不喝奶。给出以下三个表&nbsp;为纠正挑食，可采取哪些（）",
+      "options": [
+        {
+          "id": "op_900067d390ab21bc9_Iu6h",
+          "text": "<p>家长以身作则</p>",
+          "textPlain": "家长以身作则",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab21c11_GXYh",
+          "text": "<p>允许儿童自主选择食物</p>",
+          "textPlain": "允许儿童自主选择食物",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab21c56_LfmE",
+          "text": "<p>提高身体活动量</p>",
+          "textPlain": "提高身体活动量",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab21ca4_LJUd",
+          "text": "<p>以食物作为奖励</p>",
+          "textPlain": "以食物作为奖励",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900067d390ab21bc9_Iu6h",
+        "op_900067d390ab21c11_GXYh",
+        "op_900067d390ab21c56_LfmE"
+      ],
+      "correctAnswer": [
+        "op_900067d390ab21bc9_Iu6h",
+        "op_900067d390ab21c11_GXYh",
+        "op_900067d390ab21c56_LfmE"
+      ],
+      "analysis": "<p>避免挑食、偏食及过量进食：<br/>①容许儿童自主选择食物。通过经常变换食物，通过味觉等感官刺激使儿童熟悉、接受、习惯某些特殊的食物味道，减少儿童对某些熟悉食物产生偏爱，以免形成挑食、偏食。<br/>②家长以身作则。家里成年人的饮食行为对儿童具有潜移默化的影响，家长应与孩子一起进餐，以身作则、言传身教，培养儿童健康的饮食行为。<br/>③鼓励儿童选择多种多样的食物，及时纠正儿童挑食、偏食或过量进食的不健康饮食行为。对于儿童不喜欢吃的食物，可通过鼓励儿童反复尝试并及时表扬、变换烹调方式、改变食物形式或质地、食物份量以及更新盛放食物容器等方法加以改善。不应以食物作为奖励或惩罚措施，不强迫或诱导儿童进食。<br/>④家长和幼儿教师为儿童提供定时定位的进餐制度和整洁温馨的进餐环境。了解儿童每日各类食物的需要量，通过增加儿童身体活动量来增进食欲，同时避免儿童过度进食，让儿童养成专注进餐、自主进食和适量进食的健康饮食行为。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d390ab22370_e32v5U2m1A14",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 23,
+      "stem": "<p>某大学对全校学生体检，结果是大部分体能较差，超重肥胖23%消瘦7%，学校请营养师为这两类人群制定营养与运动相结合的体重管理方案制定运动方案应考虑（）</p>",
+      "stemText": "某大学对全校学生体检，结果是大部分体能较差，超重肥胖23%消瘦7%，学校请营养师为这两类人群制定营养与运动相结合的体重管理方案制定运动方案应考虑（）",
+      "options": [
+        {
+          "id": "op_900067d390ab21d8b_ry6q",
+          "text": "<p>运动类型</p>",
+          "textPlain": "运动类型",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab21dd7_TOiu",
+          "text": "<p>运动时间</p>",
+          "textPlain": "运动时间",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab21e21_XxyG",
+          "text": "<p>强度</p>",
+          "textPlain": "强度",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab21e74_7IZu",
+          "text": "<p>频率</p>",
+          "textPlain": "频率",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900067d390ab21d8b_ry6q",
+        "op_900067d390ab21dd7_TOiu",
+        "op_900067d390ab21e21_XxyG",
+        "op_900067d390ab21e74_7IZu"
+      ],
+      "correctAnswer": [
+        "op_900067d390ab21d8b_ry6q",
+        "op_900067d390ab21dd7_TOiu",
+        "op_900067d390ab21e21_XxyG",
+        "op_900067d390ab21e74_7IZu"
+      ],
+      "analysis": "<p>普通成年人的运动指南：运动的频率、强度、时间和类型等身体活动四个基本要素。<br/>【拓展知识】运动处方通常围绕着FITT-VP原则来制定：运动频率（Frequency）、运动强度（Intensity）、运动时间（Time）、运动类型（Type）；以及运动量（Volume）、运动进展（Progression）。ABCD就是FITT</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d390ab22330_QRrhWiJv1A15",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 24,
+      "stem": "<p>某大学对全校学生体检，结果是大部分体能较差，超重肥胖23%消瘦7%，学校请营养师为这两类人群制定营养与运动相结合的体重管理方案对超重肥胖的膳食建议（）</p>",
+      "stemText": "某大学对全校学生体检，结果是大部分体能较差，超重肥胖23%消瘦7%，学校请营养师为这两类人群制定营养与运动相结合的体重管理方案对超重肥胖的膳食建议（）",
+      "options": [
+        {
+          "id": "op_900067d390ab21f9a_2Iti",
+          "text": "<p>改变不良饮食行为科学进餐</p>",
+          "textPlain": "改变不良饮食行为科学进餐",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab21fe3_zRuY",
+          "text": "<p>控制总能量保持合理膳食</p>",
+          "textPlain": "控制总能量保持合理膳食",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab22028_Zltx",
+          "text": "<p>少吃高能量食物饮食清淡限制饮酒</p>",
+          "textPlain": "少吃高能量食物饮食清淡限制饮酒",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab2206d_w22q",
+          "text": "<p>食养有道，合理选择食药物质</p>",
+          "textPlain": "食养有道，合理选择食药物质",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900067d390ab21f9a_2Iti",
+        "op_900067d390ab21fe3_zRuY",
+        "op_900067d390ab22028_Zltx",
+        "op_900067d390ab2206d_w22q"
+      ],
+      "correctAnswer": [
+        "op_900067d390ab21f9a_2Iti",
+        "op_900067d390ab21fe3_zRuY",
+        "op_900067d390ab22028_Zltx",
+        "op_900067d390ab2206d_w22q"
+      ],
+      "analysis": "<p>宣传饮食防治要点：控制总能量、脂肪摄入量、甜食、甜饮料、烟酒，养成良好的饮食习惯，生活规律、精神情绪稳定、加强体育锻炼等。培养健康的饮食行为和运动习惯是控制体重的必要措施。（1）控制总能量和脂肪的摄入；（2）适当的供能营养素分配比例；①供能营养素的能量分配比例。②保证维生素和矿物元素的供给；③增加膳食纤维；④戒烟戒酒；⑤改善不良饮食习惯和行为；⑥烹调方法的选择：应选拌、炖、煮、焖方法，忌煎、炸、烧、烤、熏等方法。<br/>【超重肥胖防治知识汇总】<br/>《中国居民膳食指南(2022)》①饮食原则：控制总能量基础上的平衡膳食，每天能量减少300~500kcal/d；不能低于1200kcal,保持蛋白质、脂肪和碳水化合物的比例平衡。严格控制油和脂肪的摄入，适量控制精白米面和肉类，保证蔬菜水果、奶类的摄入充足。②每天累计达到60~90分钟中等强度有氧运动，每周5~7天；抗阻运动隔天进行，每次10~20分钟。③减肥速度以每月2~4kg为宜。<br/>宣传饮食防治要点：控制总能量、脂肪摄入量、甜食、甜饮料、烟酒，养成良好的饮食习惯，生活规律、精神情绪稳定、加强体育锻炼等。<br/>培养健康的饮食行为和运动习惯是控制体重的必要措施。（1）控制总能量和脂肪的摄入；（2）适当的供能营养素分配比例；①供能营养素的能量分配比例。②保证维生素和矿物元素的供给；③增加膳食纤维；④戒烟戒酒；⑤改善不良饮食习惯和行为；⑥烹调方法的选择：应选拌、炖、煮、焖方法，忌煎、炸、烧、烤、熏等方法。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d390ab222ed_llUbbD0Z1A16",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 25,
+      "stem": "<p>某大学对全校学生体检，结果是大部分体能较差，超重肥胖23%消瘦7%，学校请营养师为这两类人群制定营养与运动相结合的体重管理方案针对消瘦的人可采取的干预措施（）</p>",
+      "stemText": "某大学对全校学生体检，结果是大部分体能较差，超重肥胖23%消瘦7%，学校请营养师为这两类人群制定营养与运动相结合的体重管理方案针对消瘦的人可采取的干预措施（）",
+      "options": [
+        {
+          "id": "op_900067d390ab2217c_RBxr",
+          "text": "<p>充足运动</p>",
+          "textPlain": "充足运动",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab221c3_jKtN",
+          "text": "<p>食物多样</p>",
+          "textPlain": "食物多样",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab22208_ttJg",
+          "text": "<p>吃能量密度高的食物</p>",
+          "textPlain": "吃能量密度高的食物",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d390ab2224c_JaPe",
+          "text": "<p>限制能量摄入</p>",
+          "textPlain": "限制能量摄入",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900067d390ab2217c_RBxr",
+        "op_900067d390ab221c3_jKtN",
+        "op_900067d390ab22208_ttJg"
+      ],
+      "correctAnswer": [
+        "op_900067d390ab2217c_RBxr",
+        "op_900067d390ab221c3_jKtN",
+        "op_900067d390ab22208_ttJg"
+      ],
+      "analysis": "<p>消瘦的人本身能量摄入可能就不足，需要增加能量摄入来改善消瘦状况，而不是限制能量摄入。排除D。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    }
+  ],
+  "scoring": {
+    "exam": {
+      "fullScore": null,
+      "passScore": null
+    },
+    "fromQuestions": {
+      "leafQuestionCount": 25,
+      "totalConfiguredScore": 25
+    }
+  },
+  "_stats": {
+    "questionCount": 25,
+    "leafQuestionCount": 25,
+    "totalConfiguredScore": 25
+  }
+}

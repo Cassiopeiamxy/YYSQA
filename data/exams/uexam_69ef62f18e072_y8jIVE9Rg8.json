@@ -1,0 +1,4715 @@
+{
+  "id": "uexam_69ef62f18e072_y8jIVE9Rg8",
+  "title": "职业技能考前冲刺二",
+  "sourceUrl": "https://appa8aiyxhk5189.h5.tcm.xiaoeknow.com/xe.exam.question_list/1.0.0?app_id=appA8AIyXhk5189&content_app_id=&exam_id=ex_66c6dc86a24e4_rUv9HoEu&uexam_id=uexam_69ef62f18e072_y8jIVE9Rg8&is_analysis_page=1",
+  "sourceConfUrl": "https://appa8aiyxhk5189.h5.tcm.xiaoeknow.com/xe.exam.result.conf/1.0.0?exam_id=ex_66c6dc86a24e4_rUv9HoEu&app_id=appA8AIyXhk5189",
+  "sourceNote": "import",
+  "importedAt": "2026-04-27T13:56:50.465Z",
+  "questions": [
+    {
+      "id": "qs_66c6dc69ae4d6_yUK65FQn0A2",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 1,
+      "stem": "<p>是开展社区营养工作的基本场所</p>",
+      "stemText": "是开展社区营养工作的基本场所",
+      "options": [
+        {
+          "id": "op_900066c6dc69a33f9_YyyU",
+          "text": "<p>诊所</p>",
+          "textPlain": "诊所",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a3449_ja6m",
+          "text": "<p>居委会</p>",
+          "textPlain": "居委会",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a3495_YnAW",
+          "text": "<p>社区</p>",
+          "textPlain": "社区",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a34df_XB0F",
+          "text": "<p>家庭</p>",
+          "textPlain": "家庭",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a3495_YnAW"
+      ],
+      "correctAnswer": "op_900066c6dc69a3495_YnAW",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ae480_NnCzvSbX0A3",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 2,
+      "stem": "<p>下列哪个人群不是社区营养管理主要工作对象()</p>",
+      "stemText": "下列哪个人群不是社区营养管理主要工作对象()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a35ed_GTCZ",
+          "text": "<p>婴幼儿</p>",
+          "textPlain": "婴幼儿",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a363b_LPPI",
+          "text": "<p>孕妇</p>",
+          "textPlain": "孕妇",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a368a_wqfX",
+          "text": "<p>老年人</p>",
+          "textPlain": "老年人",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a36e1_jAmx",
+          "text": "<p>青壮年</p>",
+          "textPlain": "青壮年",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a36e1_jAmx"
+      ],
+      "correctAnswer": "op_900066c6dc69a36e1_jAmx",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ae429_LBGzsCBn0A4",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 3,
+      "stem": "<p>记账法的优点()</p>",
+      "stemText": "记账法的优点()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a3808_Tkpq",
+          "text": "<p>操作简单</p>",
+          "textPlain": "操作简单",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a3854_YDvq",
+          "text": "<p>所需人力多</p>",
+          "textPlain": "所需人力多",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a389d_96jk",
+          "text": "<p>费用高</p>",
+          "textPlain": "费用高",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a38e7_4tuA",
+          "text": "<p>不可分析个人膳食摄入情况</p>",
+          "textPlain": "不可分析个人膳食摄入情况",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a3808_Tkpq"
+      ],
+      "correctAnswer": "op_900066c6dc69a3808_Tkpq",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ae3d3_FYRNgXbP0A5",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 4,
+      "stem": "<p>根据中国居民膳食营养素参考摄入量.我国轻体力劳动的成年男子，能量的推荐摄入量()kcal</p>",
+      "stemText": "根据中国居民膳食营养素参考摄入量.我国轻体力劳动的成年男子，能量的推荐摄入量()kcal",
+      "options": [
+        {
+          "id": "op_900066c6dc69a39e1_xzNY",
+          "text": "<p>2250</p>",
+          "textPlain": "2250",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a3a2d_6FhY",
+          "text": "<p>2400</p>",
+          "textPlain": "2400",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a3a77_4EaZ",
+          "text": "<p>2600</p>",
+          "textPlain": "2600",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a3ac0_Q6VM",
+          "text": "<p>3000</p>",
+          "textPlain": "3000",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a39e1_xzNY"
+      ],
+      "correctAnswer": "op_900066c6dc69a39e1_xzNY",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ae379_8PHx61BO0A6",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 5,
+      "stem": "<p>不是WHO推荐选用皮褶厚度的测量点为()</p>",
+      "stemText": "不是WHO推荐选用皮褶厚度的测量点为()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a3bfb_95Pu",
+          "text": "<p>脐旁</p>",
+          "textPlain": "脐旁",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a3c49_GRhp",
+          "text": "<p>肩胛下角</p>",
+          "textPlain": "肩胛下角",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a3c94_y04x",
+          "text": "<p>肱三头肌</p>",
+          "textPlain": "肱三头肌",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a3cde_ADcF",
+          "text": "<p>肩峰</p>",
+          "textPlain": "肩峰",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a3cde_ADcF"
+      ],
+      "correctAnswer": "op_900066c6dc69a3cde_ADcF",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ae30c_2aeFy3It0A7",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 6,
+      "stem": "<p>下列食物的蛋白质真消化率最高的是()</p>",
+      "stemText": "下列食物的蛋白质真消化率最高的是()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a3dfd_DCXR",
+          "text": "<p>全麦</p>",
+          "textPlain": "全麦",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a3e59_8zDG",
+          "text": "<p>大豆</p>",
+          "textPlain": "大豆",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a3ed9_hlGr",
+          "text": "<p>牛肉</p>",
+          "textPlain": "牛肉",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a3f39_9AZC",
+          "text": "<p>花生</p>",
+          "textPlain": "花生",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a3ed9_hlGr"
+      ],
+      "correctAnswer": "op_900066c6dc69a3ed9_hlGr",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ae2b6_Gq8VFDde0A8",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 7,
+      "stem": "<p>某种食品的能量与同类食品相比，减少()，则可标注出“减少能量\"的声称</p>",
+      "stemText": "某种食品的能量与同类食品相比，减少()，则可标注出“减少能量\"的声称",
+      "options": [
+        {
+          "id": "op_900066c6dc69a40b4_Yei0",
+          "text": "<p>0.2</p>",
+          "textPlain": "0.2",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a410d_gFqW",
+          "text": "<p>0.25</p>",
+          "textPlain": "0.25",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a415f_aagb",
+          "text": "<p>0.3</p>",
+          "textPlain": "0.3",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a41be_mUNu",
+          "text": "<p>0.5</p>",
+          "textPlain": "0.5",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a410d_gFqW"
+      ],
+      "correctAnswer": "op_900066c6dc69a410d_gFqW",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ae25f_yAsMNOT90A9",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 8,
+      "stem": "<p>每百克某品牌奶粉的蛋白质含量为22g，则500g该奶粉折合成鲜奶的量是()g(每百克鲜奶中蛋白质的含量为3g)</p>",
+      "stemText": "每百克某品牌奶粉的蛋白质含量为22g，则500g该奶粉折合成鲜奶的量是()g(每百克鲜奶中蛋白质的含量为3g)",
+      "options": [
+        {
+          "id": "op_900066c6dc69a4398_T4sa",
+          "text": "<p>4210</p>",
+          "textPlain": "4210",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a43fc_9Yvw",
+          "text": "<p>3667</p>",
+          "textPlain": "3667",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a4460_Yvqo",
+          "text": "<p>5120</p>",
+          "textPlain": "5120",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a44cf_5kE2",
+          "text": "<p>6550</p>",
+          "textPlain": "6550",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a43fc_9Yvw"
+      ],
+      "correctAnswer": "op_900066c6dc69a43fc_9Yvw",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ae20a_8ZHqbzuP0A10",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 9,
+      "stem": "<p>营养改善项目总体计划内容不包括()</p>",
+      "stemText": "营养改善项目总体计划内容不包括()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a4674_kQJc",
+          "text": "<p>对项目背景的描述</p>",
+          "textPlain": "对项目背景的描述",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a46df_qvre",
+          "text": "<p>总目标及分目标</p>",
+          "textPlain": "总目标及分目标",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a474b_SF8Q",
+          "text": "<p>时间安排</p>",
+          "textPlain": "时间安排",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a47ab_xasR",
+          "text": "<p>对总体计划的评价</p>",
+          "textPlain": "对总体计划的评价",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a47ab_xasR"
+      ],
+      "correctAnswer": "op_900066c6dc69a47ab_xasR",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ae1b8_Fkcs4JEj0A11",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 10,
+      "stem": "<p>菌落总数的食品卫生学意义为()</p>",
+      "stemText": "菌落总数的食品卫生学意义为()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a4932_VbhJ",
+          "text": "<p>食品清洁状态和耐贮藏程度的指标</p>",
+          "textPlain": "食品清洁状态和耐贮藏程度的指标",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a4984_B8Q4",
+          "text": "<p>食品被粪便污染的指标</p>",
+          "textPlain": "食品被粪便污染的指标",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a49d4_CozJ",
+          "text": "<p>肠道致病菌污染的指标</p>",
+          "textPlain": "肠道致病菌污染的指标",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a4a21_fm0M",
+          "text": "<p>食品腐败变质的指标</p>",
+          "textPlain": "食品腐败变质的指标",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a4932_VbhJ"
+      ],
+      "correctAnswer": "op_900066c6dc69a4932_VbhJ",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ae164_ze6Zymqy0A12",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 11,
+      "stem": "<p>刘某一天摄入的蛋白质为50.6g，脂肪为65.0g，碳水化合物为220.3g，则刘某的全天总的能量摄入量为<br/>()kcal</p>",
+      "stemText": "刘某一天摄入的蛋白质为50.6g，脂肪为65.0g，碳水化合物为220.3g，则刘某的全天总的能量摄入量为 ()kcal",
+      "options": [
+        {
+          "id": "op_900066c6dc69a4b48_f9RG",
+          "text": "<p>1560</p>",
+          "textPlain": "1560",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a4b97_yqfp",
+          "text": "<p>1669</p>",
+          "textPlain": "1669",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a4be2_DnT0",
+          "text": "<p>1788</p>",
+          "textPlain": "1788",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a4c2c_LuvB",
+          "text": "<p>1789</p>",
+          "textPlain": "1789",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a4b97_yqfp"
+      ],
+      "correctAnswer": "op_900066c6dc69a4b97_yqfp",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ae10b_Qz0kz2Sz0A13",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 12,
+      "stem": "<p>下列哪项不是膳食调查的常用方法()</p>",
+      "stemText": "下列哪项不是膳食调查的常用方法()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a4d31_WRAA",
+          "text": "<p>机体营养状况检查</p>",
+          "textPlain": "机体营养状况检查",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a4d81_g18Q",
+          "text": "<p>称重法</p>",
+          "textPlain": "称重法",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a4dce_3yFw",
+          "text": "<p>24h回顾法</p>",
+          "textPlain": "24h回顾法",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a4e18_LM01",
+          "text": "<p>记账法</p>",
+          "textPlain": "记账法",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a4d31_WRAA"
+      ],
+      "correctAnswer": "op_900066c6dc69a4d31_WRAA",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ae0b2_yLDNfgQ00A14",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 13,
+      "stem": "<p>膳食调查的目的是()</p>",
+      "stemText": "膳食调查的目的是()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a4f34_5lOz",
+          "text": "<p>了解膳食组成及营养素摄取状况</p>",
+          "textPlain": "了解膳食组成及营养素摄取状况",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a4f84_RstO",
+          "text": "<p>了解体内营养素水平，早期发现营养不足和缺乏</p>",
+          "textPlain": "了解体内营养素水平，早期发现营养不足和缺乏",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a4fd0_UjOo",
+          "text": "<p>了解有无营养缺乏症</p>",
+          "textPlain": "了解有无营养缺乏症",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a501b_ykBq",
+          "text": "<p>了解机体营养状况</p>",
+          "textPlain": "了解机体营养状况",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a4f34_5lOz"
+      ],
+      "correctAnswer": "op_900066c6dc69a4f34_5lOz",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ae05f_orpOQJvV0A15",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 14,
+      "stem": "<p>下列不是体格测量工作实施标准化目的的是()</p>",
+      "stemText": "下列不是体格测量工作实施标准化目的的是()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a5117_lNKB",
+          "text": "<p>规范化</p>",
+          "textPlain": "规范化",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a5166_N8vg",
+          "text": "<p>系统化</p>",
+          "textPlain": "系统化",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a51b1_54QJ",
+          "text": "<p>科学化</p>",
+          "textPlain": "科学化",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a51fa_h5VN",
+          "text": "<p>权威化</p>",
+          "textPlain": "权威化",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a51fa_h5VN"
+      ],
+      "correctAnswer": "op_900066c6dc69a51fa_h5VN",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ae00b_8i6Z5wWH0A16",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 15,
+      "stem": "<p>标准量床或量板用于年龄在()的婴幼儿体格发育测量指标的测定</p>",
+      "stemText": "标准量床或量板用于年龄在()的婴幼儿体格发育测量指标的测定",
+      "options": [
+        {
+          "id": "op_900066c6dc69a5316_kvBV",
+          "text": "<p>6月以下</p>",
+          "textPlain": "6月以下",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a5380_bBvQ",
+          "text": "<p>1岁以下</p>",
+          "textPlain": "1岁以下",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a53ec_gxos",
+          "text": "<p>3岁以下</p>",
+          "textPlain": "3岁以下",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a543e_5jlX",
+          "text": "<p>2岁以下</p>",
+          "textPlain": "2岁以下",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a53ec_gxos"
+      ],
+      "correctAnswer": "op_900066c6dc69a53ec_gxos",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69adfb3_sppSQBw30A17",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 16,
+      "stem": "<p>下列对婴幼儿体重测量叙述正确的是()</p>",
+      "stemText": "下列对婴幼儿体重测量叙述正确的是()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a5561_MamK",
+          "text": "<p>误差小于身长测量的误差</p>",
+          "textPlain": "误差小于身长测量的误差",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a55b7_jL18",
+          "text": "<p>用成人体重计可以直接测量婴幼儿体重</p>",
+          "textPlain": "用成人体重计可以直接测量婴幼儿体重",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a5604_hHdK",
+          "text": "<p>婴幼儿体重主要由遗传因素决定</p>",
+          "textPlain": "婴幼儿体重主要由遗传因素决定",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a5652_N6P1",
+          "text": "<p>婴幼儿体重对营养状况不敏感</p>",
+          "textPlain": "婴幼儿体重对营养状况不敏感",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a5561_MamK"
+      ],
+      "correctAnswer": "op_900066c6dc69a5561_MamK",
+      "analysis": "",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69adf52_AbiktmNR0A18",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 17,
+      "stem": "<p>一般从事轻微体力劳动或身体活动水平低的成年男子，其每日的能量需要量约为( )kcal</p>",
+      "stemText": "一般从事轻微体力劳动或身体活动水平低的成年男子，其每日的能量需要量约为( )kcal",
+      "options": [
+        {
+          "id": "op_900066c6dc69a57f5_VBgl",
+          "text": "<p>1800</p>",
+          "textPlain": "1800",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a5852_36oP",
+          "text": "<p>2250</p>",
+          "textPlain": "2250",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a58a7_X51H",
+          "text": "<p>2800</p>",
+          "textPlain": "2800",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a5900_aV0I",
+          "text": "<p>3000</p>",
+          "textPlain": "3000",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a57f5_VBgl"
+      ],
+      "correctAnswer": "op_900066c6dc69a57f5_VBgl",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69adf1a_FteIWVso0A19",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 18,
+      "stem": "<p>关于24h回顾法的优点描述错误的是()</p>",
+      "stemText": "关于24h回顾法的优点描述错误的是()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a5a80_QkD2",
+          "text": "<p>所用时间短，应答者不需要较高文化</p>",
+          "textPlain": "所用时间短，应答者不需要较高文化",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a5ae0_QILa",
+          "text": "<p>能得到个体的膳食营养素摄入状况，便于与其他相关因素进行分析比较</p>",
+          "textPlain": "能得到个体的膳食营养素摄入状况，便于与其他相关因素进行分析比较",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a5b36_ovmP",
+          "text": "<p>调查员不需要严格培训</p>",
+          "textPlain": "调查员不需要严格培训",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a5b86_r9lR",
+          "text": "<p>其结果对于人群营养状况分析非常有价值</p>",
+          "textPlain": "其结果对于人群营养状况分析非常有价值",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a5b36_ovmP"
+      ],
+      "correctAnswer": "op_900066c6dc69a5b36_ovmP",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69adec4_MuSBJo230A20",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 19,
+      "stem": "<p>膳食调查报告主体内容不包括()</p>",
+      "stemText": "膳食调查报告主体内容不包括()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a5cc1_pAgT",
+          "text": "<p>居民食物摄入状况</p>",
+          "textPlain": "居民食物摄入状况",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a5d1a_c22Z",
+          "text": "<p>居民能量和主要营养素摄入状况</p>",
+          "textPlain": "居民能量和主要营养素摄入状况",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a5d6b_LgIX",
+          "text": "<p>居民的体格状况</p>",
+          "textPlain": "居民的体格状况",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a5dc4_gjMy",
+          "text": "<p>居民膳食结构的评价</p>",
+          "textPlain": "居民膳食结构的评价",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a5d6b_LgIX"
+      ],
+      "correctAnswer": "op_900066c6dc69a5d6b_LgIX",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ade64_a9MQDzph0A21",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 20,
+      "stem": "<p>婴幼儿和青少年的蛋白质代谢状况应维持()</p>",
+      "stemText": "婴幼儿和青少年的蛋白质代谢状况应维持()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a5f3a_KCkG",
+          "text": "<p>氮平衡</p>",
+          "textPlain": "氮平衡",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a5f98_3Tv6",
+          "text": "<p>负氨平衡</p>",
+          "textPlain": "负氨平衡",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a5ff4_uNS7",
+          "text": "<p>排除足够的尿素氨</p>",
+          "textPlain": "排除足够的尿素氨",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a6045_0Rh0",
+          "text": "<p>正氮平衡</p>",
+          "textPlain": "正氮平衡",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a6045_0Rh0"
+      ],
+      "correctAnswer": "op_900066c6dc69a6045_0Rh0",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ade07_Tv5Rgly60A22",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 21,
+      "stem": "<p>学龄前儿童以一日“三餐两点”制为宜，最主要原因是()</p>",
+      "stemText": "学龄前儿童以一日“三餐两点”制为宜，最主要原因是()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a6192_Sq2A",
+          "text": "<p>胃的容量小</p>",
+          "textPlain": "胃的容量小",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a61ec_PoFR",
+          "text": "<p>肝脏中糖原储存量小</p>",
+          "textPlain": "肝脏中糖原储存量小",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a6241_GCQ9",
+          "text": "<p>增加胃张力</p>",
+          "textPlain": "增加胃张力",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a6297_qSDP",
+          "text": "<p>活泼好动，容易饥饿</p>",
+          "textPlain": "活泼好动，容易饥饿",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a6192_Sq2A"
+      ],
+      "correctAnswer": "op_900066c6dc69a6192_Sq2A",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69addbf_UpJVin4O0A23",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 22,
+      "stem": "<p>影响儿童少年第二性征发育的可能营养素是()</p>",
+      "stemText": "影响儿童少年第二性征发育的可能营养素是()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a63d1_CsMB",
+          "text": "<p>钙</p>",
+          "textPlain": "钙",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a6426_UozL",
+          "text": "<p>铁</p>",
+          "textPlain": "铁",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a6474_eKKd",
+          "text": "<p>锌</p>",
+          "textPlain": "锌",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a64c2_pqYC",
+          "text": "<p>硒</p>",
+          "textPlain": "硒",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a6474_eKKd"
+      ],
+      "correctAnswer": "op_900066c6dc69a6474_eKKd",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69add78_6ElngLZO0A24",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 23,
+      "stem": "<p>儿童少年应()脂肪的摄取</p>",
+      "stemText": "儿童少年应()脂肪的摄取",
+      "options": [
+        {
+          "id": "op_900066c6dc69a65e9_MKGA",
+          "text": "<p>限制</p>",
+          "textPlain": "限制",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a6637_qNf4",
+          "text": "<p>增加</p>",
+          "textPlain": "增加",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a6688_Yvcv",
+          "text": "<p>不主张限制</p>",
+          "textPlain": "不主张限制",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a66e1_d7mH",
+          "text": "<p>不主张供给</p>",
+          "textPlain": "不主张供给",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a6688_Yvcv"
+      ],
+      "correctAnswer": "op_900066c6dc69a6688_Yvcv",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69add34_EU1s4OmU0A25",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 24,
+      "stem": "<p>为使面食中的营养素少受损失，下列做法不正确的是()</p>",
+      "stemText": "为使面食中的营养素少受损失，下列做法不正确的是()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a6814_0Tmo",
+          "text": "<p>吃面条时连汤一起喝</p>",
+          "textPlain": "吃面条时连汤一起喝",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a6863_wmBI",
+          "text": "<p>做油炸食品时，油温不宜过高</p>",
+          "textPlain": "做油炸食品时，油温不宜过高",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a68b1_nhxW",
+          "text": "<p>做油炸食品时，油温不宜过高</p>",
+          "textPlain": "做油炸食品时，油温不宜过高",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a68ff_1NlY",
+          "text": "<p>做馒头时，在发酵面团中加碱</p>",
+          "textPlain": "做馒头时，在发酵面团中加碱",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a68ff_1NlY"
+      ],
+      "correctAnswer": "op_900066c6dc69a68ff_1NlY",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69adcee_emq8Z6PC0A26",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 25,
+      "stem": "<p>营养教育时，医学科普文章必须坚持的第一原则是()</p>",
+      "stemText": "营养教育时，医学科普文章必须坚持的第一原则是()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a6a1a_SSxq",
+          "text": "<p>科学性</p>",
+          "textPlain": "科学性",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a6a6a_dtzq",
+          "text": "<p>思想性</p>",
+          "textPlain": "思想性",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a6ab5_DZIw",
+          "text": "<p>艺术性</p>",
+          "textPlain": "艺术性",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a6b01_CelJ",
+          "text": "<p>用性</p>",
+          "textPlain": "用性",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a6a1a_SSxq"
+      ],
+      "correctAnswer": "op_900066c6dc69a6a1a_SSxq",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69adca7_NnaKulZP0A27",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 26,
+      "stem": "<p>在调查表的答案设计中除了要与问题一致外，还要注意做到答案具有穷尽性和()</p>",
+      "stemText": "在调查表的答案设计中除了要与问题一致外，还要注意做到答案具有穷尽性和()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a6c73_EXls",
+          "text": "<p>可比性</p>",
+          "textPlain": "可比性",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a6cc8_CeLa",
+          "text": "<p>互斥性</p>",
+          "textPlain": "互斥性",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a6d1c_JtvU",
+          "text": "<p>包含性</p>",
+          "textPlain": "包含性",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a6d78_VHpr",
+          "text": "<p>重叠性</p>",
+          "textPlain": "重叠性",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a6cc8_CeLa"
+      ],
+      "correctAnswer": "op_900066c6dc69a6cc8_CeLa",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69adc5c_xmxPn2bh0A28",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 27,
+      "stem": "<p>一定时期内某特定人群中某种疾病新病例出现的频率,指的是()</p>",
+      "stemText": "一定时期内某特定人群中某种疾病新病例出现的频率,指的是()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a6ed1_GHt8",
+          "text": "<p>患病率</p>",
+          "textPlain": "患病率",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a6f27_0XAd",
+          "text": "<p>罹患率</p>",
+          "textPlain": "罹患率",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a6f71_TFCl",
+          "text": "<p>发病率</p>",
+          "textPlain": "发病率",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a6fbc_D8rl",
+          "text": "<p>病死率</p>",
+          "textPlain": "病死率",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a6f71_TFCl"
+      ],
+      "correctAnswer": "op_900066c6dc69a6f71_TFCl",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69adc10_DXCeFESZ0A29",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 28,
+      "stem": "<p>有关纠正蛋白质-能量营养不良治疗原则，错误的是()</p>",
+      "stemText": "有关纠正蛋白质-能量营养不良治疗原则，错误的是()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a70f0_LhO3",
+          "text": "<p>浮肿型应多补充能量</p>",
+          "textPlain": "浮肿型应多补充能量",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a7140_ta3D",
+          "text": "<p>蛋白质和能量补充应逐步增加</p>",
+          "textPlain": "蛋白质和能量补充应逐步增加",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a718b_oIeE",
+          "text": "<p>蛋白质和能量同时补充</p>",
+          "textPlain": "蛋白质和能量同时补充",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a71da_zo0v",
+          "text": "<p>尽量保证母乳喂养</p>",
+          "textPlain": "尽量保证母乳喂养",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a70f0_LhO3"
+      ],
+      "correctAnswer": "op_900066c6dc69a70f0_LhO3",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69adbc7_gzZ0TUuJ0A30",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 29,
+      "stem": "<p>体内缺铁处于红细胞生成缺铁期时表现为()</p>",
+      "stemText": "体内缺铁处于红细胞生成缺铁期时表现为()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a732e_Z8tj",
+          "text": "<p>游离原卟啉浓度升高</p>",
+          "textPlain": "游离原卟啉浓度升高",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a7383_3Qhj",
+          "text": "<p>血红蛋白浓度下降</p>",
+          "textPlain": "血红蛋白浓度下降",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a73d7_qBdd",
+          "text": "<p>运铁蛋白浓度升高</p>",
+          "textPlain": "运铁蛋白浓度升高",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a742c_nP4R",
+          "text": "<p>出现临床症状</p>",
+          "textPlain": "出现临床症状",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a732e_Z8tj"
+      ],
+      "correctAnswer": "op_900066c6dc69a732e_Z8tj",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69adb7e_e3uHybtE0A31",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 30,
+      "stem": "<p>维生素A缺乏时出现最早的体征是()</p>",
+      "stemText": "维生素A缺乏时出现最早的体征是()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a7566_A9v2",
+          "text": "<p>皮肤症状</p>",
+          "textPlain": "皮肤症状",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a75c9_pxY8",
+          "text": "<p>免疫功能下降</p>",
+          "textPlain": "免疫功能下降",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a761f_OKqC",
+          "text": "<p>眼部症状</p>",
+          "textPlain": "眼部症状",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a766c_geeV",
+          "text": "<p>骨骼发育迟缓</p>",
+          "textPlain": "骨骼发育迟缓",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a761f_OKqC"
+      ],
+      "correctAnswer": "op_900066c6dc69a761f_OKqC",
+      "analysis": "",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69adb23_MSM5u29I0A32",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 31,
+      "stem": "<p>佝偻病患者血液生化发生的变化是()</p>",
+      "stemText": "佝偻病患者血液生化发生的变化是()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a77d4_HWLs",
+          "text": "<p>磷升高</p>",
+          "textPlain": "磷升高",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a7824_6MED",
+          "text": "<p>钙磷乘积升高</p>",
+          "textPlain": "钙磷乘积升高",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a7874_AJrq",
+          "text": "<p>25-(0H)D3水平升高</p>",
+          "textPlain": "25-(0H)D3水平升高",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a78c3_Moj5",
+          "text": "<p>碱性磷酸酶活性升高</p>",
+          "textPlain": "碱性磷酸酶活性升高",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a78c3_Moj5"
+      ],
+      "correctAnswer": "op_900066c6dc69a78c3_Moj5",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69adabd_mnQBKHK40A33",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 32,
+      "stem": "<p>碘缺乏会引起什么()</p>",
+      "stemText": "碘缺乏会引起什么()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a79cd_CLuA",
+          "text": "<p>地方性甲状腺肿</p>",
+          "textPlain": "地方性甲状腺肿",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a7a1e_F4xv",
+          "text": "<p>克汀病</p>",
+          "textPlain": "克汀病",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a7a6b_lnSH",
+          "text": "<p>地方性甲状腺肿和克汀病都是</p>",
+          "textPlain": "地方性甲状腺肿和克汀病都是",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a7abc_UOOi",
+          "text": "<p>地方性甲状腺肿和克汀病都不是</p>",
+          "textPlain": "地方性甲状腺肿和克汀病都不是",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a7a6b_lnSH"
+      ],
+      "correctAnswer": "op_900066c6dc69a7a6b_lnSH",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ada76_vPNpXpuZ0A34",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 33,
+      "stem": "<p>以特定区域的全体居民为调查对象，进行数据的收集，以下()数据收集方法可了解人群的健康状况及社会因素等对人群健康的影响</p>",
+      "stemText": "以特定区域的全体居民为调查对象，进行数据的收集，以下()数据收集方法可了解人群的健康状况及社会因素等对人群健康的影响",
+      "options": [
+        {
+          "id": "op_900066c6dc69a7bcc_VovV",
+          "text": "<p>利用现存资料</p>",
+          "textPlain": "利用现存资料",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a7c1b_DuWX",
+          "text": "<p>经常性工作记录</p>",
+          "textPlain": "经常性工作记录",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a7c67_S5XD",
+          "text": "<p>社区调查(现况)</p>",
+          "textPlain": "社区调查(现况)",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a7cb1_FjBL",
+          "text": "<p>健康筛查</p>",
+          "textPlain": "健康筛查",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a7c67_S5XD"
+      ],
+      "correctAnswer": "op_900066c6dc69a7c67_S5XD",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ada2b_Ke8i6wma0A35",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 34,
+      "stem": "<p>应用传播策略影响社区居民，促使相关个人及组织掌握知识，转变态度并做出有利于健康的行为，这种活动指()</p>",
+      "stemText": "应用传播策略影响社区居民，促使相关个人及组织掌握知识，转变态度并做出有利于健康的行为，这种活动指()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a7e15_TpZy",
+          "text": "<p>健康传播活动</p>",
+          "textPlain": "健康传播活动",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a7e67_Lrvf",
+          "text": "<p>健康教育活动</p>",
+          "textPlain": "健康教育活动",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a7ebc_NeF6",
+          "text": "<p>健康干预活动</p>",
+          "textPlain": "健康干预活动",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a7f12_tyOj",
+          "text": "<p>健康咨询活动</p>",
+          "textPlain": "健康咨询活动",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a7f60_YT86",
+          "text": "<p>健康监测活动</p>",
+          "textPlain": "健康监测活动",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a7e15_TpZy"
+      ],
+      "correctAnswer": "op_900066c6dc69a7e15_TpZy",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ad9e1_e8EUIAGP0A36",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 35,
+      "stem": "<p>下列哪项不属于社区居民营养与健康资料的收集途径()</p>",
+      "stemText": "下列哪项不属于社区居民营养与健康资料的收集途径()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a8063_r0Pm",
+          "text": "<p>营养知识讲座</p>",
+          "textPlain": "营养知识讲座",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a80b3_W0MC",
+          "text": "<p>收集现在的统计资料</p>",
+          "textPlain": "收集现在的统计资料",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a8100_jAqD",
+          "text": "<p>访谈</p>",
+          "textPlain": "访谈",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a814a_EzYR",
+          "text": "<p>专题讨论</p>",
+          "textPlain": "专题讨论",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a8197_VDIn",
+          "text": "<p>调查问卷</p>",
+          "textPlain": "调查问卷",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a8063_r0Pm"
+      ],
+      "correctAnswer": "op_900066c6dc69a8063_r0Pm",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ad99a_y464cdC70A37",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 36,
+      "stem": "<p>健康信念模式是运用()解释健康相关行为的理论模式</p>",
+      "stemText": "健康信念模式是运用()解释健康相关行为的理论模式",
+      "options": [
+        {
+          "id": "op_900066c6dc69a82b6_llf4",
+          "text": "<p>社会学方法</p>",
+          "textPlain": "社会学方法",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a830f_JqwI",
+          "text": "<p>社会认识学方法</p>",
+          "textPlain": "社会认识学方法",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a835c_KNxQ",
+          "text": "<p>社会心理学方法</p>",
+          "textPlain": "社会心理学方法",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a83a7_vZaX",
+          "text": "<p>社会价值学方法</p>",
+          "textPlain": "社会价值学方法",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a835c_KNxQ"
+      ],
+      "correctAnswer": "op_900066c6dc69a835c_KNxQ",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ad950_XFRXXf8u0A38",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 37,
+      "stem": "<p>开展社区营养管理工作的基础程序可分为下列哪个步骤()</p>",
+      "stemText": "开展社区营养管理工作的基础程序可分为下列哪个步骤()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a84c4_VQhF",
+          "text": "<p>现状调查、确定项目目标、制订计划、执行计划、汇报效果</p>",
+          "textPlain": "现状调查、确定项目目标、制订计划、执行计划、汇报效果",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a8527_vMaA",
+          "text": "<p>现状调查、确定项目目标、制订计划、执行计划、评价效果</p>",
+          "textPlain": "现状调查、确定项目目标、制订计划、执行计划、评价效果",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a857f_heS2",
+          "text": "<p>性别调查、确定项目目标、制订计划、执行计划、汇报效果</p>",
+          "textPlain": "性别调查、确定项目目标、制订计划、执行计划、汇报效果",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a85cf_M1a8",
+          "text": "<p>人口调查、确定项目目标、制订计划、执行计划、评价效果</p>",
+          "textPlain": "人口调查、确定项目目标、制订计划、执行计划、评价效果",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a8527_vMaA"
+      ],
+      "correctAnswer": "op_900066c6dc69a8527_vMaA",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ad905_65SsPg9N0A39",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 38,
+      "stem": "<p>一条食物成分数据在食物成分表中具有()</p>",
+      "stemText": "一条食物成分数据在食物成分表中具有()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a86dd_kCOF",
+          "text": "<p>可变性</p>",
+          "textPlain": "可变性",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a8730_n7k7",
+          "text": "<p>唯一性</p>",
+          "textPlain": "唯一性",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a8783_ICMu",
+          "text": "<p>难以检索性</p>",
+          "textPlain": "难以检索性",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a87d1_DEO0",
+          "text": "<p>重复性</p>",
+          "textPlain": "重复性",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a8730_n7k7"
+      ],
+      "correctAnswer": "op_900066c6dc69a8730_n7k7",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ad8bd_2VxCQaWg0A40",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 39,
+      "stem": "<p>某社区对社区居民超重肥胖情况进行调查统计，共收集有效调查问卷3500份，其中970份BMI&gt;24，270份BMI&gt;28，请计算超重患病率()</p>",
+      "stemText": "某社区对社区居民超重肥胖情况进行调查统计，共收集有效调查问卷3500份，其中970份BMI&gt;24，270份BMI&gt;28，请计算超重患病率()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a88dd_gTsE",
+          "text": "<p>0.2</p>",
+          "textPlain": "0.2",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a8933_wgRQ",
+          "text": "<p>0.08</p>",
+          "textPlain": "0.08",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a8956_1kDR",
+          "text": "<p>0.12</p>",
+          "textPlain": "0.12",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a89a2_1Qyr",
+          "text": "<p>0.17</p>",
+          "textPlain": "0.17",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a88dd_gTsE"
+      ],
+      "correctAnswer": "op_900066c6dc69a88dd_gTsE",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ad873_CYJUVu8a0A41",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 40,
+      "stem": "<p>定期居民营养与健康监测，膳食调查是重要内容:得到住户食用油及调味品摄入量可选的膳食调查方法是什么()</p>",
+      "stemText": "定期居民营养与健康监测，膳食调查是重要内容:得到住户食用油及调味品摄入量可选的膳食调查方法是什么()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a8aa7_46mz",
+          "text": "<p>称重记账法</p>",
+          "textPlain": "称重记账法",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a8b05_ddyO",
+          "text": "<p>膳食史调查法</p>",
+          "textPlain": "膳食史调查法",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a8b57_p3D2",
+          "text": "<p>食物频率法</p>",
+          "textPlain": "食物频率法",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a8ba5_QiTg",
+          "text": "<p>24小时回顾法</p>",
+          "textPlain": "24小时回顾法",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a8aa7_46mz"
+      ],
+      "correctAnswer": "op_900066c6dc69a8aa7_46mz",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ad822_YnZgy0UM0A42",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 41,
+      "stem": "<p>定期居民营养与健康监测，膳食调查是重要内容:食物碳水、蛋白质、脂肪能量折算系数为()</p>",
+      "stemText": "定期居民营养与健康监测，膳食调查是重要内容:食物碳水、蛋白质、脂肪能量折算系数为()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a8cc4_Ku1g",
+          "text": "<p>449</p>",
+          "textPlain": "449",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a8d17_alxn",
+          "text": "<p>494</p>",
+          "textPlain": "494",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a8d6e_Zw33",
+          "text": "<p>499</p>",
+          "textPlain": "499",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a8dc0_IBW1",
+          "text": "<p>446</p>",
+          "textPlain": "446",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a8cc4_Ku1g"
+      ],
+      "correctAnswer": "op_900066c6dc69a8cc4_Ku1g",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ad7ce_d7ymbaPv0A43",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 42,
+      "stem": "<p>临近退休餐厅服务员设计一日食谱，身高175cm，体重72kg，据此男职业特点及下表提供信息，他身体活动水平等级及食谱中每日能量摄入量应选择:(信息采集缺失)()</p>",
+      "stemText": "临近退休餐厅服务员设计一日食谱，身高175cm，体重72kg，据此男职业特点及下表提供信息，他身体活动水平等级及食谱中每日能量摄入量应选择:(信息采集缺失)()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a8ef4_Kxpg",
+          "text": "<p>中体力2450</p>",
+          "textPlain": "中体力2450",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a8f5c_CuPp",
+          "text": "<p>轻体力2050</p>",
+          "textPlain": "轻体力2050",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a8fae_k4kb",
+          "text": "<p>轻体力2100</p>",
+          "textPlain": "轻体力2100",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a8ffa_2Cc9",
+          "text": "<p>中体力2600</p>",
+          "textPlain": "中体力2600",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a8fae_k4kb"
+      ],
+      "correctAnswer": "op_900066c6dc69a8fae_k4kb",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ad76c_JMaOXU4C0A44",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 43,
+      "stem": "<p>临近退休餐厅服务员设计一日食谱，身高175cm，体重72kg，营养师为其制作一日食谱如下表，如不增加能量，调整食谱，你建议()</p>",
+      "stemText": "临近退休餐厅服务员设计一日食谱，身高175cm，体重72kg，营养师为其制作一日食谱如下表，如不增加能量，调整食谱，你建议()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a9127_UyCX",
+          "text": "<p>减少食用油</p>",
+          "textPlain": "减少食用油",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a917f_wHvJ",
+          "text": "<p>增加食用油</p>",
+          "textPlain": "增加食用油",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a91cc_ALbC",
+          "text": "<p>增加瘦肉</p>",
+          "textPlain": "增加瘦肉",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a9217_6ZKI",
+          "text": "<p>去掉鸡蛋</p>",
+          "textPlain": "去掉鸡蛋",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a91cc_ALbC"
+      ],
+      "correctAnswer": "op_900066c6dc69a91cc_ALbC",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ad710_mzQFsF1Q0A45",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 44,
+      "stem": "<p>临近退休餐厅服务员设计一日食谱，身高175cm，体重72kg，这份食物涉及食物()种()多样性原则:</p>",
+      "stemText": "临近退休餐厅服务员设计一日食谱，身高175cm，体重72kg，这份食物涉及食物()种()多样性原则:",
+      "options": [
+        {
+          "id": "op_900066c6dc69a9318_Dh1v",
+          "text": "<p>9种满足</p>",
+          "textPlain": "9种满足",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a9365_aiz7",
+          "text": "<p>12种 未满足</p>",
+          "textPlain": "12种 未满足",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a93be_WENP",
+          "text": "<p>12种满足</p>",
+          "textPlain": "12种满足",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a9417_ejFp",
+          "text": "<p>9种 未满足</p>",
+          "textPlain": "9种 未满足",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a9417_ejFp"
+      ],
+      "correctAnswer": "op_900066c6dc69a9417_ejFp",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ad6bc_M1ebgLPd0A46",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 45,
+      "stem": "<p>社区卫生服务中心拟对居民进行最新版指南宣传教育\"一般人群膳食指南”适用人群()</p>",
+      "stemText": "社区卫生服务中心拟对居民进行最新版指南宣传教育\"一般人群膳食指南”适用人群()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a9527_12PN",
+          "text": "<p>2岁以上健庭人群</p>",
+          "textPlain": "2岁以上健庭人群",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a9576_cFAJ",
+          "text": "<p>所有人群</p>",
+          "textPlain": "所有人群",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a95c8_Rl7L",
+          "text": "<p>6岁以上</p>",
+          "textPlain": "6岁以上",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a9615_EgBU",
+          "text": "<p>成人</p>",
+          "textPlain": "成人",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a9527_12PN"
+      ],
+      "correctAnswer": "op_900066c6dc69a9527_12PN",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ad66e_ug6jyxiC0A47",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 46,
+      "stem": "<p>65岁老年男性，多发骨痛，进行性加重行走困难，骨痛活动受限，身高矮5cm，日照不足,乳糖不耐不喝牛奶，血钙.血磷偏低，25-(0H)D3()</p>",
+      "stemText": "65岁老年男性，多发骨痛，进行性加重行走困难，骨痛活动受限，身高矮5cm，日照不足,乳糖不耐不喝牛奶，血钙.血磷偏低，25-(0H)D3()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a9747_f8ux",
+          "text": "<p>骨折</p>",
+          "textPlain": "骨折",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a979b_SiRd",
+          "text": "<p>骨关节炎</p>",
+          "textPlain": "骨关节炎",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a97f2_gB3g",
+          "text": "<p>骨软化病</p>",
+          "textPlain": "骨软化病",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a983d_eEXS",
+          "text": "<p>肌无力</p>",
+          "textPlain": "肌无力",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a97f2_gB3g"
+      ],
+      "correctAnswer": "op_900066c6dc69a97f2_gB3g",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ad629_OMUErSFX0A48",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 47,
+      "stem": "<p>65岁老年男性，多发骨痛，进行性加重行走困难，骨痛活动受限，身高矮5cm，日照不足,乳糖不耐不喝牛奶，血钙.血磷偏低，25-(0H)D3()</p>",
+      "stemText": "65岁老年男性，多发骨痛，进行性加重行走困难，骨痛活动受限，身高矮5cm，日照不足,乳糖不耐不喝牛奶，血钙.血磷偏低，25-(0H)D3()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a9957_9Huu",
+          "text": "<p>维生素D</p>",
+          "textPlain": "维生素D",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a99a5_DwHf",
+          "text": "<p>维生素A</p>",
+          "textPlain": "维生素A",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a99f1_UhIf",
+          "text": "<p>维生素B</p>",
+          "textPlain": "维生素B",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a9a3b_M54i",
+          "text": "<p>维生素C</p>",
+          "textPlain": "维生素C",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a9957_9Huu"
+      ],
+      "correctAnswer": "op_900066c6dc69a9957_9Huu",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ad5dd_fWtvTEBQ0A49",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 48,
+      "stem": "<p>65岁老年男性，多发骨痛，进行性加重行走困难，骨痛活动受限，身高矮5cm，日照不足,乳糖不耐不喝牛奶，血钙.血磷偏低，25-(0H)D3()</p>",
+      "stemText": "65岁老年男性，多发骨痛，进行性加重行走困难，骨痛活动受限，身高矮5cm，日照不足,乳糖不耐不喝牛奶，血钙.血磷偏低，25-(0H)D3()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a9b69_BMki",
+          "text": "<p>铁</p>",
+          "textPlain": "铁",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a9bc0_Wt0M",
+          "text": "<p>锌</p>",
+          "textPlain": "锌",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a9c0c_EGEf",
+          "text": "<p>钙</p>",
+          "textPlain": "钙",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a9c56_dcnf",
+          "text": "<p>镁</p>",
+          "textPlain": "镁",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a9c0c_EGEf"
+      ],
+      "correctAnswer": "op_900066c6dc69a9c0c_EGEf",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ad595_gKePwyPX0A50",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 49,
+      "stem": "<p>缺乏可影响性成熟的营养素为()</p>",
+      "stemText": "缺乏可影响性成熟的营养素为()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a9d7c_d0Wa",
+          "text": "<p>维生素C</p>",
+          "textPlain": "维生素C",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a9dca_C70R",
+          "text": "<p>锌</p>",
+          "textPlain": "锌",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a9e1c_Fbvh",
+          "text": "<p>维生素D</p>",
+          "textPlain": "维生素D",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a9e6c_PlCB",
+          "text": "<p>铁</p>",
+          "textPlain": "铁",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a9dca_C70R"
+      ],
+      "correctAnswer": "op_900066c6dc69a9dca_C70R",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ad550_WfRRhtvK0A51",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 50,
+      "stem": "<p>营养干预重点人群()</p>",
+      "stemText": "营养干预重点人群()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a9f99_2zUm",
+          "text": "<p>婴幼儿、儿童少年和妇幼人群</p>",
+          "textPlain": "婴幼儿、儿童少年和妇幼人群",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a9ff8_dEJh",
+          "text": "<p>儿童少年、妇幼人群和老年人群</p>",
+          "textPlain": "儿童少年、妇幼人群和老年人群",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69aa046_3WPH",
+          "text": "<p>老年人、青年人和学龄前儿童</p>",
+          "textPlain": "老年人、青年人和学龄前儿童",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69aa092_kMo8",
+          "text": "<p>婴幼儿、老年人和少年</p>",
+          "textPlain": "婴幼儿、老年人和少年",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a9ff8_dEJh"
+      ],
+      "correctAnswer": "op_900066c6dc69a9ff8_dEJh",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ad509_x7NrE8Sw0A52",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 51,
+      "stem": "<p>蛋白质功效比值是()</p>",
+      "stemText": "蛋白质功效比值是()",
+      "options": [
+        {
+          "id": "op_900066c6dc69aa1aa_6nn6",
+          "text": "<p>评价食物蛋白质含量的指标</p>",
+          "textPlain": "评价食物蛋白质含量的指标",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69aa1fc_PjOy",
+          "text": "<p>评价食物蛋白质消化吸收率的指标</p>",
+          "textPlain": "评价食物蛋白质消化吸收率的指标",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69aa248_hIWW",
+          "text": "<p>评价食物蛋白质利用率的指标</p>",
+          "textPlain": "评价食物蛋白质利用率的指标",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69aa293_2mfB",
+          "text": "<p>评价食物蛋白质氨基酸含量的指标</p>",
+          "textPlain": "评价食物蛋白质氨基酸含量的指标",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69aa248_hIWW"
+      ],
+      "correctAnswer": "op_900066c6dc69aa248_hIWW",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ad4ba_jZq8x7Cy0A53",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 52,
+      "stem": "<p>反映烹调过程中，食物总质量的变化的是()</p>",
+      "stemText": "反映烹调过程中，食物总质量的变化的是()",
+      "options": [
+        {
+          "id": "op_900066c6dc69aa401_eybg",
+          "text": "<p>重量保留常数(WRC)</p>",
+          "textPlain": "重量保留常数(WRC)",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69aa466_dWOg",
+          "text": "<p>重量保留因子(WRF)</p>",
+          "textPlain": "重量保留因子(WRF)",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69aa4fb_CKIg",
+          "text": "<p>重量损失系数(WLI)</p>",
+          "textPlain": "重量损失系数(WLI)",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69aa565_5YYY",
+          "text": "<p>重量损失因子(WLF)</p>",
+          "textPlain": "重量损失因子(WLF)",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69aa466_dWOg"
+      ],
+      "correctAnswer": "op_900066c6dc69aa466_dWOg",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ad46e_ur8NVfzF0A54",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 53,
+      "stem": "<p><span style=\"color: rgba(0, 0, 0, 0.85); font-family: ui-sans-serif, system-ui, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; white-space-collapse: preserve; background-color: rgb(255, 255, 255);\">一男性轻体力劳动者，每天需要的能量为2150kcal，则脂肪的摄入量为（）g</span></p>",
+      "stemText": "一男性轻体力劳动者，每天需要的能量为2150kcal，则脂肪的摄入量为（）g",
+      "options": [
+        {
+          "id": "op_900066c6dc69aa750_Cr22",
+          "text": "<p>10~40</p>",
+          "textPlain": "10~40",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69aa7a0_Y5fe",
+          "text": "<p>20~50</p>",
+          "textPlain": "20~50",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69aa7eb_Fpwd",
+          "text": "<p>30~60</p>",
+          "textPlain": "30~60",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69aa851_KqTy",
+          "text": "<p>40~70</p>",
+          "textPlain": "40~70",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69aa89e_YlTz",
+          "text": "<p>50~80</p>",
+          "textPlain": "50~80",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69aa89e_YlTz"
+      ],
+      "correctAnswer": "op_900066c6dc69aa89e_YlTz",
+      "analysis": "<p></p><p>脂肪供能占总能量的 <span style=\"font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; font-weight: 700; line-height: 24px; flex: 0 1 auto; flex-direction: row; justify-content: normal; align-items: normal; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0);\">20%～30%</span>，1g 脂肪 = 9kcal。</p><ul style=\"list-style-type: disc;;padding-left:30px;\" class=\" list-paddingleft-2\"><li><p>下限：2150×0.20÷9 ≈ <span style=\"font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; font-weight: 700; line-height: 24px; flex: 0 1 auto; flex-direction: row; justify-content: normal; align-items: normal; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0);\">47.8 g</span></p></li><li><p>上限：2150×0.30÷9 ≈ <span style=\"font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; font-weight: 700; line-height: 24px; flex: 0 1 auto; flex-direction: row; justify-content: normal; align-items: normal; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0);\">71.7 g</span></p></li></ul><p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ad429_vktatxD00A55",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 54,
+      "stem": "<p>下列哪种措施可安全有效地预防学龄前儿童维生素A缺乏()</p>",
+      "stemText": "下列哪种措施可安全有效地预防学龄前儿童维生素A缺乏()",
+      "options": [
+        {
+          "id": "op_900066c6dc69aa9fd_zucP",
+          "text": "<p>每天进食100g左右猪肉</p>",
+          "textPlain": "每天进食100g左右猪肉",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69aaa4c_Fc94",
+          "text": "<p>每周进食1次猪肝，每天进食牛奶和鸡蛋</p>",
+          "textPlain": "每周进食1次猪肝，每天进食牛奶和鸡蛋",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69aaa96_2w2C",
+          "text": "<p>每天补充大剂量鱼肝油</p>",
+          "textPlain": "每天补充大剂量鱼肝油",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69aaae2_ZjhR",
+          "text": "<p>每周补充1次红黄色蔬菜</p>",
+          "textPlain": "每周补充1次红黄色蔬菜",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69aab36_2PnQ",
+          "text": "<p>每天进食新鲜水果</p>",
+          "textPlain": "每天进食新鲜水果",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69aaa4c_Fc94"
+      ],
+      "correctAnswer": "op_900066c6dc69aaa4c_Fc94",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ad3e2_YtKfnK0a0A56",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 55,
+      "stem": "<p>我国近期开展中国居民营养与健康状况监测工作，其中膳食调查是重要的内容。小伙伴作为营养师，需要学习掌握膳食调查相关内容奶酪和牛奶的蛋白质，如何计算()</p>",
+      "stemText": "我国近期开展中国居民营养与健康状况监测工作，其中膳食调查是重要的内容。小伙伴作为营养师，需要学习掌握膳食调查相关内容奶酪和牛奶的蛋白质，如何计算()",
+      "options": [
+        {
+          "id": "op_900066c6dc69aac86_UcvE",
+          "text": "<p>直接相加</p>",
+          "textPlain": "直接相加",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69aacd8_ebSY",
+          "text": "<p>用奶酪换算成纯牛奶再相加</p>",
+          "textPlain": "用奶酪换算成纯牛奶再相加",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69aad33_rZQo",
+          "text": "<p>牛奶换算成奶酪相加</p>",
+          "textPlain": "牛奶换算成奶酪相加",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69aad81_F5Pp",
+          "text": "<p>牛奶奶酪换算成奶粉相加</p>",
+          "textPlain": "牛奶奶酪换算成奶粉相加",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69aacd8_ebSY"
+      ],
+      "correctAnswer": "op_900066c6dc69aacd8_ebSY",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ad391_ELYpqUva0A57",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 56,
+      "stem": "<p>尿液保存时防腐效果较好,但能干扰尿糖测定的防腐剂为()</p>",
+      "stemText": "尿液保存时防腐效果较好,但能干扰尿糖测定的防腐剂为()",
+      "options": [
+        {
+          "id": "op_900066c6dc69aaedb_pfYS",
+          "text": "<p>浓盐酸</p>",
+          "textPlain": "浓盐酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69aaf28_jY2i",
+          "text": "<p>甲苯</p>",
+          "textPlain": "甲苯",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69aaf71_zlLA",
+          "text": "<p>碳酸钠</p>",
+          "textPlain": "碳酸钠",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69aafb9_3m4e",
+          "text": "<p>氯仿</p>",
+          "textPlain": "氯仿",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69aafb9_3m4e"
+      ],
+      "correctAnswer": "op_900066c6dc69aafb9_3m4e",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ad370_aUlmX46t0A58",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 57,
+      "stem": "<p>我国近期开展中国居民营养与健康状况监测工作，其中膳食调查是重要的内容。小伙伴作为营养师，需要学习掌握膳食调查相关内容拟订在2024年进行膳食评估能量和营养素摄入量的依据()</p>",
+      "stemText": "我国近期开展中国居民营养与健康状况监测工作，其中膳食调查是重要的内容。小伙伴作为营养师，需要学习掌握膳食调查相关内容拟订在2024年进行膳食评估能量和营养素摄入量的依据()",
+      "options": [
+        {
+          "id": "op_900066c6dc69ab0e6_40Lx",
+          "text": "<p>2013年中国居民膳食参考摄入量</p>",
+          "textPlain": "2013年中国居民膳食参考摄入量",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69ab138_ymvQ",
+          "text": "<p>2023年中国居民膳食参考摄入量</p>",
+          "textPlain": "2023年中国居民膳食参考摄入量",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69ab18a_VcEi",
+          "text": "<p>中国食物成分表</p>",
+          "textPlain": "中国食物成分表",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69ab1d7_sj55",
+          "text": "<p>中国居民膳食宝塔2022</p>",
+          "textPlain": "中国居民膳食宝塔2022",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69ab138_ymvQ"
+      ],
+      "correctAnswer": "op_900066c6dc69ab138_ymvQ",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ad311_pIZ5soXm0A59",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 58,
+      "stem": "<p>每百克某品牌豆奶粉的蛋白质含量为27.4g，则500g该豆奶粉折合成大豆的量是()g(每百克黄豆中蛋白质的含量为35.1g</p>",
+      "stemText": "每百克某品牌豆奶粉的蛋白质含量为27.4g，则500g该豆奶粉折合成大豆的量是()g(每百克黄豆中蛋白质的含量为35.1g",
+      "options": [
+        {
+          "id": "op_900066c6dc69ab2e6_ji5p",
+          "text": "<p>260</p>",
+          "textPlain": "260",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69ab332_ZRjr",
+          "text": "<p>390</p>",
+          "textPlain": "390",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69ab37b_rZI7",
+          "text": "<p>420</p>",
+          "textPlain": "420",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69ab3c3_RNMT",
+          "text": "<p>630</p>",
+          "textPlain": "630",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69ab332_ZRjr"
+      ],
+      "correctAnswer": "op_900066c6dc69ab332_ZRjr",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ad2b6_8U4HCQeY0A60",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 59,
+      "stem": "<p>膳食结构评价的依据是()</p>",
+      "stemText": "膳食结构评价的依据是()",
+      "options": [
+        {
+          "id": "op_900066c6dc69ab4de_8F5c",
+          "text": "<p>中国居民膳食营养素参考摄入量</p>",
+          "textPlain": "中国居民膳食营养素参考摄入量",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69ab52d_3Dsn",
+          "text": "<p>健康人群的膳食模式</p>",
+          "textPlain": "健康人群的膳食模式",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69ab58b_3Kjs",
+          "text": "<p>地中海膳食模式</p>",
+          "textPlain": "地中海膳食模式",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69ab5f1_27oh",
+          "text": "<p>中国居民平衡膳食宝塔</p>",
+          "textPlain": "中国居民平衡膳食宝塔",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69ab5f1_27oh"
+      ],
+      "correctAnswer": "op_900066c6dc69ab5f1_27oh",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ad1eb_RGqpHpTO0A61",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 60,
+      "stem": "<p>下面关于24h回顾法的描述不正确的是()</p>",
+      "stemText": "下面关于24h回顾法的描述不正确的是()",
+      "options": [
+        {
+          "id": "op_900066c6dc69ab7ad_zh8B",
+          "text": "<p>24h回顾调查法可用于小型的课题研究，但不适用于大型的全国膳食调查</p>",
+          "textPlain": "24h回顾调查法可用于小型的课题研究，但不适用于大型的全国膳食调查",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69ab81b_cbdM",
+          "text": "<p>在实际工作中一般选用3天连续调查方法</p>",
+          "textPlain": "在实际工作中一般选用3天连续调查方法",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69ab8a1_igGE",
+          "text": "<p>具体询问获得信息的方式有很多种，其中最典型的方法是使用开放式调查表进行面对面的询问</p>",
+          "textPlain": "具体询问获得信息的方式有很多种，其中最典型的方法是使用开放式调查表进行面对面的询问",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69ab90c_Qfzm",
+          "text": "<p>24h一般是指被调查者从最后一餐吃东西开始向前推24h</p>",
+          "textPlain": "24h一般是指被调查者从最后一餐吃东西开始向前推24h",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69ab7ad_zh8B"
+      ],
+      "correctAnswer": "op_900066c6dc69ab7ad_zh8B",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ad19c_BBTQFfAw0A62",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 61,
+      "stem": "<p>备孕期妇女应在孕前特别关注某些营养素的储备，不包括()</p>",
+      "stemText": "备孕期妇女应在孕前特别关注某些营养素的储备，不包括()",
+      "options": [
+        {
+          "id": "op_900066c6dc69abaf5_ztGO",
+          "text": "<p>叶酸</p>",
+          "textPlain": "叶酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69abb54_477y",
+          "text": "<p>碘</p>",
+          "textPlain": "碘",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69abbb0_ic9C",
+          "text": "<p>铁</p>",
+          "textPlain": "铁",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69abbfa_9G9F",
+          "text": "<p>能量</p>",
+          "textPlain": "能量",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69abbfa_9G9F"
+      ],
+      "correctAnswer": "op_900066c6dc69abbfa_9G9F",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ad14e_PtKYVpTc0A63",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 62,
+      "stem": "<p>请给一位临近退休餐厅服务员设计一日食谱，具体情况，如下:男，身高175cm，体重72kg按照膳食指南食物多样建议摄入的主要食物品类数(种)，这份食物涉及食物种类()</p>",
+      "stemText": "请给一位临近退休餐厅服务员设计一日食谱，具体情况，如下:男，身高175cm，体重72kg按照膳食指南食物多样建议摄入的主要食物品类数(种)，这份食物涉及食物种类()",
+      "options": [
+        {
+          "id": "op_900066c6dc69abd4d_E8Qf",
+          "text": "<p>9种满足</p>",
+          "textPlain": "9种满足",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69abd9b_CTXl",
+          "text": "<p>12种 未满足</p>",
+          "textPlain": "12种 未满足",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69abde5_hBO0",
+          "text": "<p>12种 满足</p>",
+          "textPlain": "12种 满足",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69abe2d_kiKv",
+          "text": "<p>9种 未满足</p>",
+          "textPlain": "9种 未满足",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69abe2d_kiKv"
+      ],
+      "correctAnswer": "op_900066c6dc69abe2d_kiKv",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ad0fb_Ed7PGRej0A64",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 63,
+      "stem": "<p>鲜牛乳作为新生儿代乳品，那么合适的稀释比列为()</p>",
+      "stemText": "鲜牛乳作为新生儿代乳品，那么合适的稀释比列为()",
+      "options": [
+        {
+          "id": "op_900066c6dc69abf2e_jrkH",
+          "text": "<p>鲜牛乳:水为2:3</p>",
+          "textPlain": "鲜牛乳:水为2:3",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69abf7a_ACgq",
+          "text": "<p>鲜牛乳:水为2:1</p>",
+          "textPlain": "鲜牛乳:水为2:1",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69abfc2_x6GL",
+          "text": "<p>鲜牛乳:水为1:2</p>",
+          "textPlain": "鲜牛乳:水为1:2",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69ac00d_nU2Z",
+          "text": "<p>鲜牛乳:水为1:1</p>",
+          "textPlain": "鲜牛乳:水为1:1",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69abf7a_ACgq"
+      ],
+      "correctAnswer": "op_900066c6dc69abf7a_ACgq",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ad0a0_YJxNl9Ur0A65",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 64,
+      "stem": "<p>科普文章的准确性不包括()</p>",
+      "stemText": "科普文章的准确性不包括()",
+      "options": [
+        {
+          "id": "op_900066c6dc69ac10a_GUXD",
+          "text": "<p>概念准确</p>",
+          "textPlain": "概念准确",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69ac155_mLgB",
+          "text": "<p>字数准确</p>",
+          "textPlain": "字数准确",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69ac19e_J02O",
+          "text": "<p>数据准确</p>",
+          "textPlain": "数据准确",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69ac1e6_dWcS",
+          "text": "<p>事实准确</p>",
+          "textPlain": "事实准确",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69ac155_mLgB"
+      ],
+      "correctAnswer": "op_900066c6dc69ac155_mLgB",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69ad048_mt2UZRgV0A66",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 65,
+      "stem": "<p>35岁女性血红蛋白110g/L,血清铁浓度下降，运铁蛋白浓度降低，长期偏食，素食这位女士所患营养缺乏病为()</p>",
+      "stemText": "35岁女性血红蛋白110g/L,血清铁浓度下降，运铁蛋白浓度降低，长期偏食，素食这位女士所患营养缺乏病为()",
+      "options": [
+        {
+          "id": "op_900066c6dc69ac302_Wfui",
+          "text": "<p>缺铁性贫血</p>",
+          "textPlain": "缺铁性贫血",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69ac352_a91E",
+          "text": "<p>坏血病</p>",
+          "textPlain": "坏血病",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69ac39b_YgVw",
+          "text": "<p>维生素A缺乏</p>",
+          "textPlain": "维生素A缺乏",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69ac3ea_P8t8",
+          "text": "<p>维生素K缺乏</p>",
+          "textPlain": "维生素K缺乏",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69ac302_Wfui"
+      ],
+      "correctAnswer": "op_900066c6dc69ac302_Wfui",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69acfff_xqcEtYta0A67",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 66,
+      "stem": "<p>35岁女性血红蛋白110g/L,血清铁浓度下降，运铁蛋白浓度降低，长期偏食，素食该女士饮食中，应该增加的是()</p>",
+      "stemText": "35岁女性血红蛋白110g/L,血清铁浓度下降，运铁蛋白浓度降低，长期偏食，素食该女士饮食中，应该增加的是()",
+      "options": [
+        {
+          "id": "op_900066c6dc69ac4f8_DGyX",
+          "text": "<p>牛奶</p>",
+          "textPlain": "牛奶",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69ac543_W6cm",
+          "text": "<p>动物血</p>",
+          "textPlain": "动物血",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69ac58b_17BU",
+          "text": "<p>菠菜</p>",
+          "textPlain": "菠菜",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69ac5d3_JZ93",
+          "text": "<p>肾脏</p>",
+          "textPlain": "肾脏",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69ac543_W6cm"
+      ],
+      "correctAnswer": "op_900066c6dc69ac543_W6cm",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69acfb2_CBaNCC9h0A68",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 67,
+      "stem": "<p>请给一位临近退休餐厅服务员设计一日食谱，具体情况如下:男，身高175cm，体重72kg营养师为该服务员只做了一日食谱，如下表;并做了计算了能量和营养素的结果以便查核，在不增加热量的情况下，请回答:能量是否超标?如果让你调整食谱，你需要调整的为()(表格无法显示)</p>",
+      "stemText": "请给一位临近退休餐厅服务员设计一日食谱，具体情况如下:男，身高175cm，体重72kg营养师为该服务员只做了一日食谱，如下表;并做了计算了能量和营养素的结果以便查核，在不增加热量的情况下，请回答:能量是否超标?如果让你调整食谱，你需要调整的为()(表格无法显示)",
+      "options": [
+        {
+          "id": "op_900066c6dc69ac6ca_TL5Z",
+          "text": "<p>否，增加食用油</p>",
+          "textPlain": "否，增加食用油",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69ac716_7Ejo",
+          "text": "<p>是，增加瘦肉(这选项不肯定)</p>",
+          "textPlain": "是，增加瘦肉(这选项不肯定)",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69ac761_6pfj",
+          "text": "<p>是，去掉鸡蛋</p>",
+          "textPlain": "是，去掉鸡蛋",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69ac7ab_ZZss",
+          "text": "<p>是，减少食用油(这选项不肯定)</p>",
+          "textPlain": "是，减少食用油(这选项不肯定)",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69ac716_7Ejo"
+      ],
+      "correctAnswer": "op_900066c6dc69ac716_7Ejo",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69acf6d_MNdGnJ5d0A69",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 68,
+      "stem": "<p>婴幼儿胸围和头围大致相等的时间是()</p>",
+      "stemText": "婴幼儿胸围和头围大致相等的时间是()",
+      "options": [
+        {
+          "id": "op_900066c6dc69ac8cf_rWDc",
+          "text": "<p>出生</p>",
+          "textPlain": "出生",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69ac919_qyll",
+          "text": "<p>6个月</p>",
+          "textPlain": "6个月",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69ac961_Azdy",
+          "text": "<p>1岁</p>",
+          "textPlain": "1岁",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69ac9a8_FSiD",
+          "text": "<p>2岁</p>",
+          "textPlain": "2岁",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69ac961_Azdy"
+      ],
+      "correctAnswer": "op_900066c6dc69ac961_Azdy",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69acf21_hJShhBiL0A70",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 69,
+      "stem": "<p>青少年生长发育所需能量为总能量的()</p>",
+      "stemText": "青少年生长发育所需能量为总能量的()",
+      "options": [
+        {
+          "id": "op_900066c6dc69acaa2_XY3U",
+          "text": "<p>10%~20%</p>",
+          "textPlain": "10%~20%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69acafb_FVJb",
+          "text": "<p>20%~30%</p>",
+          "textPlain": "20%~30%",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69acb49_vtbZ",
+          "text": "<p>30%~40%</p>",
+          "textPlain": "30%~40%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69acb8f_bwCm",
+          "text": "<p>40%~50%</p>",
+          "textPlain": "40%~50%",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69acafb_FVJb"
+      ],
+      "correctAnswer": "op_900066c6dc69acafb_FVJb",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69acece_jMoNU8D30A71",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 70,
+      "stem": "<p>7~10岁儿童钙推荐摄入量为()mg/日</p>",
+      "stemText": "7~10岁儿童钙推荐摄入量为()mg/日",
+      "options": [
+        {
+          "id": "op_900066c6dc69accaf_Ao8O",
+          "text": "<p>400</p>",
+          "textPlain": "400",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69accfb_kGjw",
+          "text": "<p>600</p>",
+          "textPlain": "600",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69acd4d_Vizk",
+          "text": "<p>800</p>",
+          "textPlain": "800",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69acda3_n5Z5",
+          "text": "<p>1000</p>",
+          "textPlain": "1000",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69acda3_n5Z5"
+      ],
+      "correctAnswer": "op_900066c6dc69acda3_n5Z5",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69a321d_tkDMN4Wa1A2",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 71,
+      "stem": "<p>社区准备对老年居民开展针对心脑血管疾病的营养教育，经过营养教育，老年居民会()</p>",
+      "stemText": "社区准备对老年居民开展针对心脑血管疾病的营养教育，经过营养教育，老年居民会()",
+      "options": [
+        {
+          "id": "op_900066c6dc699e0c3_aYAC",
+          "text": "<p>立即改变行为</p>",
+          "textPlain": "立即改变行为",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc699e11f_gRv7",
+          "text": "<p>感知行为改变的益处</p>",
+          "textPlain": "感知行为改变的益处",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc699e19e_zNf1",
+          "text": "<p>感知疾病的危险和易患率</p>",
+          "textPlain": "感知疾病的危险和易患率",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc699e1f3_CdjW",
+          "text": "<p>了解平衡膳食结构为了降低心脑血管疾病的患病率</p>",
+          "textPlain": "了解平衡膳食结构为了降低心脑血管疾病的患病率",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc699e11f_gRv7",
+        "op_900066c6dc699e19e_zNf1",
+        "op_900066c6dc699e1f3_CdjW"
+      ],
+      "correctAnswer": [
+        "op_900066c6dc699e11f_gRv7",
+        "op_900066c6dc699e19e_zNf1",
+        "op_900066c6dc699e1f3_CdjW"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69a31d5_Qa9LQnik1A3",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 72,
+      "stem": "<p>社区准备对老年居民开展针对心脑血管疾病的营养教育，此次营养教育的对象应包括()</p>",
+      "stemText": "社区准备对老年居民开展针对心脑血管疾病的营养教育，此次营养教育的对象应包括()",
+      "options": [
+        {
+          "id": "op_900066c6dc699e388_x62Q",
+          "text": "<p>心脑血管疾病患者</p>",
+          "textPlain": "心脑血管疾病患者",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc699e3d9_Mo1l",
+          "text": "<p>社区管理者</p>",
+          "textPlain": "社区管理者",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc699e423_KXdp",
+          "text": "<p>家庭成员</p>",
+          "textPlain": "家庭成员",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc699e46b_3o82",
+          "text": "<p>社区工作人员</p>",
+          "textPlain": "社区工作人员",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc699e388_x62Q",
+        "op_900066c6dc699e3d9_Mo1l",
+        "op_900066c6dc699e423_KXdp",
+        "op_900066c6dc699e46b_3o82"
+      ],
+      "correctAnswer": [
+        "op_900066c6dc699e388_x62Q",
+        "op_900066c6dc699e3d9_Mo1l",
+        "op_900066c6dc699e423_KXdp",
+        "op_900066c6dc699e46b_3o82"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69a318e_fCzRVyAU1A4",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 73,
+      "stem": "<p>社区准备对老年居民开展针对心脑血管疾病的营养教育，为了更好的了解社区老年居民疾病状况，()调查方法比较适合</p>",
+      "stemText": "社区准备对老年居民开展针对心脑血管疾病的营养教育，为了更好的了解社区老年居民疾病状况，()调查方法比较适合",
+      "options": [
+        {
+          "id": "op_900066c6dc699e593_JLoY",
+          "text": "<p>专题小组讨论</p>",
+          "textPlain": "专题小组讨论",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc699e5e1_iThT",
+          "text": "<p>观察法</p>",
+          "textPlain": "观察法",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc699e629_aRaS",
+          "text": "<p>自填式问卷</p>",
+          "textPlain": "自填式问卷",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc699e691_2jD6",
+          "text": "<p>访谈法</p>",
+          "textPlain": "访谈法",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc699e593_JLoY",
+        "op_900066c6dc699e5e1_iThT",
+        "op_900066c6dc699e629_aRaS",
+        "op_900066c6dc699e691_2jD6"
+      ],
+      "correctAnswer": [
+        "op_900066c6dc699e593_JLoY",
+        "op_900066c6dc699e5e1_iThT",
+        "op_900066c6dc699e629_aRaS",
+        "op_900066c6dc699e691_2jD6"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69a3146_L9uWFM0X1A5",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 74,
+      "stem": "<p>社区准备对老年居民开展针对心脑血管疾病的营养教育，引起心脑血管疾病的原因()</p>",
+      "stemText": "社区准备对老年居民开展针对心脑血管疾病的营养教育，引起心脑血管疾病的原因()",
+      "options": [
+        {
+          "id": "op_900066c6dc699e7b7_dpuu",
+          "text": "<p>低膳食纤维</p>",
+          "textPlain": "低膳食纤维",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc699e806_9PXc",
+          "text": "<p>高脂肪</p>",
+          "textPlain": "高脂肪",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc699e85c_jfBM",
+          "text": "<p>高能量</p>",
+          "textPlain": "高能量",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc699e8aa_Cpld",
+          "text": "<p>高钠</p>",
+          "textPlain": "高钠",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc699e7b7_dpuu",
+        "op_900066c6dc699e806_9PXc",
+        "op_900066c6dc699e85c_jfBM",
+        "op_900066c6dc699e8aa_Cpld"
+      ],
+      "correctAnswer": [
+        "op_900066c6dc699e7b7_dpuu",
+        "op_900066c6dc699e806_9PXc",
+        "op_900066c6dc699e85c_jfBM",
+        "op_900066c6dc699e8aa_Cpld"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69a30fe_dQaXxvDN1A6",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 75,
+      "stem": "<p>一女孩儿十岁，身高140cm，体重25kg，面色苍白，疲乏无力，心慌，指甲变形，偏食，食素，体重偏瘦，记忆力减退，血清铁偏低。要对小女孩进行哪些体格检测()</p>",
+      "stemText": "一女孩儿十岁，身高140cm，体重25kg，面色苍白，疲乏无力，心慌，指甲变形，偏食，食素，体重偏瘦，记忆力减退，血清铁偏低。要对小女孩进行哪些体格检测()",
+      "options": [
+        {
+          "id": "op_900066c6dc699ea06_0mqi",
+          "text": "<p>让小女孩儿做一定量的活动，看其是否头晕心慌</p>",
+          "textPlain": "让小女孩儿做一定量的活动，看其是否头晕心慌",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc699ea56_xUAo",
+          "text": "<p>观察小女孩是否口唇甲床苍白</p>",
+          "textPlain": "观察小女孩是否口唇甲床苍白",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc699eaa0_x2IL",
+          "text": "<p>观察小女孩儿是否神情呆滞，面色冷淡，注意力不集中</p>",
+          "textPlain": "观察小女孩儿是否神情呆滞，面色冷淡，注意力不集中",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc699eaea_Z48r",
+          "text": "<p>观察小女孩是否有食欲降低，偏食</p>",
+          "textPlain": "观察小女孩是否有食欲降低，偏食",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc699ea06_0mqi",
+        "op_900066c6dc699ea56_xUAo",
+        "op_900066c6dc699eaa0_x2IL",
+        "op_900066c6dc699eaea_Z48r"
+      ],
+      "correctAnswer": [
+        "op_900066c6dc699ea06_0mqi",
+        "op_900066c6dc699ea56_xUAo",
+        "op_900066c6dc699eaa0_x2IL",
+        "op_900066c6dc699eaea_Z48r"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69a30b6_835uupnq1A7",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 76,
+      "stem": "<p>造成小女孩铁缺乏的原因()</p>",
+      "stemText": "造成小女孩铁缺乏的原因()",
+      "options": [
+        {
+          "id": "op_900066c6dc699ebf5_n2FP",
+          "text": "<p>含铁类食物摄入不足</p>",
+          "textPlain": "含铁类食物摄入不足",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc699ec41_BKnP",
+          "text": "<p>铁需要量增加</p>",
+          "textPlain": "铁需要量增加",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc699ec8b_ECuA",
+          "text": "<p>铁的消耗增加</p>",
+          "textPlain": "铁的消耗增加",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc699ecd3_1Qax",
+          "text": "<p>铁吸收减少</p>",
+          "textPlain": "铁吸收减少",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc699ebf5_n2FP",
+        "op_900066c6dc699ec41_BKnP",
+        "op_900066c6dc699ec8b_ECuA"
+      ],
+      "correctAnswer": [
+        "op_900066c6dc699ebf5_n2FP",
+        "op_900066c6dc699ec41_BKnP",
+        "op_900066c6dc699ec8b_ECuA"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69a306e_JPFpdUQT1A8",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 77,
+      "stem": "<p>向小女孩儿推荐补充铁的膳食优先选用()</p>",
+      "stemText": "向小女孩儿推荐补充铁的膳食优先选用()",
+      "options": [
+        {
+          "id": "op_900066c6dc699edf7_WmDb",
+          "text": "<p>动物肝脏</p>",
+          "textPlain": "动物肝脏",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc699ee43_R6rC",
+          "text": "<p>奶和奶制品</p>",
+          "textPlain": "奶和奶制品",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc699ee8c_5rip",
+          "text": "<p>蔬菜水果</p>",
+          "textPlain": "蔬菜水果",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc699eed4_na6d",
+          "text": "<p>大豆制品</p>",
+          "textPlain": "大豆制品",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc699ef1b_oqd0",
+          "text": "<p>血和红肉</p>",
+          "textPlain": "血和红肉",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc699edf7_WmDb",
+        "op_900066c6dc699ef1b_oqd0"
+      ],
+      "correctAnswer": [
+        "op_900066c6dc699edf7_WmDb",
+        "op_900066c6dc699ef1b_oqd0"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69a301f_xj8irDgj1A9",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 78,
+      "stem": "<p>小明，成人，身体力活动成年男性每日能量摄入2200kcal，营养教育的方法()</p>",
+      "stemText": "小明，成人，身体力活动成年男性每日能量摄入2200kcal，营养教育的方法()",
+      "options": [
+        {
+          "id": "op_900066c6dc699f013_3GtY",
+          "text": "<p>隐喻法</p>",
+          "textPlain": "隐喻法",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc699f05d_ZenB",
+          "text": "<p>号召法</p>",
+          "textPlain": "号召法",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc699f0a7_gZ28",
+          "text": "<p>参与式教育</p>",
+          "textPlain": "参与式教育",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc699f102_wMNv",
+          "text": "<p>现身说法</p>",
+          "textPlain": "现身说法",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc699f013_3GtY",
+        "op_900066c6dc699f05d_ZenB",
+        "op_900066c6dc699f0a7_gZ28",
+        "op_900066c6dc699f102_wMNv"
+      ],
+      "correctAnswer": [
+        "op_900066c6dc699f013_3GtY",
+        "op_900066c6dc699f05d_ZenB",
+        "op_900066c6dc699f0a7_gZ28",
+        "op_900066c6dc699f102_wMNv"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69a2fd1_SpcNFUMA1A10",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 79,
+      "stem": "<p>小明，成人。身体力活动成年男性每日能量摄入2200kcal，增加膳食纤维摄入，鼓励采取的方法包括()</p>",
+      "stemText": "小明，成人。身体力活动成年男性每日能量摄入2200kcal，增加膳食纤维摄入，鼓励采取的方法包括()",
+      "options": [
+        {
+          "id": "op_900066c6dc699f20e_ucqh",
+          "text": "<p>多吃全谷类食物</p>",
+          "textPlain": "多吃全谷类食物",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc699f259_Ncno",
+          "text": "<p>食物多样化</p>",
+          "textPlain": "食物多样化",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc699f2a2_fWag",
+          "text": "<p>水果蔬菜连皮带籽一起吃</p>",
+          "textPlain": "水果蔬菜连皮带籽一起吃",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc699f2eb_hODz",
+          "text": "<p>多吃粗杂粮</p>",
+          "textPlain": "多吃粗杂粮",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc699f333_yHuJ",
+          "text": "<p>按照食品标签，选择高膳食纤维食品</p>",
+          "textPlain": "按照食品标签，选择高膳食纤维食品",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc699f20e_ucqh",
+        "op_900066c6dc699f259_Ncno",
+        "op_900066c6dc699f2a2_fWag",
+        "op_900066c6dc699f2eb_hODz"
+      ],
+      "correctAnswer": [
+        "op_900066c6dc699f20e_ucqh",
+        "op_900066c6dc699f259_Ncno",
+        "op_900066c6dc699f2a2_fWag",
+        "op_900066c6dc699f2eb_hODz"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69a2f85_gYN290LU1A11",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 80,
+      "stem": "<p>小明，成人。身体力活动成年男性每日能量摄入2200kcal，评价身体活动水平包括()</p>",
+      "stemText": "小明，成人。身体力活动成年男性每日能量摄入2200kcal，评价身体活动水平包括()",
+      "options": [
+        {
+          "id": "op_900066c6dc699f42f_AYM2",
+          "text": "<p>运动类型</p>",
+          "textPlain": "运动类型",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc699f47b_wQiG",
+          "text": "<p>运动强度</p>",
+          "textPlain": "运动强度",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc699f4cc_gEL5",
+          "text": "<p>身体状态</p>",
+          "textPlain": "身体状态",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc699f53d_lNxt",
+          "text": "<p>运动持续时间</p>",
+          "textPlain": "运动持续时间",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc699f47b_wQiG",
+        "op_900066c6dc699f53d_lNxt"
+      ],
+      "correctAnswer": [
+        "op_900066c6dc699f47b_wQiG",
+        "op_900066c6dc699f53d_lNxt"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69a2f3a_70asq1Yj1A12",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 81,
+      "stem": "<p>属于营养改善项目实施步骤的是()</p>",
+      "stemText": "属于营养改善项目实施步骤的是()",
+      "options": [
+        {
+          "id": "op_900066c6dc699f654_53j5",
+          "text": "<p>制订计划</p>",
+          "textPlain": "制订计划",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc699f6b5_bLpj",
+          "text": "<p>确定项目目标</p>",
+          "textPlain": "确定项目目标",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc699f715_wjxO",
+          "text": "<p>执行计划</p>",
+          "textPlain": "执行计划",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc699f771_Hjhp",
+          "text": "<p>分析营养问题</p>",
+          "textPlain": "分析营养问题",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc699f654_53j5",
+        "op_900066c6dc699f6b5_bLpj",
+        "op_900066c6dc699f715_wjxO",
+        "op_900066c6dc699f771_Hjhp"
+      ],
+      "correctAnswer": [
+        "op_900066c6dc699f654_53j5",
+        "op_900066c6dc699f6b5_bLpj",
+        "op_900066c6dc699f715_wjxO",
+        "op_900066c6dc699f771_Hjhp"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69a2ef5_zScrvBRT1A13",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 82,
+      "stem": "<p>营养声称主要包括下列哪些内容()</p>",
+      "stemText": "营养声称主要包括下列哪些内容()",
+      "options": [
+        {
+          "id": "op_900066c6dc699f9ef_mFnc",
+          "text": "<p>含量声称</p>",
+          "textPlain": "含量声称",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc699fa4f_Ncdw",
+          "text": "<p>营养素各类声称</p>",
+          "textPlain": "营养素各类声称",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc699faab_ryZS",
+          "text": "<p>比较声称</p>",
+          "textPlain": "比较声称",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc699fb06_bUbr",
+          "text": "<p>功能声称</p>",
+          "textPlain": "功能声称",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc699f9ef_mFnc",
+        "op_900066c6dc699faab_ryZS"
+      ],
+      "correctAnswer": [
+        "op_900066c6dc699f9ef_mFnc",
+        "op_900066c6dc699faab_ryZS"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69a2eb0_67jiOAz81A14",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 83,
+      "stem": "<p>定期居民营养与健康监测，膳食调查是重要内容:记账法技术点包括()</p>",
+      "stemText": "定期居民营养与健康监测，膳食调查是重要内容:记账法技术点包括()",
+      "options": [
+        {
+          "id": "op_900066c6dc699fcba_sSn4",
+          "text": "<p>记录食物消耗量，称量可食部</p>",
+          "textPlain": "记录食物消耗量，称量可食部",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc699fd1c_VBEm",
+          "text": "<p>计算每种食物实际消费量</p>",
+          "textPlain": "计算每种食物实际消费量",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc699fd77_OmwO",
+          "text": "<p>人均每日食物摄入量=实际消费量/总人日数</p>",
+          "textPlain": "人均每日食物摄入量=实际消费量/总人日数",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc699fdd5_dxDs",
+          "text": "<p>登记进餐人员(人数、性别、年龄、劳动强度、生理状态，计算总人日数)</p>",
+          "textPlain": "登记进餐人员(人数、性别、年龄、劳动强度、生理状态，计算总人日数)",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc699fcba_sSn4",
+        "op_900066c6dc699fd1c_VBEm",
+        "op_900066c6dc699fd77_OmwO",
+        "op_900066c6dc699fdd5_dxDs"
+      ],
+      "correctAnswer": [
+        "op_900066c6dc699fcba_sSn4",
+        "op_900066c6dc699fd1c_VBEm",
+        "op_900066c6dc699fd77_OmwO",
+        "op_900066c6dc699fdd5_dxDs"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69a2e69_mwrWLFtL1A15",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 84,
+      "stem": "<p>定期居民营养与健康监测，膳食调查是重要内容:在记录食物消耗量时，不正确的描述是()</p>",
+      "stemText": "定期居民营养与健康监测，膳食调查是重要内容:在记录食物消耗量时，不正确的描述是()",
+      "options": [
+        {
+          "id": "op_900066c6dc699ff81_yVgQ",
+          "text": "<p>消耗量包括食物库存量、购入食物量、废弃食物量和剩余食物量</p>",
+          "textPlain": "消耗量包括食物库存量、购入食物量、废弃食物量和剩余食物量",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc699ffe8_fbpE",
+          "text": "<p>实消费量=食物结存+购进食总量-废弃食物总量+剩于食物总量</p>",
+          "textPlain": "实消费量=食物结存+购进食总量-废弃食物总量+剩于食物总量",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a0048_APPY",
+          "text": "<p>实消费量=(食物结存+购进食物量)-(废弃食物总量+剩余食物总量)</p>",
+          "textPlain": "实消费量=(食物结存+购进食物量)-(废弃食物总量+剩余食物总量)",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a00ac_qyQv",
+          "text": "<p>消耗量包括食物可食部库存量、可食部购入量、可食部废弃量和可食部剩余量</p>",
+          "textPlain": "消耗量包括食物可食部库存量、可食部购入量、可食部废弃量和可食部剩余量",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc699ffe8_fbpE",
+        "op_900066c6dc69a00ac_qyQv"
+      ],
+      "correctAnswer": [
+        "op_900066c6dc699ffe8_fbpE",
+        "op_900066c6dc69a00ac_qyQv"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69a2e24_IJYCMWUn1A16",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 85,
+      "stem": "<p>定期居民营养与健康监测，膳食调查是重要内容:食物能量数值可通过哪两种方法获得()</p>",
+      "stemText": "定期居民营养与健康监测，膳食调查是重要内容:食物能量数值可通过哪两种方法获得()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a025e_LYBE",
+          "text": "<p>直接测定法</p>",
+          "textPlain": "直接测定法",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a02bc_asql",
+          "text": "<p>食物燃烧</p>",
+          "textPlain": "食物燃烧",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a0316_83hS",
+          "text": "<p>能量比较</p>",
+          "textPlain": "能量比较",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a0370_eb4Z",
+          "text": "<p>能量计算</p>",
+          "textPlain": "能量计算",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a025e_LYBE",
+        "op_900066c6dc69a0370_eb4Z"
+      ],
+      "correctAnswer": [
+        "op_900066c6dc69a025e_LYBE",
+        "op_900066c6dc69a0370_eb4Z"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69a2dde_LLNOYLnr1A17",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 86,
+      "stem": "<p>小学体质监测结果30.2%超重肥胖，家校联合体重管理:超重肥胖生还应进行哪些检查()</p>",
+      "stemText": "小学体质监测结果30.2%超重肥胖，家校联合体重管理:超重肥胖生还应进行哪些检查()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a0527_2g1K",
+          "text": "<p>血尿酸</p>",
+          "textPlain": "血尿酸",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a0585_43K2",
+          "text": "<p>血糖</p>",
+          "textPlain": "血糖",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a05e0_xhhv",
+          "text": "<p>血压</p>",
+          "textPlain": "血压",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a0638_sic0",
+          "text": "<p>血脂</p>",
+          "textPlain": "血脂",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a0527_2g1K",
+        "op_900066c6dc69a0585_43K2",
+        "op_900066c6dc69a05e0_xhhv",
+        "op_900066c6dc69a0638_sic0"
+      ],
+      "correctAnswer": [
+        "op_900066c6dc69a0527_2g1K",
+        "op_900066c6dc69a0585_43K2",
+        "op_900066c6dc69a05e0_xhhv",
+        "op_900066c6dc69a0638_sic0"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69a2d99_GoqzmZ9f1A18",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 87,
+      "stem": "<p>小学体质监测结果30.2%超重肥胖，家校联合体重管理:学校应了解超重肥胖学生哪些信息()</p>",
+      "stemText": "小学体质监测结果30.2%超重肥胖，家校联合体重管理:学校应了解超重肥胖学生哪些信息()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a07d8_Csit",
+          "text": "<p>营养知识等水平</p>",
+          "textPlain": "营养知识等水平",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a0836_daof",
+          "text": "<p>睡眠</p>",
+          "textPlain": "睡眠",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a0875_6mzo",
+          "text": "<p>饮食行为</p>",
+          "textPlain": "饮食行为",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a08d1_89lc",
+          "text": "<p>身体活动</p>",
+          "textPlain": "身体活动",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a07d8_Csit",
+        "op_900066c6dc69a0836_daof",
+        "op_900066c6dc69a0875_6mzo",
+        "op_900066c6dc69a08d1_89lc"
+      ],
+      "correctAnswer": [
+        "op_900066c6dc69a07d8_Csit",
+        "op_900066c6dc69a0836_daof",
+        "op_900066c6dc69a0875_6mzo",
+        "op_900066c6dc69a08d1_89lc"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69a2d54_TeHgYIrb1A19",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 88,
+      "stem": "<p>小学体质监测结果30.2%超重肥胖，家校联合体重管理:学校应了解其家庭哪些信息()</p>",
+      "stemText": "小学体质监测结果30.2%超重肥胖，家校联合体重管理:学校应了解其家庭哪些信息()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a0a76_eXno",
+          "text": "<p>家庭提供的食物</p>",
+          "textPlain": "家庭提供的食物",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a0add_EoLF",
+          "text": "<p>家长受教育水平</p>",
+          "textPlain": "家长受教育水平",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a0b42_QoRS",
+          "text": "<p>家庭养育模式</p>",
+          "textPlain": "家庭养育模式",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a0b93_gh7R",
+          "text": "<p>家长生活行为方式</p>",
+          "textPlain": "家长生活行为方式",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a0a76_eXno",
+        "op_900066c6dc69a0add_EoLF",
+        "op_900066c6dc69a0b42_QoRS",
+        "op_900066c6dc69a0b93_gh7R"
+      ],
+      "correctAnswer": [
+        "op_900066c6dc69a0a76_eXno",
+        "op_900066c6dc69a0add_EoLF",
+        "op_900066c6dc69a0b42_QoRS",
+        "op_900066c6dc69a0b93_gh7R"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69a2d0f_AgyG9WVU1A20",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 89,
+      "stem": "<p>小学体质监测结果30.2%超重肥胖，家校联合体重管理:对超肥儿童适宜身体活动建议()</p>",
+      "stemText": "小学体质监测结果30.2%超重肥胖，家校联合体重管理:对超肥儿童适宜身体活动建议()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a0cec_OKXc",
+          "text": "<p>循序渐进</p>",
+          "textPlain": "循序渐进",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a0d3c_h3AZ",
+          "text": "<p>每日中高强度活动60分钟</p>",
+          "textPlain": "每日中高强度活动60分钟",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a0d8c_gAIY",
+          "text": "<p>动则有益</p>",
+          "textPlain": "动则有益",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a0dd9_f9KV",
+          "text": "<p>尽量减少有氧运动</p>",
+          "textPlain": "尽量减少有氧运动",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a0cec_OKXc",
+        "op_900066c6dc69a0d3c_h3AZ",
+        "op_900066c6dc69a0d8c_gAIY"
+      ],
+      "correctAnswer": [
+        "op_900066c6dc69a0cec_OKXc",
+        "op_900066c6dc69a0d3c_h3AZ",
+        "op_900066c6dc69a0d8c_gAIY"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69a2cca_TZIevAwh1A21",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 90,
+      "stem": "<p>小学体质监测结果30.2%超重肥胖，家校联合体重管理:适用超重肥胖儿童膳食式()</p>",
+      "stemText": "小学体质监测结果30.2%超重肥胖，家校联合体重管理:适用超重肥胖儿童膳食式()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a0eed_NMWh",
+          "text": "<p>极低能量膳食</p>",
+          "textPlain": "极低能量膳食",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a0f3a_6Eby",
+          "text": "<p>低碳水</p>",
+          "textPlain": "低碳水",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a0f83_TUaf",
+          "text": "<p>低血糖指数膳食</p>",
+          "textPlain": "低血糖指数膳食",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a0ffc_PIN2",
+          "text": "<p>限制能量膳食</p>",
+          "textPlain": "限制能量膳食",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a0f83_TUaf",
+        "op_900066c6dc69a0ffc_PIN2"
+      ],
+      "correctAnswer": [
+        "op_900066c6dc69a0f83_TUaf",
+        "op_900066c6dc69a0ffc_PIN2"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69a2c86_TfV43VnC1A22",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 91,
+      "stem": "<p>临近退休餐厅服务员设计一日食谱，身高175cm，体重72kg，编制食谱前，还需询问哪些信息()</p>",
+      "stemText": "临近退休餐厅服务员设计一日食谱，身高175cm，体重72kg，编制食谱前，还需询问哪些信息()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a112d_meDd",
+          "text": "<p>家庭经济情况</p>",
+          "textPlain": "家庭经济情况",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a117a_ykKx",
+          "text": "<p>民族或信仰</p>",
+          "textPlain": "民族或信仰",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a11c5_ycp4",
+          "text": "<p>健康状况</p>",
+          "textPlain": "健康状况",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a120e_elQD",
+          "text": "<p>身体活动水平</p>",
+          "textPlain": "身体活动水平",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a112d_meDd",
+        "op_900066c6dc69a117a_ykKx",
+        "op_900066c6dc69a11c5_ycp4",
+        "op_900066c6dc69a120e_elQD"
+      ],
+      "correctAnswer": [
+        "op_900066c6dc69a112d_meDd",
+        "op_900066c6dc69a117a_ykKx",
+        "op_900066c6dc69a11c5_ycp4",
+        "op_900066c6dc69a120e_elQD"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69a2c41_w3cRHKCV1A23",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 92,
+      "stem": "<p>临近退休餐厅服务员设计一日食谱，身高175cm，体重72kg，优化此食谱下列说法正确的是()</p>",
+      "stemText": "临近退休餐厅服务员设计一日食谱，身高175cm，体重72kg，优化此食谱下列说法正确的是()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a1318_fL1W",
+          "text": "<p>增加全谷和薯类</p>",
+          "textPlain": "增加全谷和薯类",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a1367_IHzF",
+          "text": "<p>主食采用二米饭</p>",
+          "textPlain": "主食采用二米饭",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a13b2_ZgBY",
+          "text": "<p>水果每天200-350克</p>",
+          "textPlain": "水果每天200-350克",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a13d9_a9lp",
+          "text": "<p>适量增加优质蛋白质摄入</p>",
+          "textPlain": "适量增加优质蛋白质摄入",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a1318_fL1W",
+        "op_900066c6dc69a1367_IHzF",
+        "op_900066c6dc69a13b2_ZgBY",
+        "op_900066c6dc69a13d9_a9lp"
+      ],
+      "correctAnswer": [
+        "op_900066c6dc69a1318_fL1W",
+        "op_900066c6dc69a1367_IHzF",
+        "op_900066c6dc69a13b2_ZgBY",
+        "op_900066c6dc69a13d9_a9lp"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69a2bfc_N2m0AHCH1A24",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 93,
+      "stem": "<p>社区卫生服务中心拟对居民进行最新版指南宣传教育可要取的营养教育方式包括(）</p>",
+      "stemText": "社区卫生服务中心拟对居民进行最新版指南宣传教育可要取的营养教育方式包括(）",
+      "options": [
+        {
+          "id": "op_900066c6dc69a14fc_EBn8",
+          "text": "<p>小组活动</p>",
+          "textPlain": "小组活动",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a1556_FFbE",
+          "text": "<p>营养咨询</p>",
+          "textPlain": "营养咨询",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a15c5_R7yt",
+          "text": "<p>讲座</p>",
+          "textPlain": "讲座",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a1626_ydzd",
+          "text": "<p>宣传栏</p>",
+          "textPlain": "宣传栏",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a14fc_EBn8",
+        "op_900066c6dc69a1556_FFbE",
+        "op_900066c6dc69a15c5_R7yt",
+        "op_900066c6dc69a1626_ydzd"
+      ],
+      "correctAnswer": [
+        "op_900066c6dc69a14fc_EBn8",
+        "op_900066c6dc69a1556_FFbE",
+        "op_900066c6dc69a15c5_R7yt",
+        "op_900066c6dc69a1626_ydzd"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69a2bb6_NZam4JU21A25",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 94,
+      "stem": "<p>社区卫生服务中心拟对居民进行最新版指南宣传教育可进行营养教育的对象()</p>",
+      "stemText": "社区卫生服务中心拟对居民进行最新版指南宣传教育可进行营养教育的对象()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a180f_36cY",
+          "text": "<p>学龄儿童</p>",
+          "textPlain": "学龄儿童",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a1872_w84Y",
+          "text": "<p>孕妇乳母</p>",
+          "textPlain": "孕妇乳母",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a18cf_SSLw",
+          "text": "<p>老年人</p>",
+          "textPlain": "老年人",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a192b_x0xt",
+          "text": "<p>慢病人群</p>",
+          "textPlain": "慢病人群",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a180f_36cY",
+        "op_900066c6dc69a1872_w84Y",
+        "op_900066c6dc69a18cf_SSLw",
+        "op_900066c6dc69a192b_x0xt"
+      ],
+      "correctAnswer": [
+        "op_900066c6dc69a180f_36cY",
+        "op_900066c6dc69a1872_w84Y",
+        "op_900066c6dc69a18cf_SSLw",
+        "op_900066c6dc69a192b_x0xt"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69a2b71_c6Rgy6mG1A26",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 95,
+      "stem": "<p>社区卫生服务中心拟对居民进行最新版指南宣传教育中国居民平衡膳食模式特点()</p>",
+      "stemText": "社区卫生服务中心拟对居民进行最新版指南宣传教育中国居民平衡膳食模式特点()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a1aeb_8GeR",
+          "text": "<p>动物性食物为辅</p>",
+          "textPlain": "动物性食物为辅",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a1b49_8Cu8",
+          "text": "<p>食物多样</p>",
+          "textPlain": "食物多样",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a1ba4_dhEn",
+          "text": "<p>少油盐糖</p>",
+          "textPlain": "少油盐糖",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a1bfe_1ap3",
+          "text": "<p>植物性食物为主</p>",
+          "textPlain": "植物性食物为主",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a1aeb_8GeR",
+        "op_900066c6dc69a1b49_8Cu8",
+        "op_900066c6dc69a1ba4_dhEn",
+        "op_900066c6dc69a1bfe_1ap3"
+      ],
+      "correctAnswer": [
+        "op_900066c6dc69a1aeb_8GeR",
+        "op_900066c6dc69a1b49_8Cu8",
+        "op_900066c6dc69a1ba4_dhEn",
+        "op_900066c6dc69a1bfe_1ap3"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69a2b2c_3jpCYdHP1A27",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 96,
+      "stem": "<p>社区卫生服务中心拟对居民进行最新版指南宣传教育延缓老年人肌肉衰减应强调()</p>",
+      "stemText": "社区卫生服务中心拟对居民进行最新版指南宣传教育延缓老年人肌肉衰减应强调()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a1dad_ujzy",
+          "text": "<p>足量优质蛋白质的摄入</p>",
+          "textPlain": "足量优质蛋白质的摄入",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a1e11_slUA",
+          "text": "<p>积极进行户外活动</p>",
+          "textPlain": "积极进行户外活动",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a1e76_zHNH",
+          "text": "<p>与家人共餐</p>",
+          "textPlain": "与家人共餐",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a1ed9_FNky",
+          "text": "<p>建议服用保健品</p>",
+          "textPlain": "建议服用保健品",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a1dad_ujzy",
+        "op_900066c6dc69a1e11_slUA"
+      ],
+      "correctAnswer": [
+        "op_900066c6dc69a1dad_ujzy",
+        "op_900066c6dc69a1e11_slUA"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69a2ae7_Dw2zYhmv1A28",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 97,
+      "stem": "<p>65岁老年男性，多发骨痛，进行性加重行走困难，骨痛活动受限，身高矮5cm，日照不足,乳糖不耐不喝牛奶，血钙.血磷偏低，25-(0H)D3()</p>",
+      "stemText": "65岁老年男性，多发骨痛，进行性加重行走困难，骨痛活动受限，身高矮5cm，日照不足,乳糖不耐不喝牛奶，血钙.血磷偏低，25-(0H)D3()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a20c8_W60p",
+          "text": "<p>骨密度</p>",
+          "textPlain": "骨密度",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a2124_R2Uh",
+          "text": "<p>营养不良查</p>",
+          "textPlain": "营养不良查",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a217d_r2A9",
+          "text": "<p>膳食调查</p>",
+          "textPlain": "膳食调查",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a21d4_jJuO",
+          "text": "<p>体内成分测定</p>",
+          "textPlain": "体内成分测定",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a20c8_W60p",
+        "op_900066c6dc69a2124_R2Uh",
+        "op_900066c6dc69a217d_r2A9",
+        "op_900066c6dc69a21d4_jJuO"
+      ],
+      "correctAnswer": [
+        "op_900066c6dc69a20c8_W60p",
+        "op_900066c6dc69a2124_R2Uh",
+        "op_900066c6dc69a217d_r2A9",
+        "op_900066c6dc69a21d4_jJuO"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69a2aa0_ddGhbJZN1A29",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 98,
+      "stem": "<p>65岁老年男性，多发骨痛，进行性加重行走困难，骨痛活动受限，身高矮5cm，日照不足,乳糖不耐不喝牛奶，血钙.血磷偏低，25-(0H)D3()</p>",
+      "stemText": "65岁老年男性，多发骨痛，进行性加重行走困难，骨痛活动受限，身高矮5cm，日照不足,乳糖不耐不喝牛奶，血钙.血磷偏低，25-(0H)D3()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a2387_fYRy",
+          "text": "<p>酸奶代替牛奶</p>",
+          "textPlain": "酸奶代替牛奶",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a23d7_CGix",
+          "text": "<p>每日晒太阳不低于1小时</p>",
+          "textPlain": "每日晒太阳不低于1小时",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6dc69a243f_r9oe",
+          "text": "<p>多吃蔬菜水果</p>",
+          "textPlain": "多吃蔬菜水果",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a24a6_tDQI",
+          "text": "<p>增加鸡蛋牛肉和鱼类的摄入</p>",
+          "textPlain": "增加鸡蛋牛肉和鱼类的摄入",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a2387_fYRy",
+        "op_900066c6dc69a243f_r9oe",
+        "op_900066c6dc69a24a6_tDQI"
+      ],
+      "correctAnswer": [
+        "op_900066c6dc69a2387_fYRy",
+        "op_900066c6dc69a243f_r9oe",
+        "op_900066c6dc69a24a6_tDQI"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69a2a4f_XMaAoaxw1A30",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 99,
+      "stem": "<p>调查的具体方法包括()</p>",
+      "stemText": "调查的具体方法包括()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a25fa_WVcO",
+          "text": "<p>观察法</p>",
+          "textPlain": "观察法",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a264e_W527",
+          "text": "<p>自填问卷法</p>",
+          "textPlain": "自填问卷法",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a269f_FFjp",
+          "text": "<p>访谈法</p>",
+          "textPlain": "访谈法",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a26eb_m7Uq",
+          "text": "<p>专小组讨论法</p>",
+          "textPlain": "专小组讨论法",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a25fa_WVcO",
+        "op_900066c6dc69a264e_W527",
+        "op_900066c6dc69a269f_FFjp",
+        "op_900066c6dc69a26eb_m7Uq"
+      ],
+      "correctAnswer": [
+        "op_900066c6dc69a25fa_WVcO",
+        "op_900066c6dc69a264e_W527",
+        "op_900066c6dc69a269f_FFjp",
+        "op_900066c6dc69a26eb_m7Uq"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6dc69a2a00_543CT3o31A31",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 100,
+      "stem": "<p>尿液用于营养评价的意义在于()</p>",
+      "stemText": "尿液用于营养评价的意义在于()",
+      "options": [
+        {
+          "id": "op_900066c6dc69a2830_Tkl4",
+          "text": "<p>用于测定人体蛋白质的需要量和氨基酸代谢实验</p>",
+          "textPlain": "用于测定人体蛋白质的需要量和氨基酸代谢实验",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a2880_JFAJ",
+          "text": "<p>用于测定水溶性维生素的耐受实验和研究水溶性维生素的需要量</p>",
+          "textPlain": "用于测定水溶性维生素的耐受实验和研究水溶性维生素的需要量",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a28ce_uZrk",
+          "text": "<p>用于评价矿物质的代谢</p>",
+          "textPlain": "用于评价矿物质的代谢",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6dc69a291a_MnLM",
+          "text": "<p>用于评价机体水溶性维生素的营养状况</p>",
+          "textPlain": "用于评价机体水溶性维生素的营养状况",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6dc69a2830_Tkl4",
+        "op_900066c6dc69a2880_JFAJ",
+        "op_900066c6dc69a28ce_uZrk",
+        "op_900066c6dc69a291a_MnLM"
+      ],
+      "correctAnswer": [
+        "op_900066c6dc69a2830_Tkl4",
+        "op_900066c6dc69a2880_JFAJ",
+        "op_900066c6dc69a28ce_uZrk",
+        "op_900066c6dc69a291a_MnLM"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    }
+  ],
+  "scoring": {
+    "exam": {
+      "fullScore": null,
+      "passScore": null
+    },
+    "fromQuestions": {
+      "leafQuestionCount": 100,
+      "totalConfiguredScore": 100
+    }
+  },
+  "_stats": {
+    "questionCount": 100,
+    "leafQuestionCount": 100,
+    "totalConfiguredScore": 100
+  }
+}

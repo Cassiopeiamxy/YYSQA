@@ -1,0 +1,1675 @@
+{
+  "code": 0,
+  "msg": "success",
+  "data": {
+    "question_list": [
+      {
+        "id": "qs_67d38ea9af95a_C1VtDpXg0A2",
+        "type": 0,
+        "sort": 1,
+        "content": "<p>膳食调查是中国居民营养健康调查的重要内容，可评价居民的膳食摄入状况，回答以下问题乳类折算成哪种食物才能相加（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d38ea9adb69_vdg0"
+          ]
+        ],
+        "analysis": "<p>在进行食物归类时应注意，有些食物如奶制品和豆制品需要进行折算才能相加。例如计算乳类摄入量时，不能将鲜奶与奶制品的消费量直接相加，应按蛋白质含量将奶制品量折算成鲜奶量后再相加；各种豆制品也同样需要折算成大豆的量，然后才能相加。故选 C.</p>",
+        "option": [
+          {
+            "question_id": "qs_67d38ea9af95a_C1VtDpXg0A2",
+            "id": "op_900067d38ea9adacb_0eop",
+            "content": "<p>奶酪</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9af95a_C1VtDpXg0A2",
+            "id": "op_900067d38ea9adb1c_BJDN",
+            "content": "<p>大豆</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9af95a_C1VtDpXg0A2",
+            "id": "op_900067d38ea9adb69_vdg0",
+            "content": "<p>鲜奶</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9af95a_C1VtDpXg0A2",
+            "id": "op_900067d38ea9adbb3_HzDS",
+            "content": "<p>奶粉</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "膳食调查是中国居民营养健康调查的重要内容，可评价居民的膳食摄入状况，回答以下问题乳类折算成哪种食物才能相加（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d38ea9af910_R1ZEapg90A3",
+        "type": 0,
+        "sort": 2,
+        "content": "<p>膳食调查是中国居民营养健康调查的重要内容，可评价居民的膳食摄入状况，回答以下问题小明膳食分析每日蛋白质的供能比为10%，请分析（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d38ea9add7e_XIaY"
+          ]
+        ],
+        "analysis": "<p>《中国居民营养素参考摄入量（2023 版）》建议蛋白质供能比： 4-5 岁，蛋白质供能比占总能量的 8-20%，6-50 岁，10-20%，65 岁以上，15-20%，题干小明年龄未知，蛋白质供能比无法确定。故选 D.</p>",
+        "option": [
+          {
+            "question_id": "qs_67d38ea9af910_R1ZEapg90A3",
+            "id": "op_900067d38ea9adc92_k1uH",
+            "content": "<p>高于参考值</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9af910_R1ZEapg90A3",
+            "id": "op_900067d38ea9adce2_UTE8",
+            "content": "<p>低于参考值</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9af910_R1ZEapg90A3",
+            "id": "op_900067d38ea9add32_WfBT",
+            "content": "<p>等于参考值</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9af910_R1ZEapg90A3",
+            "id": "op_900067d38ea9add7e_XIaY",
+            "content": "<p>没办法确定</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "膳食调查是中国居民营养健康调查的重要内容，可评价居民的膳食摄入状况，回答以下问题小明膳食分析每日蛋白质的供能比为10%，请分析（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d38ea9af8ca_Qkj5Vp7Z0A4",
+        "type": 0,
+        "sort": 3,
+        "content": "<p>小红，女孩，12个月，评价营养状态，回答下列问题身长73cm,12月平均身长为75cm,正常值为72-75cm，小红的身长为（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d38ea9adf39_vg4B"
+          ]
+        ],
+        "analysis": "<p>小红的身长 73cm,在正常值范围内，属于正常身长，故选 D</p>",
+        "option": [
+          {
+            "question_id": "qs_67d38ea9af8ca_Qkj5Vp7Z0A4",
+            "id": "op_900067d38ea9ade55_sIh3",
+            "content": "<p>生长迟缓</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9af8ca_Qkj5Vp7Z0A4",
+            "id": "op_900067d38ea9adea3_p0Jc",
+            "content": "<p>身材矮小</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9af8ca_Qkj5Vp7Z0A4",
+            "id": "op_900067d38ea9adeef_aaMi",
+            "content": "<p>身高偏高</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9af8ca_Qkj5Vp7Z0A4",
+            "id": "op_900067d38ea9adf39_vg4B",
+            "content": "<p>身长正常</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "小红，女孩，12个月，评价营养状态，回答下列问题身长73cm,12月平均身长为75cm,正常值为72-75cm，小红的身长为（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d38ea9af883_83opXrKd0A5",
+        "type": 0,
+        "sort": 4,
+        "content": "<p>产品类型：酥性饼干。配料：小麦粉、白砂糖、起酥油、鲜鸡蛋、人造奶油、蛋黄粉、植脂末、食用盐、碳酸钙、碳酸氢钠、磷酸二氢钙、β-胡萝卜素；&lt;br&gt;致敏物质：含有麸质的谷物乳制品蛋类及其制品大豆制品；此生产线也加工含有芝麻、花生制品的食品成分表如下：对于食品添加剂，下列说法正确的是（）</p><p><img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/spvi1gmn4853pw.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\"/></p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d38ea9ae0a5_Ozhd"
+          ]
+        ],
+        "analysis": "<p>食品添加剂的使用必须遵循国家相关的标准和规定，不能超过一定的使用量和安全标准。为了规范食品添加剂的使用并保障其安全性，国家制定了相应的标准和管理办法，如《食品安全国家标准–食品添加剂使用标准》（GB 2760–2014）。该标准规定了食品中允许使用的添加剂品种、使用范围及最大使用量或残留量。总的来说，食品添加剂在食品工业中起着重要作用，但合理使用是关键。只有在符合国家标准和规定的前提下，才能确保食品添加剂的安全性和对食品工业的促进作用。故选 C.</p>",
+        "option": [
+          {
+            "question_id": "qs_67d38ea9af883_83opXrKd0A5",
+            "id": "op_900067d38ea9adffd_uG6k",
+            "content": "<p>食品添加剂不应该在此类食品中使用</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9af883_83opXrKd0A5",
+            "id": "op_900067d38ea9ae051_WzEr",
+            "content": "<p>碳酸钙是食品强化剂不是添加剂</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9af883_83opXrKd0A5",
+            "id": "op_900067d38ea9ae0a5_Ozhd",
+            "content": "<p>根据相关规定许可按要求添加，属于安全的</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9af883_83opXrKd0A5",
+            "id": "op_900067d38ea9ae0f4_ivYG",
+            "content": "<p>不含添加剂可发放心食用</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "产品类型：酥性饼干。配料：小麦粉、白砂糖、起酥油、鲜鸡蛋、人造奶油、蛋黄粉、植脂末、食用盐、碳酸钙、碳酸氢钠、磷酸二氢钙、β-胡萝卜素；&lt;br&gt;致敏物质：含有麸质的谷物乳制品蛋类及其制品大豆制品；此生产线也加工含有芝麻、花生制品的食品成分表如下：对于食品添加剂，下列说法正确的是（）\n<img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/spvi1gmn4853pw.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\"/>\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d38ea9af83c_HVxMMFSb0A6",
+        "type": 0,
+        "sort": 5,
+        "content": "<p>产品类型：酥性饼干。配料：小麦粉、白砂糖、起酥油、鲜鸡蛋、人造奶油、蛋黄粉、植脂末、食用盐、碳酸钙、碳酸氢钠、磷酸二氢钙、β-胡萝卜素；致敏物质：含有麸质的谷物乳制品蛋类及其制品大豆制品；此生产线也加工含有芝麻、花生制品的食品&lt;br&gt;成分表如下：哪些可标注在图一中(）</p><p><img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/ehs971mn487bl8.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\"/></p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d38ea9ae23b_lx8T"
+          ]
+        ],
+        "analysis": "<p>钙的声称，来源，或含有：每 100g 中≥15%NRV；高，或者富含：每 100g≥30%NRV.故选 B。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d38ea9af83c_HVxMMFSb0A6",
+            "id": "op_900067d38ea9ae1e8_aCiW",
+            "content": "<p>高钙或者富含钙</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9af83c_HVxMMFSb0A6",
+            "id": "op_900067d38ea9ae23b_lx8T",
+            "content": "<p>含有钙</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9af83c_HVxMMFSb0A6",
+            "id": "op_900067d38ea9ae289_1lia",
+            "content": "<p>富含钠</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9af83c_HVxMMFSb0A6",
+            "id": "op_900067d38ea9ae2d3_mLjy",
+            "content": "<p>减少钠</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "产品类型：酥性饼干。配料：小麦粉、白砂糖、起酥油、鲜鸡蛋、人造奶油、蛋黄粉、植脂末、食用盐、碳酸钙、碳酸氢钠、磷酸二氢钙、β-胡萝卜素；致敏物质：含有麸质的谷物乳制品蛋类及其制品大豆制品；此生产线也加工含有芝麻、花生制品的食品&lt;br&gt;成分表如下：哪些可标注在图一中(）\n<img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/ehs971mn487bl8.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\"/>\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d38ea9af7f1_4Nc7qWkc0A7",
+        "type": 0,
+        "sort": 6,
+        "content": "<p>机关单位，138 名工作人员，慢性病患病率高，超重肥胖率 61%，血脂异常达41%，糖尿病 15%，根据信息回答以下问题&lt;br&gt;了解慢病问题膳食因素和长期饮食习惯，常用的方法有（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d38ea9ae487_LYn3"
+          ]
+        ],
+        "analysis": "<p>食物频率法时通过询问调查对象在过去指定的一段时间内某些食物的摄取频率（或）食物用量来进行的膳食调查，近年来被应用于了解个体或群体在一定时期内对各种食物的平均摄入量，以研究既往膳食行为和某些慢性疾病的关系。故选 D.</p>",
+        "option": [
+          {
+            "question_id": "qs_67d38ea9af7f1_4Nc7qWkc0A7",
+            "id": "op_900067d38ea9ae39e_FCJ1",
+            "content": "<p>24h回顾法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9af7f1_4Nc7qWkc0A7",
+            "id": "op_900067d38ea9ae3eb_tpxf",
+            "content": "<p>化学分析法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9af7f1_4Nc7qWkc0A7",
+            "id": "op_900067d38ea9ae437_EsI5",
+            "content": "<p>称重法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9af7f1_4Nc7qWkc0A7",
+            "id": "op_900067d38ea9ae487_LYn3",
+            "content": "<p>食物频率法</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "机关单位，138 名工作人员，慢性病患病率高，超重肥胖率 61%，血脂异常达41%，糖尿病 15%，根据信息回答以下问题&lt;br&gt;了解慢病问题膳食因素和长期饮食习惯，常用的方法有（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d38ea9ad811_D5qYZBqJ1A2",
+        "type": 1,
+        "sort": 7,
+        "content": "<p>膳食调查是中国居民营养健康调查的重要内容，可评价居民的膳食摄入状况，回答以下问题采用24小时回顾法调查摄入量时，估计食物重量可借助（)</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d38ea9aa46c_suMJ"
+          ],
+          [
+            "op_900067d38ea9aa4c5_SBQh"
+          ],
+          [
+            "op_900067d38ea9aa51a_EzP4"
+          ]
+        ],
+        "analysis": "<p>24 小时一般是指从调查当日最后一餐吃东西开始往前推 24 小时。食物量通常参照家用量具、实物模型或食物图谱进行估计。故选 BCD.</p>",
+        "option": [
+          {
+            "question_id": "qs_67d38ea9ad811_D5qYZBqJ1A2",
+            "id": "op_900067d38ea9aa403_d8xa",
+            "content": "<p>食物秤</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad811_D5qYZBqJ1A2",
+            "id": "op_900067d38ea9aa46c_suMJ",
+            "content": "<p>调查对象家中常用的容器(标准碗盘）</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad811_D5qYZBqJ1A2",
+            "id": "op_900067d38ea9aa4c5_SBQh",
+            "content": "<p>食物图谱</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad811_D5qYZBqJ1A2",
+            "id": "op_900067d38ea9aa51a_EzP4",
+            "content": "<p>食物模型</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "膳食调查是中国居民营养健康调查的重要内容，可评价居民的膳食摄入状况，回答以下问题采用24小时回顾法调查摄入量时，估计食物重量可借助（)",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d38ea9ad7bb_apPpPR0W1A3",
+        "type": 1,
+        "sort": 8,
+        "content": "<p>膳食调查是中国居民营养健康调查的重要内容，可评价居民的膳食摄入状况，回答以下问题关于人日数，下列说法正确的是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d38ea9aa672_kWc7"
+          ],
+          [
+            "op_900067d38ea9aa6cc_pTbt"
+          ],
+          [
+            "op_900067d38ea9aa725_dGWr"
+          ]
+        ],
+        "analysis": "<p>1 个人 24 小时为一个人日，习惯上每日只吃两餐，或者由于特殊情况（如重体力劳动，夜班生产等）每日少于或者多于三餐者也为一个人日。故选 ABC.</p>",
+        "option": [
+          {
+            "question_id": "qs_67d38ea9ad7bb_apPpPR0W1A3",
+            "id": "op_900067d38ea9aa672_kWc7",
+            "content": "<p>特殊情况每日少于或者多于三餐也为一个人日数</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad7bb_apPpPR0W1A3",
+            "id": "op_900067d38ea9aa6cc_pTbt",
+            "content": "<p>一个人24小时为一个人日数</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad7bb_apPpPR0W1A3",
+            "id": "op_900067d38ea9aa725_dGWr",
+            "content": "<p>习惯每日两餐也为一个人日数</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad7bb_apPpPR0W1A3",
+            "id": "op_900067d38ea9aa77c_SYES",
+            "content": "<p>一个人48小时为一个人日数</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "膳食调查是中国居民营养健康调查的重要内容，可评价居民的膳食摄入状况，回答以下问题关于人日数，下列说法正确的是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d38ea9ad766_AIkFyTCj1A4",
+        "type": 1,
+        "sort": 9,
+        "content": "<p>膳食调查是中国居民营养健康调查的重要内容，可评价居民的膳食摄入状况，回答以下问题24小时回顾法为计算个人人日数，收集的数据有（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d38ea9aa902_yWVa"
+          ],
+          [
+            "op_900067d38ea9aa957_OMFa"
+          ],
+          [
+            "op_900067d38ea9aa9ab_LWOe"
+          ]
+        ],
+        "analysis": "<p>人日数=早餐餐次总数×早餐餐次比+中餐餐次总数×中餐餐次比+晚餐餐次总数×晚餐餐次比。故选 BCD。<br/>【老师点评：有的机构的解析选择把夜宵也算进去了，其实不应该选，原因一是夜宵属于晚餐的一部分，如果要选那么下午点心、早上早点也要算，公式只能写成三餐通用的，点心夜宵等都算到相应的早/中/晚餐即可。原因二是并不是所有人都吃夜宵，所以书本的公式就三餐才是通用的。原因三是题目也没说原因调查的对象吃夜宵，如果题目的案例是具体的对象并习惯性的吃夜宵，才可以选A】</p>",
+        "option": [
+          {
+            "question_id": "qs_67d38ea9ad766_AIkFyTCj1A4",
+            "id": "op_900067d38ea9aa8ab_Cr1i",
+            "content": "<p>夜宵餐次总数和夜宵餐次比</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad766_AIkFyTCj1A4",
+            "id": "op_900067d38ea9aa902_yWVa",
+            "content": "<p>午餐餐次总数和午餐餐次比</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad766_AIkFyTCj1A4",
+            "id": "op_900067d38ea9aa957_OMFa",
+            "content": "<p>晚餐餐次总数和晚餐餐次比</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad766_AIkFyTCj1A4",
+            "id": "op_900067d38ea9aa9ab_LWOe",
+            "content": "<p>早餐餐次总数和早餐餐次比</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "膳食调查是中国居民营养健康调查的重要内容，可评价居民的膳食摄入状况，回答以下问题24小时回顾法为计算个人人日数，收集的数据有（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d38ea9ad70d_zUfuzZWK1A5",
+        "type": 1,
+        "sort": 10,
+        "content": "<p>小红，女孩，12个月，评价营养状态，回答下列问题测量身长，下列正确的（)</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d38ea9aaaf6_udiY"
+          ],
+          [
+            "op_900067d38ea9aab5e_7r9S"
+          ],
+          [
+            "op_900067d38ea9aabb4_b6VQ"
+          ]
+        ],
+        "analysis": "<p>进行身长测量时，被测婴幼儿脱去帽、鞋、袜，仰卧于标准量床底板中线上。由一名助手将婴幼儿头扶正，头顶接触头板。测量者位于婴幼儿右侧，左手握住其双膝，使腿伸直，右手移动滑板使其接触婴幼儿双侧足跟。读取围板上的刻度读数，保留小数点后一位。故选 ABC.</p>",
+        "option": [
+          {
+            "question_id": "qs_67d38ea9ad70d_zUfuzZWK1A5",
+            "id": "op_900067d38ea9aaaf6_udiY",
+            "content": "<p>围栏刻度读数，保留小数点后一位</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad70d_zUfuzZWK1A5",
+            "id": "op_900067d38ea9aab5e_7r9S",
+            "content": "<p>仰卧位，一名家长将头扶正</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad70d_zUfuzZWK1A5",
+            "id": "op_900067d38ea9aabb4_b6VQ",
+            "content": "<p>位于右侧，握住双膝使腿伸直</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad70d_zUfuzZWK1A5",
+            "id": "op_900067d38ea9aac08_ECbD",
+            "content": "<p>左手移动滑板接触双侧足跟</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "小红，女孩，12个月，评价营养状态，回答下列问题测量身长，下列正确的（)",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d38ea9ad6b7_K6Q0kq601A6",
+        "type": 1,
+        "sort": 11,
+        "content": "<p>小红，女孩，12个月，评价营养状态，回答下列问题关于头围测量，下列正确的是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d38ea9aad33_VFCO"
+          ],
+          [
+            "op_900067d38ea9aade0_OncC"
+          ],
+          [
+            "op_900067d38ea9aae36_m49O"
+          ]
+        ],
+        "analysis": "<p>胸围和头围的交叉年龄，并于实际年龄相比较，对于评价婴幼儿的营养状况有一定的意义。1 岁左右，胸围和头围大致相等，正常情况下，一个营养状况良好的婴幼儿，胸围赶上头围的时间往往提前。P77.被测婴儿采取坐位或者仰卧位，测量者位于婴幼儿右侧或前方，用左手拇指将软尺零点固定于头部右侧眉弓上缘处，软尺经枕骨粗隆及左侧眉弓上缘回至零点，读数以 cm 为单位，保留小数点后一位。故选 ACD.</p>",
+        "option": [
+          {
+            "question_id": "qs_67d38ea9ad6b7_K6Q0kq601A6",
+            "id": "op_900067d38ea9aad33_VFCO",
+            "content": "<p>头围和胸围大致相等，说明营养状况良好</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad6b7_K6Q0kq601A6",
+            "id": "op_900067d38ea9aad8a_mlhh",
+            "content": "<p>头围和胸围大致相等，说明营养状况不良</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad6b7_K6Q0kq601A6",
+            "id": "op_900067d38ea9aade0_OncC",
+            "content": "<p>采用坐位或者仰卧位</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad6b7_K6Q0kq601A6",
+            "id": "op_900067d38ea9aae36_m49O",
+            "content": "<p>使用软尺测量</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "小红，女孩，12个月，评价营养状态，回答下列问题关于头围测量，下列正确的是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d38ea9ad662_J6FTr54R1A7",
+        "type": 1,
+        "sort": 12,
+        "content": "<p>小红，女孩，12个月，评价营养状态，回答下列问题如何测量体重（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d38ea9aaf6a_HX2k"
+          ],
+          [
+            "op_900067d38ea9ab018_MTO3"
+          ],
+          [
+            "op_900067d38ea9ab06d_dGTg"
+          ]
+        ],
+        "analysis": "<p>被测婴幼儿按年龄不同，取不同体位进行体重测量，1 岁以下取卧位，1~3 岁取坐位。被测婴幼儿事先排空大小便，测量时脱去外衣、鞋袜和帽子，只着背心和短裤，按不同测试体位要求使婴幼儿安定地位于体重秤中央。读数以 kg 为单位，记录至小数点后两位。如被测婴幼儿哭闹厉害，无法独立配合完成体重测量，可采用减差法进行测量。脱去婴幼儿外衣、鞋袜和帽子，只着背心和短裤，由一名大人抱着在成人体重计上测量总体重，然后单独测量大人的体重，二者之差即为婴幼儿的体重。测量读数过程中，不能手扶婴幼儿，同时注意防止婴幼儿身体剧烈扭动。如有特殊原因，被测婴幼儿不能脱下全部衣物，应设法扣除衣物重量。故选 ACD.</p>",
+        "option": [
+          {
+            "question_id": "qs_67d38ea9ad662_J6FTr54R1A7",
+            "id": "op_900067d38ea9aaf6a_HX2k",
+            "content": "<p>排空大小便</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad662_J6FTr54R1A7",
+            "id": "op_900067d38ea9aafc1_sPJu",
+            "content": "<p>为了防止摔倒，家长手扶孩子，测量结果保留小数点后两位</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad662_J6FTr54R1A7",
+            "id": "op_900067d38ea9ab018_MTO3",
+            "content": "<p>可以采取坐位测量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad662_J6FTr54R1A7",
+            "id": "op_900067d38ea9ab06d_dGTg",
+            "content": "<p>如不配合，可以采用减差法</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "小红，女孩，12个月，评价营养状态，回答下列问题如何测量体重（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d38ea9ad60a_8J8kuvtD1A8",
+        "type": 1,
+        "sort": 13,
+        "content": "<p>小红，女孩，12个月，评价营养状态，回答下列问题父母想小红身长高于平均值，采取的营养管理内容（)</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d38ea9ab19c_3snL"
+          ],
+          [
+            "op_900067d38ea9ab1f2_aY1C"
+          ],
+          [
+            "op_900067d38ea9ab228_6Aep"
+          ]
+        ],
+        "analysis": "<p>营养状况必须结合人体体格测、血生化检验，缺乏病症状和体征的检查来进行综合评价。营养管理包括营养干预、运动干预、行为方式干预。D 选项属于体格测量。故选ABC</p>",
+        "option": [
+          {
+            "question_id": "qs_67d38ea9ad60a_8J8kuvtD1A8",
+            "id": "op_900067d38ea9ab19c_3snL",
+            "content": "<p>营养干预</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad60a_8J8kuvtD1A8",
+            "id": "op_900067d38ea9ab1f2_aY1C",
+            "content": "<p>运动干预</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad60a_8J8kuvtD1A8",
+            "id": "op_900067d38ea9ab228_6Aep",
+            "content": "<p>行为方式干预</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad60a_8J8kuvtD1A8",
+            "id": "op_900067d38ea9ab27d_D8ST",
+            "content": "<p>体成分人体测量检测</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "小红，女孩，12个月，评价营养状态，回答下列问题父母想小红身长高于平均值，采取的营养管理内容（)",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d38ea9ad5a7_0AlvP2DO1A9",
+        "type": 1,
+        "sort": 14,
+        "content": "<p>产品类型：酥性饼干。配料：小麦粉、白砂糖、起酥油、鲜鸡蛋、人造奶油、蛋黄粉、植脂末、食用盐、碳酸钙、碳酸氢钠、磷酸二氢钙、β-胡萝卜素；致敏物质：含有麸质的谷物乳制品蛋类及其制品大豆制品；此生产线也加工含有芝麻、花生制品的食品成分表如下：根据以上信息可知（）</p><p><img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/oa27yymn483zee.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\"/></p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d38ea9ab41a_qqrl"
+          ],
+          [
+            "op_900067d38ea9ab4e4_fLXv"
+          ]
+        ],
+        "analysis": "<p>声称“×来源，或含有×”：每100g中≥15%NRV；每100mL中≥7.5%NRV或每420kJ中≥5%NRV<br/>A选项太绝对，合格的食品是符合要求的适当的添加剂。如碳酸氢钠、磷酸二氢钙作为膨松剂。B选项正确，各种配料表应按制造或加工食品时加入量的递减顺序一一排列，小麦粉排第一位说明是主要原料。C选项也太绝对，起酥油的基料可以是植物油，也可以是动物油、氢化植物油，氢化植物油中可能含有微量的反式脂肪酸。D选项正确，碳酸钙作为钙的营养强化剂，而且钙的 NRV 达到了 24%，可以声称含有钙；故选 BD.</p>",
+        "option": [
+          {
+            "question_id": "qs_67d38ea9ad5a7_0AlvP2DO1A9",
+            "id": "op_900067d38ea9ab3b2_85hY",
+            "content": "<p>含有大量食品添加剂</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad5a7_0AlvP2DO1A9",
+            "id": "op_900067d38ea9ab41a_qqrl",
+            "content": "<p>主要原料为小麦粉</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad5a7_0AlvP2DO1A9",
+            "id": "op_900067d38ea9ab481_zt5s",
+            "content": "<p>起酥油含有大量的反式脂肪酸</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad5a7_0AlvP2DO1A9",
+            "id": "op_900067d38ea9ab4e4_fLXv",
+            "content": "<p>强化了钙</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "产品类型：酥性饼干。配料：小麦粉、白砂糖、起酥油、鲜鸡蛋、人造奶油、蛋黄粉、植脂末、食用盐、碳酸钙、碳酸氢钠、磷酸二氢钙、β-胡萝卜素；致敏物质：含有麸质的谷物乳制品蛋类及其制品大豆制品；此生产线也加工含有芝麻、花生制品的食品成分表如下：根据以上信息可知（）\n<img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/oa27yymn483zee.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\"/>\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d38ea9ad551_lIblVQeI1A10",
+        "type": 1,
+        "sort": 15,
+        "content": "<p>产品类型：酥性饼干。配料：小麦粉、白砂糖、起酥油、鲜鸡蛋、人造奶油、蛋黄粉、植脂末、食用盐、碳酸钙、碳酸氢钠、磷酸二氢钙、β-胡萝卜素；致敏物质：含有麸质的谷物乳制品蛋类及其制品大豆制品；此生产线也加工含有芝麻、花生制品的食品成分表如下：下列说法正确的是（）</p><p><img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/qzvz7emn4867sz.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\"/></p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d38ea9ab669_LvvV"
+          ],
+          [
+            "op_900067d38ea9ab6d1_2av3"
+          ]
+        ],
+        "analysis": "<p>根据配料表，进食 400 克该饼干，能量 NRV 即可达到 100%，可满足人体需要，脂肪 NRV 每 100 克，为 39%，脂肪供能比较高；饼干的碳水化合物的 NRV 为 22%，说明每 100 克该饼干所提供的碳水化合物占营养素参考值的 22%（不是说含量是22%）。《公共营养师(三级技能)》P329：反式脂肪酸含量≤0.3g/100g即可标识为 0（但标0不意味没有反式脂肪酸，而且本品添加了起酥油，会含有微量的反式脂肪酸）。故选 AB.</p>",
+        "option": [
+          {
+            "question_id": "qs_67d38ea9ad551_lIblVQeI1A10",
+            "id": "op_900067d38ea9ab669_LvvV",
+            "content": "<p>一天进食400g此类饼干，能量能够满足人体需要</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad551_lIblVQeI1A10",
+            "id": "op_900067d38ea9ab6d1_2av3",
+            "content": "<p>该饼干的脂肪供能比较高</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad551_lIblVQeI1A10",
+            "id": "op_900067d38ea9ab730_1p8f",
+            "content": "<p>该饼干的碳水化合物的含量是22%</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad551_lIblVQeI1A10",
+            "id": "op_900067d38ea9ab791_uYCM",
+            "content": "<p>反式脂肪酸标示为0g，意味着该饼干中不存在反式脂肪酸</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "产品类型：酥性饼干。配料：小麦粉、白砂糖、起酥油、鲜鸡蛋、人造奶油、蛋黄粉、植脂末、食用盐、碳酸钙、碳酸氢钠、磷酸二氢钙、β-胡萝卜素；致敏物质：含有麸质的谷物乳制品蛋类及其制品大豆制品；此生产线也加工含有芝麻、花生制品的食品成分表如下：下列说法正确的是（）\n<img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/qzvz7emn4867sz.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\"/>\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d38ea9ad52e_65G1qOvz1A11",
+        "type": 1,
+        "sort": 16,
+        "content": "<p>产品类型：酥性饼干。配料：小麦粉、白砂糖、起酥油、鲜鸡蛋、人造奶油、蛋黄粉、植脂末、食用盐、碳酸钙、碳酸氢钠、磷酸二氢钙、β-胡萝卜素；致敏物质：含有麸质的谷物乳制品蛋类及其制品大豆制品；此生产线也加工含有芝麻、花生制品的食品成分表如下：食品标签除营养相关信息外，还有食品安全信息，针对图一，下列说法正确的是（）</p><p><img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/uh63z5mn488427.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\"/></p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d38ea9ab907_ANpv"
+          ],
+          [
+            "op_900067d38ea9ab96b_33R3"
+          ],
+          [
+            "op_900067d38ea9ab9f5_TNMH"
+          ]
+        ],
+        "analysis": "<p>题干信息有致敏物质的标识内容（含有麸质的谷物及其制品乳制品蛋类及其制品大豆制品），另外虽然该饼干不含芝麻、花生制品，但是生产线也加工含有芝麻、花生制品的食品，所以对芝麻、花生、麸质、乳、蛋、大豆制品过敏的人应尽慎重选择该产品；AB对，C错。该产品成分表里没有膳食纤维的相关声称，故几乎不含膳食纤维。故选 ABD.</p>",
+        "option": [
+          {
+            "question_id": "qs_67d38ea9ad52e_65G1qOvz1A11",
+            "id": "op_900067d38ea9ab907_ANpv",
+            "content": "<p>对芝麻或花生过敏的人谨慎选择该食品</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad52e_65G1qOvz1A11",
+            "id": "op_900067d38ea9ab96b_33R3",
+            "content": "<p>对麸质敏的人，慎重选择该食品</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad52e_65G1qOvz1A11",
+            "id": "op_900067d38ea9ab9cc_dhxF",
+            "content": "<p>配料表中无大豆类，大豆过敏的人可以放心食用</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad52e_65G1qOvz1A11",
+            "id": "op_900067d38ea9ab9f5_TNMH",
+            "content": "<p>该饼干中几乎不含膳食纤维</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "产品类型：酥性饼干。配料：小麦粉、白砂糖、起酥油、鲜鸡蛋、人造奶油、蛋黄粉、植脂末、食用盐、碳酸钙、碳酸氢钠、磷酸二氢钙、β-胡萝卜素；致敏物质：含有麸质的谷物乳制品蛋类及其制品大豆制品；此生产线也加工含有芝麻、花生制品的食品成分表如下：食品标签除营养相关信息外，还有食品安全信息，针对图一，下列说法正确的是（）\n<img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/uh63z5mn488427.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\"/>\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d38ea9ad4dc_uZWIlea91A12",
+        "type": 1,
+        "sort": 17,
+        "content": "<p>机关单位，138 名工作人员，慢性病患病率高，超重肥胖率 61%，血脂异常达41%，糖尿病 15%，根据信息回答以下问题涉及慢病问题因素包括（)</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d38ea9abb61_8Frn"
+          ],
+          [
+            "op_900067d38ea9abbc2_VV3E"
+          ],
+          [
+            "op_900067d38ea9abc20_GUMZ"
+          ],
+          [
+            "op_900067d38ea9abc7d_cZkp"
+          ]
+        ],
+        "analysis": "<p>慢性病的发生与流行往往不是单一危险因素，一种慢性病常常时多个危险因素共同作用的结果，常见的因素有遗传、吸烟、过量饮酒、不合理膳食、缺乏身体活动和其他因素（不良心理精神因素，自然和社会环境）。故选 ABCD。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d38ea9ad4dc_uZWIlea91A12",
+            "id": "op_900067d38ea9abb61_8Frn",
+            "content": "<p>吸烟</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad4dc_uZWIlea91A12",
+            "id": "op_900067d38ea9abbc2_VV3E",
+            "content": "<p>健康问题家族史</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad4dc_uZWIlea91A12",
+            "id": "op_900067d38ea9abc20_GUMZ",
+            "content": "<p>膳食因素</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad4dc_uZWIlea91A12",
+            "id": "op_900067d38ea9abc7d_cZkp",
+            "content": "<p>身体活动水平</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "机关单位，138 名工作人员，慢性病患病率高，超重肥胖率 61%，血脂异常达41%，糖尿病 15%，根据信息回答以下问题涉及慢病问题因素包括（)",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d38ea9ad48a_6ZCIGZVk1A13",
+        "type": 1,
+        "sort": 18,
+        "content": "<p>机关单位，138 名工作人员，慢性病患病率高，超重肥胖率 61%，血脂异常达41%，糖尿病 15%，根据信息回答以下问题获取上述信息的方法包括（)</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d38ea9abdce_PCX5"
+          ],
+          [
+            "op_900067d38ea9abe38_e7TX"
+          ],
+          [
+            "op_900067d38ea9abe99_L9Hk"
+          ],
+          [
+            "op_900067d38ea9abef5_3Dw3"
+          ]
+        ],
+        "analysis": "<p>调查的具体方法如下：观察法、访谈法、自填问卷(调查表亦称问卷)、专题小组讨论法。故选 ABCD.【口诀：小官访问】</p>",
+        "option": [
+          {
+            "question_id": "qs_67d38ea9ad48a_6ZCIGZVk1A13",
+            "id": "op_900067d38ea9abdce_PCX5",
+            "content": "<p>观察</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad48a_6ZCIGZVk1A13",
+            "id": "op_900067d38ea9abe38_e7TX",
+            "content": "<p>定性访谈</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad48a_6ZCIGZVk1A13",
+            "id": "op_900067d38ea9abe99_L9Hk",
+            "content": "<p>小组讨论</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad48a_6ZCIGZVk1A13",
+            "id": "op_900067d38ea9abef5_3Dw3",
+            "content": "<p>调查表</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "机关单位，138 名工作人员，慢性病患病率高，超重肥胖率 61%，血脂异常达41%，糖尿病 15%，根据信息回答以下问题获取上述信息的方法包括（)",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d38ea9ad439_miJLCSYx1A14",
+        "type": 1,
+        "sort": 19,
+        "content": "<p>机关单位，138 名工作人员，慢性病患病率高，超重肥胖率 61%，血脂异常达41%，糖尿病 15%，根据信息回答以下问题调查前的准备工作有（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d38ea9ac03f_n6m9"
+          ],
+          [
+            "op_900067d38ea9ac09e_9HlY"
+          ],
+          [
+            "op_900067d38ea9ac0fd_rZGJ"
+          ],
+          [
+            "op_900067d38ea9ac159_jKiR"
+          ]
+        ],
+        "analysis": "<p>营养与健康信息收集包括专项调查或单一目标调查、综合信息调查表等，调查形式根据目标而设定，而调查设计表时保证信息收集的关键步骤。根据研究目的，收集并列出该项调查中需要的主体或所需要测量的变量；<br/>P408：在正式调查前进行预调查，对问卷初稿进行试用和修改，以使任何缺陷和遗漏都可以随时得到纠正和弥补；P415将设计好的问卷初稿复印若干份分别送给专家，请专家阅读和分析问卷初稿，并根据他们的经验和对问卷的评论进行修改。另外任何调查都要获得被调查者的同意后方可进行。故选 ABCD.</p>",
+        "option": [
+          {
+            "question_id": "qs_67d38ea9ad439_miJLCSYx1A14",
+            "id": "op_900067d38ea9ac03f_n6m9",
+            "content": "<p>预调查</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad439_miJLCSYx1A14",
+            "id": "op_900067d38ea9ac09e_9HlY",
+            "content": "<p>确定调查变量，设计调查表</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad439_miJLCSYx1A14",
+            "id": "op_900067d38ea9ac0fd_rZGJ",
+            "content": "<p>获得知情同意</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad439_miJLCSYx1A14",
+            "id": "op_900067d38ea9ac159_jKiR",
+            "content": "<p>调查表的评价</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "机关单位，138 名工作人员，慢性病患病率高，超重肥胖率 61%，血脂异常达41%，糖尿病 15%，根据信息回答以下问题调查前的准备工作有（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d38ea9ad3e8_5vWstYKm1A15",
+        "type": 1,
+        "sort": 20,
+        "content": "<p>机关单位，138 名工作人员，慢性病患病率高，超重肥胖率 61%，血脂异常达41%，糖尿病 15%，根据信息回答以下问题检查和分析调查问卷应注意（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d38ea9ac3a6_7Pyk"
+          ],
+          [
+            "op_900067d38ea9ac407_7oDb"
+          ],
+          [
+            "op_900067d38ea9ac465_1JZZ"
+          ]
+        ],
+        "analysis": "<p>检查和分析时应注意以下几点：1）回收率；2）有效回收率；3）填写错误；4）填答不全。故选 ABC.</p>",
+        "option": [
+          {
+            "question_id": "qs_67d38ea9ad3e8_5vWstYKm1A15",
+            "id": "op_900067d38ea9ac3a6_7Pyk",
+            "content": "<p>有效回收情况</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad3e8_5vWstYKm1A15",
+            "id": "op_900067d38ea9ac407_7oDb",
+            "content": "<p>填答不全情况</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad3e8_5vWstYKm1A15",
+            "id": "op_900067d38ea9ac465_1JZZ",
+            "content": "<p>填写错误情况</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad3e8_5vWstYKm1A15",
+            "id": "op_900067d38ea9ac4c1_Qzdy",
+            "content": "<p>要求被调查者补充回答所有问题</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "机关单位，138 名工作人员，慢性病患病率高，超重肥胖率 61%，血脂异常达41%，糖尿病 15%，根据信息回答以下问题检查和分析调查问卷应注意（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d38ea9ad396_7unIZHRu1A16",
+        "type": 1,
+        "sort": 21,
+        "content": "<p>一名初中男生，喜欢动物性食物，不爱水果、粗粮；不喝白水，只喝饮料，运动能力较差，BMI27.5kg/m²,身体压力150/90mmHg,。回答下列问题根据以上信息，下列判断正确的是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d38ea9ac61b_TaLZ"
+          ],
+          [
+            "op_900067d38ea9ac67d_NRf2"
+          ]
+        ],
+        "analysis": "<p>我国体质指数（BMI）判断标准：18.5-23.9 为正常，25-23.9为正常，大于等于 24 为超重，大于等于 28 为配胖；P317.高血压的诊断：收缩压≥140mmHg和（或）舒张压≥90mmHg 即可诊断为高血压。故选 AB.<br/>【拓展知识】<br/>一级高血压（轻度）：收缩压 140~159mmHg 或舒张压 90~99mmHg。_x000b_二级高血压（中度）：收缩压 160~179mmHg 或舒张压 100~109mmHg<br/>三级高血压（重度）：收缩压≥180mmHg 或舒张压≥110mmHg</p>",
+        "option": [
+          {
+            "question_id": "qs_67d38ea9ad396_7unIZHRu1A16",
+            "id": "op_900067d38ea9ac61b_TaLZ",
+            "content": "<p>一级高血压(轻度)</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad396_7unIZHRu1A16",
+            "id": "op_900067d38ea9ac67d_NRf2",
+            "content": "<p>超重</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad396_7unIZHRu1A16",
+            "id": "op_900067d38ea9ac6e0_WXUZ",
+            "content": "<p>身体压力正常</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad396_7unIZHRu1A16",
+            "id": "op_900067d38ea9ac73e_cJaA",
+            "content": "<p>体重正常</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "一名初中男生，喜欢动物性食物，不爱水果、粗粮；不喝白水，只喝饮料，运动能力较差，BMI27.5kg/m²,身体压力150/90mmHg,。回答下列问题根据以上信息，下列判断正确的是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d38ea9ad343_bLUPpgIx1A17",
+        "type": 1,
+        "sort": 22,
+        "content": "<p>一名初中男生，喜欢动物性食物，不爱水果、粗粮；不喝白水，只喝饮料，运动能力较差，BMI27.5kg/m²,身体压力150/90mmHg,。回答下列问题为了控制体重，应该采取的措施包括（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d38ea9ac8a5_IO50"
+          ],
+          [
+            "op_900067d38ea9ac904_qrn0"
+          ],
+          [
+            "op_900067d38ea9ac99a_xcU0"
+          ]
+        ],
+        "analysis": "<p>宣传饮食防治要点：控制总能量、脂肪摄入量、甜食、甜饮料、烟酒，养成良好的饮食习惯，生活规律、精神情绪稳定、加强体育锻炼等。P316：培养健康的饮食行为和运动习惯是控制体重的必要措施。（1）控制总能量和脂肪的摄入；（2）适当的供能营养素分配比例；①供能营养素的能量分配比例。②保证维生素和矿物元素的供给；③增加膳食纤维；④戒烟戒酒；⑤改善不良饮食习惯和行为；⑥烹调方法的选择：应选拌、炖、煮、焖方法，忌煎、炸、烧、烤、熏等方法。【保证充足的睡眠属于养成良好的生活习惯也有助于控制体重】故选ABD.<br/>【拓展知识】<br/>6～12岁儿童，每天安排9～12个小时的睡眠，不少于9小时；13～17岁儿童每天睡眠时间8～10个小时】。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d38ea9ad343_bLUPpgIx1A17",
+            "id": "op_900067d38ea9ac8a5_IO50",
+            "content": "<p>充足的身体活动</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad343_bLUPpgIx1A17",
+            "id": "op_900067d38ea9ac904_qrn0",
+            "content": "<p>充足的睡眠</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad343_bLUPpgIx1A17",
+            "id": "op_900067d38ea9ac963_b1h7",
+            "content": "<p>家长配合阶段素食</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad343_bLUPpgIx1A17",
+            "id": "op_900067d38ea9ac99a_xcU0",
+            "content": "<p>增加膳食纤维</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "一名初中男生，喜欢动物性食物，不爱水果、粗粮；不喝白水，只喝饮料，运动能力较差，BMI27.5kg/m²,身体压力150/90mmHg,。回答下列问题为了控制体重，应该采取的措施包括（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d38ea9ad2f1_fsoYsUdu1A18",
+        "type": 1,
+        "sort": 23,
+        "content": "<p>一名初中男生，喜欢动物性食物，不爱水果、粗粮；不喝白水，只喝饮料，运动能力较差，BMI27.5kg/m²,身体压力150/90mmHg,。回答下列问题为改善血压偏高，降低心血管疾病，应采取的措施（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d38ea9acb21_EdFK"
+          ],
+          [
+            "op_900067d38ea9acb82_1gtW"
+          ],
+          [
+            "op_900067d38ea9acbe0_0Fu7"
+          ],
+          [
+            "op_900067d38ea9acc3d_1t38"
+          ]
+        ],
+        "analysis": "<p>高血压的防治包括饮食、改善生活方式，消除不利于心理和身体健康的行为习惯，以及药物控制。1）减体重，2）纠正不良饮食习惯，3）减少食盐摄入量，每人每日食盐摄入量不超过 5g，4）减少脂肪摄入量，5）适量增加富含钾和钙的食物，6）多吃蔬菜和水果，7)增加体力活动。故选 ABCD。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d38ea9ad2f1_fsoYsUdu1A18",
+            "id": "op_900067d38ea9acb21_EdFK",
+            "content": "<p>预包装食品选择低钠低盐</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad2f1_fsoYsUdu1A18",
+            "id": "op_900067d38ea9acb82_1gtW",
+            "content": "<p>充足身体活动</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad2f1_fsoYsUdu1A18",
+            "id": "op_900067d38ea9acbe0_0Fu7",
+            "content": "<p>增加富含钾的食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad2f1_fsoYsUdu1A18",
+            "id": "op_900067d38ea9acc3d_1t38",
+            "content": "<p>每日食盐量不超5g</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "一名初中男生，喜欢动物性食物，不爱水果、粗粮；不喝白水，只喝饮料，运动能力较差，BMI27.5kg/m²,身体压力150/90mmHg,。回答下列问题为改善血压偏高，降低心血管疾病，应采取的措施（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d38ea9ad29f_fIQRmPxC1A19",
+        "type": 1,
+        "sort": 24,
+        "content": "<p>一名初中男生，喜欢动物性食物，不爱水果、粗粮；不喝白水，只喝饮料，运动能力较差，BMI27.5kg/m²,身体压力150/90mmHg,。回答下列问题该初中男生的适合饮料有（)</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d38ea9acd82_9rS7"
+          ],
+          [
+            "op_900067d38ea9acea0_FqsL"
+          ]
+        ],
+        "analysis": "<p>学龄儿童膳食指南第3条：足量饮食可以促进儿童健康成长，还能提高学习能力，而经常饮用含糖饮料则会增加他们发生龋齿和超重肥胖的风险。11-13 岁男生每天饮水 1300ml,女生1100ml;14-17 岁男生 1400ml,女生 1200ml;首选白开水。故选 AD.</p>",
+        "option": [
+          {
+            "question_id": "qs_67d38ea9ad29f_fIQRmPxC1A19",
+            "id": "op_900067d38ea9acd82_9rS7",
+            "content": "<p>瓶装水</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad29f_fIQRmPxC1A19",
+            "id": "op_900067d38ea9acde2_ADyG",
+            "content": "<p>植物蛋白饮料</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad29f_fIQRmPxC1A19",
+            "id": "op_900067d38ea9ace42_MD9u",
+            "content": "<p>纯果汁</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad29f_fIQRmPxC1A19",
+            "id": "op_900067d38ea9acea0_FqsL",
+            "content": "<p>白开水</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "一名初中男生，喜欢动物性食物，不爱水果、粗粮；不喝白水，只喝饮料，运动能力较差，BMI27.5kg/m²,身体压力150/90mmHg,。回答下列问题该初中男生的适合饮料有（)",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d38ea9ad248_cWQ6U7hy1A20",
+        "type": 1,
+        "sort": 25,
+        "content": "<p>一名初中男生，喜欢动物性食物，不爱水果、粗粮；不喝白水，只喝饮料，运动能力较差，BMI27.5kg/m²,身体压力150/90mmHg,。回答下列问题给该男同生提出的的身体活动建议有（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d38ea9acfed_hifR"
+          ],
+          [
+            "op_900067d38ea9ad04d_Oc6T"
+          ],
+          [
+            "op_900067d38ea9ad0aa_CFid"
+          ],
+          [
+            "op_900067d38ea9ad109_iTuU"
+          ]
+        ],
+        "analysis": "<p>《中国居民膳食指南》身体活动包括交通家务、休闲活动、体育活动以及以健身为目的的运动锻炼。在保证安全的前提下，可采用步行或骑车的方式上下学。上好学校体育课，并在课间进行走、跑、游戏等的身体活动，避免久坐(学龄儿童青少年坐姿时间大于 60 分钟时提醒他们进行适当的身体活动);积极参加球、篮球、排球等体育活动，做到每天进行累计至少 60 分钟以有氧运动为主的高强度(呼吸急促、心率加快、可进行语言交流:主观感觉稍费力)身体活动。其每周应有 3 天的高强度运动(呼吸加深加快、心率大幅度增加、语言交流困难、主观感觉费力），如快跑、游泳、健美操、追逐游戏等;每周应有 3 天(隔天进行 )增强肌肉力量和/或骨健康的运动，如仰卧卷腹、俯卧撑、平板撑、引体向上、跳绳，跳高、跳远和爬山等。故选 ABCD.</p>",
+        "option": [
+          {
+            "question_id": "qs_67d38ea9ad248_cWQ6U7hy1A20",
+            "id": "op_900067d38ea9acfed_hifR",
+            "content": "<p>力所能及的家务</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad248_cWQ6U7hy1A20",
+            "id": "op_900067d38ea9ad04d_Oc6T",
+            "content": "<p>静态不超过1小时</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad248_cWQ6U7hy1A20",
+            "id": "op_900067d38ea9ad0aa_CFid",
+            "content": "<p>培养一项运动爱好，逐渐养成习惯</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38ea9ad248_cWQ6U7hy1A20",
+            "id": "op_900067d38ea9ad109_iTuU",
+            "content": "<p>每日中高强度活动不少于60分钟</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "一名初中男生，喜欢动物性食物，不爱水果、粗粮；不喝白水，只喝饮料，运动能力较差，BMI27.5kg/m²,身体压力150/90mmHg,。回答下列问题给该男同生提出的的身体活动建议有（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      }
+    ]
+  }
+}

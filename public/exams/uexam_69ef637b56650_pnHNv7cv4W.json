@@ -1,0 +1,1013 @@
+{
+  "id": "uexam_69ef637b56650_pnHNv7cv4W",
+  "title": "（2024年12月）中国营养学会三级真题-技能",
+  "sourceUrl": "https://appa8aiyxhk5189.h5.tcm.xiaoeknow.com/xe.exam.question_list/1.0.0?app_id=appA8AIyXhk5189&content_app_id=&exam_id=ex_67d391cd53693_P1Y1p0W6&uexam_id=uexam_69ef637b56650_pnHNv7cv4W&is_analysis_page=1",
+  "sourceConfUrl": "https://appa8aiyxhk5189.h5.tcm.xiaoeknow.com/xe.exam.result.conf/1.0.0?exam_id=ex_67d391cd53693_P1Y1p0W6&app_id=appA8AIyXhk5189",
+  "sourceNote": "import",
+  "importedAt": "2026-04-27T14:02:42.518Z",
+  "questions": [
+    {
+      "id": "qs_67d391b72e15a_Bf3FdBlE0A2",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 1,
+      "stem": "<p>在社区营养管理过程中，拟采用24小时回顾法，膳食调查方法了解居民的食物摄入量，以进行膳食营养评价。&lt;br&gt;吃了炒菜中4片肉，一片熟肉食用称显示为7g。肉的烹饪损失率是15%。下列选项中原料重量应是（）</p>",
+      "stemText": "在社区营养管理过程中，拟采用24小时回顾法，膳食调查方法了解居民的食物摄入量，以进行膳食营养评价。&lt;br&gt;吃了炒菜中4片肉，一片熟肉食用称显示为7g。肉的烹饪损失率是15%。下列选项中原料重量应是（）",
+      "options": [
+        {
+          "id": "op_900067d391b72c263_7vSJ",
+          "text": "<p>32.9g</p>",
+          "textPlain": "32.9g",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d391b72c2b0_sLyz",
+          "text": "<p>8.2g</p>",
+          "textPlain": "8.2g",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d391b72c2f8_mYIe",
+          "text": "<p>28g</p>",
+          "textPlain": "28g",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d391b72c347_qUB0",
+          "text": "<p>46.6g</p>",
+          "textPlain": "46.6g",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900067d391b72c263_7vSJ"
+      ],
+      "correctAnswer": "op_900067d391b72c263_7vSJ",
+      "analysis": "<p>原料重量×保留率（1-15%）=熟肉片的重量。所以4片原料重量=一片原料重量×4=[7g÷（1-15%）]×4=32.9g，选A</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d391b72e118_WMWqFU1I0A3",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 2,
+      "stem": "<p>在社区营养管理过程中，拟采用24小时回顾法，膳食调查方法了解居民的食物摄入量，以进行膳食营养评价。&lt;br&gt;进行营养素计算时，使用调查表中的哪些信息与中国食物成分表中有关联（）</p>",
+      "stemText": "在社区营养管理过程中，拟采用24小时回顾法，膳食调查方法了解居民的食物摄入量，以进行膳食营养评价。&lt;br&gt;进行营养素计算时，使用调查表中的哪些信息与中国食物成分表中有关联（）",
+      "options": [
+        {
+          "id": "op_900067d391b72c42b_ojOb",
+          "text": "<p>食物名称</p>",
+          "textPlain": "食物名称",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d391b72c46e_JwaM",
+          "text": "<p>原料名称</p>",
+          "textPlain": "原料名称",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d391b72c4b6_gtCj",
+          "text": "<p>原料重量（生重）</p>",
+          "textPlain": "原料重量（生重）",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d391b72c4fd_PeKa",
+          "text": "<p>原料编码</p>",
+          "textPlain": "原料编码",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900067d391b72c4fd_PeKa"
+      ],
+      "correctAnswer": "op_900067d391b72c4fd_PeKa",
+      "analysis": "<p>原料编码是指《中国食物成分表》中各种原料的编码。每种食物的原料应和唯一的编码一一对应。故选D</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d391b72e0d6_P7WKedVf0A4",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 3,
+      "stem": "<p>女孩，4岁5个月，身高94.8cm，体重13.6kg。家长觉得身高比同龄儿童矮很多，带她来进行咨询经询问，日常挑食严重，不爱吃肉，不喜欢吃大块蔬菜，喜欢吃主食，每日1~2个鸡蛋，几乎不喝奶。&lt;br&gt;营养师为女童进行营养询问，服务流程正确的是（）①营养诊断②营养干预③营养评估④营养监测和效果评估</p>",
+      "stemText": "女孩，4岁5个月，身高94.8cm，体重13.6kg。家长觉得身高比同龄儿童矮很多，带她来进行咨询经询问，日常挑食严重，不爱吃肉，不喜欢吃大块蔬菜，喜欢吃主食，每日1~2个鸡蛋，几乎不喝奶。&lt;br&gt;营养师为女童进行营养询问，服务流程正确的是（）①营养诊断②营养干预③营养评估④营养监测和效果评估",
+      "options": [
+        {
+          "id": "op_900067d391b72c5cb_r3eF",
+          "text": "<p>②①③④</p>",
+          "textPlain": "②①③④",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d391b72c615_Z6AH",
+          "text": "<p>①③②④</p>",
+          "textPlain": "①③②④",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d391b72c65c_QfS1",
+          "text": "<p>③①②④</p>",
+          "textPlain": "③①②④",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d391b72c6a3_3rfN",
+          "text": "<p>①②③④</p>",
+          "textPlain": "①②③④",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900067d391b72c65c_QfS1"
+      ],
+      "correctAnswer": "op_900067d391b72c65c_QfS1",
+      "analysis": "<p>合理的服务流程如下：<br/>③营养评估：这是首要步骤。通过收集女童的饮食情况、身体状况、生活方式以及家族病史等多方面信息，对其营养状况进行全面评估，以了解女童当前营养状态是否正常。<br/>①营养诊断：基于营养评估所获得的信息，判断女童是否存在营养问题，如是否有营养不良、某种营养素缺乏或过剩等情况，并明确问题的性质和严重程度。<br/>②营养干预：在明确营养诊断后，制定针对性的营养干预措施。<br/>④营养监测和效果评估：实施营养干预后，持续监测女童的营养状况变化，如定期测量身高、体重，复查血液中相关营养素指标等。通过与干预前数据对比，评估营养干预措施是否有效，是否达到预期的营养改善目标，以便根据评估结果对干预方案进行调整和优化。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d391b72e093_cqMXhpXG0A5",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 4,
+      "stem": "<p>王女士，26岁，身高160cm，孕前体重65kg。王女士两周前分娩一女婴，临分娩前体重为79.5kg，目前体重为68.5kg。母亲低强度身体活动水平，婴儿为纯母乳喂养，向营养师寻求哺乳期膳食建议。王女士孕前的体重属于（）</p>",
+      "stemText": "王女士，26岁，身高160cm，孕前体重65kg。王女士两周前分娩一女婴，临分娩前体重为79.5kg，目前体重为68.5kg。母亲低强度身体活动水平，婴儿为纯母乳喂养，向营养师寻求哺乳期膳食建议。王女士孕前的体重属于（）",
+      "options": [
+        {
+          "id": "op_900067d391b72c783_Cesq",
+          "text": "<p>超重</p>",
+          "textPlain": "超重",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d391b72c7d2_x69M",
+          "text": "<p>正常体重</p>",
+          "textPlain": "正常体重",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d391b72c81b_Q4S7",
+          "text": "<p>消瘦</p>",
+          "textPlain": "消瘦",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d391b72c859_OwX4",
+          "text": "<p>肥胖</p>",
+          "textPlain": "肥胖",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900067d391b72c783_Cesq"
+      ],
+      "correctAnswer": "op_900067d391b72c783_Cesq",
+      "analysis": "<p>BMI＝体重（kg）÷身高²（m²）=65÷1.6²=25.3属于超重。故选A。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d391b72e04e_3sAHch280A6",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 5,
+      "stem": "<p>王女士，26岁，身高160cm，孕前体重65kg。王女士两周前分娩一女婴，临分娩前体重为79.5kg，目前体重为68.5kg。母亲低强度身体活动水平，婴儿为纯母乳喂养，向营养师寻求哺乳期膳食建议。根据王女士孕前体重水平，她在孕期总增重范围应该是（）</p>",
+      "stemText": "王女士，26岁，身高160cm，孕前体重65kg。王女士两周前分娩一女婴，临分娩前体重为79.5kg，目前体重为68.5kg。母亲低强度身体活动水平，婴儿为纯母乳喂养，向营养师寻求哺乳期膳食建议。根据王女士孕前体重水平，她在孕期总增重范围应该是（）",
+      "options": [
+        {
+          "id": "op_900067d391b72c933_Teft",
+          "text": "<p>5.0~9.0</p>",
+          "textPlain": "5.0~9.0",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d391b72c985_yied",
+          "text": "<p>8.0~14.0</p>",
+          "textPlain": "8.0~14.0",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d391b72c9cf_Uet6",
+          "text": "<p>11.0~16.0</p>",
+          "textPlain": "11.0~16.0",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d391b72ca17_O8Pw",
+          "text": "<p>7.0~11.0</p>",
+          "textPlain": "7.0~11.0",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900067d391b72ca17_O8Pw"
+      ],
+      "correctAnswer": "op_900067d391b72ca17_O8Pw",
+      "analysis": "<p>妊娠期妇女体重增长范围低体重（BMI&lt;18.5kg/m²）：11.0~16.0kg【口诀：太轻了，摇摇，摇溜了】<br/>正常体重（18.5kg/m²≤BMI&lt;24.0kg/m²）：8.0~14.0kg【口诀：正常拔钥匙】<br/>超重（24.0kg/m²≤BMI&lt;28.0kg/m²）：7.0~11.0kg【口诀:老去711便利店，就超重了】<br/>肥胖（BMI≥28.0kg/m²）：5.0~9.0kg【口诀：我舅很胖或者我就很胖】《公共营养师(基础知识)》P42数据是老版本的，以膳食指南新版为准。故选D</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d391b72e00c_ITaK9k6B0A7",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 6,
+      "stem": "<p>王女士，26岁，身高160cm，孕前体重65kg。王女士两周前分娩一女婴，临分娩前体重为79.5kg，目前体重为68.5kg。母亲低强度身体活动水平，婴儿为纯母乳喂养，向营养师寻求哺乳期膳食建议。根据中国居民膳食营养素参考摄入量，对于王女士的能量摄入推荐量应当是（）</p><p><img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/ugiellmn468o36.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\"/></p>",
+      "stemText": "王女士，26岁，身高160cm，孕前体重65kg。王女士两周前分娩一女婴，临分娩前体重为79.5kg，目前体重为68.5kg。母亲低强度身体活动水平，婴儿为纯母乳喂养，向营养师寻求哺乳期膳食建议。根据中国居民膳食营养素参考摄入量，对于王女士的能量摄入推荐量应当是（）",
+      "options": [
+        {
+          "id": "op_900067d391b72caf3_VzjJ",
+          "text": "<p>2600kcal/d</p>",
+          "textPlain": "2600kcal/d",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d391b72cb3d_GmBD",
+          "text": "<p>2100kcal/d</p>",
+          "textPlain": "2100kcal/d",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d391b72cb86_dm0X",
+          "text": "<p>1900kcal/d</p>",
+          "textPlain": "1900kcal/d",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d391b72cbcf_iV7O",
+          "text": "<p>2900kcal/d</p>",
+          "textPlain": "2900kcal/d",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900067d391b72cb3d_GmBD"
+      ],
+      "correctAnswer": "op_900067d391b72cb3d_GmBD",
+      "analysis": "<p>该母亲低强度身体活动水平，26岁，26岁女性轻体力能量需要量是1700kcal，孕早/中/晚/母乳能量分别加：0/+250/+400/+400。所以该女性的能量摄入推荐，1700+400=2100</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d391b72dfc8_0LsrCGYw0A8",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 7,
+      "stem": "<p>王女士，26岁，身高160cm，孕前体重65kg。王女士两周前分娩一女婴，临分娩前体重为79.5kg，目前体重为68.5kg。母亲低强度身体活动水平，婴儿为纯母乳喂养，向营养师寻求哺乳期膳食建议。王女士在哪类营养素不足可能影响其在母乳的含量（）</p>",
+      "stemText": "王女士，26岁，身高160cm，孕前体重65kg。王女士两周前分娩一女婴，临分娩前体重为79.5kg，目前体重为68.5kg。母亲低强度身体活动水平，婴儿为纯母乳喂养，向营养师寻求哺乳期膳食建议。王女士在哪类营养素不足可能影响其在母乳的含量（）",
+      "options": [
+        {
+          "id": "op_900067d391b72cc9f_FB30",
+          "text": "<p>其他选项都影响</p>",
+          "textPlain": "其他选项都影响",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d391b72ccea_OeVx",
+          "text": "<p>钙</p>",
+          "textPlain": "钙",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d391b72cd32_P1Lc",
+          "text": "<p>维生素A</p>",
+          "textPlain": "维生素A",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d391b72cd7e_qyh7",
+          "text": "<p>铁</p>",
+          "textPlain": "铁",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900067d391b72cd32_P1Lc"
+      ],
+      "correctAnswer": "op_900067d391b72cd32_P1Lc",
+      "analysis": "<p>，铁不能通过乳腺进入乳汁，乳汁中钙得含量稳定，维生素A的摄入量可以影响乳汁中维生素的A的量。所以选C【拓展知识】【总结：乳糖、磷、镁、钾、钠不受膳食影响，钙比较稳定；维生素D、铁不通过乳腺】</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d391b72df97_Ow7fprIQ0A9",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 8,
+      "stem": "<p>作为公共营养师，了解和分析社区居民营养和健康状况，为摄取营养和身体活动干预提供基本信息是基础性的为了解社区内中老居民50岁到64岁超重肥胖的情况，有针对性制定干预措施，开展一些工作为了开展调查工作，你需编制一份调查表。数据录入后发现，共收集3500份有效问卷，其中970人的BMI值超过24kg/m²，270的BMI值超过28kg/m².那么调查对象的超重率、肥胖率分别是（）</p>",
+      "stemText": "作为公共营养师，了解和分析社区居民营养和健康状况，为摄取营养和身体活动干预提供基本信息是基础性的为了解社区内中老居民50岁到64岁超重肥胖的情况，有针对性制定干预措施，开展一些工作为了开展调查工作，你需编制一份调查表。数据录入后发现，共收集3500份有效问卷，其中970人的BMI值超过24kg/m²，270的BMI值超过28kg/m².那么调查对象的超重率、肥胖率分别是（）",
+      "options": [
+        {
+          "id": "op_900067d391b72ce4d_Vogh",
+          "text": "<p>27.71%,20%</p>",
+          "textPlain": "27.71%,20%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d391b72ce98_EG7k",
+          "text": "<p>27.71%,7.71%</p>",
+          "textPlain": "27.71%,7.71%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d391b72cedf_TdEf",
+          "text": "<p>20.0%,7.71%</p>",
+          "textPlain": "20.0%,7.71%",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d391b72cf27_agTD",
+          "text": "<p>35.4%,20.0%</p>",
+          "textPlain": "35.4%,20.0%",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900067d391b72cedf_TdEf"
+      ],
+      "correctAnswer": "op_900067d391b72cedf_TdEf",
+      "analysis": "<p>BMI超过24有970人，BMI超过28有270，肥胖的人有270人，超重的人为970-270=700人。所以超重率700/3500×100%=20%，肥胖率=270/3500×100%=7.71%。<br/>【老师点评】BMI大于24的970人是包含了BMI大于28的270人</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d391b72c0c7_44DoMyde1A2",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 9,
+      "stem": "<p>在社区营养管理过程中，拟采用24小时回顾法，膳食调查方法了解居民的食物摄入量，以进行膳食营养评价。&lt;br&gt;关于采用24小时回顾法调查食物摄入量时，必须记录哪些情况下的食物摄入（）</p>",
+      "stemText": "在社区营养管理过程中，拟采用24小时回顾法，膳食调查方法了解居民的食物摄入量，以进行膳食营养评价。&lt;br&gt;关于采用24小时回顾法调查食物摄入量时，必须记录哪些情况下的食物摄入（）",
+      "options": [
+        {
+          "id": "op_900067d391b72a833_t6nV",
+          "text": "<p>在外用餐</p>",
+          "textPlain": "在外用餐",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d391b72a88c_P9KU",
+          "text": "<p>在家就餐</p>",
+          "textPlain": "在家就餐",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d391b72a8d7_AB0e",
+          "text": "<p>酒和饮料</p>",
+          "textPlain": "酒和饮料",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d391b72a91b_hcoR",
+          "text": "<p>零食</p>",
+          "textPlain": "零食",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900067d391b72a833_t6nV",
+        "op_900067d391b72a88c_P9KU",
+        "op_900067d391b72a8d7_AB0e",
+        "op_900067d391b72a91b_hcoR"
+      ],
+      "correctAnswer": [
+        "op_900067d391b72a833_t6nV",
+        "op_900067d391b72a88c_P9KU",
+        "op_900067d391b72a8d7_AB0e",
+        "op_900067d391b72a91b_hcoR"
+      ],
+      "analysis": "<p>调查者按照24小时内进餐顺序分别询问摄入的所有食物的种类和数量（包括饮料、但不包括调味品），在外（餐馆、单位或学校食堂等）用餐种类和数量以及零食。故选ABCD。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d391b72c086_AgmyIQDe1A3",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 10,
+      "stem": "<p>在社区营养管理过程中，拟采用24小时回顾法，膳食调查方法了解居民的食物摄入量，以进行膳食营养评价。关于一道菜“肉片炒菜花西红柿，肉片是瘦肉”，以下记录正确的是（)</p>",
+      "stemText": "在社区营养管理过程中，拟采用24小时回顾法，膳食调查方法了解居民的食物摄入量，以进行膳食营养评价。关于一道菜“肉片炒菜花西红柿，肉片是瘦肉”，以下记录正确的是（)",
+      "options": [
+        {
+          "id": "op_900067d391b72aa3f_PDBK",
+          "text": "<p>原料名称分别是：瘦肉、菜花、西红柿，各占一行，并记录食物用量</p>",
+          "textPlain": "原料名称分别是：瘦肉、菜花、西红柿，各占一行，并记录食物用量",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d391b72aa90_6Sdg",
+          "text": "<p>食物名称分别是：肉片、菜花、西红柿，各占一行，并记录食物用量</p>",
+          "textPlain": "食物名称分别是：肉片、菜花、西红柿，各占一行，并记录食物用量",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d391b72aadc_UiKJ",
+          "text": "<p>食物名称为：肉片炒菜花、西红柿</p>",
+          "textPlain": "食物名称为：肉片炒菜花、西红柿",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d391b72ab26_eYul",
+          "text": "<p>原料名称为：肉片炒菜花、西红柿</p>",
+          "textPlain": "原料名称为：肉片炒菜花、西红柿",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900067d391b72aa3f_PDBK",
+        "op_900067d391b72aadc_UiKJ"
+      ],
+      "correctAnswer": [
+        "op_900067d391b72aa3f_PDBK",
+        "op_900067d391b72aadc_UiKJ"
+      ],
+      "analysis": "<p>“肉片”是经过加工处理后的状态，从准确记录食材来源角度，“瘦肉”更能体现原料本质。所以直接写“肉片”作为原料记录不如“瘦肉”准确，故A对B错。“肉片炒菜花、西红柿”是整道菜的名称，并非原料名称，所以D错。故选AC</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d391b72c05c_jXaNQTJj1A4",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 11,
+      "stem": "<p>在社区营养管理过程中，拟采用24小时回顾法，膳食调查方法了解居民的食物摄入量，以进行膳食营养评价。&lt;br&gt;早上喝粥大半碗，中午在食堂吃米饭一两半，晚上馒头约二两，一日中午未食其他粮谷类食物。以下选项正确的是（）</p>",
+      "stemText": "在社区营养管理过程中，拟采用24小时回顾法，膳食调查方法了解居民的食物摄入量，以进行膳食营养评价。&lt;br&gt;早上喝粥大半碗，中午在食堂吃米饭一两半，晚上馒头约二两，一日中午未食其他粮谷类食物。以下选项正确的是（）",
+      "options": [
+        {
+          "id": "op_900067d391b72ac00_rCei",
+          "text": "<p>将早餐、午餐的粥、米饭分别折算成生米，以生米的量进行营养计算</p>",
+          "textPlain": "将早餐、午餐的粥、米饭分别折算成生米，以生米的量进行营养计算",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d391b72ac7e_2DjU",
+          "text": "<p>在食物成分中找到馒头对应的食物编码，计算馒头的营养素</p>",
+          "textPlain": "在食物成分中找到馒头对应的食物编码，计算馒头的营养素",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d391b72accd_qA7F",
+          "text": "<p>将粥，米饭和馒头的重量直接合并，计为粮谷类摄入量</p>",
+          "textPlain": "将粥，米饭和馒头的重量直接合并，计为粮谷类摄入量",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d391b72acff_wozd",
+          "text": "<p>将粥、米饭和馒头各自折算为原料的生重，合并重量即为粮谷类摄入量</p>",
+          "textPlain": "将粥、米饭和馒头各自折算为原料的生重，合并重量即为粮谷类摄入量",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900067d391b72ac00_rCei",
+        "op_900067d391b72ac7e_2DjU",
+        "op_900067d391b72acff_wozd"
+      ],
+      "correctAnswer": [
+        "op_900067d391b72ac00_rCei",
+        "op_900067d391b72ac7e_2DjU",
+        "op_900067d391b72acff_wozd"
+      ],
+      "analysis": "<p>A 选项：将早餐、午餐的粥、米饭分别折算成生米，以生米的量进行营养计算，这样能更准确地按照食物原料的营养成分表来计算摄入的营养素，该做法正确。<br/>B 选项：在食物成分中找到馒头对应的食物编码，计算馒头的营养素，这是准确计算馒头所提供营养素的常规方法，做法正确。<br/>C 选项：粥、米饭和馒头的含水量等不同，不能直接将它们的重量合并计为粮谷类摄入量，而应该折算为原料生重，C 选项错误。<br/>D 选项：将粥、米饭和馒头各自折算为原料的生重，合并重量即为粮谷类摄入量，这种方法可以准确统计一天粮谷类食物的摄入量，做法正确。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d391b72c01a_wCnMohGa1A5",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 12,
+      "stem": "<p>女孩，4岁5个月，身高94.8cm，体重13.6kg。家长觉得身高比同龄儿童矮很多，带她来进行咨询经询问，日常挑食严重，不爱吃肉，不喜欢吃大块蔬菜，喜欢吃主食，每日1~2个鸡蛋，几乎不喝奶。参照5岁儿童生长标准，评估该女童的生长发育状况（）</p><p><img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/ca36uymn45jgti.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\"/></p>",
+      "stemText": "女孩，4岁5个月，身高94.8cm，体重13.6kg。家长觉得身高比同龄儿童矮很多，带她来进行咨询经询问，日常挑食严重，不爱吃肉，不喜欢吃大块蔬菜，喜欢吃主食，每日1~2个鸡蛋，几乎不喝奶。参照5岁儿童生长标准，评估该女童的生长发育状况（）",
+      "options": [
+        {
+          "id": "op_900067d391b72adfc_PSMA",
+          "text": "<p>轻度超重</p>",
+          "textPlain": "轻度超重",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d391b72ae2f_9DKd",
+          "text": "<p>低体重</p>",
+          "textPlain": "低体重",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d391b72ae78_tVmo",
+          "text": "<p>重度生长发育迟缓</p>",
+          "textPlain": "重度生长发育迟缓",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d391b72aec1_mXuA",
+          "text": "<p>轻度生长发育迟缓</p>",
+          "textPlain": "轻度生长发育迟缓",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900067d391b72ae2f_9DKd",
+        "op_900067d391b72aec1_mXuA"
+      ],
+      "correctAnswer": [
+        "op_900067d391b72ae2f_9DKd",
+        "op_900067d391b72aec1_mXuA"
+      ],
+      "analysis": "<p>该女孩，身高95cm，体重13.2kg，4岁5个月，还没有达到4岁6个月，所以要对照4月3个月那一栏。<br/>对照表格三、身高在-3SD≤且＜-2SD之间，利用表一可以判定：生长迟缓。对照表格二、体重在-2SD≤且＜-1SD之间，虽然没有小于-2SD,但是她接近4岁6个月，若按照4岁6个月就是低体重，此题又是多选题，所以选择低体重，故选BD</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d391b72bfd7_Vdajzh4v1A6",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 13,
+      "stem": "<p>女孩，4岁5个月，身高94.8cm，体重13.6kg。家长觉得身高比同龄儿童矮很多，带她来进行咨询经询问，日常挑食严重，不爱吃肉，不喜欢吃大块蔬菜，喜欢吃主食，每日1~2个鸡蛋，几乎不喝奶。进行营养评估时，需进一步了解的信息包括（）</p>",
+      "stemText": "女孩，4岁5个月，身高94.8cm，体重13.6kg。家长觉得身高比同龄儿童矮很多，带她来进行咨询经询问，日常挑食严重，不爱吃肉，不喜欢吃大块蔬菜，喜欢吃主食，每日1~2个鸡蛋，几乎不喝奶。进行营养评估时，需进一步了解的信息包括（）",
+      "options": [
+        {
+          "id": "op_900067d391b72af99_I0J7",
+          "text": "<p>出生身长和体重</p>",
+          "textPlain": "出生身长和体重",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d391b72afe5_oSRQ",
+          "text": "<p>出生以来患病情况</p>",
+          "textPlain": "出生以来患病情况",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d391b72b035_Rbc4",
+          "text": "<p>生命早期的喂养情况</p>",
+          "textPlain": "生命早期的喂养情况",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d391b72b08b_eW4Y",
+          "text": "<p>父母身高</p>",
+          "textPlain": "父母身高",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900067d391b72af99_I0J7",
+        "op_900067d391b72afe5_oSRQ",
+        "op_900067d391b72b035_Rbc4",
+        "op_900067d391b72b08b_eW4Y"
+      ],
+      "correctAnswer": [
+        "op_900067d391b72af99_I0J7",
+        "op_900067d391b72afe5_oSRQ",
+        "op_900067d391b72b035_Rbc4",
+        "op_900067d391b72b08b_eW4Y"
+      ],
+      "analysis": "<p>疾病史，许多疾病都可能影响孩子的生长发育，导致低体重和生长迟缓。许多疾病都可能影响孩子的生长发育，导致低体重和生长迟缓。生命早期的喂养情况对孩子的生长发育影响极大。出生时的身高和体重是孩子生长发育的初始数据，是后续评估其生长情况的重要基础，将孩子当前的身高、体重与出生时的数据进行对比，可以直观地看出孩子在一段时间内的生长趋势，可以进一步分析出导致这种生长异常的具体原因。ABCD全选</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d391b72bf94_3RehrPLF1A7",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 14,
+      "stem": "<p>女孩，4岁5个月，身高94.8cm，体重13.6kg。家长觉得身高比同龄儿童矮很多，带她来进行咨询经询问，日常挑食严重，不爱吃肉，不喜欢吃大块蔬菜，喜欢吃主食，每日1~2个鸡蛋，几乎不喝奶。基于以上信息，初步判断该女童生长迟缓的可能原因（）</p>",
+      "stemText": "女孩，4岁5个月，身高94.8cm，体重13.6kg。家长觉得身高比同龄儿童矮很多，带她来进行咨询经询问，日常挑食严重，不爱吃肉，不喜欢吃大块蔬菜，喜欢吃主食，每日1~2个鸡蛋，几乎不喝奶。基于以上信息，初步判断该女童生长迟缓的可能原因（）",
+      "options": [
+        {
+          "id": "op_900067d391b72b171_4wp2",
+          "text": "<p>蛋类摄入不足</p>",
+          "textPlain": "蛋类摄入不足",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d391b72b1c3_RF9M",
+          "text": "<p>主食摄入过量</p>",
+          "textPlain": "主食摄入过量",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d391b72b20c_eXdL",
+          "text": "<p>肉类摄入不足</p>",
+          "textPlain": "肉类摄入不足",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d391b72b254_G35t",
+          "text": "<p>奶类摄入不足</p>",
+          "textPlain": "奶类摄入不足",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900067d391b72b20c_eXdL",
+        "op_900067d391b72b254_G35t"
+      ],
+      "correctAnswer": [
+        "op_900067d391b72b20c_eXdL",
+        "op_900067d391b72b254_G35t"
+      ],
+      "analysis": "<p>主食过量不会导致生长迟缓，而会导致能量过多，排除B。ACD虽然都可能导致生长发育迟缓，该小孩不爱吃肉、不爱喝奶，每天吃1～2个鸡蛋，可以排除A，选CD</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d391b72bf50_Y8WWrZvU1A8",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 15,
+      "stem": "<p>女孩，4岁5个月，身高94.8cm，体重13.6kg。家长觉得身高比同龄儿童矮很多，带她来进行咨询经询问，日常挑食严重，不爱吃肉，不喜欢吃大块蔬菜，喜欢吃主食，每日1~2个鸡蛋，几乎不喝奶。为纠正该儿童的挑食、偏食，建议其照顾人可采取的措施有（）</p>",
+      "stemText": "女孩，4岁5个月，身高94.8cm，体重13.6kg。家长觉得身高比同龄儿童矮很多，带她来进行咨询经询问，日常挑食严重，不爱吃肉，不喜欢吃大块蔬菜，喜欢吃主食，每日1~2个鸡蛋，几乎不喝奶。为纠正该儿童的挑食、偏食，建议其照顾人可采取的措施有（）",
+      "options": [
+        {
+          "id": "op_900067d391b72b35a_Fnv4",
+          "text": "<p>以食物作为奖励措施</p>",
+          "textPlain": "以食物作为奖励措施",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d391b72b3a7_1Xqd",
+          "text": "<p>家长以身作则，正确引导</p>",
+          "textPlain": "家长以身作则，正确引导",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d391b72b3f1_2euA",
+          "text": "<p>允许儿童自主选择食物</p>",
+          "textPlain": "允许儿童自主选择食物",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d391b72b43a_10qg",
+          "text": "<p>增加儿童日常身体活动量</p>",
+          "textPlain": "增加儿童日常身体活动量",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900067d391b72b3a7_1Xqd",
+        "op_900067d391b72b3f1_2euA",
+        "op_900067d391b72b43a_10qg"
+      ],
+      "correctAnswer": [
+        "op_900067d391b72b3a7_1Xqd",
+        "op_900067d391b72b3f1_2euA",
+        "op_900067d391b72b43a_10qg"
+      ],
+      "analysis": "<p>避免挑食、偏食及过量进食：①容许儿童自主选择食物。通过经常变换食物，通过味觉等感官刺激使儿童熟悉、接受、习惯某些特殊的食物味道，减少儿童对某些熟悉食物产生偏爱，以免形成挑食、偏食。②家长以身作则。家里成年人的饮食行为对儿童具有潜移默化的影响，家长应与孩子一起进餐，以身作则、言传身教，培养儿童健康的饮食行为。③鼓励儿童选择多种多样的食物，及时纠正儿童挑食、偏食或过量进食的不健康饮食行为。对于儿童不喜欢吃的食物，可通过鼓励儿童反复尝试并及时表扬、变换烹调方式、改变食物形式或质地、食物份量以及更新盛放食物容器等方法加以改善。不应以食物作为奖励或惩罚措施，不强迫或诱导儿童进食。<br/>④家长和幼儿教师为儿童提供定时定位的进餐制度和整洁温馨的进餐环境。了解儿童每日各类食物的需要量，通过增加儿童身体活动量来增进食欲，同时避免儿童过度进食，让儿童养成专注进餐、自主进食和适量进食的健康饮食行为。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d391b72bf0d_F1tzQXBz1A9",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 16,
+      "stem": "<p>王女士，26岁，身高160cm，孕前体重65kg。王女士两周前分娩一女婴，临分娩前体重为79.5kg，目前体重为68.5kg。母亲低强度身体活动水平，婴儿为纯母乳喂养，向营养师寻求哺乳期膳食建议。与推荐量进行对比应当给王女士的膳食改进建议应当包括（）</p><p><img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/3wkwx4mn46afc5.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\"/></p>",
+      "stemText": "王女士，26岁，身高160cm，孕前体重65kg。王女士两周前分娩一女婴，临分娩前体重为79.5kg，目前体重为68.5kg。母亲低强度身体活动水平，婴儿为纯母乳喂养，向营养师寻求哺乳期膳食建议。与推荐量进行对比应当给王女士的膳食改进建议应当包括（）",
+      "options": [
+        {
+          "id": "op_900067d391b72b54f_sPML",
+          "text": "<p>适量增加猪蹄</p>",
+          "textPlain": "适量增加猪蹄",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d391b72b59c_0dUX",
+          "text": "<p>适量增加奶类</p>",
+          "textPlain": "适量增加奶类",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d391b72b5e5_tvUs",
+          "text": "<p>适量增加油脂</p>",
+          "textPlain": "适量增加油脂",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d391b72b62e_fH6f",
+          "text": "<p>适量增加动物肝脏</p>",
+          "textPlain": "适量增加动物肝脏",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900067d391b72b59c_0dUX",
+        "op_900067d391b72b62e_fH6f"
+      ],
+      "correctAnswer": [
+        "op_900067d391b72b59c_0dUX",
+        "op_900067d391b72b62e_fH6f"
+      ],
+      "analysis": "<p>摄入值与目标值对比，可以看出维生素A、钙、铁摄入量偏少，奶类钙含量比较高，动物肝脏可以补维生素AD和铁。故选BD。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d391b72beca_oXWgsnUf1A10",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 17,
+      "stem": "<p>作为公共营养师，了解和分析社区居民营养和健康状况，为摄取营养和身体活动干预提供基本信息是基础性的为了解社区内中老居民50岁到64岁超重肥胖的情况，有针对性制定干预措施，开展一些工作为了开展调查工作，你需编制一份调查表。以下对调查表措施正确的是（）</p>",
+      "stemText": "作为公共营养师，了解和分析社区居民营养和健康状况，为摄取营养和身体活动干预提供基本信息是基础性的为了解社区内中老居民50岁到64岁超重肥胖的情况，有针对性制定干预措施，开展一些工作为了开展调查工作，你需编制一份调查表。以下对调查表措施正确的是（）",
+      "options": [
+        {
+          "id": "op_900067d391b72b6fd_H7RR",
+          "text": "<p>一般情况下，不应在调查表中设置开放性问题，因为难以定量和统计</p>",
+          "textPlain": "一般情况下，不应在调查表中设置开放性问题，因为难以定量和统计",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d391b72b74b_jobm",
+          "text": "<p>调查表应包括身体活动相关内容</p>",
+          "textPlain": "调查表应包括身体活动相关内容",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d391b72b794_XRXz",
+          "text": "<p>调查表中的问题应与体重密切相关</p>",
+          "textPlain": "调查表中的问题应与体重密切相关",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d391b72b7dd_9DIX",
+          "text": "<p>调查对象的年龄应在50岁以上人群</p>",
+          "textPlain": "调查对象的年龄应在50岁以上人群",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900067d391b72b74b_jobm",
+        "op_900067d391b72b794_XRXz"
+      ],
+      "correctAnswer": [
+        "op_900067d391b72b74b_jobm",
+        "op_900067d391b72b794_XRXz"
+      ],
+      "analysis": "<p>调查表是市场调查的基本工具，调查表的设计直接影响市场调查的质量。设计一个调查表并不是一件非常困难的任务，只要表达出想了解什么，并写出能得到哪些信息的问题即可，但要设计出一个优秀的调查表却不是很容易的事情。设计调查表要注意：（1）调查表的设计要与调查主题密切相关，重点突出，避免可有可无的问题。（2）调查表中的问题要容易让调查对象接受，避免出现调查对象不愿回答，或令调查对象难堪的问题。（3）调查表中的问题次序要条理清楚、顺理成章、符合逻辑顺序，一般可将容易回答的问题放在前面，较难回答的问题方问题放在中间，敏感性放在最后；封闭式问题放在前，开放式问题放在后。（4）调查表的内容要简明，尽量使用简单、直接、无偏见的词汇，保证调查对象能在较短的时间内完成调查表。<br/>【老师点评】可以设置开放性的问题，甚至是必要的，比如三餐饮食吃些什么？只是设计问卷时开放性问题放在封闭式后面。所以A选项不正确。至于D选项，调查对象的年龄应该是50～64岁，这样才与调查主题密切相关。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d391b72be86_sAP0xltX1A11",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 18,
+      "stem": "<p>作为公共营养师，了解和分析社区居民营养和健康状况，为摄取营养和身体活动干预提供基本信息是基础性的为了解社区内中老居民50岁到64岁超重肥胖的情况，有针对性制定干预措施，开展一些工作为了开展调查工作，你需编制一份调查表。为了了解老年居民的超重、肥胖饮食活动、行为表现状和营养和影响因素，以使干预措施具有可行性比较合适的是（）</p>",
+      "stemText": "作为公共营养师，了解和分析社区居民营养和健康状况，为摄取营养和身体活动干预提供基本信息是基础性的为了解社区内中老居民50岁到64岁超重肥胖的情况，有针对性制定干预措施，开展一些工作为了开展调查工作，你需编制一份调查表。为了了解老年居民的超重、肥胖饮食活动、行为表现状和营养和影响因素，以使干预措施具有可行性比较合适的是（）",
+      "options": [
+        {
+          "id": "op_900067d391b72b8bb_5RiG",
+          "text": "<p>专题小组讨论法</p>",
+          "textPlain": "专题小组讨论法",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d391b72b90c_SCcR",
+          "text": "<p>访谈法</p>",
+          "textPlain": "访谈法",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d391b72b966_a9wu",
+          "text": "<p>自填问卷法</p>",
+          "textPlain": "自填问卷法",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d391b72b9b4_EbfK",
+          "text": "<p>观察法</p>",
+          "textPlain": "观察法",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900067d391b72b8bb_5RiG",
+        "op_900067d391b72b90c_SCcR",
+        "op_900067d391b72b966_a9wu",
+        "op_900067d391b72b9b4_EbfK"
+      ],
+      "correctAnswer": [
+        "op_900067d391b72b8bb_5RiG",
+        "op_900067d391b72b90c_SCcR",
+        "op_900067d391b72b966_a9wu",
+        "op_900067d391b72b9b4_EbfK"
+      ],
+      "analysis": "<p>社区调查的具体方法：观察法、访谈法、自填问卷法、专题小组讨论法。故选ABCD。【口诀：小官访问】</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d391b72be3f_MaPzZxCz1A12",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 19,
+      "stem": "<p>作为公共营养师，了解和分析社区居民营养和健康状况，为摄取营养和身体活动干预提供基本信息是基础性的为了解社区内中老居民50岁到64岁超重肥胖的情况，有针对性制定干预措施，开展一些工作为了开展调查工作，你需编制一份调查表。为了降低居民的超重率，以下可用的干预措施包括（）</p>",
+      "stemText": "作为公共营养师，了解和分析社区居民营养和健康状况，为摄取营养和身体活动干预提供基本信息是基础性的为了解社区内中老居民50岁到64岁超重肥胖的情况，有针对性制定干预措施，开展一些工作为了开展调查工作，你需编制一份调查表。为了降低居民的超重率，以下可用的干预措施包括（）",
+      "options": [
+        {
+          "id": "op_900067d391b72ba8e_lVm5",
+          "text": "<p>以社区服务为筹码对不积极参加体重管理的居民进行变相惩罚</p>",
+          "textPlain": "以社区服务为筹码对不积极参加体重管理的居民进行变相惩罚",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d391b72badc_ohB7",
+          "text": "<p>改善小区活动场所的环境，以吸引居民积极参加身体活动</p>",
+          "textPlain": "改善小区活动场所的环境，以吸引居民积极参加身体活动",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d391b72bb26_KqUT",
+          "text": "<p>举办活动提升居民制作低脂膳食的本领</p>",
+          "textPlain": "举办活动提升居民制作低脂膳食的本领",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d391b72bb70_OJDr",
+          "text": "<p>为居民提供有关超重、肥胖的危害信息</p>",
+          "textPlain": "为居民提供有关超重、肥胖的危害信息",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900067d391b72badc_ohB7",
+        "op_900067d391b72bb26_KqUT",
+        "op_900067d391b72bb70_OJDr"
+      ],
+      "correctAnswer": [
+        "op_900067d391b72badc_ohB7",
+        "op_900067d391b72bb26_KqUT",
+        "op_900067d391b72bb70_OJDr"
+      ],
+      "analysis": "<p>(1）营养教育是有计划、有组织、有系统和有评价的干预活动，需要各级政府、有关部门以及全社会共同参与，故B正确。(2）一个完善的营养教育项目首先应了解教育对象，充分认识教育对象特别需要的营养健康信息，为制订计划提供可靠数据。在进行膳食调查时主要针对具有心血管代谢危险因素的居民进行。对待教育的目标人群进行调查和评估，可以了解和分析主要营养和健康问题，同时了解营养相关疾病，以及影响社区人群营养状况以及疾病发生的各种因素，如年龄、职业、教育程度、食物生产、家庭收入、饮食行为、生活习惯、社会心理、生态环境等，为有针对性地采取防治对策提供科学依据。故排除A，CD正确。故选BCD.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d391b72bded_uGm2bfjL1A13",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 20,
+      "stem": "<p>作为公共营养师，了解和分析社区居民营养和健康状况，为摄取营养和身体活动干预提供基本信息是基础性的为了解社区内中老居民50岁到64岁超重肥胖的情况，有针对性制定干预措施，开展一些工作为了开展调查工作，你需编制一份调查表。对于超重、肥胖、中老年人的身体活动建议（）</p>",
+      "stemText": "作为公共营养师，了解和分析社区居民营养和健康状况，为摄取营养和身体活动干预提供基本信息是基础性的为了解社区内中老居民50岁到64岁超重肥胖的情况，有针对性制定干预措施，开展一些工作为了开展调查工作，你需编制一份调查表。对于超重、肥胖、中老年人的身体活动建议（）",
+      "options": [
+        {
+          "id": "op_900067d391b72bc50_b37T",
+          "text": "<p>每日主动性身体活动6000步。</p>",
+          "textPlain": "每日主动性身体活动6000步。",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d391b72bc9d_vnk2",
+          "text": "<p>培养兴趣，把运动变为习惯，</p>",
+          "textPlain": "培养兴趣，把运动变为习惯，",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d391b72bce6_3zep",
+          "text": "<p>随着年龄增长，腿脚不便，减少抗阻力运动。</p>",
+          "textPlain": "随着年龄增长，腿脚不便，减少抗阻力运动。",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d391b72bd2f_aCkX",
+          "text": "<p>先有氧后力量，重视柔韧性运动</p>",
+          "textPlain": "先有氧后力量，重视柔韧性运动",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900067d391b72bc50_b37T",
+        "op_900067d391b72bce6_3zep",
+        "op_900067d391b72bd2f_aCkX"
+      ],
+      "correctAnswer": [
+        "op_900067d391b72bc50_b37T",
+        "op_900067d391b72bce6_3zep",
+        "op_900067d391b72bd2f_aCkX"
+      ],
+      "analysis": "<p>老年人容易肌肉流失，不能减少抗阻力运动。运动可以帮助保持瘦体重、减少身体脂肪，建议超重或肥胖的人每天累计达到60〜90分钟中等强度有氧运动，每周5~7天，累计运动能量消耗2000kcal以上；抗阻肌肉力量锻炼隔天进行，每次10~20分钟。ACD正确，B选项错的很明显，运动对减肥和身体有积极的作用。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    }
+  ],
+  "scoring": {
+    "exam": {
+      "fullScore": null,
+      "passScore": null
+    },
+    "fromQuestions": {
+      "leafQuestionCount": 20,
+      "totalConfiguredScore": 20
+    }
+  },
+  "_stats": {
+    "questionCount": 20,
+    "leafQuestionCount": 20,
+    "totalConfiguredScore": 20
+  }
+}

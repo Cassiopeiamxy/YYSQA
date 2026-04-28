@@ -1,0 +1,21 @@
+{
+  "name": "yysqa",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "import": "node scripts/import-exam.mjs",
+    "import:all": "node scripts/batch-import.mjs",
+    "sync:web": "node scripts/sync-web-exams.mjs",
+    "dev": "vite",
+    "dev:host": "vite --host",
+    "pwa:icons": "node scripts/generate-pwa-icons.mjs",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.5",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vite-plugin-pwa": "^1.2.0"
+  }
+}

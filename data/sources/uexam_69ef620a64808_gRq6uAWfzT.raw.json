@@ -1,0 +1,2786 @@
+{
+  "code": 0,
+  "msg": "success",
+  "data": {
+    "question_list": [
+      {
+        "id": "qs_66c6c8520f156_GANd9TYC0A2",
+        "type": 0,
+        "sort": 1,
+        "content": "<p>某科研小组要对某一社区人群进行营养状况调查，在此过程中，需要采集被调查者的尿液、粪便和血液标本进行实验室检查。盛装尿液的容器需放置在()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c8520b5a9_0d4Q"
+          ]
+        ],
+        "analysis": "<p>收集24h尿液样品时，需及时保存在温度为4°C的冰箱中，无冰箱且气温高时需加入防腐剂进行保存。故选A。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520f156_GANd9TYC0A2",
+            "id": "op_900066c6c8520b5a9_0d4Q",
+            "content": "<p>4°C冰箱中</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520f156_GANd9TYC0A2",
+            "id": "op_900066c6c8520b605_DX42",
+            "content": "<p>-20℃C冰箱中</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520f156_GANd9TYC0A2",
+            "id": "op_900066c6c8520b688_Scdz",
+            "content": "<p>-40℃冰柜中</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520f156_GANd9TYC0A2",
+            "id": "op_900066c6c8520b6de_VJyP",
+            "content": "<p>-80℃C冰柜中</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "某科研小组要对某一社区人群进行营养状况调查，在此过程中，需要采集被调查者的尿液、粪便和血液标本进行实验室检查。盛装尿液的容器需放置在()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520f113_JLNrhuuC0A3",
+        "type": 0,
+        "sort": 2,
+        "content": "<p>某科研小组要对某一社区人群进行营养状况调查，在此过程中，需要采集被调查者的尿液、粪便和血液标本进行实验室检查。做细菌学检查的粪便标本应采集于()中</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c8520b875_hYMD"
+          ]
+        ],
+        "analysis": "<p>做细菌学检查的粪便标本应采集于灭菌有盖的容器内立即送检。故选A。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520f113_JLNrhuuC0A3",
+            "id": "op_900066c6c8520b875_hYMD",
+            "content": "<p>灭菌有盖的容器</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520f113_JLNrhuuC0A3",
+            "id": "op_900066c6c8520b8d1_WlTj",
+            "content": "<p>有盖的容器</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520f113_JLNrhuuC0A3",
+            "id": "op_900066c6c8520b91f_YJmS",
+            "content": "<p>灭菌无盖的容器</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520f113_JLNrhuuC0A3",
+            "id": "op_900066c6c8520b971_MuYD",
+            "content": "<p>灭菌开口的容器</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "某科研小组要对某一社区人群进行营养状况调查，在此过程中，需要采集被调查者的尿液、粪便和血液标本进行实验室检查。做细菌学检查的粪便标本应采集于()中",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520f0d0_mTamnavu0A4",
+        "type": 0,
+        "sort": 3,
+        "content": "<p>某科研小组要对某一社区人群进行营养状况调查，在此过程中，需要采集被调查者的尿液、粪便和血液标本进行实验室检查。做粪胆原定量时，应连续收集粪便的天数和粪便混匀送检的克数分别是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c8520bb11_IDFN"
+          ]
+        ],
+        "analysis": "<p>做粪胆原定量时，应连续收集3天的粪便，每天将粪便混匀称重后取出20g送检。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520f0d0_mTamnavu0A4",
+            "id": "op_900066c6c8520bb11_IDFN",
+            "content": "<p>3天和20g</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520f0d0_mTamnavu0A4",
+            "id": "op_900066c6c8520bb78_9O1a",
+            "content": "<p>4天和30g</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520f0d0_mTamnavu0A4",
+            "id": "op_900066c6c8520bbe4_30pq",
+            "content": "<p>3天和30g</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520f0d0_mTamnavu0A4",
+            "id": "op_900066c6c8520bc45_Q4et",
+            "content": "<p>4天和20g</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "某科研小组要对某一社区人群进行营养状况调查，在此过程中，需要采集被调查者的尿液、粪便和血液标本进行实验室检查。做粪胆原定量时，应连续收集粪便的天数和粪便混匀送检的克数分别是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520f08d_wwb3w5CG0A5",
+        "type": 0,
+        "sort": 4,
+        "content": "<p>通过标准化使体格测量的精确度和准确度尽量接近()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c8520be7e_MJpB"
+          ]
+        ],
+        "analysis": "<p>体格测量工作可以进行标准化，通过标准化使体格测量的精确度和准确度均尽量接近真值。真值又叫真实值，是最能反映被测个体体格的值。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520f08d_wwb3w5CG0A5",
+            "id": "op_900066c6c8520bddf_RR1T",
+            "content": "<p>估计值</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520f08d_wwb3w5CG0A5",
+            "id": "op_900066c6c8520be2e_qoM3",
+            "content": "<p>计算值</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520f08d_wwb3w5CG0A5",
+            "id": "op_900066c6c8520be7e_MJpB",
+            "content": "<p>真值</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520f08d_wwb3w5CG0A5",
+            "id": "op_900066c6c8520bed2_PLUL",
+            "content": "<p>国际标准值</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "通过标准化使体格测量的精确度和准确度尽量接近()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520f049_Pp9uqxR30A6",
+        "type": 0,
+        "sort": 5,
+        "content": "<p>体格测量工作从组织管理和技术方面看具有共同的和()的特征</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c8520c049_Ag7e"
+          ]
+        ],
+        "analysis": "<p>体格测量是人体营养状况评价的重要内容之一，这项工作完成的质量直接关系到机体营养状况评价的准确性。体格测量工作无论是在组织管理方面还是技术方面都具有共同的和重复发生的特征。对体格测量工作进行标准化是体格测量工作质量管理的重要基础，也是提高体格测量工作质量的有效手段。故选B.</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520f049_Pp9uqxR30A6",
+            "id": "op_900066c6c8520bff7_XO4C",
+            "content": "<p>难度大</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520f049_Pp9uqxR30A6",
+            "id": "op_900066c6c8520c049_Ag7e",
+            "content": "<p>重复发生</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520f049_Pp9uqxR30A6",
+            "id": "op_900066c6c8520c0ab_Cmlf",
+            "content": "<p>不可重复</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520f049_Pp9uqxR30A6",
+            "id": "op_900066c6c8520c100_7G3j",
+            "content": "<p>不准确</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "体格测量工作从组织管理和技术方面看具有共同的和()的特征",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520f01f_7f1DC6H60A7",
+        "type": 0,
+        "sort": 6,
+        "content": "<p>下列不是体格测量工作实施标准化目的的是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c8520c26e_yy7e"
+          ]
+        ],
+        "analysis": "<p>在开展体格测量工作时，通过对体格测量工作实施“标准化”,对每名调查者的测量质量进行判定，分析和找出测是中出现的问题和原因，以提高测定的准确性和精确性，使体格测量工作达到规范化、系统化和科学化。故选A。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520f01f_7f1DC6H60A7",
+            "id": "op_900066c6c8520c26e_yy7e",
+            "content": "<p>权威化</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520f01f_7f1DC6H60A7",
+            "id": "op_900066c6c8520c2c5_cU1y",
+            "content": "<p>规范化</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520f01f_7f1DC6H60A7",
+            "id": "op_900066c6c8520c312_Fs4D",
+            "content": "<p>系统化</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520f01f_7f1DC6H60A7",
+            "id": "op_900066c6c8520c36a_iZF2",
+            "content": "<p>科学化</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "下列不是体格测量工作实施标准化目的的是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520efdb_daVQMQPb0A8",
+        "type": 0,
+        "sort": 7,
+        "content": "<p>标准量床或量板用于年龄在()的婴幼儿体格发育测量指标的测定</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c8520c556_tSVv"
+          ]
+        ],
+        "analysis": "<p>标准量床是一种专门的测量工具，用于年龄在3岁以下的婴幼儿体格发育纵向测量指标的测定。故选D。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520efdb_daVQMQPb0A8",
+            "id": "op_900066c6c8520c473_z4hO",
+            "content": "<p>6月以下</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520efdb_daVQMQPb0A8",
+            "id": "op_900066c6c8520c4d0_0Ath",
+            "content": "<p>1岁以下</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520efdb_daVQMQPb0A8",
+            "id": "op_900066c6c8520c51c_ONa4",
+            "content": "<p>2岁以下</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520efdb_daVQMQPb0A8",
+            "id": "op_900066c6c8520c556_tSVv",
+            "content": "<p>3岁以下</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "标准量床或量板用于年龄在()的婴幼儿体格发育测量指标的测定",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520ef97_Xfz7y3Ul0A9",
+        "type": 0,
+        "sort": 8,
+        "content": "<p>纵向测量指标主要与()的生长有关</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c8520c68e_As68"
+          ]
+        ],
+        "analysis": "<p>纵向测量指标主要与骨骼的生长有关在全身各个系统中，骨骼是最稳定的系统之一，受遗传因素控制作用较强，后天因素的影响需要有一个长期的过程才能够得到体现。所以，纵向测量指标主要用来反映长期营养、疾病和其他不良环境因素的影响。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520ef97_Xfz7y3Ul0A9",
+            "id": "op_900066c6c8520c68e_As68",
+            "content": "<p>骨骼</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520ef97_Xfz7y3Ul0A9",
+            "id": "op_900066c6c8520c6ba_hcfM",
+            "content": "<p>牙齿</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520ef97_Xfz7y3Ul0A9",
+            "id": "op_900066c6c8520c718_lJb7",
+            "content": "<p>头颅</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520ef97_Xfz7y3Ul0A9",
+            "id": "op_900066c6c8520c75c_FQaN",
+            "content": "<p>心脏</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "纵向测量指标主要与()的生长有关",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520ef43_EGQRwllL0A10",
+        "type": 0,
+        "sort": 9,
+        "content": "<p>下列对测量婴幼儿头顶至臀长和身长叙述正确的是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c8520c8d2_RkF0"
+          ]
+        ],
+        "analysis": "<p>(1)婴幼儿由于不能站立或站立时不能保持正确的身高测量姿势，也不能自主端坐保持正确的坐高测量姿势，故需采用卧位分别测量头顶至臀部和足底的距离，即头顶至臀长和身长作为对应于儿童的坐高和身高的测量指标来反映婴幼儿体格纵向发育情况。故排除CD。(2)进行身长测量时，被测婴幼儿脱去帽、鞋、袜，穿单衣仰卧于标准量床底板中线上。由一名助手将婴幼儿头扶正，头顶接触头板。测量者位于婴幼儿右侧，左手握住其双膝，使腿伸直，右手移动滑板使其接触婴幼儿双侧足跟。读取围板上的刻度读数，保留小数点后一位。故排除B。(3)进行头顶至臀长测量时，被测婴幼儿脱去帽、鞋、袜，穿单衣仰卧于标准量床底板。由一名助手将婴幼儿头扶正，头顶接触头板，滑板紧贴婴幼儿骶骨。测量者位于婴幼儿右侧，左手提起婴幼儿下肢，使膝关节屈曲，大腿与底板垂直，右手移动滑板使其接触婴幼儿臀部，请读取围板上的刻度读数，保留小数点后一位。故选A。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520ef43_EGQRwllL0A10",
+            "id": "op_900066c6c8520c8d2_RkF0",
+            "content": "<p>被测婴幼儿脱去鞋帽袜</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520ef43_EGQRwllL0A10",
+            "id": "op_900066c6c8520c937_pkZU",
+            "content": "<p>保留小数点后两位</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520ef43_EGQRwllL0A10",
+            "id": "op_900066c6c8520c9bf_2XBG",
+            "content": "<p>婴幼儿需站立测量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520ef43_EGQRwllL0A10",
+            "id": "op_900066c6c8520ca19_q2Qy",
+            "content": "<p>婴幼儿头顶至臀长和身长分别对应于儿童的身高和坐高</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "下列对测量婴幼儿头顶至臀长和身长叙述正确的是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520eeeb_pOM8RIgp0A11",
+        "type": 0,
+        "sort": 10,
+        "content": "<p>婴幼儿胸围和头围大致相等的时间是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c8520cbf9_tTwg"
+          ]
+        ],
+        "analysis": "<p>出生时胸围比头围小1~2cm。随着年龄的增长，胸廓的横径增大迅速，1岁左右胸围和头围大致相等，12~21个月时胸围超过头围。胸围赶上头围的时间与要幼儿营养状况有密切的关系。故选C。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520eeeb_pOM8RIgp0A11",
+            "id": "op_900066c6c8520cb5f_nWuX",
+            "content": "<p>出生</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520eeeb_pOM8RIgp0A11",
+            "id": "op_900066c6c8520cbae_yCLg",
+            "content": "<p>6月</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520eeeb_pOM8RIgp0A11",
+            "id": "op_900066c6c8520cbf9_tTwg",
+            "content": "<p>1岁</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520eeeb_pOM8RIgp0A11",
+            "id": "op_900066c6c8520cc48_upgr",
+            "content": "<p>2岁</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "婴幼儿胸围和头围大致相等的时间是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520eea3_cxk1sljp0A12",
+        "type": 0,
+        "sort": 11,
+        "content": "<p>婴幼儿2岁半时胸围小于头围，要考虑()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c8520cdcb_7SXU"
+          ]
+        ],
+        "analysis": "<p>若到2岁半胸围还比头围小，则要考虑营养不良或胸廓、肺发育不良。故选B。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520eea3_cxk1sljp0A12",
+            "id": "op_900066c6c8520cd6d_ejbF",
+            "content": "<p>营养良好</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520eea3_cxk1sljp0A12",
+            "id": "op_900066c6c8520cdcb_7SXU",
+            "content": "<p>营养不良</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520eea3_cxk1sljp0A12",
+            "id": "op_900066c6c8520ce35_6gLw",
+            "content": "<p>骨骼发育不良</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520eea3_cxk1sljp0A12",
+            "id": "op_900066c6c8520ce96_LnkZ",
+            "content": "<p>智力障碍</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "婴幼儿2岁半时胸围小于头围，要考虑()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520ee5e_jDW6IFxh0A13",
+        "type": 0,
+        "sort": 12,
+        "content": "<p>下列对婴幼儿体重测量叙述正确的是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c8520d0dd_wQS4"
+          ]
+        ],
+        "analysis": "<p>(1)体重是指身体各部分的重量总和，它主要反映构成体重成分的骨骼、肌肉、内脏、体质和水分等的变化情况。(2)婴幼儿体重测量一般采用专门的婴幼儿体重秤，其最大载重量为15~50kg。如没有要幼儿体重种，也可采用成人体重计测量，但测量时需要采用减差法，即先测量一名大人抱起要幼儿的总重量再单独测量大人的体重，二者之差即为婴幼儿的体重，故排除A。(3)婴幼儿体重对营养状况较为敏感，而且婴幼儿体重测量的误差小于身长测量的误差，故体重是要幼儿营养状况评价的常用指标。故D正确，排除C。(4)身长受遗传因素控制作用较强，后天因素的影响需要有个长期的过程才能够得到体现。故排除B。故选D，</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520ee5e_jDW6IFxh0A13",
+            "id": "op_900066c6c8520cfbb_VK9u",
+            "content": "<p>用成人体重计可以直接测量婴幼儿体重</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520ee5e_jDW6IFxh0A13",
+            "id": "op_900066c6c8520d01c_TIBN",
+            "content": "<p>婴幼儿体重主要由遗传因素决定</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520ee5e_jDW6IFxh0A13",
+            "id": "op_900066c6c8520d076_oz9h",
+            "content": "<p>婴幼儿体重对营养状况不敏感</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520ee5e_jDW6IFxh0A13",
+            "id": "op_900066c6c8520d0dd_wQS4",
+            "content": "<p>误差小于身长测量的误差</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "下列对婴幼儿体重测量叙述正确的是()\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520ee17_vylRh2dg0A14",
+        "type": 0,
+        "sort": 13,
+        "content": "<p>上臂肌肉后群为()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c8520d283_VgZs"
+          ]
+        ],
+        "analysis": "<p>上臂是指人上肢从肩关节到肘关节。上臂肌肉分前群和后群，前群主要有肱二头肌、喙肱肌、肱肌等。后群为肱三头肌。故选B。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520ee17_vylRh2dg0A14",
+            "id": "op_900066c6c8520d228_tack",
+            "content": "<p>肱二头肌</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520ee17_vylRh2dg0A14",
+            "id": "op_900066c6c8520d283_VgZs",
+            "content": "<p>肱三头肌</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520ee17_vylRh2dg0A14",
+            "id": "op_900066c6c8520d2e4_EBN5",
+            "content": "<p>肱肌</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520ee17_vylRh2dg0A14",
+            "id": "op_900066c6c8520d33e_HuX7",
+            "content": "<p>喙肱肌</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "上臂肌肉后群为()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520edcf_fol2FKNg0A15",
+        "type": 0,
+        "sort": 14,
+        "content": "<p>下列对上臂围叙述正确的是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c8520d4f2_NPJA"
+          ]
+        ],
+        "analysis": "<p>上臂围本身可反映营养状况，它与体重空切相关。上臂围的测量一般量取上臂自肩峰至尺骨鹰嘴连线中点的臂围长。5岁以前儿童上臂围变化不大，我国1~5岁儿童上臂围13.5cm以上为营养良好12.5~13.5cm为营养中等，12.5cm以下为营养不良。故选C。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520edcf_fol2FKNg0A15",
+            "id": "op_900066c6c8520d44c_InTn",
+            "content": "<p>5岁以前儿童上臂围变化很大</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520edcf_fol2FKNg0A15",
+            "id": "op_900066c6c8520d49c_xhod",
+            "content": "<p>我国1~5岁儿童上臂围13.5cm以下为营养不良</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520edcf_fol2FKNg0A15",
+            "id": "op_900066c6c8520d4f2_NPJA",
+            "content": "<p>我国1~5岁儿童上臂围13.5cm以上为营养良好</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520edcf_fol2FKNg0A15",
+            "id": "op_900066c6c8520d520_JO5E",
+            "content": "<p>上臂围的测量一般量取上臂自肩峰至鹰嘴连线的臂围长</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "下列对上臂围叙述正确的是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520ed8b_9CMUZpfV0A16",
+        "type": 0,
+        "sort": 15,
+        "content": "<p>我国1~5岁儿童发生营养不良时上臂围为()cm</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c8520d75e_paBG"
+          ]
+        ],
+        "analysis": "<p>上臂围本身可反映营养状况，它与体重密切相关。上臂围的测量一般量取上臂自肩峰至尺骨鹰嘴连线中点的臂围长。5岁以前儿童上臂围变化不大我国1~5岁儿童上臂围13.5cm以上为营养良好，12.5~13.5cm为营养中等，12.5cm以下为营养不良故选D。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520ed8b_9CMUZpfV0A16",
+            "id": "op_900066c6c8520d65b_S9n3",
+            "content": "<p>&gt;14.5</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520ed8b_9CMUZpfV0A16",
+            "id": "op_900066c6c8520d6b8_acYs",
+            "content": "<p>&gt;13.5</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520ed8b_9CMUZpfV0A16",
+            "id": "op_900066c6c8520d713_5lcg",
+            "content": "<p>12.5~13.5</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520ed8b_9CMUZpfV0A16",
+            "id": "op_900066c6c8520d75e_paBG",
+            "content": "<p>&lt;12.5</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "我国1~5岁儿童发生营养不良时上臂围为()cm",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520ed45_E8OYG1KY0A17",
+        "type": 0,
+        "sort": 16,
+        "content": "<p>下列不是WHO推荐选用皮褶厚度的测量点为()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c8520d87d_9dzj"
+          ]
+        ],
+        "analysis": "<p>皮褶厚度是衡量个体营养状况和肥胖程度的较好指标，主要表示皮下脂肪厚度，可间接评价人体肥胖与否。WHO推荐选用肩胛下角、肱三头肌和脐旁三个测量点。瘦、中等和肥胖的界限，男性分别为小于10mm、10~40mm和大于40mm,女性分别为小于20mm、20~50mm和大于50mm。故选A。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520ed45_E8OYG1KY0A17",
+            "id": "op_900066c6c8520d87d_9dzj",
+            "content": "<p>肩峰</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520ed45_E8OYG1KY0A17",
+            "id": "op_900066c6c8520d8c9_FIHl",
+            "content": "<p>肩胛下角</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520ed45_E8OYG1KY0A17",
+            "id": "op_900066c6c8520d909_saKN",
+            "content": "<p>肱三头肌</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520ed45_E8OYG1KY0A17",
+            "id": "op_900066c6c8520d952_SGMX",
+            "content": "<p>脐旁</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "下列不是WHO推荐选用皮褶厚度的测量点为()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520ecf7_1iGZw9g80A18",
+        "type": 0,
+        "sort": 17,
+        "content": "<p>女性皮褶厚度为()mm是肥胖的界限</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c8520da64_dUiw"
+          ]
+        ],
+        "analysis": "<p>皮褶厚度是衡量个体营养状况和肥胖程度的较好指标，主要表示皮下脂肪厚度，可间接评价人体肥胖与否。WHO推荐选用肩胛下角、肱三头肌和脐旁三个测量点。瘦、中等和肥胖的界限，男性分别为小于10mm、10~40mm和大于40mm,女性分别为小于20mm、20~50mm和大于50mm。故选A。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520ecf7_1iGZw9g80A18",
+            "id": "op_900066c6c8520da64_dUiw",
+            "content": "<p>&gt;50</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520ecf7_1iGZw9g80A18",
+            "id": "op_900066c6c8520dabc_7UMZ",
+            "content": "<p>&gt;40</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520ecf7_1iGZw9g80A18",
+            "id": "op_900066c6c8520db17_eC75",
+            "content": "<p>20~40</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520ecf7_1iGZw9g80A18",
+            "id": "op_900066c6c8520db6a_PdWE",
+            "content": "<p>&gt;20</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "女性皮褶厚度为()mm是肥胖的界限",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520eca4_xsH2AoV80A19",
+        "type": 0,
+        "sort": 18,
+        "content": "<p>使用皮褶厚度计的正确方法是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c8520dd04_5WGT"
+          ]
+        ],
+        "analysis": "<p>皮褶厚度计的使用方法:(1)长时间未使用的皮褶厚度计在使用前必须校正。(2)皮褶厚度计的压力要符合规定标准(10g/cm2)。(3)使用左手拇指和食指将特定解剖部位的皮肤连同皮下组织捏起，右手握皮褶厚度计距左手拇指捏起部位1cm处的皮褶厚度(4)石手拇指松开皮褶厚度计卡钳钳柄，使钳尖部分充分夹住皮褶。(5)在皮褶厚度计指针快速回落后立即读数。(6)一般要求在同一部位测量3次，取平均值为测量结果。故选B.</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520eca4_xsH2AoV80A19",
+            "id": "op_900066c6c8520dcab_5VGH",
+            "content": "<p>使用右手拇指和食指捏起皮下组织，左手握皮褶计</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520eca4_xsH2AoV80A19",
+            "id": "op_900066c6c8520dd04_5WGT",
+            "content": "<p>在皮褶提起点的下方1cm处用皮褶厚度计测量其厚度</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520eca4_xsH2AoV80A19",
+            "id": "op_900066c6c8520dd74_o4sA",
+            "content": "<p>在皮褶计指针快速回落并稳定一定时间后读数</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520eca4_xsH2AoV80A19",
+            "id": "op_900066c6c8520ddc4_5413",
+            "content": "<p>测量时皮褶计卡钳钳柄充分夹住皮褶</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "使用皮褶厚度计的正确方法是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520ec61_sjVkmcii0A20",
+        "type": 0,
+        "sort": 19,
+        "content": "<p>正确保存尿液的方法是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c8520deff_l1td"
+          ]
+        ],
+        "analysis": "<p>尿液是一种良好的细菌培养基，如不冷藏或防腐，在室温下细菌繁殖很快，会引起样品分解腐败;尤其是真天细菌的繁殖更快。因此，尿液留取后应即时检验;若必须推迟检验或收集24h的样本，则应放冰箱冷藏或加防腐剂。尿液的一般检查应在收到标本后迅速进行，如需保存可采用以下方法:(1)冷藏于4℃冰箱。如果收集的尿液要进行的检测不宜加防腐剂，最好放入4'C冰箱保存;在收集24h尿液样本过程中，每次留取后应立即冷藏。(2)加入化学防腐剂。加入化学防腐剂的作用是抑制细菌生长和维持酸性，有不少化学防腐剂可用来抑制细菌生长，但要注意有些防腐剂可对检验有影响，要选择合适的防腐剂。常用的防腐剂有福尔马林、甲苯、麝香草酚、浓盐酸、碳酸钠、氯仿,混合防腐剂。故选A。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520ec61_sjVkmcii0A20",
+            "id": "op_900066c6c8520deff_l1td",
+            "content": "<p>冷藏于4°C</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520ec61_sjVkmcii0A20",
+            "id": "op_900066c6c8520df54_p6Um",
+            "content": "<p>冷藏于-20°CX</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520ec61_sjVkmcii0A20",
+            "id": "op_900066c6c8520dfbd_X59l",
+            "content": "<p>加入乙醚</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520ec61_sjVkmcii0A20",
+            "id": "op_900066c6c8520e027_3uOX",
+            "content": "<p>室温保存</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "正确保存尿液的方法是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520ec2b_LNJVJb8S0A21",
+        "type": 0,
+        "sort": 20,
+        "content": "<p>检查粪便中痢疾阿米巴原虫或滋养体的时间应为()之内</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c8520e1b2_1Lfy"
+          ]
+        ],
+        "analysis": "<p>粪便本身含有大量细菌、水分、食物残渣、消化道分泌物等，粪便中的有形成分、阿米巴滋养体等容易分解破坏，粪便中的致病菌也容易被优势菌群的过度繁殖所掩盖，因此，粪便标本应尽快送检，尤其是检查痢疾阿米巴原虫或滋养体时应于排便后立即检查，不要超过10min,从脓血和稀软部分取材，寒冷季节标本传送及检查时均需保温。需要收集1天甚至几天的粪便标本，若地方偏远无条件立即检测时，需要根据不同检测目的采取不同的保存措施。故选A。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520ec2b_LNJVJb8S0A21",
+            "id": "op_900066c6c8520e1b2_1Lfy",
+            "content": "<p>10min</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520ec2b_LNJVJb8S0A21",
+            "id": "op_900066c6c8520e1ff_wxEQ",
+            "content": "<p>1h</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520ec2b_LNJVJb8S0A21",
+            "id": "op_900066c6c8520e249_vTg7",
+            "content": "<p>10h</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520ec2b_LNJVJb8S0A21",
+            "id": "op_900066c6c8520e292_PvFD",
+            "content": "<p>1天</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "检查粪便中痢疾阿米巴原虫或滋养体的时间应为()之内",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520ebdf_oEVh3sri0A22",
+        "type": 0,
+        "sort": 21,
+        "content": "<p>下列研究目的中可冷冻保存的粪便样品为()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c8520e430_6Vis"
+          ]
+        ],
+        "analysis": "<p>粪便保存的措施:(1)固定保存。适用于寄生虫及虫卵检测。粪便可在聚乙烯醇(PVA)、硫柳汞一碘-甲醛(MIF)或其他的固定液中保存数周。(2)冷藏保存。纸盒装的粪便标本不应该直接放入冰箱，否则容易失水干燥，用有盖玻璃容器可延长冷藏保存时间，但冷藏时间不能太长(2~3天)。(3)运送培养基保存。采集腹泻病人的粪便标本用于致病菌检测时需保存于运送培养基中。(4)0.05mol/L硫酸保存。做氨平衡实验时，实验期间收集的粪便应加入适量0.05mol/L硫酸后保存。(5)冷冻保存。用于矿物质代谢研究的粪便样品可冷冻保存。故选B.</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520ebdf_oEVh3sri0A22",
+            "id": "op_900066c6c8520e3de_ml5y",
+            "content": "<p>寄生虫检测</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520ebdf_oEVh3sri0A22",
+            "id": "op_900066c6c8520e430_6Vis",
+            "content": "<p>矿物质代谢研究</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520ebdf_oEVh3sri0A22",
+            "id": "op_900066c6c8520e498_4cVd",
+            "content": "<p>致病菌检测</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520ebdf_oEVh3sri0A22",
+            "id": "op_900066c6c8520e4d0_8ttI",
+            "content": "<p>氨平衡实验</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "下列研究目的中可冷冻保存的粪便样品为()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520eb8f_a7m93NAk0A23",
+        "type": 0,
+        "sort": 22,
+        "content": "<p>适用于粪便中寄生虫及虫卵检测的保存方法为()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c8520e758_QUi2"
+          ]
+        ],
+        "analysis": "<p>粪便保存的措施:(1)固定保存。适用于寄生虫及虫卵检测。粪便可在聚乙烯醇(PVA)、硫柳汞碘-甲醛(MIF)或其他的固定液中保存数周。(2)冷藏保存。纸盒装的粪便标本不应该直接放入冰箱，否则容易失水干燥，用有盖玻璃容器可延长冷藏保存时间，但冷藏时间不能太长(2~3天)。(3)运送培养基保存。采集腹泻病人的粪便标本用于致病菌检测时需保存于运送培养基中。(4)0.05mol/L硫酸保存。做氨平衡实验时，实验期间收集的粪便应加入适量0.05mo/L硫酸后保存。(5)冷冻保存。用于矿物质代谢研究的粪便样品可冷冻保存。故选D。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520eb8f_a7m93NAk0A23",
+            "id": "op_900066c6c8520e64c_HR9Y",
+            "content": "<p>冷藏保存</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520eb8f_a7m93NAk0A23",
+            "id": "op_900066c6c8520e6b4_ZBLw",
+            "content": "<p>冷冻保存</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520eb8f_a7m93NAk0A23",
+            "id": "op_900066c6c8520e702_Teiv",
+            "content": "<p>培养基保存</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520eb8f_a7m93NAk0A23",
+            "id": "op_900066c6c8520e758_QUi2",
+            "content": "<p>固定保存</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "适用于粪便中寄生虫及虫卵检测的保存方法为()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520eb43_DuvTPsor0A24",
+        "type": 0,
+        "sort": 23,
+        "content": "<p>血清和血浆的区别在于()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c8520e8f0_ml3B"
+          ]
+        ],
+        "analysis": "<p>血清和血浆的区别在于:血浆含有纤维蛋白原，而血清没有，其他成分完全相同。故选B。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520eb43_DuvTPsor0A24",
+            "id": "op_900066c6c8520e890_0hl4",
+            "content": "<p>血清含有纤维蛋白原</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520eb43_DuvTPsor0A24",
+            "id": "op_900066c6c8520e8f0_ml3B",
+            "content": "<p>血浆含有纤维蛋白原</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520eb43_DuvTPsor0A24",
+            "id": "op_900066c6c8520e9c4_KBkI",
+            "content": "<p>血清含有血细胞</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520eb43_DuvTPsor0A24",
+            "id": "op_900066c6c8520ea23_7SCL",
+            "content": "<p>血浆含有血细胞</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "血清和血浆的区别在于()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520b47c_feGi4z0o1A2",
+        "type": 1,
+        "sort": 24,
+        "content": "<p>某科研小组要对某一社区人群进行营养状况调查，在此过程中，需要采集被调查者的尿液、粪便和血液标本进行实验室检查。收集24h尿液需要准备()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c85207e87_qq2u"
+          ],
+          [
+            "op_900066c6c85207eea_VhaV"
+          ],
+          [
+            "op_900066c6c85207f4a_ggpJ"
+          ]
+        ],
+        "analysis": "<p></p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520b47c_feGi4z0o1A2",
+            "id": "op_900066c6c85207e87_qq2u",
+            "content": "<p>500mL的收集瓶或尿杯</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b47c_feGi4z0o1A2",
+            "id": "op_900066c6c85207eea_VhaV",
+            "content": "<p>盛装2L以上的容器</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b47c_feGi4z0o1A2",
+            "id": "op_900066c6c85207f4a_ggpJ",
+            "content": "<p>冰箱和防腐剂</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b47c_feGi4z0o1A2",
+            "id": "op_900066c6c85207f9e_fHLj",
+            "content": "<p>1L的容量瓶</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "某科研小组要对某一社区人群进行营养状况调查，在此过程中，需要采集被调查者的尿液、粪便和血液标本进行实验室检查。收集24h尿液需要准备()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520b42f_pjsMpykd1A3",
+        "type": 1,
+        "sort": 25,
+        "content": "<p>某科研小组要对某一社区人群进行营养状况调查，在此过程中，需要采集被调查者的尿液、粪便和血液标本进行实验室检查。要保证尿液检验指标的准确性必须()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c8520813a_wT12"
+          ],
+          [
+            "op_900066c6c8520818d_kIWV"
+          ]
+        ],
+        "analysis": "<p>要想获得准确的资料，必须握正确的收集方法，及时送检。标本不新鲜、受到污染、收集量不够等因素，都可以影响化验结果的准确性。尿标本监集后放置一段时间会发生细菌繁殖、蛋白变性、细胞溶解等。故选AB。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520b42f_pjsMpykd1A3",
+            "id": "op_900066c6c8520813a_wT12",
+            "content": "<p>掌握正确的收集方法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b42f_pjsMpykd1A3",
+            "id": "op_900066c6c8520818d_kIWV",
+            "content": "<p>及时送检</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b42f_pjsMpykd1A3",
+            "id": "op_900066c6c852081db_Jicz",
+            "content": "<p>24h内送检</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b42f_pjsMpykd1A3",
+            "id": "op_900066c6c85208247_pBhS",
+            "content": "<p>48h内送检</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "某科研小组要对某一社区人群进行营养状况调查，在此过程中，需要采集被调查者的尿液、粪便和血液标本进行实验室检查。要保证尿液检验指标的准确性必须()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520b3dd_iMuQoZSi1A4",
+        "type": 1,
+        "sort": 26,
+        "content": "<p>某科研小组要对某一社区人群进行营养状况调查，在此过程中，需要采集被调查者的尿液、粪便和血液标本进行实验室检查。尿液标本收集后放置一段时间会发生()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c85208436_g4LU"
+          ],
+          [
+            "op_900066c6c85208489_WbPC"
+          ],
+          [
+            "op_900066c6c852084e6_Daxc"
+          ]
+        ],
+        "analysis": "<p>要想获得准确的资料，必须握正确的收集方法，及时送检。标本不新鲜、受到污染、收集量不够等因素，都可以影响化验结果的准确性。尿标本收集后放置一段时间会发生细菌繁殖、蛋白变性、细胞溶解等。故选ABC。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520b3dd_iMuQoZSi1A4",
+            "id": "op_900066c6c85208436_g4LU",
+            "content": "<p>细菌繁殖</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b3dd_iMuQoZSi1A4",
+            "id": "op_900066c6c85208489_WbPC",
+            "content": "<p>蛋白变性</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b3dd_iMuQoZSi1A4",
+            "id": "op_900066c6c852084e6_Daxc",
+            "content": "<p>细胞溶解</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b3dd_iMuQoZSi1A4",
+            "id": "op_900066c6c85208543_xVeh",
+            "content": "<p>尿液变质</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "某科研小组要对某一社区人群进行营养状况调查，在此过程中，需要采集被调查者的尿液、粪便和血液标本进行实验室检查。尿液标本收集后放置一段时间会发生()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520b37e_jLsFsS7v1A5",
+        "type": 1,
+        "sort": 27,
+        "content": "<p>某科研小组要对某一社区人群进行营养状况调查，在此过程中，需要采集被调查者的尿液、粪便和血液标本进行实验室检查。粪便标本可以收集在()中</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c8520868e_CFdR"
+          ],
+          [
+            "op_900066c6c852086df_x6Wy"
+          ],
+          [
+            "op_900066c6c85208736_rtsK"
+          ],
+          [
+            "op_900066c6c8520879f_Px2Y"
+          ]
+        ],
+        "analysis": "<p>粪便标本应收集在干净的广口容器中。若用250ml的纸盒收集则要有蜡纸外包装和紧密封口以防漏和丧失水分。也可以用有盖的塑料容器、玻璃容器收集粪便，另外还应有棉签或竹签等辅助工具。故选ABCD.</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520b37e_jLsFsS7v1A5",
+            "id": "op_900066c6c8520868e_CFdR",
+            "content": "<p>干净的广口容器</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b37e_jLsFsS7v1A5",
+            "id": "op_900066c6c852086df_x6Wy",
+            "content": "<p>250mL紧密封口蜡纸外包装的纸盒</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b37e_jLsFsS7v1A5",
+            "id": "op_900066c6c85208736_rtsK",
+            "content": "<p>有盖的塑料容器</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b37e_jLsFsS7v1A5",
+            "id": "op_900066c6c8520879f_Px2Y",
+            "content": "<p>玻璃容器</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "某科研小组要对某一社区人群进行营养状况调查，在此过程中，需要采集被调查者的尿液、粪便和血液标本进行实验室检查。粪便标本可以收集在()中",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520b323_UC0URa3j1A6",
+        "type": 1,
+        "sort": 28,
+        "content": "<p>某科研小组要对某一社区人群进行营养状况调查，在此过程中，需要采集被调查者的尿液、粪便和血液标本进行实验室检查。粪便标本根据不同的检测项目，保存措施不同，主要有()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c85208909_lvga"
+          ],
+          [
+            "op_900066c6c8520896a_uqBr"
+          ],
+          [
+            "op_900066c6c852089c3_RGbQ"
+          ]
+        ],
+        "analysis": "<p>粪便标本根据不同的检测项目，保在施不同，可采用固定保存、冷藏保存、运送培养基保存0.05mol/L硫酸保存、冷冻保存等方法。故选ABC。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520b323_UC0URa3j1A6",
+            "id": "op_900066c6c85208909_lvga",
+            "content": "<p>固定保存、冷藏保存</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b323_UC0URa3j1A6",
+            "id": "op_900066c6c8520896a_uqBr",
+            "content": "<p>0.05mol/L硫酸保存</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b323_UC0URa3j1A6",
+            "id": "op_900066c6c852089c3_RGbQ",
+            "content": "<p>运送培养基保存、冷冻保存</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b323_UC0URa3j1A6",
+            "id": "op_900066c6c85208a0e_9cf1",
+            "content": "<p>液氨保存</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "某科研小组要对某一社区人群进行营养状况调查，在此过程中，需要采集被调查者的尿液、粪便和血液标本进行实验室检查。粪便标本根据不同的检测项目，保存措施不同，主要有()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520b2c0_AveYczbC1A7",
+        "type": 1,
+        "sort": 29,
+        "content": "<p>某科研小组要对某一社区人群进行营养状况调查，在此过程中，需要采集被调查者的尿液、粪便和血液标本进行实验室检查，做氨平衡或矿物质平衡实验收集粪便时应()，以区分不同代谢期间的粪便</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c85208b1e_e9AP"
+          ],
+          [
+            "op_900066c6c85208b7e_6C1J"
+          ]
+        ],
+        "analysis": "<p>做氨平衡或矿物质平衡实验收集粪便时应使用粪便标记物(如卡红),以区分不同代谢期间的粪便。故选AB。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520b2c0_AveYczbC1A7",
+            "id": "op_900066c6c85208b1e_e9AP",
+            "content": "<p>使用粪便标记物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b2c0_AveYczbC1A7",
+            "id": "op_900066c6c85208b7e_6C1J",
+            "content": "<p>使用卡红</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b2c0_AveYczbC1A7",
+            "id": "op_900066c6c85208be5_xt0D",
+            "content": "<p>使用酚红</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b2c0_AveYczbC1A7",
+            "id": "op_900066c6c85208c4b_Ba9Q",
+            "content": "<p>使用酚酞</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "某科研小组要对某一社区人群进行营养状况调查，在此过程中，需要采集被调查者的尿液、粪便和血液标本进行实验室检查，做氨平衡或矿物质平衡实验收集粪便时应()，以区分不同代谢期间的粪便",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520b24d_mCyKFN0e1A8",
+        "type": 1,
+        "sort": 30,
+        "content": "<p>某科研小组要对某一社区人群进行营养状况调查，在此过程中，需要采集被调查者的尿液、粪便和血液标本进行实验室检查。做化学法隐血实验时，应于前3天()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c85208dd1_q7tz"
+          ],
+          [
+            "op_900066c6c85208e30_lKY9"
+          ],
+          [
+            "op_900066c6c85208e88_BYBJ"
+          ]
+        ],
+        "analysis": "<p>做化学法隐血实验时，应于前三日禁食肉类及含动物血食物并禁服铁剂及维生素C。故选ABC:</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520b24d_mCyKFN0e1A8",
+            "id": "op_900066c6c85208dd1_q7tz",
+            "content": "<p>禁食肉类食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b24d_mCyKFN0e1A8",
+            "id": "op_900066c6c85208e30_lKY9",
+            "content": "<p>禁食含动物血的食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b24d_mCyKFN0e1A8",
+            "id": "op_900066c6c85208e88_BYBJ",
+            "content": "<p>禁服铁剂及维生素</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b24d_mCyKFN0e1A8",
+            "id": "op_900066c6c85208edf_yddd",
+            "content": "<p>禁食禁水</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "某科研小组要对某一社区人群进行营养状况调查，在此过程中，需要采集被调查者的尿液、粪便和血液标本进行实验室检查。做化学法隐血实验时，应于前3天()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520b1f2_Oag3uwWi1A9",
+        "type": 1,
+        "sort": 31,
+        "content": "<p>某科研小组要对某一社区人群进行营养状况调查，在此过程中，需要采集被调查者的尿液、粪便和血液标本进行实验室检查。血液样品主要采集()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c8520901a_FjLa"
+          ],
+          [
+            "op_900066c6c85209067_yKvw"
+          ],
+          [
+            "op_900066c6c852090c8_DtJr"
+          ]
+        ],
+        "analysis": "<p>末梢血采集主要有耳垂取血和指尖职少两种方法，婴幼儿也可在脚后跟取血。用血量较多时，多采用静脉采血。故选ABC。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520b1f2_Oag3uwWi1A9",
+            "id": "op_900066c6c8520901a_FjLa",
+            "content": "<p>耳垂血</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b1f2_Oag3uwWi1A9",
+            "id": "op_900066c6c85209067_yKvw",
+            "content": "<p>指尖血和足跟血</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b1f2_Oag3uwWi1A9",
+            "id": "op_900066c6c852090c8_DtJr",
+            "content": "<p>静脉血</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b1f2_Oag3uwWi1A9",
+            "id": "op_900066c6c85209127_esyK",
+            "content": "<p>动脉血</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "某科研小组要对某一社区人群进行营养状况调查，在此过程中，需要采集被调查者的尿液、粪便和血液标本进行实验室检查。血液样品主要采集()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520b19f_Am8GxT9H1A10",
+        "type": 1,
+        "sort": 32,
+        "content": "<p>某科研小组要对某一社区人群进行营养状况调查，在此过程中，需要采集被调查者的尿液、粪便和血液标本进行实验室检查。血液样品的抗凝剂主要有()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c85209282_DYL4"
+          ],
+          [
+            "op_900066c6c852092cf_XXol"
+          ],
+          [
+            "op_900066c6c8520932b_Wuq8"
+          ],
+          [
+            "op_900066c6c8520938b_mu4L"
+          ]
+        ],
+        "analysis": "<p>血液抗凝剂种类繁多，\"常用抗凝剂有草酸盐、枸椽酸盐、EDTA钠盐、肝素等。故选ABCD。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520b19f_Am8GxT9H1A10",
+            "id": "op_900066c6c85209282_DYL4",
+            "content": "<p>草酸盐</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b19f_Am8GxT9H1A10",
+            "id": "op_900066c6c852092cf_XXol",
+            "content": "<p>枸橼酸盐</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b19f_Am8GxT9H1A10",
+            "id": "op_900066c6c8520932b_Wuq8",
+            "content": "<p>EDTA钠盐</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b19f_Am8GxT9H1A10",
+            "id": "op_900066c6c8520938b_mu4L",
+            "content": "<p>肝素</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "某科研小组要对某一社区人群进行营养状况调查，在此过程中，需要采集被调查者的尿液、粪便和血液标本进行实验室检查。血液样品的抗凝剂主要有()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520b149_Ju2TYxIb1A11",
+        "type": 1,
+        "sort": 33,
+        "content": "<p>某科研小组要对某一社区人群进行营养状况调查，在此过程中，需要采集被调查者的尿液、粪便和血液标本进行实验室检查。血液标本取得后应()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c85209525_heta"
+          ],
+          [
+            "op_900066c6c8520957a_9udG"
+          ],
+          [
+            "op_900066c6c852095da_vsiX"
+          ]
+        ],
+        "analysis": "<p>血液标本取得后应尽快分离，不宜搁离心速度不应太高。如不能及时分离，应放于4℃的冰箱保存，切勿将全血冰冻。故选ABC</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520b149_Ju2TYxIb1A11",
+            "id": "op_900066c6c85209525_heta",
+            "content": "<p>尽快分离，不宜搁置</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b149_Ju2TYxIb1A11",
+            "id": "op_900066c6c8520957a_9udG",
+            "content": "<p>离心速度不应太高</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b149_Ju2TYxIb1A11",
+            "id": "op_900066c6c852095da_vsiX",
+            "content": "<p>4'℃的冰箱保存</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b149_Ju2TYxIb1A11",
+            "id": "op_900066c6c8520963a_2Qo5",
+            "content": "<p>全血冰冻保存</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "某科研小组要对某一社区人群进行营养状况调查，在此过程中，需要采集被调查者的尿液、粪便和血液标本进行实验室检查。血液标本取得后应()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520b0fb_uPUZ9vAM1A12",
+        "type": 1,
+        "sort": 34,
+        "content": "<p>24h尿液样品的处理和保存要点包括()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c852097a5_AxVP"
+          ],
+          [
+            "op_900066c6c85209802_99qs"
+          ],
+          [
+            "op_900066c6c85209852_k1Mx"
+          ]
+        ],
+        "analysis": "<p>(1)准备工作:模拟尿液、各种防腐剂(福尔马林溶液、浓盐酸)、带盖收集瓶(500m L)、量筒.吸管(2mL、5mL)、标签纸。(2)主要关键点:①在收集瓶上贴上标签，写上被检者的编号、姓名、性别、日期。②正确量取模拟尿液:将模拟尿液一次或分次倒入量筒，正确读取数据，并记录在纸上。③添加防腐剂选择2/5mL的吸管，正确持拿吸管和吸耳球，并正确读取防腐剂数量，将吸管中的防腐剂放入尿液中。防腐剂的选择:每100mL尿液中加入福尔马林0.5mL,或浓盐酸1mL。防腐剂选择一种即可。④保存:将尿液倒进收集瓶中，混匀，拧紧瓶盖。将收集瓶放入冰箱冷藏室中。故选ABC</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520b0fb_uPUZ9vAM1A12",
+            "id": "op_900066c6c852097a5_AxVP",
+            "content": "<p>将尿液一次或分次倒入量筒，正确读取数据并记录在纸上</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b0fb_uPUZ9vAM1A12",
+            "id": "op_900066c6c85209802_99qs",
+            "content": "<p>将尿液倒进收集瓶中，混匀，拧紧瓶盖，放入冰箱冷藏室</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b0fb_uPUZ9vAM1A12",
+            "id": "op_900066c6c85209852_k1Mx",
+            "content": "<p>在收集瓶上贴上标签，写上编号、姓名、性别、日期</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b0fb_uPUZ9vAM1A12",
+            "id": "op_900066c6c852098ac_jlaW",
+            "content": "<p>将浓盐酸1mL和福尔马林0.5mL放入尿液中</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "24h尿液样品的处理和保存要点包括()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520b0ac_VqOWMTZI1A13",
+        "type": 1,
+        "sort": 35,
+        "content": "<p>人体营养状况的测定和评价，一般是通过()进行综合的评价</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c852099d7_l9e0"
+          ],
+          [
+            "op_900066c6c85209a3d_QKDM"
+          ],
+          [
+            "op_900066c6c85209a8b_bdGt"
+          ],
+          [
+            "op_900066c6c85209b4b_fhXA"
+          ]
+        ],
+        "analysis": "<p>人体营养状况的测定和评价，一般是通过膳食调查、人体体格测量、营养水平的生化检验”及营养不足或缺乏的临床检查来进行综合的评价。故选ABCE。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520b0ac_VqOWMTZI1A13",
+            "id": "op_900066c6c852099d7_l9e0",
+            "content": "<p>膳食调查</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b0ac_VqOWMTZI1A13",
+            "id": "op_900066c6c85209a3d_QKDM",
+            "content": "<p>人体体格测量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b0ac_VqOWMTZI1A13",
+            "id": "op_900066c6c85209a8b_bdGt",
+            "content": "<p>生化检验</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b0ac_VqOWMTZI1A13",
+            "id": "op_900066c6c85209ae9_lAL4",
+            "content": "<p>临床用药</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b0ac_VqOWMTZI1A13",
+            "id": "op_900066c6c85209b4b_fhXA",
+            "content": "<p>临床检查</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "人体营养状况的测定和评价，一般是通过()进行综合的评价",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520b05e_92UimWFN1A14",
+        "type": 1,
+        "sort": 36,
+        "content": "<p>纵向测量指标主要用来反映()的影响</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c85209d14_C4sT"
+          ],
+          [
+            "op_900066c6c85209dbd_L4R2"
+          ],
+          [
+            "op_900066c6c85209e53_fFrh"
+          ]
+        ],
+        "analysis": "<p>纵向测量指标主要与骨骼的生长有关，在全身各个系统中，冒骼是最稳定的系统之一，受遗传因素控制作用较强，后天因素的影响需要有一个长期的过程才能够得到体现。所以，纵向测量指标主要用来反映长期营养、疾病和其他不良环境因素的影响。故选ACE.</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520b05e_92UimWFN1A14",
+            "id": "op_900066c6c85209d14_C4sT",
+            "content": "<p>疾病</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b05e_92UimWFN1A14",
+            "id": "op_900066c6c85209d6f_stie",
+            "content": "<p>近期营养</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b05e_92UimWFN1A14",
+            "id": "op_900066c6c85209dbd_L4R2",
+            "content": "<p>长期营养</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b05e_92UimWFN1A14",
+            "id": "op_900066c6c85209e08_xKSn",
+            "content": "<p>经济状况</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b05e_92UimWFN1A14",
+            "id": "op_900066c6c85209e53_fFrh",
+            "content": "<p>不良环境因素</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "纵向测量指标主要用来反映()的影响",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520b018_e0P2dn7Z1A15",
+        "type": 1,
+        "sort": 37,
+        "content": "<p>下列对婴幼儿头围和胸围叙述正确的是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c85209ffd_qCJ0"
+          ],
+          [
+            "op_900066c6c8520a049_uuE1"
+          ]
+        ],
+        "analysis": "<p>(1)头围和胸围是婴幼儿体格测量常用的横向测量指标。故D正确。(2)头围是指从双侧眉弓上缘经后脑勺枕骨粗降绕头一周的长度，表示头颅的围长，间接反映颅内容量的大小。胸围是指从两乳头线到后面两肩胛骨下角下缘绕胸一周的长度。(3)婴幼儿头围、胸围都是采用软尺测量，头围测量时婴幼儿可取坐位或仰卧位，胸围测量时婴幼儿取仰卧位。故排除A。(4)出生时胸围比头围小1~2cm。随着年龄的增长，胸廓的横径增长迅速，1岁左右胸围与头围大致相等12~21月时胸围超过头围。胸围赶上头围的时间与婴幼儿营养状况有密切的关系。故C正确，BE错误。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520b018_e0P2dn7Z1A15",
+            "id": "op_900066c6c85209f62_vXIX",
+            "content": "<p>测量时均可取坐位或仰卧位</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b018_e0P2dn7Z1A15",
+            "id": "op_900066c6c85209fb1_yxOk",
+            "content": "<p>出生时头围比胸围小1~2cm</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b018_e0P2dn7Z1A15",
+            "id": "op_900066c6c85209ffd_qCJ0",
+            "content": "<p>1岁左右头围与胸围大致相等</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b018_e0P2dn7Z1A15",
+            "id": "op_900066c6c8520a049_uuE1",
+            "content": "<p>反映婴幼儿体格横向发育情况的指标</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520b018_e0P2dn7Z1A15",
+            "id": "op_900066c6c8520a097_308a",
+            "content": "<p>胸围赶上头围的时间与小儿营养无关</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "下列对婴幼儿头围和胸围叙述正确的是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520afd3_Uj6NGf6D1A16",
+        "type": 1,
+        "sort": 38,
+        "content": "<p>上臂肌肉前群主要有()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c8520a205_MmiG"
+          ],
+          [
+            "op_900066c6c8520a2f2_PD9r"
+          ],
+          [
+            "op_900066c6c8520a33e_mROv"
+          ]
+        ],
+        "analysis": "<p>上臂是指人上肢从肩关节到肘关节上菁肌肉分前群和后群，前群主要有肱二头肌、喙肱肌肱肌等。后群为肱三头肌。故选ADE.</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520afd3_Uj6NGf6D1A16",
+            "id": "op_900066c6c8520a205_MmiG",
+            "content": "<p>肱二头肌</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520afd3_Uj6NGf6D1A16",
+            "id": "op_900066c6c8520a253_RmuP",
+            "content": "<p>肱三头肌</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520afd3_Uj6NGf6D1A16",
+            "id": "op_900066c6c8520a2a0_EsJA",
+            "content": "<p>肱四头肌</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520afd3_Uj6NGf6D1A16",
+            "id": "op_900066c6c8520a2f2_PD9r",
+            "content": "<p>肱肌</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520afd3_Uj6NGf6D1A16",
+            "id": "op_900066c6c8520a33e_mROv",
+            "content": "<p>喙肱肌</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "上臂肌肉前群主要有()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520af8e_bfEhaNFN1A17",
+        "type": 1,
+        "sort": 39,
+        "content": "<p>测量皮褶厚度的意义包括()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c8520a4a5_9xZb"
+          ],
+          [
+            "op_900066c6c8520a59c_6Zhl"
+          ]
+        ],
+        "analysis": "<p>(1)皮褶厚度是衡量个体营养状况和肥胖程度的较好指标，主要表示皮下脂肪厚度，可间接评价人体肥胖与否。(2)皮褶厚度反映人体皮下脂肪含量，它与全身脂肪含量具有一定的线性关系，可以通过测量人体不同部位皮褶厚度推算全身的脂肪含量。(3)由于皮下脂肪厚度随不同部位、性别、年龄而异，通过测量不同部位的皮褶厚度，可以反映人体皮下脂肪的分布情况。故选BE。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520af8e_bfEhaNFN1A17",
+            "id": "op_900066c6c8520a453_sYIS",
+            "content": "<p>反映机体营养状况，与体重空切相关</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520af8e_bfEhaNFN1A17",
+            "id": "op_900066c6c8520a4a5_9xZb",
+            "content": "<p>是衡量肥胖程度较好的指标</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520af8e_bfEhaNFN1A17",
+            "id": "op_900066c6c8520a4f2_9Hhk",
+            "content": "<p>反映人体皮下脂肪含量，与全身脂肪含量无关</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520af8e_bfEhaNFN1A17",
+            "id": "op_900066c6c8520a543_cHqA",
+            "content": "<p>与人体皮下脂肪的分布无关</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520af8e_bfEhaNFN1A17",
+            "id": "op_900066c6c8520a59c_6Zhl",
+            "content": "<p>反映机体皮下脂肪的分布情况</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "测量皮褶厚度的意义包括()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520af49_FKGSTBV91A18",
+        "type": 1,
+        "sort": 40,
+        "content": "<p>影响尿液成分的因素包括()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c8520a73a_h86e"
+          ],
+          [
+            "op_900066c6c8520a789_Y0p1"
+          ],
+          [
+            "op_900066c6c8520a7d5_0Cbe"
+          ],
+          [
+            "op_900066c6c8520a82c_gfgP"
+          ]
+        ],
+        "analysis": "<p>很多营养素在人体的营养状况都可以通过尿液中的营养素及其代谢产物的含量来反映，因此，收集尿液进行检测是营养状况评价中的重要手段，可用于水溶性维生素负荷实验、肌酐测定、维生素和矿物质代谢实验、蛋白质代谢和骨代谢实验指标的测定等。尿液的主要成分是水、尿素及盐类等。这些化学物质的浓度受食物、饮水及一昼夜内的生理变化等影响而有很大差异。在不同时间内收集的尿液成分可能会有很大的不同。如饭后2~3h排出的尿液中糖、蛋白质及尿胆夏等的含量一般要比晨尿多:而晨尿因不受饮食的影响，其化学成分常常比较恒定。故选ABCD，</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520af49_FKGSTBV91A18",
+            "id": "op_900066c6c8520a73a_h86e",
+            "content": "<p>食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520af49_FKGSTBV91A18",
+            "id": "op_900066c6c8520a789_Y0p1",
+            "content": "<p>饮水</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520af49_FKGSTBV91A18",
+            "id": "op_900066c6c8520a7d5_0Cbe",
+            "content": "<p>时间</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520af49_FKGSTBV91A18",
+            "id": "op_900066c6c8520a82c_gfgP",
+            "content": "<p>疾病</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520af49_FKGSTBV91A18",
+            "id": "op_900066c6c8520a87c_tWQN",
+            "content": "<p>遗传</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "影响尿液成分的因素包括()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520aefc_K8ySrEp51A19",
+        "type": 1,
+        "sort": 41,
+        "content": "<p>尿液用于营养评价的意义在于()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c8520a9bb_2pDt"
+          ],
+          [
+            "op_900066c6c8520aa1c_Eimm"
+          ],
+          [
+            "op_900066c6c8520aa77_jwgL"
+          ],
+          [
+            "op_900066c6c8520aac7_PSD5"
+          ],
+          [
+            "op_900066c6c8520ab16_Rsl8"
+          ]
+        ],
+        "analysis": "<p>尿液用于营养评价的意义为:(1)用于测定人体蛋白质的需要量、氨基酸代谢实验及氢平衡试验。(2)用于测定水溶性维生素的负荷实验和研究水溶性维生素的需要量。(3)用于评价水溶性维生素和礁物质的代谢和需要量。(4)研究和评价某些药物、毒物等的代谢情况。故选ABCDE.</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520aefc_K8ySrEp51A19",
+            "id": "op_900066c6c8520a9bb_2pDt",
+            "content": "<p>用于测定人体蛋白质的需要量和氨基酸代谢实验</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520aefc_K8ySrEp51A19",
+            "id": "op_900066c6c8520aa1c_Eimm",
+            "content": "<p>用于测定水溶性维生素的耐受实验和研究水溶性维生素的需要量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520aefc_K8ySrEp51A19",
+            "id": "op_900066c6c8520aa77_jwgL",
+            "content": "<p>用于评价矿物质的代谢</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520aefc_K8ySrEp51A19",
+            "id": "op_900066c6c8520aac7_PSD5",
+            "content": "<p>用于评价机体水溶性维生素的营养状况</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520aefc_K8ySrEp51A19",
+            "id": "op_900066c6c8520ab16_Rsl8",
+            "content": "<p>用于研究人体矿物质的需要量</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "尿液用于营养评价的意义在于()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6c8520aead_eVZPq2hu1A20",
+        "type": 1,
+        "sort": 42,
+        "content": "<p>粪便用于营养学研究的意义在于()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6c8520ac30_ErUp"
+          ],
+          [
+            "op_900066c6c8520ac87_Wokq"
+          ],
+          [
+            "op_900066c6c8520acd7_f3cq"
+          ],
+          [
+            "op_900066c6c8520ad32_cn3t"
+          ],
+          [
+            "op_900066c6c8520ad8d_sKUB"
+          ]
+        ],
+        "analysis": "<p>粪便用于营养学研究的意义:(1)用于测定人体蛋白质的需要量(氨平衡法)。(2)用于评价食物蛋白质的营养价值(氨平衡法)。(3)用于研究人体矿物质(如钙、铁、锌等)的需要量。(4)用于评价食物中矿物质的吸收率以及影响矿物元素吸收的因素。(5)用于监测体内矿物质随粪便的排泄情况。故选ABCDE.</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6c8520aead_eVZPq2hu1A20",
+            "id": "op_900066c6c8520ac30_ErUp",
+            "content": "<p>用于测定人体蛋白质的需要量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520aead_eVZPq2hu1A20",
+            "id": "op_900066c6c8520ac87_Wokq",
+            "content": "<p>用于评价食物蛋白质的营养价值</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520aead_eVZPq2hu1A20",
+            "id": "op_900066c6c8520acd7_f3cq",
+            "content": "<p>用于研究人体矿物质的需要量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520aead_eVZPq2hu1A20",
+            "id": "op_900066c6c8520ad32_cn3t",
+            "content": "<p>用于监测体内矿物质随粪便排泄情况</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6c8520aead_eVZPq2hu1A20",
+            "id": "op_900066c6c8520ad8d_sKUB",
+            "content": "<p>用于评价食物中矿物质的吸收率以及影响矿物元素吸收的因素</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "粪便用于营养学研究的意义在于()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      }
+    ]
+  }
+}

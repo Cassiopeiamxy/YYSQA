@@ -1,0 +1,1672 @@
+{
+  "code": 0,
+  "msg": "success",
+  "data": {
+    "question_list": [
+      {
+        "id": "qs_67d3865775482_j07WLZhj0A2",
+        "type": 0,
+        "sort": 1,
+        "content": "<p>定期居民营养与健康监测，膳食调查是重要内容。回答下列问题：得到住户食用油及调味品摄入量可选的膳食调查方法是什么（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3865772e0b_zeuW"
+          ]
+        ],
+        "analysis": "<p>传统的24h回顾法中包括调味品的摄入量统计。但由于对调味品的回顾误差较大，我国于 1992 年进行第三次全国营养调查时对24h回顾法进行了改进，调味品的资料采用了称重法获得的调味品的数据，即采用称重法修正的 24h 回顾法。故选 A.</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3865775482_j07WLZhj0A2",
+            "id": "op_900067d3865772e0b_zeuW",
+            "content": "<p>称重记账法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865775482_j07WLZhj0A2",
+            "id": "op_900067d3865772e53_omr2",
+            "content": "<p>膳食史调查法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865775482_j07WLZhj0A2",
+            "id": "op_900067d3865772e99_J1wA",
+            "content": "<p>食物频率法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865775482_j07WLZhj0A2",
+            "id": "op_900067d3865772edd_KnXg",
+            "content": "<p>24小时回顾法</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[]",
+        "describ": "定期居民营养与健康监测，膳食调查是重要内容。回答下列问题：得到住户食用油及调味品摄入量可选的膳食调查方法是什么（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3865775443_1ILT854E0A3",
+        "type": 0,
+        "sort": 2,
+        "content": "<p>定期居民营养与健康监测，膳食调查是重要内容。回答下列问题：食物碳水化合物、蛋白质、脂肪能量折算系数为（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3865772fa1_YnUy"
+          ]
+        ],
+        "analysis": "<p>膳食中蛋白质、脂肪、碳水化合物的产热系数即能量折算系数分别为4kcal/g、 9kcal/g、 4kcal/g。故选 A.</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3865775443_1ILT854E0A3",
+            "id": "op_900067d3865772fa1_YnUy",
+            "content": "<p>4、4、9</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865775443_1ILT854E0A3",
+            "id": "op_900067d3865772fe8_J5Mc",
+            "content": "<p>4、9、4</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865775443_1ILT854E0A3",
+            "id": "op_900067d386577302c_wEi8",
+            "content": "<p>4、9、9</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865775443_1ILT854E0A3",
+            "id": "op_900067d386577306f_cbaf",
+            "content": "<p>4、4、6</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[]",
+        "describ": "定期居民营养与健康监测，膳食调查是重要内容。回答下列问题：食物碳水化合物、蛋白质、脂肪能量折算系数为（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3865775403_HQcu6LKa0A4",
+        "type": 0,
+        "sort": 3,
+        "content": "<p>临近退休餐厅服务员设计一日金谱，身高175cm，体重72kg。回答下列问题：据此男职业特点及下表提供信息，他身体活动水平等级及食谱中每日能量摄入量应选择（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d38657731ae_p7Gw"
+          ]
+        ],
+        "analysis": "<p>服务员是轻体力劳动，退休年龄一般为 60 岁。根据题目表格对应选就可以。本题的表格是《中国居民膳食营养素参考摄入量》（2013 版）旧版的数据，而新版数据参考 2023 版居民膳食营养素参考摄入量，已更新为 1950kcal。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3865775403_HQcu6LKa0A4",
+            "id": "op_900067d3865773126_d7qB",
+            "content": "<p>中体力2450kcal</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865775403_HQcu6LKa0A4",
+            "id": "op_900067d3865773169_5x3k",
+            "content": "<p>轻体力2050kcal</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865775403_HQcu6LKa0A4",
+            "id": "op_900067d38657731ae_p7Gw",
+            "content": "<p>轻体力2100kcal</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865775403_HQcu6LKa0A4",
+            "id": "op_900067d38657731f2_Fowx",
+            "content": "<p>中体力2600kcal</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[]",
+        "describ": "临近退休餐厅服务员设计一日金谱，身高175cm，体重72kg。回答下列问题：据此男职业特点及下表提供信息，他身体活动水平等级及食谱中每日能量摄入量应选择（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d38657753c3_lvWCLANX0A5",
+        "type": 0,
+        "sort": 4,
+        "content": "<p>临近退休餐厅服务员设计一日金谱，身高175cm，体重72kg。回答下列问题：营养师为其制作一日食谱如下表，如不增加能量，调整金谱，你建议（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d386577333a_nQGF"
+          ]
+        ],
+        "analysis": "<p>鸡蛋55g相当于一个鸡蛋，不需要去掉，油25g也比较适量，不要减少或增加，动物性食物需要120~200g，而题目只有动物性食物只有鸡蛋55g和猪肉40g，不够，可以增加瘦肉和禽肉鱼肉等。<br/>【膳食宝塔2022版数据：谷类200~300克（全谷物和杂豆50~150克）、薯类50~100克、蔬菜类300~500克、水果类200~350克、动物性食物120~200克（每周至少2次水产品、每天一个鸡蛋）；奶及奶制品300~500克；大豆及坚果类25~35克；盐&lt;5克、油25~30克；】</p>",
+        "option": [
+          {
+            "question_id": "qs_67d38657753c3_lvWCLANX0A5",
+            "id": "op_900067d38657732af_TIRD",
+            "content": "<p>减少食用油</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38657753c3_lvWCLANX0A5",
+            "id": "op_900067d38657732f6_WYaJ",
+            "content": "<p>增加食用油</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38657753c3_lvWCLANX0A5",
+            "id": "op_900067d386577333a_nQGF",
+            "content": "<p>增加瘦肉</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38657753c3_lvWCLANX0A5",
+            "id": "op_900067d386577337d_SQcX",
+            "content": "<p>去掉鸡蛋</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[]",
+        "describ": "临近退休餐厅服务员设计一日金谱，身高175cm，体重72kg。回答下列问题：营养师为其制作一日食谱如下表，如不增加能量，调整金谱，你建议（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3865775383_Skh3lQgU0A6",
+        "type": 0,
+        "sort": 5,
+        "content": "<p>临近退休餐厅服务员设计一日金谱，身高175cm，体重72kg。回答下列问题：按照膳食指南食物多样建议摄入的主要食物品类数，这份食谱涉及食物的总类是（）种，是否满足多样性的原则（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3865773514_i2yp"
+          ]
+        ],
+        "analysis": "<p>本题除了调味料有9种食物，种类不足12种。《中国居民膳食指南》推荐平均每天摄入 12 种以上食物每周 25 种以上，合理搭配。其中谷类、薯类、杂豆类每天 3 种以上，每周 5 种以上: 蔬菜、水果类每天 4 种以上，每周10 种以上:畜、禽、鱼、蛋类每天 3 种以上，每周 5 种以上: 奶、大豆、坚果类每天 2 种以上，每周 5 种以上: 烹调油和调味品不计算在内。故选 D。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3865775383_Skh3lQgU0A6",
+            "id": "op_900067d3865773445_LdHo",
+            "content": "<p>9种，满足</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865775383_Skh3lQgU0A6",
+            "id": "op_900067d386577348c_47Wx",
+            "content": "<p>12种，未满足</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865775383_Skh3lQgU0A6",
+            "id": "op_900067d38657734d0_J5Oe",
+            "content": "<p>12种，满足</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865775383_Skh3lQgU0A6",
+            "id": "op_900067d3865773514_i2yp",
+            "content": "<p>9种，未满足</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[]",
+        "describ": "临近退休餐厅服务员设计一日金谱，身高175cm，体重72kg。回答下列问题：按照膳食指南食物多样建议摄入的主要食物品类数，这份食谱涉及食物的总类是（）种，是否满足多样性的原则（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3865775343_mAsPrLUj0A7",
+        "type": 0,
+        "sort": 6,
+        "content": "<p>社区卫生服务中心拟对居民进行最新版指南宣传教育。回答下列问题：“一般人群膳食指南”适用人群（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d38657735e1_SNMi"
+          ]
+        ],
+        "analysis": "<p>《平衡膳食宝塔》建议的每人每日各类食物适宜摄入量适用于 2 岁以上人群。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3865775343_mAsPrLUj0A7",
+            "id": "op_900067d38657735e1_SNMi",
+            "content": "<p>2岁以上健庭人群</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865775343_mAsPrLUj0A7",
+            "id": "op_900067d386577362c_NvFp",
+            "content": "<p>所有人群</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865775343_mAsPrLUj0A7",
+            "id": "op_900067d3865773670_EC5h",
+            "content": "<p>6岁以上</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865775343_mAsPrLUj0A7",
+            "id": "op_900067d38657736b7_cn9s",
+            "content": "<p>成人</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[]",
+        "describ": "社区卫生服务中心拟对居民进行最新版指南宣传教育。回答下列问题：“一般人群膳食指南”适用人群（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3865775302_pt4KXDpu0A8",
+        "type": 0,
+        "sort": 7,
+        "content": "<p>65岁老年男性，多发骨痛，进行性加重行走困难，骨痛活动受限，身高矮5cm，日照不足，乳糖不耐不喝牛奶，血钙、血磷偏低，25-（0H）D3&lt;20hmol/L。回答下列问题：可能患有什么营养缺乏症（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d386577381e_tNhe"
+          ]
+        ],
+        "analysis": "<p>根据题干信息，（1）多发骨痛，骨痛活动受限，身高变矮。（2）食物/营养史：长期富含维生素 D 或钙的食物摄入不足；食物选择不当和/或不良的膳食行为。（3）实验室及其他检查：①低血钙、低血磷、维生素 D：25-（OH） D3&lt;20 mmol/L；②血清碱性磷酸酶活性升高； 是典型的骨软化症状。故选 C。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3865775302_pt4KXDpu0A8",
+            "id": "op_900067d3865773794_dgcW",
+            "content": "<p>骨折</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865775302_pt4KXDpu0A8",
+            "id": "op_900067d38657737da_khHA",
+            "content": "<p>骨关节炎</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865775302_pt4KXDpu0A8",
+            "id": "op_900067d386577381e_tNhe",
+            "content": "<p>骨软化病</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865775302_pt4KXDpu0A8",
+            "id": "op_900067d3865773861_ntSy",
+            "content": "<p>肌无力</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[]",
+        "describ": "65岁老年男性，多发骨痛，进行性加重行走困难，骨痛活动受限，身高矮5cm，日照不足，乳糖不耐不喝牛奶，血钙、血磷偏低，25-（0H）D3&lt;20hmol/L。回答下列问题：可能患有什么营养缺乏症（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d38657752c1_gPhnkpYr0A9",
+        "type": 0,
+        "sort": 8,
+        "content": "<p>65岁老年男性，多发骨痛，进行性加重行走困难，骨痛活动受限，身高矮5cm，日照不足，乳糖不耐不喝牛奶，血钙、血磷偏低，25-（0H）D3&lt;20hmol/L。回答下列问题：可能缺乏哪种维生素（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d386577391f_j5IV"
+          ]
+        ],
+        "analysis": "<p>根据以上症状分析该老人患有骨软化病，为维生素 D 缺乏。【注意：缺乏维生素D，成年人是骨软化病、婴幼儿时期是佝偻病】</p>",
+        "option": [
+          {
+            "question_id": "qs_67d38657752c1_gPhnkpYr0A9",
+            "id": "op_900067d386577391f_j5IV",
+            "content": "<p>维生素D</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38657752c1_gPhnkpYr0A9",
+            "id": "op_900067d3865773938_gxz3",
+            "content": "<p>维生素A</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38657752c1_gPhnkpYr0A9",
+            "id": "op_900067d386577397e_xf6y",
+            "content": "<p>维生素B</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38657752c1_gPhnkpYr0A9",
+            "id": "op_900067d38657739c1_n7qZ",
+            "content": "<p>维生素C</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[]",
+        "describ": "65岁老年男性，多发骨痛，进行性加重行走困难，骨痛活动受限，身高矮5cm，日照不足，乳糖不耐不喝牛奶，血钙、血磷偏低，25-（0H）D3&lt;20hmol/L。回答下列问题：可能缺乏哪种维生素（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d386577527b_40miHHY90A10",
+        "type": 0,
+        "sort": 9,
+        "content": "<p>65岁老年男性，多发骨痛，进行性加重行走困难，骨痛活动受限，身高矮5cm，日照不足，乳糖不耐不喝牛奶，血钙、血磷偏低，25-（0H）D3&lt;20hmol/I。需补充哪种矿物质（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3865773b05_G6wf"
+          ]
+        ],
+        "analysis": "<p>骨软化病主要表现为骨质软化，骨样组织增生，骨骼变形，病因多为维生素D和钙、磷缺乏。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d386577527b_40miHHY90A10",
+            "id": "op_900067d3865773a79_3hni",
+            "content": "<p>铁</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d386577527b_40miHHY90A10",
+            "id": "op_900067d3865773ac0_2FRM",
+            "content": "<p>锌</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d386577527b_40miHHY90A10",
+            "id": "op_900067d3865773b05_G6wf",
+            "content": "<p>钙</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d386577527b_40miHHY90A10",
+            "id": "op_900067d3865773b47_4VlO",
+            "content": "<p>镁</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[]",
+        "describ": "65岁老年男性，多发骨痛，进行性加重行走困难，骨痛活动受限，身高矮5cm，日照不足，乳糖不耐不喝牛奶，血钙、血磷偏低，25-（0H）D3&lt;20hmol/I。需补充哪种矿物质（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3865772c15_fGduCZmc1A2",
+        "type": 1,
+        "sort": 10,
+        "content": "<p>定期居民营养与健康监测，膳食调查是重要内容。回答下列问题：记账法技术点包括（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3865770d0d_qyK0"
+          ],
+          [
+            "op_900067d3865770d63_yzuQ"
+          ],
+          [
+            "op_900067d3865770dab_Vavp"
+          ],
+          [
+            "op_900067d3865770df3_yGos"
+          ]
+        ],
+        "analysis": "<p>（1）记账法中注意要称量各种食物的可食部。如果调查的某种食物大市品重（毛重），计算食物营养成分应按市品计算。根据需要也可以按《食物成分表》中各种食物可食的百分比转换成可食部数量。在开始调查前结存食物的种类和数量、每日购入食物数量和种类、调查期间废弃食物的种类和数量、调查结束时剩余食物的种类和数量、实际总消费量。（2）对进餐人数应统计准确并要求按年龄、性别和工种、生理状态等分别登记。（3）如果被调查单位人员的劳动强度、性别、年龄等组成不同，不能以人群的平均值作为每人每日营养素摄入水平，必须用混合系数的折算方法算出“标准人”的每人每日营养素摄入量，再做比较与评价。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3865772c15_fGduCZmc1A2",
+            "id": "op_900067d3865770d0d_qyK0",
+            "content": "<p>记录食物消耗量，称量可食部</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865772c15_fGduCZmc1A2",
+            "id": "op_900067d3865770d63_yzuQ",
+            "content": "<p>计算每种食物实际消费量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865772c15_fGduCZmc1A2",
+            "id": "op_900067d3865770dab_Vavp",
+            "content": "<p>人均每日食物摄入量=实际消费量/总人日数</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865772c15_fGduCZmc1A2",
+            "id": "op_900067d3865770df3_yGos",
+            "content": "<p>登记进餐人员（人数、性别、年龄、劳动强度、生理状态，计算总人日数）</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "定期居民营养与健康监测，膳食调查是重要内容。回答下列问题：记账法技术点包括（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3865772bd6_HX1lMY111A3",
+        "type": 1,
+        "sort": 11,
+        "content": "<p>定期居民营养与健康监测，膳食调查是重要内容。回答下列问题：在记录食物消耗量时，不正确的描述是（)</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3865770fb4_gpjW"
+          ],
+          [
+            "op_900067d3865770ffb_df7E"
+          ]
+        ],
+        "analysis": "<p>称重记账法中注意要称量各种食物的可食部。如果调查的某种食物大市品重（毛重），计算食物营养成分应按市品计算。根据需要也可以按《食物成分表》中各种食物可食的百分比转换成可食部数量。D正确，A不正确。<br/>食物消费量的记录：开始调查前称量家里结存的食物，然后详细记录每日购入的各种食物量和每日废弃的各种食物量，在调查周期结束后要称量剩余的食物量。然后将每种食物的最初结存或库存量，加上每日购入量，减去每种食物的废气量和最后剩余量，即为调查阶段所摄入的该种食物重量。公式为：每种食物实际消费量=结存量+购进食物总量-废弃总量-剩余总量。C正确，B不正确。故选CD.</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3865772bd6_HX1lMY111A3",
+            "id": "op_900067d3865770f1f_3e5d",
+            "content": "<p>消耗量包括食物库存量、购入食物量、废弃食物量和剩余食物量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865772bd6_HX1lMY111A3",
+            "id": "op_900067d3865770f6b_LFIs",
+            "content": "<p>实消费量=食物结存+购进食总量-废弃食物总量+剩于食物总量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865772bd6_HX1lMY111A3",
+            "id": "op_900067d3865770fb4_gpjW",
+            "content": "<p>实消费量=(食物结存+购进食物量）-(废弃食物总量+剩余食物总量）</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865772bd6_HX1lMY111A3",
+            "id": "op_900067d3865770ffb_df7E",
+            "content": "<p>消耗量包括食物可食部库存量、可食部购入量、可食部废弃量和可食部剩余</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "定期居民营养与健康监测，膳食调查是重要内容。回答下列问题：在记录食物消耗量时，不正确的描述是（)",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3865772b95_L0dPwmeR1A4",
+        "type": 1,
+        "sort": 12,
+        "content": "<p>定期居民营养与健康监测，膳食调查是重要内容。回答下列问题：食物能量数值可通过哪两种方法获得（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d38657710db_aKii"
+          ],
+          [
+            "op_900067d38657711aa_BwtH"
+          ]
+        ],
+        "analysis": "<p>食物能量的数值可以通过两种方法获得，（1）直接测定法。食物在体外完全氧化反应（燃烧）所释放出的能量，这种能量变化值一般使用弹式量热计测定。（2）能量计算法。能量是由各供能营养素（蛋白质、脂肪、碳水化合物、酒精）的量乘以相应的能量折算系数，再求和而得。故选 AD.</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3865772b95_L0dPwmeR1A4",
+            "id": "op_900067d38657710db_aKii",
+            "content": "<p>直接测定法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865772b95_L0dPwmeR1A4",
+            "id": "op_900067d3865771123_9UPE",
+            "content": "<p>食物燃烧</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865772b95_L0dPwmeR1A4",
+            "id": "op_900067d3865771167_guZH",
+            "content": "<p>能量比较</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865772b95_L0dPwmeR1A4",
+            "id": "op_900067d38657711aa_BwtH",
+            "content": "<p>能量计算</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "定期居民营养与健康监测，膳食调查是重要内容。回答下列问题：食物能量数值可通过哪两种方法获得（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3865772b55_Zrv9QTF81A5",
+        "type": 1,
+        "sort": 13,
+        "content": "<p>某小学进行体质监测，发现30.2%的孩子超重肥胖，学校拟与肥胖儿童家长进行家校联合体重管理。回答下列问题:超重肥胖生还应进行哪些检查（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3865771280_CaNM"
+          ],
+          [
+            "op_900067d38657712c7_tjya"
+          ],
+          [
+            "op_900067d386577130c_NCDa"
+          ],
+          [
+            "op_900067d3865771350_SoBS"
+          ]
+        ],
+        "analysis": "<p>超重或肥胖人群的体检及辅助检查包括：（1）人体测量：①必选项目：身高、体重、腰围、臀围。②可选项目：胸围、颈围、上臂围、下臂围、大腿围、小腿围、皮褶厚度。（2）人体成分检测：主要包括体脂率、体脂肪量、内脏脂肪、肌肉量、基础代谢等。（3）实验室及仪器检查：血压、血糖（空腹及餐后）、糖化血红蛋白、血脂、肝脏超及肝功能检查、血尿酸指标等，必要时进行肥胖相关基因、维生素、微量元素、脂肪酸(ω-6/ω-3)）比例及炎性因子、肠道菌群测定。故选 ABCD。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3865772b55_Zrv9QTF81A5",
+            "id": "op_900067d3865771280_CaNM",
+            "content": "<p>血尿酸</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865772b55_Zrv9QTF81A5",
+            "id": "op_900067d38657712c7_tjya",
+            "content": "<p>血糖</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865772b55_Zrv9QTF81A5",
+            "id": "op_900067d386577130c_NCDa",
+            "content": "<p>血压</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865772b55_Zrv9QTF81A5",
+            "id": "op_900067d3865771350_SoBS",
+            "content": "<p>血脂</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "某小学进行体质监测，发现30.2%的孩子超重肥胖，学校拟与肥胖儿童家长进行家校联合体重管理。回答下列问题:超重肥胖生还应进行哪些检查（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3865772b16_8s9kfPdg1A6",
+        "type": 1,
+        "sort": 14,
+        "content": "<p>某小学进行体质监测，发现30.2%的孩子超重肥胖，学校拟与肥胖儿童家长进行家校联合体重管理。回答下列问题:学校应了解超重肥胖学生用些信息（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d386577141d_F38j"
+          ],
+          [
+            "op_900067d3865771464_NaCX"
+          ],
+          [
+            "op_900067d38657714a8_SngX"
+          ],
+          [
+            "op_900067d38657714ec_oa9g"
+          ]
+        ],
+        "analysis": "<p>在进行家校联合体重管理时，学校应了解超重肥胖学生的以下信息：身体测量数据：这包括身高、体重、体重指数（BMI）等，生活习惯：包括学生的饮食习惯（如三餐是否规律、是否偏好高热量食物、是否经常摄入零食等）、运动习惯（如每周的运动频率、运动时间、运动类型等）、作息习惯（如是否经常熬夜、是否保证充足的睡眠等），家族病史、心理状态、社交环境、健康状况以及营养知识水平。故选 ABCD。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3865772b16_8s9kfPdg1A6",
+            "id": "op_900067d386577141d_F38j",
+            "content": "<p>营养知识等水平</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865772b16_8s9kfPdg1A6",
+            "id": "op_900067d3865771464_NaCX",
+            "content": "<p>睡眠</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865772b16_8s9kfPdg1A6",
+            "id": "op_900067d38657714a8_SngX",
+            "content": "<p>饮食行为</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865772b16_8s9kfPdg1A6",
+            "id": "op_900067d38657714ec_oa9g",
+            "content": "<p>身体活动</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "某小学进行体质监测，发现30.2%的孩子超重肥胖，学校拟与肥胖儿童家长进行家校联合体重管理。回答下列问题:学校应了解超重肥胖学生用些信息（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3865772ad7_E9jJPeWG1A7",
+        "type": 1,
+        "sort": 15,
+        "content": "<p>某小学进行体质监测，发现30.2%的孩子超重肥胖，学校拟与肥胖儿童家长进行家校联合体重管理。回答下列问题:学校应了解其家庭哪些信息（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d38657715b6_YjnT"
+          ],
+          [
+            "op_900067d38657715fe_GTK0"
+          ],
+          [
+            "op_900067d386577164c_sXj3"
+          ],
+          [
+            "op_900067d3865771690_m2wE"
+          ]
+        ],
+        "analysis": "<p>在进行家校联合体重管理时，以下是一些学校应该了解的家庭信息：(1)家庭饮食习惯：了解家庭日常的饮食结构和习惯，包括主食、蔬菜、水果、肉类等的摄入量，以及是否有高糖、高脂肪、高盐等不健康的饮食习惯。（2）家庭运动习惯：了解家庭成员的运动习惯和参与度，包括家长是否经常参与运动，以及家庭是否有固定的运动时间和运动方式。（3）家长受教育水平以及对肥胖问题的认识和态度：了解家长对孩子肥胖问题的重视程度、对肥胖原因的理解以及对体重管理的态度，以便更好地与家长沟通和合作。（4）家庭经济状况：了解家庭的经济状况，以便在提供体重管理建议时考虑到家庭经济承受能力和可行性。（5）家庭支持情况：了解家长在孩子体重管理过程中的支持程度，包括是否愿意配合学校的体重管理计划，以及是否能够给予孩子足够的鼓励和支持。故选 ABCD。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3865772ad7_E9jJPeWG1A7",
+            "id": "op_900067d38657715b6_YjnT",
+            "content": "<p>家庭提供的食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865772ad7_E9jJPeWG1A7",
+            "id": "op_900067d38657715fe_GTK0",
+            "content": "<p>家长受教育水平</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865772ad7_E9jJPeWG1A7",
+            "id": "op_900067d386577164c_sXj3",
+            "content": "<p>家庭养育模式</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865772ad7_E9jJPeWG1A7",
+            "id": "op_900067d3865771690_m2wE",
+            "content": "<p>家长生活行为方式</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "某小学进行体质监测，发现30.2%的孩子超重肥胖，学校拟与肥胖儿童家长进行家校联合体重管理。回答下列问题:学校应了解其家庭哪些信息（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3865772a98_z61x86LH1A8",
+        "type": 1,
+        "sort": 16,
+        "content": "<p>某小学进行体质监测，发现30.2%的孩子超重肥胖，学校拟与肥胖儿童家长进行家校联合体重管理。回答下列问题:对超肥儿童适宜身体活动建议（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3865771767_bXXx"
+          ],
+          [
+            "op_900067d38657717af_D8a4"
+          ],
+          [
+            "op_900067d38657717f3_7K7R"
+          ]
+        ],
+        "analysis": "<p>儿童青少年运动处方推荐：（1）有氧运动：运动频率：每天；运动强度：大部分应该式中等至较大强度，包括每周至少 3 天较大强度运动；运动时间：每天≥60 分钟；（2）肌肉力量运动：运动频率：每周≥3 天，运动强度：大部分应该是中等-较大强度的抗阻运动，运动时间：作为每天运动 60 分钟或更多运动的一部分；（3）骨骼负重运动：运动频率：每周≥3 天，运动强度：大部分应该是中等-较大强度的抗阻运动，运动时间：作为每天运动60 分钟或更多运动的一部分；需要注意的是，超重肥胖或者身体活动不足的儿童青少年应该以中等强度活动开始，适应后逐渐增加运动频率和时间以达到每天 60 分钟目标。故选ABC。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3865772a98_z61x86LH1A8",
+            "id": "op_900067d3865771767_bXXx",
+            "content": "<p>循序渐进</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865772a98_z61x86LH1A8",
+            "id": "op_900067d38657717af_D8a4",
+            "content": "<p>每日中高强度活动60分钟</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865772a98_z61x86LH1A8",
+            "id": "op_900067d38657717f3_7K7R",
+            "content": "<p>动则有益</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865772a98_z61x86LH1A8",
+            "id": "op_900067d3865771837_aZUF",
+            "content": "<p>尽量减少有氧运动</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "某小学进行体质监测，发现30.2%的孩子超重肥胖，学校拟与肥胖儿童家长进行家校联合体重管理。回答下列问题:对超肥儿童适宜身体活动建议（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3865772a59_1EYo3B4e1A9",
+        "type": 1,
+        "sort": 17,
+        "content": "<p>某小学进行体质监测，发现30.2%的孩子超重肥胖，学校拟与肥胖儿童家长进行家校联合体重管理。回答下列问题:适用超重肥胖儿童膳食式（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3865771992_z0dC"
+          ],
+          [
+            "op_900067d38657719d6_wZsj"
+          ]
+        ],
+        "analysis": "<p>超重和肥胖者应该减少总能量的摄入，遵循限能量平衡膳食或低能量平衡膳食的原则，减少高糖和高脂食物摄入，增加高膳食纤维食物摄入。常见体重控制膳食方法有限制能量平衡膳食、低能量平衡膳食、轻断食/间歇式断食模式、高蛋白膳食、代餐；对于年龄很小或者刚刚发生的轻中度肥胖儿童，考虑到生长发育，可按不太严格的饮食调整方案进行治疗，并不绝对限制能量摄入。但对于中重度肥胖儿童，其摄食量就应予以适当限制。故选 CD。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3865772a59_1EYo3B4e1A9",
+            "id": "op_900067d3865771905_Z2m0",
+            "content": "<p>极低能量膳食</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865772a59_1EYo3B4e1A9",
+            "id": "op_900067d386577194d_4Rq1",
+            "content": "<p>低碳水化合物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865772a59_1EYo3B4e1A9",
+            "id": "op_900067d3865771992_z0dC",
+            "content": "<p>低血糖指数膳食</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865772a59_1EYo3B4e1A9",
+            "id": "op_900067d38657719d6_wZsj",
+            "content": "<p>限制能量膳食</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "某小学进行体质监测，发现30.2%的孩子超重肥胖，学校拟与肥胖儿童家长进行家校联合体重管理。回答下列问题:适用超重肥胖儿童膳食式（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3865772a19_wQLtEvGv1A10",
+        "type": 1,
+        "sort": 18,
+        "content": "<p>临近退休餐厅服务员设计一日金谱，身高175cm，体重72kg。回答下列问题：编制食谱前，还需询问哪些信息（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3865771aa9_SDlh"
+          ],
+          [
+            "op_900067d3865771af2_dHbw"
+          ],
+          [
+            "op_900067d3865771b37_TcUL"
+          ],
+          [
+            "op_900067d3865771b7b_KeOO"
+          ]
+        ],
+        "analysis": "<p>在编制食谱前，我们需要充分了解对方的一些信息：1）基本信息：包括年龄、性别、身高、体重，日常活动强度、是否经常运动以及家庭经济情况等；2）健康状况：询问顾客是否有特殊疾病、过敏史或者身体不适症状，如高血压、糖尿病、乳糖不耐受等，以避免在食谱中使用对顾客不适的食物或营养素；3）另外还需要了解对方的宗教信仰，比如是否是回民等，以免造成不必要的麻烦。故选 ABCD.</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3865772a19_wQLtEvGv1A10",
+            "id": "op_900067d3865771aa9_SDlh",
+            "content": "<p>家庭经济情况</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865772a19_wQLtEvGv1A10",
+            "id": "op_900067d3865771af2_dHbw",
+            "content": "<p>民族或信仰</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865772a19_wQLtEvGv1A10",
+            "id": "op_900067d3865771b37_TcUL",
+            "content": "<p>健康状况</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865772a19_wQLtEvGv1A10",
+            "id": "op_900067d3865771b7b_KeOO",
+            "content": "<p>身体活动水平</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "临近退休餐厅服务员设计一日金谱，身高175cm，体重72kg。回答下列问题：编制食谱前，还需询问哪些信息（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d38657729d9_sInergId1A11",
+        "type": 1,
+        "sort": 19,
+        "content": "<p>临近退休餐厅服务员设计一日金谱，身高175cm，体重72kg。回答下列问题：优化此食谱下列说法正确的是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3865771c45_56hx"
+          ],
+          [
+            "op_900067d3865771c8d_ralT"
+          ],
+          [
+            "op_900067d3865771cd1_rYiv"
+          ],
+          [
+            "op_900067d3865771d17_nk0a"
+          ]
+        ],
+        "analysis": "<p>本题碳水化合物缺少全谷物和薯类、二米饭是荞麦米和小米或稷子米混煮而成，增加了杂粮是合适的，水果200-350g符合膳食宝塔数据，而畜禽肉偏少缺少优质蛋白，需要增加，所以选择ABCD。<br/>【膳食宝塔2022版数据：谷类200~300克（全谷物和杂豆50~150克）、薯类50~100克、蔬菜类300~500克、水果类200~350克、动物性食物120~200克（每周至少2次水产品、每天一个鸡蛋）；奶及奶制品300~500克；大豆及坚果类25~35克；盐&lt;5克、油25~30克；】；</p>",
+        "option": [
+          {
+            "question_id": "qs_67d38657729d9_sInergId1A11",
+            "id": "op_900067d3865771c45_56hx",
+            "content": "<p>增加全谷和薯类</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38657729d9_sInergId1A11",
+            "id": "op_900067d3865771c8d_ralT",
+            "content": "<p>主食采用二米饭</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38657729d9_sInergId1A11",
+            "id": "op_900067d3865771cd1_rYiv",
+            "content": "<p>水果每天200-350克</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38657729d9_sInergId1A11",
+            "id": "op_900067d3865771d17_nk0a",
+            "content": "<p>适量增加优质蛋白质摄入</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "临近退休餐厅服务员设计一日金谱，身高175cm，体重72kg。回答下列问题：优化此食谱下列说法正确的是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3865772999_Smxt2vPE1A12",
+        "type": 1,
+        "sort": 20,
+        "content": "<p>社区卫生服务中心拟对居民进行最新版指南宣传教育。回答下列问题：可要取的营养教育方式包括（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3865771de8_EdEv"
+          ],
+          [
+            "op_900067d3865771e3a_3MwH"
+          ],
+          [
+            "op_900067d3865771e81_acVo"
+          ],
+          [
+            "op_900067d3865771ec5_qVIG"
+          ]
+        ],
+        "analysis": "<p>ABC属于人际传播，D属于大众传播，都是营养教育的方式。_x000b_【记忆口诀：小个子座培】人际传播：讲座、小组活动、个别劝导、培训、咨询<br/>人际传播是营养教育最基本和最重要的途径之一。人际传播活动的成功与否是一项营养教育活动能否取得成功的关键。营养教育中常用的人际传播形式包括：（1）讲座。讲座是开展营养教育工作常用的一种传播方式，属公众传播范畴，是传播者根据受众的某种需要，针对某一专题有组织、有准备地面对目标人群进行的营养教育活动。其优点是受众面积大，信息传递直接、迅速，通过口头传播，影响人们的观念，激发人们的思想，从而形成一种严格的思维。缺点是此种方法的传播受众通常较被动，缺乏充分反馈，传播内容不易留存。（2）小组活动。小组活动是以目标人群组成的小组为单位开展营养教育活动，如班组活动、妈妈学习班等。小组活动属于小群体传播范畴，由于受教育对象置身于群体中，受群体意识、群体规范、群体压力、群体支持的影响，而更容易摒弃旧观念，接受新观念，发生知、信、行的改变。（3）个别劝导。针对某一个干预对象的特殊不健康行为和具体情况向其传授健康知识，教授保健技能，启迪其健康信念，说服其改变态度和行为。这是行为干预的主要手段。（4）培训。针对干预对象的需求进行培训。这种培训是培训者和受训者面对面进行的，交流充分、反馈及时，培训者可以运用讲解、演示等方法逐步使受训者理解和掌握健康保健技能。这种培训不同于一般的知识培训，具有针对性、目标明确、现学现用的特点。这种方式在健康教育活动中是不可缺少的，也是促进受训者建立健康行为的重要环节。（5）咨询。从传播的角度讲，面对面的咨询活动是一种典型的人际交流。常见形式有门诊咨询，随访咨询、电话咨询、书信咨询、媒介公众咨询等。这种方式简便易行、机动灵活、比较亲切、针对性强。故选ABCD。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3865772999_Smxt2vPE1A12",
+            "id": "op_900067d3865771de8_EdEv",
+            "content": "<p>小组活动</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865772999_Smxt2vPE1A12",
+            "id": "op_900067d3865771e3a_3MwH",
+            "content": "<p>营养咨询</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865772999_Smxt2vPE1A12",
+            "id": "op_900067d3865771e81_acVo",
+            "content": "<p>讲座</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865772999_Smxt2vPE1A12",
+            "id": "op_900067d3865771ec5_qVIG",
+            "content": "<p>宣传栏</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "社区卫生服务中心拟对居民进行最新版指南宣传教育。回答下列问题：可要取的营养教育方式包括（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3865772977_FYJkkkMe1A13",
+        "type": 1,
+        "sort": 21,
+        "content": "<p>社区卫生服务中心拟对居民进行最新版指南宣传教育。回答下列问题：可进行营养教育的对象（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d3865771fc8_pDFo"
+          ],
+          [
+            "op_900067d386577200f_bujP"
+          ],
+          [
+            "op_900067d3865772057_XXoG"
+          ],
+          [
+            "op_900067d38657720a6_3ns4"
+          ]
+        ],
+        "analysis": "<p>社区营养管理几乎涉及所有人群，其中婴幼儿、学龄前儿童、青少年、孕妇、乳母、老年人等人群为主要对象。故选 ABCD.</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3865772977_FYJkkkMe1A13",
+            "id": "op_900067d3865771fc8_pDFo",
+            "content": "<p>学龄儿童</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865772977_FYJkkkMe1A13",
+            "id": "op_900067d386577200f_bujP",
+            "content": "<p>孕妇乳母</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865772977_FYJkkkMe1A13",
+            "id": "op_900067d3865772057_XXoG",
+            "content": "<p>老年人</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865772977_FYJkkkMe1A13",
+            "id": "op_900067d38657720a6_3ns4",
+            "content": "<p>慢病人群</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "社区卫生服务中心拟对居民进行最新版指南宣传教育。回答下列问题：可进行营养教育的对象（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3865772937_eJLisQMG1A14",
+        "type": 1,
+        "sort": 22,
+        "content": "<p>社区卫生服务中心拟对居民进行最新版指南宣传教育。回答下列问题：中国居民平衡膳食模式特点（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d38657721ac_nXPb"
+          ],
+          [
+            "op_900067d38657721cc_Vqy0"
+          ],
+          [
+            "op_900067d3865772217_7Nwz"
+          ],
+          [
+            "op_900067d3865772263_1BEz"
+          ]
+        ],
+        "analysis": "<p>《中国居民膳食指南（2022 版）》提出，中国居民平衡膳食模式的特点：食物多样，植物性食物为主，动物性食物为辅，少油盐糖。故选 ABCD</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3865772937_eJLisQMG1A14",
+            "id": "op_900067d38657721ac_nXPb",
+            "content": "<p>动物性食物为辅</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865772937_eJLisQMG1A14",
+            "id": "op_900067d38657721cc_Vqy0",
+            "content": "<p>食物多样</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865772937_eJLisQMG1A14",
+            "id": "op_900067d3865772217_7Nwz",
+            "content": "<p>少油盐糖</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865772937_eJLisQMG1A14",
+            "id": "op_900067d3865772263_1BEz",
+            "content": "<p>植物性食物为主</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "社区卫生服务中心拟对居民进行最新版指南宣传教育。回答下列问题：中国居民平衡膳食模式特点（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d38657728f7_GpjbSlxd1A15",
+        "type": 1,
+        "sort": 23,
+        "content": "<p>社区卫生服务中心拟对居民进行最新版指南宣传教育。回答下列问题：延缓老年人肌肉衰减应强调（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d386577235b_u3j4"
+          ],
+          [
+            "op_900067d38657723aa_oItJ"
+          ]
+        ],
+        "analysis": "<p>良好的营养状况对延缓老年人肌肉衰减具有关键作用，首先是蛋白质，建议老年人在一般情况下每日蛋白质摄入量在每千克体重 1.0-1.2g，日常进行抗阻训练的老年人每日蛋白质摄入量为每千克体重≥1.2-1.5g，优质蛋白质的比例不低于 50%，有研究结果表面，牛奶中的乳清蛋白对促进肌肉合成、预防肌肉衰减很有益处。有研究表面脂肪酸、维生素 D、维生素 C、维生素 E、类胡萝卜素、硒等抗氧化营养素都有益于延缓肌肉衰减。经常在日光下进行运动有利于提高血清维生素 D 的水平。鼓励增加深色的蔬菜和水果以及豆类等富含抗氧化营养素食物的摄入。在医生或营养师的指导下合理补充维生素 D 和含多种微量营养素的膳食补充剂。适度的运动可以刺激肌肉收缩，增加肌肉的负荷，从而促进肌肉蛋白质的合成，提高肌肉力量和耐力，故选 AB。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d38657728f7_GpjbSlxd1A15",
+            "id": "op_900067d386577235b_u3j4",
+            "content": "<p>足量优质蛋白质的摄入</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38657728f7_GpjbSlxd1A15",
+            "id": "op_900067d38657723aa_oItJ",
+            "content": "<p>积极进行户外活动</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38657728f7_GpjbSlxd1A15",
+            "id": "op_900067d38657723f6_AsNo",
+            "content": "<p>与家人共餐</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38657728f7_GpjbSlxd1A15",
+            "id": "op_900067d386577243f_pYnD",
+            "content": "<p>建议服用保健品</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "社区卫生服务中心拟对居民进行最新版指南宣传教育。回答下列问题：延缓老年人肌肉衰减应强调（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d38657728b7_ZBJpZVnk1A16",
+        "type": 1,
+        "sort": 24,
+        "content": "<p>65岁老年男性，多发骨痛，进行性加重行走困难，骨痛活动受限，身高矮5cm，日照不足，乳糖不耐不喝牛奶，血钙、血磷偏低，25-（0H）D3&lt;20hmol/L。回答下列问题：营养于预措施前还需要对他做哪些检查（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d386577253c_UViE"
+          ],
+          [
+            "op_900067d3865772586_Ewq4"
+          ],
+          [
+            "op_900067d38657725b1_K1fx"
+          ],
+          [
+            "op_900067d38657725fe_LaDm"
+          ]
+        ],
+        "analysis": "<p>进行营养干预前，需要了解基本情况，包括年龄、性别、籍贯等，膳食史(饮食是否规律、食欲如何、经常摄取的食物种类、是否偏食等)、个人健康状况基本上资料，相关症状；另外要进行相关的体格检查，包括身高、体重、骨骼系统、神经系统等。故选 ABCD.</p>",
+        "option": [
+          {
+            "question_id": "qs_67d38657728b7_ZBJpZVnk1A16",
+            "id": "op_900067d386577253c_UViE",
+            "content": "<p>骨密度</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38657728b7_ZBJpZVnk1A16",
+            "id": "op_900067d3865772586_Ewq4",
+            "content": "<p>营养不良调查</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38657728b7_ZBJpZVnk1A16",
+            "id": "op_900067d38657725b1_K1fx",
+            "content": "<p>膳食调查</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d38657728b7_ZBJpZVnk1A16",
+            "id": "op_900067d38657725fe_LaDm",
+            "content": "<p>体内成分测定</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "65岁老年男性，多发骨痛，进行性加重行走困难，骨痛活动受限，身高矮5cm，日照不足，乳糖不耐不喝牛奶，血钙、血磷偏低，25-（0H）D3&lt;20hmol/L。回答下列问题：营养于预措施前还需要对他做哪些检查（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d3865772873_WQpqnKAG1A17",
+        "type": 1,
+        "sort": 25,
+        "content": "<p>65岁老年男性，多发骨痛，进行性加重行走困难，骨痛活动受限，身高矮5cm，日照不足，乳糖不耐不喝牛奶，血钙、血磷偏低，25-（0H）D3&lt;20hmol/L。回答下列问题：为他推荐膳食生活方式建议有（)</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d38657726f1_HqMh"
+          ],
+          [
+            "op_900067d3865772786_qEsw"
+          ],
+          [
+            "op_900067d38657727ca_Vu8a"
+          ]
+        ],
+        "analysis": "<p>A正确：该男性乳糖不耐，酸奶中的乳糖部分被分解，更适合乳糖不耐受的人群食用。CD正确B不合理：合理安排膳食，适当摄入含钙和维生素 D 丰富的食物，如奶和奶制品（乳糖不耐受的人可以选择酸奶代替牛奶），豆类，绿色蔬菜、深海鱼等，并进行适当户外活动，以接受日晒，夏季暴露部位较多，阳光下 10 分钟左右，冬季 20-30 分钟即可；增加鸡蛋牛肉等提供优质蛋白利于钙的吸收。故选 ACD。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d3865772873_WQpqnKAG1A17",
+            "id": "op_900067d38657726f1_HqMh",
+            "content": "<p>酸奶代替牛奶</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865772873_WQpqnKAG1A17",
+            "id": "op_900067d386577273d_3Lfp",
+            "content": "<p>每日晒太阳不低于1小时</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865772873_WQpqnKAG1A17",
+            "id": "op_900067d3865772786_qEsw",
+            "content": "<p>多吃蔬菜水果</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d3865772873_WQpqnKAG1A17",
+            "id": "op_900067d38657727ca_Vu8a",
+            "content": "<p>增加鸡蛋牛肉和鱼类的摄入</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "65岁老年男性，多发骨痛，进行性加重行走困难，骨痛活动受限，身高矮5cm，日照不足，乳糖不耐不喝牛奶，血钙、血磷偏低，25-（0H）D3&lt;20hmol/L。回答下列问题：为他推荐膳食生活方式建议有（)",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      }
+    ]
+  }
+}

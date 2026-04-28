@@ -1,0 +1,6058 @@
+{
+  "code": 0,
+  "msg": "success",
+  "data": {
+    "question_list": [
+      {
+        "id": "qs_66c6cafc19346_11yNYYum0A2",
+        "type": 0,
+        "sort": 1,
+        "content": "<p>下列叙述正确的是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc12995_4rd8"
+          ]
+        ],
+        "analysis": "<p>(1)24h回顾法是通过访谈的形式收集膳食信息的一种回顾性膳食调查方法，通过询问调查对象过去24h实际的膳食情况，可对其食物摄入量进行计算和评价，是目前获得个人膳食摄入量资料最常用的一种调查方法。故B正确。(2)近年来，我国全国性的住户调查中个体食物摄入状况的调查均采用此方法即采用24h回顾法对所有家庭成员进行连续3天个人食物摄入量调查，记录消费的所有食物种类和量，借此分析调查对象的膳食与营养素的摄入量及其与营养状况的关系。故C错误。(3)传统的24h回顾法中包括调味品的摄入量统计。但由于对调味品的回顾误差较大，我国于1992年进行第三次全国营养调查时对24h回顾法进行了改进，调味品的资料采用了称重法获得的调味品的数据，即采用称重法修正的24h回顾法。故C错误。(4)记账法的基础是膳食账目，所以要求被调查单位的伙食账目完整，数据可靠。适用于幼儿园、中小学校或者部队等集体单位的膳食调查。对于家庭，一般没有食物消费账目可查，如用记账法进行调查，可在调查开始前登记其所有储存的及新购进的食物种类和数量，并且登记调查期间购入的食物，在调查结束时再次称量全部剩食物的重量，然后计算出调查期间消费的食品总量</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc19346_11yNYYum0A2",
+            "id": "op_900066c6cafc12936_Iy5g",
+            "content": "<p>传统的24h回顾法调查不统计调味品的摄入量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc19346_11yNYYum0A2",
+            "id": "op_900066c6cafc12995_4rd8",
+            "content": "<p>24h回顾法是通过访谈的形式收集膳食信息的一种回顾性膳食调查方法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc19346_11yNYYum0A2",
+            "id": "op_900066c6cafc129ec_aWof",
+            "content": "<p>顾名思义,24h回顾法只需要调查被调查者1天的膳食摄入就可以了</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc19346_11yNYYum0A2",
+            "id": "op_900066c6cafc12a44_QyzS",
+            "content": "<p>记账法适用于幼儿园、学校等集体单位的膳食调查，不适用于家庭</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "下列叙述正确的是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc192f9_5CQtir1R0A3",
+        "type": 0,
+        "sort": 2,
+        "content": "<p>()年没有进行过全国性营养调查</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc12c1e_BRL3"
+          ]
+        ],
+        "analysis": "<p>我国在1959年、1982年、1992年和2002年分别展开过四次大型膳食调查。故选A。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc192f9_5CQtir1R0A3",
+            "id": "op_900066c6cafc12c1e_BRL3",
+            "content": "<p>1968</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc192f9_5CQtir1R0A3",
+            "id": "op_900066c6cafc12c7f_wBmV",
+            "content": "<p>1982</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc192f9_5CQtir1R0A3",
+            "id": "op_900066c6cafc12cdf_yFF5",
+            "content": "<p>1992</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc192f9_5CQtir1R0A3",
+            "id": "op_900066c6cafc12d3d_JEZu",
+            "content": "<p>2002</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "()年没有进行过全国性营养调查",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc192ad_CI66VSdk0A4",
+        "type": 0,
+        "sort": 3,
+        "content": "<p>下面关于24h回顾法的描述不正确的是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc12ecd_7ZXw"
+          ]
+        ],
+        "analysis": "<p>(1)无论是大型的全国膳食调查，还是小型的研究课题，都可以采用24h回顾法来评估个体的膳食摄入情况。故A描述错误。(2)在实际工作中，一般选用与膳食史结合的方法，或者采用连续3天的调查方法。故B描述正确。(3)具体询问获得信息的方式有很多种，包括面对面询问，使用开放式表格或事先编制好的调查表通过电话、录音机等进行询问，其中最典型的方法是使用开放式调查表进行面对面的询问，以面对面进行调查的应答率较高。故C描述正确。(4)24h回顾法要求每个调查对象回顾和描述24h内摄入的所有食物的种类和数量。24h一般是指被调查者从最后一餐吃东西开始向前推24h。故D描述正确。故选A。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc192ad_CI66VSdk0A4",
+            "id": "op_900066c6cafc12ecd_7ZXw",
+            "content": "<p>24h回顾调查法可用于小型的课题研究，但不适用于大型的全国膳食调查</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc192ad_CI66VSdk0A4",
+            "id": "op_900066c6cafc12f2b_UkeE",
+            "content": "<p>在实际工作中一般选用3天连续调查方法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc192ad_CI66VSdk0A4",
+            "id": "op_900066c6cafc12faa_NarP",
+            "content": "<p>具体询问获得信息的方式有很多种，其中最曲型的方法是使用开放式调查表进行面对面的询问</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc192ad_CI66VSdk0A4",
+            "id": "op_900066c6cafc13009_A3fZ",
+            "content": "<p>24h一般是指被调查者从最后一餐吃东西开始向前推24h</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "下面关于24h回顾法的描述不正确的是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc19266_eS25zNo80A5",
+        "type": 0,
+        "sort": 4,
+        "content": "<p>早餐、中餐、晚餐三餐的适宜餐次比是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc13208_7GDh"
+          ]
+        ],
+        "analysis": "<p>《中国居民膳食指南》推荐规律进餐，规律进餐是实现平衡膳食、合理营养的前提。早餐提供的能量应占全天总能量的25~30%,午餐占30%~40%,晚餐占30~35%。故选B，</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc19266_eS25zNo80A5",
+            "id": "op_900066c6cafc131ac_SMVO",
+            "content": "<p>20%、50%、30%</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc19266_eS25zNo80A5",
+            "id": "op_900066c6cafc13208_7GDh",
+            "content": "<p>20-25%、30-40%、30-35%</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc19266_eS25zNo80A5",
+            "id": "op_900066c6cafc13260_CR3E",
+            "content": "<p>30%、50%、20%</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc19266_eS25zNo80A5",
+            "id": "op_900066c6cafc132b7_AxD7",
+            "content": "<p>20%、60%、20%</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "早餐、中餐、晚餐三餐的适宜餐次比是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc19220_YUtRBbVk0A6",
+        "type": 0,
+        "sort": 5,
+        "content": "<p>在某食堂的调查中，早餐有40名员工进餐、午餐有50名、晚餐有30名，三餐的能量分配比例为早餐30%、午餐40%、晚餐30%,则总人日数为()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc13432_anKh"
+          ]
+        ],
+        "analysis": "<p>总人日数=早餐餐次总数x早餐餐次比+中餐餐次总数x中餐餐次比+晚餐餐次总数x晚餐餐次比=40x30%+50x40%+30x30%=41人日。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc19220_YUtRBbVk0A6",
+            "id": "op_900066c6cafc13414_jTL3",
+            "content": "<p>40</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc19220_YUtRBbVk0A6",
+            "id": "op_900066c6cafc13432_anKh",
+            "content": "<p>41</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc19220_YUtRBbVk0A6",
+            "id": "op_900066c6cafc1348d_ks5W",
+            "content": "<p>43</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc19220_YUtRBbVk0A6",
+            "id": "op_900066c6cafc134f3_hdd7",
+            "content": "<p>45</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "在某食堂的调查中，早餐有40名员工进餐、午餐有50名、晚餐有30名，三餐的能量分配比例为早餐30%、午餐40%、晚餐30%,则总人日数为()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc191d9_3Lhsbesw0A7",
+        "type": 0,
+        "sort": 6,
+        "content": "<p>若规定餐次比是早餐占20%，午餐、晚餐各占40%，如果某一家庭成员某日记录到早餐、午餐,那么该成员的人日数为()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc13685_7nV8"
+          ]
+        ],
+        "analysis": "<p>个人人日数=早餐餐次总数x早餐餐次比+中餐餐次总数x中餐餐次比+晚餐餐次总数x晚餐餐次比=1x20%+1x40%=0.6人日。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc191d9_3Lhsbesw0A7",
+            "id": "op_900066c6cafc1361e_WlQ5",
+            "content": "<p>.0.4</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc191d9_3Lhsbesw0A7",
+            "id": "op_900066c6cafc13685_7nV8",
+            "content": "<p>0.6</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc191d9_3Lhsbesw0A7",
+            "id": "op_900066c6cafc136e3_YH2C",
+            "content": "<p>0.8</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc191d9_3Lhsbesw0A7",
+            "id": "op_900066c6cafc13730_xkHD",
+            "content": "<p>1</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "若规定餐次比是早餐占20%，午餐、晚餐各占40%，如果某一家庭成员某日记录到早餐、午餐,那么该成员的人日数为()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc19193_y7C5aIyM0A8",
+        "type": 0,
+        "sort": 7,
+        "content": "<p>关于24h回顾法的优点描述错误的是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc13957_bhxO"
+          ]
+        ],
+        "analysis": "<p>(1)24h回顾法的主要优点是所用时间短调查对象不需要具备较高文化水平，就能得到个体的膳食营养素摄入状况，便于与其他相关因素进行分析比较，这种膳食调查结果对于人群营养状况的原因分析也是非常有价值;的。(2)缺点:调查对象的回顾依赖于短期记忆:对调查者要严格培训，不然调查者之间的差别很难标准化。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc19193_y7C5aIyM0A8",
+            "id": "op_900066c6cafc13871_JQNR",
+            "content": "<p>所用时间短， 应答者不需要较高文化</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc19193_y7C5aIyM0A8",
+            "id": "op_900066c6cafc138d6_pPxd",
+            "content": "<p>能得到个体的膳食营养素摄入状况，便于与其他相关因素进行分析比较</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc19193_y7C5aIyM0A8",
+            "id": "op_900066c6cafc13957_bhxO",
+            "content": "<p>调查员不需要严格培训</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc19193_y7C5aIyM0A8",
+            "id": "op_900066c6cafc139b9_O8CD",
+            "content": "<p>其结果对于人群营养状况分析非常有价值</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "关于24h回顾法的优点描述错误的是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc19154_AcwgVoPJ0A9",
+        "type": 0,
+        "sort": 8,
+        "content": "<p>我国于()年进行的全国营养调查时开始对24h回顾法进行改进，调味品的资料采用了称重法获得的调味品的数据，即采用称重法修正的24h回顾法</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc13c08_V9SB"
+          ]
+        ],
+        "analysis": "<p>传统的24h回顾法中包括调味品的摄入量统计。但由于对调味品的回顾误差较大，我国于1992年进行第三次全国营养调查时对24h回顾法进行了改进，调味品的资料采用了称重法获得的调味品的数据，即采用称重法修正的24h回顾法。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc19154_AcwgVoPJ0A9",
+            "id": "op_900066c6cafc13b45_4xgj",
+            "content": "<p>1959</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc19154_AcwgVoPJ0A9",
+            "id": "op_900066c6cafc13ba6_g9qN",
+            "content": "<p>1982</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc19154_AcwgVoPJ0A9",
+            "id": "op_900066c6cafc13c08_V9SB",
+            "content": "<p>1992</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc19154_AcwgVoPJ0A9",
+            "id": "op_900066c6cafc13c68_2bfc",
+            "content": "<p>2002</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "我国于()年进行的全国营养调查时开始对24h回顾法进行改进，调味品的资料采用了称重法获得的调味品的数据，即采用称重法修正的24h回顾法",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc1910d_l7QpO7gG0A10",
+        "type": 0,
+        "sort": 9,
+        "content": "<p>膳食调查报告主体内容不包括()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc13e2a_TLT0"
+          ]
+        ],
+        "analysis": "<p>膳食调查是调查目标人群一定内通过膳食所摄取的能量和各种营养素的数量和质量，以此来评定该调查对象正常营养需要能得到满足的程度。膳食调查报告:的主体内容应包括:(1)居民食物摄入状况;(2)居民膳食能量和主要营养素摄入状况:(3)居民能量、蛋白质、脂肪的来源;(4)居民膳食结构状况与膳食指南比较。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc1910d_l7QpO7gG0A10",
+            "id": "op_900066c6cafc13d8b_RQoj",
+            "content": "<p>居民食物摄入状况</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc1910d_l7QpO7gG0A10",
+            "id": "op_900066c6cafc13dde_oOg5",
+            "content": "<p>居民能量和主要营养素摄入状况</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc1910d_l7QpO7gG0A10",
+            "id": "op_900066c6cafc13e2a_TLT0",
+            "content": "<p>居民的体格状况</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc1910d_l7QpO7gG0A10",
+            "id": "op_900066c6cafc13e77_Z9CO",
+            "content": "<p>居民膳食结构的评价</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "膳食调查报告主体内容不包括()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc190c7_UJN8bK5d0A11",
+        "type": 0,
+        "sort": 10,
+        "content": "<p>在计算标准人折合系数时，标准人是指()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc14136_EE29"
+          ]
+        ],
+        "analysis": "<p>由于调查对象的年龄、性别和劳动强度有很大的差别所以无法用营养素的平均摄入量进行相互间的比较，因此，一般将各个人群都折合成标准人进行比较。以18~30岁体重65千克从事轻体力劳动的成年男子为标准人，以其能量供给量9.00MJ(2150kcal)作为1，其他各类人员按其能量推荐量与9.00MJ之比得出各类人的折合系数。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc190c7_UJN8bK5d0A11",
+            "id": "op_900066c6cafc14016_i5jF",
+            "content": "<p>18~60岁从事轻体力劳动的成年男子</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc190c7_UJN8bK5d0A11",
+            "id": "op_900066c6cafc14087_9Sg5",
+            "content": "<p>18~49岁从事中体力劳动的成年男子</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc190c7_UJN8bK5d0A11",
+            "id": "op_900066c6cafc140e7_VJFK",
+            "content": "<p>18~49岁从事轻体力劳动的成年女子</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc190c7_UJN8bK5d0A11",
+            "id": "op_900066c6cafc14136_EE29",
+            "content": "<p>18~29岁体重65kg从事轻体力劳动的成年男子</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "在计算标准人折合系数时，标准人是指()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc19080_Ozgyd3Nq0A12",
+        "type": 0,
+        "sort": 11,
+        "content": "<p>我国开展的四次全国营养调查中，均采用()进行膳食摄入量调查</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc143cf_9TCA"
+          ]
+        ],
+        "analysis": "<p>称重记账法是称重法和记账法相结合的一种膳食调查方法。这种膳食调查方法兼具了称重法的准确和记账法的简便，是目前应用非常广泛的一种膳食调查方法。在我国开展的四次全国营养调查中，均采用了该种方法。它是由调查对象或研究者称量记录一定时期内的食物消费总量，通常用于调查集体伙食单位或家庭中食物消费。通过现场称重和询问可以搜集到一定时期的食物消费量和进餐人数登记情况，利用一些计算和分析方法，可以获得平均食物摄入量和营养素摄入量等信息。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc19080_Ozgyd3Nq0A12",
+            "id": "op_900066c6cafc142b4_uy8u",
+            "content": "<p>24h回顾法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc19080_Ozgyd3Nq0A12",
+            "id": "op_900066c6cafc14322_my8L",
+            "content": "<p>膳食史法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc19080_Ozgyd3Nq0A12",
+            "id": "op_900066c6cafc1437f_G1Tl",
+            "content": "<p>称重法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc19080_Ozgyd3Nq0A12",
+            "id": "op_900066c6cafc143cf_9TCA",
+            "content": "<p>称重记账法</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "我国开展的四次全国营养调查中，均采用()进行膳食摄入量调查",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc1903b_6G0gNZbJ0A13",
+        "type": 0,
+        "sort": 12,
+        "content": "<p>我国居民的膳食结构属于()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc14588_2iWj"
+          ]
+        ],
+        "analysis": "<p>我国居民的传统膳食结构是以植物性食物为主，谷类、薯类和蔬菜的摄入量较高，肉类的摄入量较低，豆类制品摄入总量不高，且随地区不同，奶类摄入量在大多数地区都不高。这种膳食结构的特点是高碳水化合物、高膳食纤维和低动物脂肪。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc1903b_6G0gNZbJ0A13",
+            "id": "op_900066c6cafc14543_Ohiu",
+            "content": "<p>动植物食物平衡的膳食结构</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc1903b_6G0gNZbJ0A13",
+            "id": "op_900066c6cafc14588_2iWj",
+            "content": "<p>以植物性食物为主的膳食结构</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc1903b_6G0gNZbJ0A13",
+            "id": "op_900066c6cafc145e7_cq67",
+            "content": "<p>以动物性食物为主的膳食结构</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc1903b_6G0gNZbJ0A13",
+            "id": "op_900066c6cafc14637_3wxR",
+            "content": "<p>地中海膳食结构</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "我国居民的膳食结构属于()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc18ff5_jT91EG0f0A14",
+        "type": 0,
+        "sort": 13,
+        "content": "<p>膳食结构评价的依据是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc148c7_YOdf"
+          ]
+        ],
+        "analysis": "<p>膳食结构评价的依据是《平衡膳食宝塔》。评价方法是根据24h膳食调查结果将食物按9类进行分类，统计各类食物的摄入总量。将调查对象的劳动强度按低、中、高的不同水平与《平衡膳食宝塔》建议的不同能量膳食的各类食物参考摄入量进行比较，分析判断各类食物摄入量是否满足人体需要。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc18ff5_jT91EG0f0A14",
+            "id": "op_900066c6cafc1479f_faBw",
+            "content": "<p>中国居民膳食营养素参考摄入量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18ff5_jT91EG0f0A14",
+            "id": "op_900066c6cafc14800_VNNE",
+            "content": "<p>健康人群的膳食模式</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18ff5_jT91EG0f0A14",
+            "id": "op_900066c6cafc14864_xiUO",
+            "content": "<p>地中海膳食模式</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18ff5_jT91EG0f0A14",
+            "id": "op_900066c6cafc148c7_YOdf",
+            "content": "<p>中国居民平衡膳食宝塔</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "膳食结构评价的依据是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc18faf_bqsomYIM0A15",
+        "type": 0,
+        "sort": 14,
+        "content": "<p>膳食结构的评价方法:根据24h膳食调查结果将食物按()类进行分类，统计各类食物的摄入总量</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc14b88_960V"
+          ]
+        ],
+        "analysis": "<p>膳食结构评价的依据是《平衡膳食宝塔》。评价方法是根据24h膳食调查结果将食物按9类进行分类，统计各类食物的摄入总量。将调查对象的劳动强度按低、中、高的不同水平与《平衡膳食宝塔》建议的不同能量膳食的各类食物参考摄入量进行比较，分析判断各类食物摄入量是否满足人体需要。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc18faf_bqsomYIM0A15",
+            "id": "op_900066c6cafc14a69_liwm",
+            "content": "<p>6</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18faf_bqsomYIM0A15",
+            "id": "op_900066c6cafc14aeb_qFHQ",
+            "content": "<p>7</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18faf_bqsomYIM0A15",
+            "id": "op_900066c6cafc14b37_2HUL",
+            "content": "<p>8</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18faf_bqsomYIM0A15",
+            "id": "op_900066c6cafc14b88_960V",
+            "content": "<p>9</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "膳食结构的评价方法:根据24h膳食调查结果将食物按()类进行分类，统计各类食物的摄入总量",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc18f67_I7Fdw3rF0A16",
+        "type": 0,
+        "sort": 15,
+        "content": "<p>在进行膳食结构评价计算奶类的摄入量时，是按蛋白质的含量折算成()的量进行计算的</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc14cf1_FRdj"
+          ]
+        ],
+        "analysis": "<p>在进行食物归类时应注意，有些食物要进行折算才能相加。例如，计算乳类摄入量时，不能将鲜奶与奶粉的消费量直接相加，应按蛋自质含量将奶粉量折算成鲜奶量后再相加。各种豆制品也同样需要折算成大豆的量，然后才能相加。故选B。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc18f67_I7Fdw3rF0A16",
+            "id": "op_900066c6cafc14ca5_laf2",
+            "content": "<p>奶粉</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18f67_I7Fdw3rF0A16",
+            "id": "op_900066c6cafc14cf1_FRdj",
+            "content": "<p>鲜牛乳</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18f67_I7Fdw3rF0A16",
+            "id": "op_900066c6cafc14d4f_wUca",
+            "content": "<p>配方奶粉</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18f67_I7Fdw3rF0A16",
+            "id": "op_900066c6cafc14d9d_EGpM",
+            "content": "<p>母乳</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "在进行膳食结构评价计算奶类的摄入量时，是按蛋白质的含量折算成()的量进行计算的",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc18f15_q3lNmWdY0A17",
+        "type": 0,
+        "sort": 16,
+        "content": "<p>膳食营养素摄入量结果分析与评价的主要依据是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc14ead_XgHO"
+          ]
+        ],
+        "analysis": "<p>中国居民膳食营养素参考摄入量是膳食营养素摄入量结果分析和评价的主要依据，根据不同年龄、不同性别、不同体力活动下摄入的能量值与相应状况下的DRIS能量值进行比较，即可判断个体能量的摄入是否达到了标准要求。对群体可以计算出达到能量参考摄入量(RNI)的人数百分比，并进行群体膳食结构评价。故选A。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc18f15_q3lNmWdY0A17",
+            "id": "op_900066c6cafc14ead_XgHO",
+            "content": "<p>中国居民膳食营养素参考摄入量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18f15_q3lNmWdY0A17",
+            "id": "op_900066c6cafc14f03_uUFg",
+            "content": "<p>健康人群的膳食模式</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18f15_q3lNmWdY0A17",
+            "id": "op_900066c6cafc14f4e_u28v",
+            "content": "<p>地中海膳食模式</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18f15_q3lNmWdY0A17",
+            "id": "op_900066c6cafc14f6c_45pI",
+            "content": "<p>中国居民平衡膳食宝塔</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "膳食营养素摄入量结果分析与评价的主要依据是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc18eb7_XQvOgbSz0A18",
+        "type": 0,
+        "sort": 17,
+        "content": "<p>每百克某品牌豆奶粉的蛋白质含量为27.49,则500g该豆奶粉折合成大豆的量是()g(每百克黄豆中蛋白质的含量为</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc150cf_ZhRb"
+          ]
+        ],
+        "analysis": "<p>已知100g豆奶粉的蛋白质含量为27.4g每百克黄豆中蛋白质的含量为35.1g,则500g豆奶粉相当于大豆的量=摄入量x蛋白质含量+35.1=500x27.4:35.1=390g。故选B</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc18eb7_XQvOgbSz0A18",
+            "id": "op_900066c6cafc1507d_Uoss",
+            "content": "<p>260</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18eb7_XQvOgbSz0A18",
+            "id": "op_900066c6cafc150cf_ZhRb",
+            "content": "<p>390</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18eb7_XQvOgbSz0A18",
+            "id": "op_900066c6cafc15145_JYX1",
+            "content": "<p>420</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18eb7_XQvOgbSz0A18",
+            "id": "op_900066c6cafc151a4_ztzQ",
+            "content": "<p>630</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "每百克某品牌豆奶粉的蛋白质含量为27.49,则500g该豆奶粉折合成大豆的量是()g(每百克黄豆中蛋白质的含量为\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc18e65_yTHPL6E80A19",
+        "type": 0,
+        "sort": 18,
+        "content": "<p>每百克某品牌奶粉的蛋白质含量为22g,则500g该奶粉折合成鲜奶的量是( )g(每百克鲜奶中蛋白质的含量为(3g)</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc152e6_QWXL"
+          ]
+        ],
+        "analysis": "<p>已知每百克鲜奶中蛋白质含量为3g,每百克某品牌奶粉的蛋白质含量为22g,500g奶粉相当于鲜奶的量=摄入量x蛋白质含量:3=500x22=3=3667g。故选A</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc18e65_yTHPL6E80A19",
+            "id": "op_900066c6cafc152e6_QWXL",
+            "content": "<p>3667</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18e65_yTHPL6E80A19",
+            "id": "op_900066c6cafc15335_hfdU",
+            "content": "<p>4210</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18e65_yTHPL6E80A19",
+            "id": "op_900066c6cafc15379_2kMS",
+            "content": "<p>5120</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18e65_yTHPL6E80A19",
+            "id": "op_900066c6cafc153cb_S2Xl",
+            "content": "<p>6550</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "每百克某品牌奶粉的蛋白质含量为22g,则500g该奶粉折合成鲜奶的量是( )g(每百克鲜奶中蛋白质的含量为(3g)\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc18e04_DMBVNmBA0A20",
+        "type": 0,
+        "sort": 19,
+        "content": "<p>刘某一天摄入的蛋白质为50.6g,脂肪为65.0g,碳水化合物为220.3q,则刘某的全天总的能量摄入量为( )kcal</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc15526_TamM"
+          ]
+        ],
+        "analysis": "<p>能量摄入量=蛋白质摄入量x4+脂肪摄入量x9+碳水化合物摄入量x4=50.6x4+65x9+220.3x4=1668.6kcal=1669kcal.故选B。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc18e04_DMBVNmBA0A20",
+            "id": "op_900066c6cafc154da_k20M",
+            "content": "<p>1560</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18e04_DMBVNmBA0A20",
+            "id": "op_900066c6cafc15526_TamM",
+            "content": "<p>1669</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18e04_DMBVNmBA0A20",
+            "id": "op_900066c6cafc1556e_Gfxy",
+            "content": "<p>1788</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18e04_DMBVNmBA0A20",
+            "id": "op_900066c6cafc155b8_coc0",
+            "content": "<p>1789</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "刘某一天摄入的蛋白质为50.6g,脂肪为65.0g,碳水化合物为220.3q,则刘某的全天总的能量摄入量为( )kcal",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc18db8_LisEWHZa0A21",
+        "type": 0,
+        "sort": 20,
+        "content": "<p>刘某一天摄入的蛋白质为50.69,脂肪为65.0g,碳水化合物为220.3q,则刘某一天中蛋白质、脂肪、碳水化合物三种营养素的供能比分别是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc156bc_3zSM"
+          ]
+        ],
+        "analysis": "<p>(1)总能量摄入量=蛋白质摄入量x4+脂肪摄入量x9+碳水化合物摄入量x4=50.6x4+65x9+220.3x4=1668.6kcalx1669kcal.</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc18db8_LisEWHZa0A21",
+            "id": "op_900066c6cafc156bc_3zSM",
+            "content": "<p>12.1%,35.1%,52.8%</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18db8_LisEWHZa0A21",
+            "id": "op_900066c6cafc15709_Wmm8",
+            "content": "<p>13.1%,42.1%,45.8%</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18db8_LisEWHZa0A21",
+            "id": "op_900066c6cafc1575c_4ZYK",
+            "content": "<p>15.3%,35.1%,49.7%</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18db8_LisEWHZa0A21",
+            "id": "op_900066c6cafc157b2_yBIS",
+            "content": "<p>12.1% 42.1%,45.8%</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "刘某一天摄入的蛋白质为50.69,脂肪为65.0g,碳水化合物为220.3q,则刘某一天中蛋白质、脂肪、碳水化合物三种营养素的供能比分别是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc18d75_0q1wvrbF0A22",
+        "type": 0,
+        "sort": 21,
+        "content": "<p>《食物成分表》中的食物编码采用的是()位数字编码的方法</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc15917_XKcn"
+          ]
+        ],
+        "analysis": "<p>《食物成分表》中采用的是6位数字编码的方法，前2位数字是食物的类别编码，第3位数字是食物的亚类编码，最后3位数字是食物在亚类中的排列序号。故选B。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc18d75_0q1wvrbF0A22",
+            "id": "op_900066c6cafc158ca_5lVk",
+            "content": "<p>4</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18d75_0q1wvrbF0A22",
+            "id": "op_900066c6cafc15917_XKcn",
+            "content": "<p>6</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18d75_0q1wvrbF0A22",
+            "id": "op_900066c6cafc1595f_ePXi",
+            "content": "<p>7</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18d75_0q1wvrbF0A22",
+            "id": "op_900066c6cafc159a7_ji4R",
+            "content": "<p>8</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "《食物成分表》中的食物编码采用的是()位数字编码的方法",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc18d32_ZWynrnJy0A23",
+        "type": 0,
+        "sort": 22,
+        "content": "<p>不属于数据库基本结构的是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc15b32_bOrk"
+          ]
+        ],
+        "analysis": "<p>数据库的基本结构分为三个层次，反映了观察数据库的三种不同角度。(1)原始数据，它是用户加工的对象，由内部模式描述的指令操作处理的位串、字符和字组成;(2)概念数据层，它是数据库的中间一层，是数据库的整体逻辑表示，指出了每个数据的逻辑定义及数据间的逻辑联系，是存储记录的集合，它所涉及的是数据库所有对象的逻辑关系，而不是它们的物理情况，是数据库管理员概念下的数据库:(3)逻辑数据层，它是用户所看到和使用的数据库，表示一个或一些特定用户使用的数据集合，即逻辑记录的集合。故选C。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc18d32_ZWynrnJy0A23",
+            "id": "op_900066c6cafc15aba_Uzat",
+            "content": "<p>原始数据</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18d32_ZWynrnJy0A23",
+            "id": "op_900066c6cafc15b06_nvJs",
+            "content": "<p>概念数据层</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18d32_ZWynrnJy0A23",
+            "id": "op_900066c6cafc15b32_bOrk",
+            "content": "<p>数据共享</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18d32_ZWynrnJy0A23",
+            "id": "op_900066c6cafc15b84_3tDm",
+            "content": "<p>逻辑数据层</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "不属于数据库基本结构的是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc18cef_wrp09w9E0A24",
+        "type": 0,
+        "sort": 23,
+        "content": "<p>关于概念数据层的描述不正确的是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc15d27_DBPN"
+          ]
+        ],
+        "analysis": "<p>数据库的基本结构分为三个层次，反映了观察数据库的三种不同角度。(1)原始数据，它是用户加工的对象，由内部模式描述的指令操作处理的位串、字符和字组成;(2)概念数据层，它是数据库的中间一层，是数据库的整体逻辑表示，指出了每个数据的逻辑定义及数据间的逻辑联系，是存储记录的集合，它所涉及的是数据库所有对象的逻辑关系，而不是它们的物理情况，是数据库管理员概念下的数据库;(3)逻辑数据层，它是用户所看到和使用的数据库，表示一个或些特定用户使用的数据集合，即逻辑记录的集合。故选C。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc18cef_wrp09w9E0A24",
+            "id": "op_900066c6cafc15c8f_HGEh",
+            "content": "<p>概念数据层是膳食调查数据库的中间一层</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18cef_wrp09w9E0A24",
+            "id": "op_900066c6cafc15cdc_n3eb",
+            "content": "<p>概念数据层是数据库的整体逻辑表示</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18cef_wrp09w9E0A24",
+            "id": "op_900066c6cafc15d27_DBPN",
+            "content": "<p>概念数据层是逻辑记录的集合</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18cef_wrp09w9E0A24",
+            "id": "op_900066c6cafc15d71_fess",
+            "content": "<p>概念数据层是数据库管理员概念下的数据库</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "关于概念数据层的描述不正确的是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc18cac_M51hbcbY0A25",
+        "type": 0,
+        "sort": 24,
+        "content": "<p>关于逻辑数据层描述不正确的是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc15ec7_Ceoe"
+          ]
+        ],
+        "analysis": "<p>数据库的基本结构分为三个层次，反映了观察数据库的三种不同角度。(1)原始数据，它是用户加工的对象，由内部模式描述的指令操作处理的位串、字符和字组成;(2)概念数据层，它是数据库的中间一层，是数据库的整体逻辑表示，指出了每个数据的逻辑定义及数据间的逻辑联系，是存储记录的集合，它所涉及的是数据库所有对象的逻辑关系，而不是它们的物理情况，是数据库管理员概念下的数据库;(3)逻辑数据层，它是用户所看到和使用的数据库，表示一个或些特定用户使用的数据集合，即逻辑记录的集合。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc18cac_M51hbcbY0A25",
+            "id": "op_900066c6cafc15e7a_IdJJ",
+            "content": "<p>逻辑数据层是膳食调查数据库的基本结构之一</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18cac_M51hbcbY0A25",
+            "id": "op_900066c6cafc15ec7_Ceoe",
+            "content": "<p>逻辑数据层指出了每个数据的逻辑定义及数据间的逻辑关系</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18cac_M51hbcbY0A25",
+            "id": "op_900066c6cafc15f15_CGHp",
+            "content": "<p>逻辑数据层是用户所看到和使用的数据库</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18cac_M51hbcbY0A25",
+            "id": "op_900066c6cafc15f5f_xbQP",
+            "content": "<p>逻辑数据层表示了一个或一些特定用户使用的数据集合，即逻辑记录集合</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "关于逻辑数据层描述不正确的是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc18c69_0mf13kps0A26",
+        "type": 0,
+        "sort": 25,
+        "content": "<p>数据并发控制的作用是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc1614b_xZpC"
+          ]
+        ],
+        "analysis": "<p>数据库具有的特点应包括:(1)实现数据共享;(2)减少数据的冗余度;(3)数据的独立性;(4)数据实现集中控制;(5)数据的一致性和可维护性，以确保数据的安全性和可靠性。主要包括:①安全性控制。以防止数据丢失、错误更新和越权使用。②完整性控制。保证数据的正确性、有效性和相容性。③并发控制。使在同一周期内，允许对数据实现多路存取，又能防止用户之间的不正常交互作用。④故障的发现和恢复。由数据库管理系统提供一套方法，可及时发现故障和修复故障，从而防止数据被破坏。故选D。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc18c69_0mf13kps0A26",
+            "id": "op_900066c6cafc1606a_0PQa",
+            "content": "<p>防止数据丢失、错误更新和越权使用</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18c69_0mf13kps0A26",
+            "id": "op_900066c6cafc160b7_uweE",
+            "content": "<p>保证数据的正确性、有效性和相容性</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18c69_0mf13kps0A26",
+            "id": "op_900066c6cafc16102_sNBR",
+            "content": "<p>使数据实现集中控制</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18c69_0mf13kps0A26",
+            "id": "op_900066c6cafc1614b_xZpC",
+            "content": "<p>使在同一时间周期内，允许对数据实现多路存取，并能防止用户之间的不正常交互作用</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "数据并发控制的作用是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc18c24_2spdbwXv0A27",
+        "type": 0,
+        "sort": 26,
+        "content": "<p>不属于数据一致性和可维护性的范畴的是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc1629f_B6B4"
+          ]
+        ],
+        "analysis": "<p>数据库具有的特点应包括:(1)实现数据共享;(2)减少数据的冗余度;(3)数据的独立性;(4)数据实现集中控制;(5)数据的一致性和可维护性，以确保数据的安全性和可靠性。主要包括:①安全性控制。以防止数据丢失、错误更新和越权使用。②完整性控制。保证数据的正确性、有效性和相容性。③并发控制。使在同一周期内，允许对数据实现多路存取，又能防止用户之间的不正常交互作用。④故障的发现和恢复。由数据库管理系统提供一套方法，可及时发现故障和修复故障，从而防止数据被破坏。故选B。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc18c24_2spdbwXv0A27",
+            "id": "op_900066c6cafc16252_YDxA",
+            "content": "<p>安全性控制</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18c24_2spdbwXv0A27",
+            "id": "op_900066c6cafc1629f_B6B4",
+            "content": "<p>集中控制</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18c24_2spdbwXv0A27",
+            "id": "op_900066c6cafc162e9_qu0o",
+            "content": "<p>并发控制</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18c24_2spdbwXv0A27",
+            "id": "op_900066c6cafc16300_orh3",
+            "content": "<p>故障的发现及恢复</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "不属于数据一致性和可维护性的范畴的是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc18bd6_lwb9ce3I0A28",
+        "type": 0,
+        "sort": 27,
+        "content": "<p>《食物成分表》中的食物编码有6位，第3位是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc16404_jLwm"
+          ]
+        ],
+        "analysis": "<p>操作技能P54。《食物成分表》中采用的是6位数字编码的方法，前2位数字是食物的类别编码，第3位数字是食物的亚类编码，最后3位数字是食物在亚类中的排列序号。故选A。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc18bd6_lwb9ce3I0A28",
+            "id": "op_900066c6cafc16404_jLwm",
+            "content": "<p>亚类编码</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18bd6_lwb9ce3I0A28",
+            "id": "op_900066c6cafc1644f_Os07",
+            "content": "<p>排列序号</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18bd6_lwb9ce3I0A28",
+            "id": "op_900066c6cafc16499_vSDN",
+            "content": "<p>营养素种类码</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18bd6_lwb9ce3I0A28",
+            "id": "op_900066c6cafc164e2_zwzJ",
+            "content": "<p>类别编码</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "《食物成分表》中的食物编码有6位，第3位是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc18b88_EM9WHZwz0A29",
+        "type": 0,
+        "sort": 28,
+        "content": "<p>《食物成分表》中的食物编码有6位，代表食物类别编码的是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc1667b_Q5jH"
+          ]
+        ],
+        "analysis": "<p>《食物成分表》中采用的是6位数字编码的方法，前2位数字是食物的类别编码，第3位数字是食物的亚类编码，最后3位数字是食物在亚类中的排列序号。故选C.</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc18b88_EM9WHZwz0A29",
+            "id": "op_900066c6cafc165dc_nDiv",
+            "content": "<p>前3位</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18b88_EM9WHZwz0A29",
+            "id": "op_900066c6cafc16628_ZthF",
+            "content": "<p>后3位</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18b88_EM9WHZwz0A29",
+            "id": "op_900066c6cafc1667b_Q5jH",
+            "content": "<p>前2位</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18b88_EM9WHZwz0A29",
+            "id": "op_900066c6cafc166c3_XK4E",
+            "content": "<p>后2位</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "《食物成分表》中的食物编码有6位，代表食物类别编码的是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc18b43_FktxBcC40A30",
+        "type": 0,
+        "sort": 29,
+        "content": "<p>《食物成分表》中的食物编码有6位，代表食物在亚类中的排列序号的是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc16827_kFf3"
+          ]
+        ],
+        "analysis": "<p>《食物成分表》中采用的是6位数字编码的方法，前2位数字是食物的类别编码，第3位数字是食物的亚类编码，最后3位数字是食物在亚类中的排列序号。故选B。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc18b43_FktxBcC40A30",
+            "id": "op_900066c6cafc167dd_EtQW",
+            "content": "<p>前3位</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18b43_FktxBcC40A30",
+            "id": "op_900066c6cafc16827_kFf3",
+            "content": "<p>后3位</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18b43_FktxBcC40A30",
+            "id": "op_900066c6cafc1686f_MEjt",
+            "content": "<p>前2位</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18b43_FktxBcC40A30",
+            "id": "op_900066c6cafc168b6_MElL",
+            "content": "<p>后2位</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "《食物成分表》中的食物编码有6位，代表食物在亚类中的排列序号的是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc18aff_im6DB5P60A31",
+        "type": 0,
+        "sort": 30,
+        "content": "<p>膳食史法是一种()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc16a3f_zY1Q"
+          ]
+        ],
+        "analysis": "<p>膳食史法的优点是可以进行具有代表性的膳食模式的调查，并且样本量大，费用低，使用人力少，一般不影响调查对象的膳食习惯和进餐方式。与24h回顾法相比，膳食史法是一种抽象的方法，进行这样的调查需要营养专家的指导。另外，该方法能得到人们日常习惯性的膳食模式，所以对调查对象也提出了更高的要求。故选C。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc18aff_im6DB5P60A31",
+            "id": "op_900066c6cafc169aa_qQYB",
+            "content": "<p>具体的调查方法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18aff_im6DB5P60A31",
+            "id": "op_900066c6cafc169f6_o90p",
+            "content": "<p>形象的调查方法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18aff_im6DB5P60A31",
+            "id": "op_900066c6cafc16a3f_zY1Q",
+            "content": "<p>抽象的调查方法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18aff_im6DB5P60A31",
+            "id": "op_900066c6cafc16a88_q6Y8",
+            "content": "<p>费用较高的调查方法</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "膳食史法是一种()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc18aba_bu01zRDc0A32",
+        "type": 0,
+        "sort": 31,
+        "content": "<p>记账法的优点为()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc16baf_fgHk"
+          ]
+        ],
+        "analysis": "<p>记账法的操作较简单，费用低，所需人力少，适用于大样本膳食调查，且易于为膳食管理人员掌握，使调查单位能定期地自行调查计算，并可作为改善膳食质量的参考。适合于家庭调查，也适合于幼儿园、中小学校或部队的调查。缺点是调查结果只能得到全家或集体中人均的膳食摄入量，难以分析个体膳食摄入情况。故选A。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc18aba_bu01zRDc0A32",
+            "id": "op_900066c6cafc16baf_fgHk",
+            "content": "<p>操作比较简单</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18aba_bu01zRDc0A32",
+            "id": "op_900066c6cafc16bfb_NGNR",
+            "content": "<p>所需人力多</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18aba_bu01zRDc0A32",
+            "id": "op_900066c6cafc16c49_YkDM",
+            "content": "<p>费用高</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18aba_bu01zRDc0A32",
+            "id": "op_900066c6cafc16c91_Endv",
+            "content": "<p>不可分析个体膳食摄入情况</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "记账法的优点为()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc18a6e_J8Bh9F6h0A33",
+        "type": 0,
+        "sort": 32,
+        "content": "<p>膳食模式评价的依据是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc16e73_NJrR"
+          ]
+        ],
+        "analysis": "<p>膳食结构评价的依据是《平衡膳食宝塔》。评价方法是根据24h膳食调查结果将食物按9类进行分类，统计各类食物的摄入总量。将调查对象的劳动强度按低、中、高的不同水平与《平衡膳食宝塔》建议的不同能量膳食的各类食物参考摄入量进行比较，分析判断各类食物摄入量是否满足人体需要。选D。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc18a6e_J8Bh9F6h0A33",
+            "id": "op_900066c6cafc16d96_m2Ar",
+            "content": "<p>中国居民膳食指南</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18a6e_J8Bh9F6h0A33",
+            "id": "op_900066c6cafc16de2_6cOG",
+            "content": "<p>NRVS</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18a6e_J8Bh9F6h0A33",
+            "id": "op_900066c6cafc16e2b_WGBa",
+            "content": "<p>DRIS</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18a6e_J8Bh9F6h0A33",
+            "id": "op_900066c6cafc16e73_NJrR",
+            "content": "<p>中国居民平衡膳食宝塔</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "膳食模式评价的依据是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc18a20_6Q1QGPo80A34",
+        "type": 0,
+        "sort": 33,
+        "content": "<p>一个人日为一个人一日用()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc1708e_6aKq"
+          ]
+        ],
+        "analysis": "<p>人日数是代表调查对象用餐的天数。在现场调查中，不一定能收集到整个调查期间调查的全部进餐次数，应根据餐次比(早中晚3餐所摄入的食物量和能量占全天摄入量的百分比)来折算。一个人吃早、中、晚3餐就为1个人日。习惯上每日只吃两餐，或者由于特殊情况(如重体力劳动、夜班生产等),每日少于或多于三餐者也为一个人日。故选D。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc18a20_6Q1QGPo80A34",
+            "id": "op_900066c6cafc16f92_L4O1",
+            "content": "<p>早餐</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18a20_6Q1QGPo80A34",
+            "id": "op_900066c6cafc16ff5_QIy5",
+            "content": "<p>中餐</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18a20_6Q1QGPo80A34",
+            "id": "op_900066c6cafc17044_fwtm",
+            "content": "<p>晚餐</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18a20_6Q1QGPo80A34",
+            "id": "op_900066c6cafc1708e_6aKq",
+            "content": "<p>三餐</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "一个人日为一个人一日用()\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc189d8_cwnbwWbD0A35",
+        "type": 0,
+        "sort": 34,
+        "content": "<p>记账法的优点为()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc1728c_3WZp"
+          ]
+        ],
+        "analysis": "<p>(1)记账法的操作较简单，费用低，所需人力少，适用于大样本膳食调查，且易于为膳食管理人员掌握，使调查单位能定期地自行调查计算，并可作为改善膳食质量的参考。适合于家庭调查，也适合于幼儿园、中小学校或部队的调查。与其他方法相比较，记账法不但可以调查长时期的膳食，而且适合于进行全年不同季节的调查。缺点是调查结果只能得到全家或集体中人均的膳食摄入量，难以分析个体膳食摄入情况。故正确，排除BD。(2)称重法能测定食物份额的大小或重量，比其他方法准确，细致，更能准确反映调查对象的食物摄取情况。故A错误。故选C。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc189d8_cwnbwWbD0A35",
+            "id": "op_900066c6cafc171d2_rZpi",
+            "content": "<p>较称重法更为精确</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc189d8_cwnbwWbD0A35",
+            "id": "op_900066c6cafc1723b_3lOl",
+            "content": "<p>只能得到人均摄入量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc189d8_cwnbwWbD0A35",
+            "id": "op_900066c6cafc1728c_3WZp",
+            "content": "<p>可调查长时期的膳食摄入</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc189d8_cwnbwWbD0A35",
+            "id": "op_900066c6cafc172e0_8EXP",
+            "content": "<p>能分析个人膳食摄入状况</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "记账法的优点为()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc1898f_9UokVHHb0A36",
+        "type": 0,
+        "sort": 35,
+        "content": "<p>膳食调查分析报告的格式不包括()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc17506_sJ72"
+          ]
+        ],
+        "analysis": "<p>膳食调查报告的格式内容包括题目、报告撰写者姓名和单位、前言、主体(人群对象、材料,方法、结果)、讨论、结语、参考文献、致谢等。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc1898f_9UokVHHb0A36",
+            "id": "op_900066c6cafc17460_7qQH",
+            "content": "<p>题目</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc1898f_9UokVHHb0A36",
+            "id": "op_900066c6cafc174af_8Aqg",
+            "content": "<p>前言</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc1898f_9UokVHHb0A36",
+            "id": "op_900066c6cafc17506_sJ72",
+            "content": "<p>数据库</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc1898f_9UokVHHb0A36",
+            "id": "op_900066c6cafc17550_bMMY",
+            "content": "<p>结语</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "膳食调查分析报告的格式不包括()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc18939_dAbATMrp0A37",
+        "type": 0,
+        "sort": 36,
+        "content": "<p>()不是膳食调查的常用方法</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc176b4_V2ne"
+          ]
+        ],
+        "analysis": "<p>膳食调查常用方法有称重法、记账法食物频率法、化学分析法和询问法。询问法包括24h回顾法、膳食史法。故选B。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc18939_dAbATMrp0A37",
+            "id": "op_900066c6cafc17661_utyG",
+            "content": "<p>称重法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18939_dAbATMrp0A37",
+            "id": "op_900066c6cafc176b4_V2ne",
+            "content": "<p>机体营养状况检查</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18939_dAbATMrp0A37",
+            "id": "op_900066c6cafc1770a_SqX3",
+            "content": "<p>24h回顾法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18939_dAbATMrp0A37",
+            "id": "op_900066c6cafc17757_etdx",
+            "content": "<p>记账法</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "()不是膳食调查的常用方法",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc188ec_JkKfVoOc0A38",
+        "type": 0,
+        "sort": 37,
+        "content": "<p>在进行膳食调查结果的计算和分析时，需将奶类食物的摄入量折算成鲜奶的量，计算公式为:鲜奶量=奶制品摄入量x蛋白质含量:3,其中3代表()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc178d2_DEIe"
+          ]
+        ],
+        "analysis": "<p>奶类及其制品摄入量按照每百克各种奶类及基制品中蛋白质的含量与每百克鲜奶中蛋白质的含量(3g)的比作为系数，折算成鲜奶的量。故选B</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc188ec_JkKfVoOc0A38",
+            "id": "op_900066c6cafc17874_MZHX",
+            "content": "<p>奶制品的蛋白质含量是鲜奶的3倍</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc188ec_JkKfVoOc0A38",
+            "id": "op_900066c6cafc178d2_DEIe",
+            "content": "<p>每百克鲜奶中蛋白质的含量为39</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc188ec_JkKfVoOc0A38",
+            "id": "op_900066c6cafc1791e_tB1W",
+            "content": "<p>奶制品中蛋白质的含量不应低于39</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc188ec_JkKfVoOc0A38",
+            "id": "op_900066c6cafc1796a_IsE0",
+            "content": "<p>每百克奶制品中蛋白质的含量为39</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "在进行膳食调查结果的计算和分析时，需将奶类食物的摄入量折算成鲜奶的量，计算公式为:鲜奶量=奶制品摄入量x蛋白质含量:3,其中3代表()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc188a9_assbSeuv0A39",
+        "type": 0,
+        "sort": 38,
+        "content": "<p>下列关于24h回顾法说法正确的是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc17b1b_RZTN"
+          ]
+        ],
+        "analysis": "<p>(1)由于调查主要是依靠调查对象的记忆能力来回忆和描述他们的膳食种类和摄入量，因此不适合于年龄在7岁以下的儿童和年龄在75岁及以上的老人。对于回忆不清楚的人群，可以询问其看护人。故排除A。(2)3天的24h回顾法的调查时间原则上是从周到周日随机抽选3天，但是在实际生活中，工作日和休息日的膳食常常有很大差异。为了使调查结果能更好的反映调查对象的一般膳食情况，3天24h回顾法通常选择两个工作日和一个休息日进行。故排除B。(3)个人人日数计算在调查家庭和集体人员且每日吃饭人数不同时会用到。故排除D。故选C.</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc188a9_assbSeuv0A39",
+            "id": "op_900066c6cafc17a7c_KCNk",
+            "content": "<p>婴幼儿膳食调查不能用24h回顾法，因婴幼儿无法准确回忆前一天所吃的食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc188a9_assbSeuv0A39",
+            "id": "op_900066c6cafc17acc_UPsD",
+            "content": "<p>3天24h回顾法不必包括休息日</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc188a9_assbSeuv0A39",
+            "id": "op_900066c6cafc17b1b_RZTN",
+            "content": "<p>24h回顾法既可用来评价人群的膳食摄入量，也适合描述不同个体的膳食平均摄入量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc188a9_assbSeuv0A39",
+            "id": "op_900066c6cafc17b7e_1Cu7",
+            "content": "<p>24h回顾法不存在人日数计算的问题</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "下列关于24h回顾法说法正确的是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc18866_l3q3ASjH0A40",
+        "type": 0,
+        "sort": 39,
+        "content": "<p>对某学生的膳食调查表明，全天总蛋白质的摄入量为80g,其中来源于粮谷类的为42g,动物性食物为30g,豆类食物为6g,其他食物来源为2g。该学生膳食中优质蛋白质的比例是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc17da8_Vguy"
+          ]
+        ],
+        "analysis": "<p>动物性蛋白质和豆类蛋白为优质蛋白质，(30+6)-80x100%=45%。故选C</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc18866_l3q3ASjH0A40",
+            "id": "op_900066c6cafc17d0e_lo4u",
+            "content": "<p>0.475</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18866_l3q3ASjH0A40",
+            "id": "op_900066c6cafc17d5d_mnMh",
+            "content": "<p>0.525</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18866_l3q3ASjH0A40",
+            "id": "op_900066c6cafc17da8_Vguy",
+            "content": "<p>0.45</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18866_l3q3ASjH0A40",
+            "id": "op_900066c6cafc17df2_JEGB",
+            "content": "<p>0.6</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "对某学生的膳食调查表明，全天总蛋白质的摄入量为80g,其中来源于粮谷类的为42g,动物性食物为30g,豆类食物为6g,其他食物来源为2g。该学生膳食中优质蛋白质的比例是()\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc18822_Ya1Ug94p0A41",
+        "type": 0,
+        "sort": 40,
+        "content": "<p>在进行能量食物来源计算时，常把食物分为()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc17f4f_QmWY"
+          ]
+        ],
+        "analysis": "<p>在进行能量食物来源计算时，常把食物分为谷类及其制品、豆类、薯类、动物性食物(包括畜肉类及制品、离肉类及制品、乳类及制品、蛋类及制品和鱼虾类)、纯热能食物(包括植物油、动物油、食用糖、淀粉和酒类)、其他(除上述五类食物之外的所有食物)六大类。故选B.</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc18822_Ya1Ug94p0A41",
+            "id": "op_900066c6cafc17f02_VTeM",
+            "content": "<p>谷类、豆类、薯类、植物性食品和其他五大类</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18822_Ya1Ug94p0A41",
+            "id": "op_900066c6cafc17f4f_QmWY",
+            "content": "<p>谷类、豆类、薯类、动物性食品、纯热能食物和其他六大类</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18822_Ya1Ug94p0A41",
+            "id": "op_900066c6cafc17f9a_Laya",
+            "content": "<p>谷类、豆类、薯类、云动物性食品四大类</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc18822_Ya1Ug94p0A41",
+            "id": "op_900066c6cafc17fe3_J7tD",
+            "content": "<p>谷类、豆类、薯类、动物性食物、纯热能食物五大类</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "在进行能量食物来源计算时，常把食物分为()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc187dc_73u9YXeB0A42",
+        "type": 0,
+        "sort": 41,
+        "content": "<p>用户所看到和使用的数据库，是数据库的()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc1812f_rHAa"
+          ]
+        ],
+        "analysis": "<p>数据库的基本结构分为三个层次，反映了观察数据库的三种不同角度。(1)原始数据，它是用户加工的对象，由内部模式描述的指令操作处理的位串、字符和字组成;(2)概念数据层，它是数据库的中间一层，是数据库的整体逻辑表示，指出了每个数据的逻辑定义及数据间的逻辑联系，是存储记录的集合，它所涉及的是数据库所有对象的逻辑关系，而不是它们的物理情况，是数据库管理员概念下的数据库;(3)逻辑数据层，它是用户所看到和使用的数据库，表示一个或些特定用户使用的数据集合，即逻辑记录的集合。故选B。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc187dc_73u9YXeB0A42",
+            "id": "op_900066c6cafc180e4_vSWD",
+            "content": "<p>原始数据</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc187dc_73u9YXeB0A42",
+            "id": "op_900066c6cafc1812f_rHAa",
+            "content": "<p>逻辑数据层</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc187dc_73u9YXeB0A42",
+            "id": "op_900066c6cafc18178_U6aC",
+            "content": "<p>概念数据层</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc187dc_73u9YXeB0A42",
+            "id": "op_900066c6cafc181c8_DOlc",
+            "content": "<p>存储记录</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "用户所看到和使用的数据库，是数据库的()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc1878b_pu0bbgGw0A43",
+        "type": 0,
+        "sort": 42,
+        "content": "<p>已知鸡蛋的食部为88%，含蛋白质13.3%，如需要8g蛋白质，则需要（&nbsp; &nbsp; ）g鸡蛋。</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc18337_3Qba"
+          ]
+        ],
+        "analysis": "<p>已知鸡蛋可食部分为88%,鸡蛋的蛋白质含量为13.3%则所需鸡蛋为8:13.3%:88%=68.4=68g。故选B.</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc1878b_pu0bbgGw0A43",
+            "id": "op_900066c6cafc182ea_Dc3O",
+            "content": "<p>60.2</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc1878b_pu0bbgGw0A43",
+            "id": "op_900066c6cafc18337_3Qba",
+            "content": "<p>68</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc1878b_pu0bbgGw0A43",
+            "id": "op_900066c6cafc18381_1RBS",
+            "content": "<p>55.4</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc1878b_pu0bbgGw0A43",
+            "id": "op_900066c6cafc183ca_fyWF",
+            "content": "<p>65.4</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "已知鸡蛋的食部为88%，含蛋白质13.3%，如需要8g蛋白质，则需要（    ）g鸡蛋。\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc1873d_yzVLXivB0A44",
+        "type": 0,
+        "sort": 43,
+        "content": "<p>下列关于膳食史法说法不正确的是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc184f8_vjWk"
+          ]
+        ],
+        "analysis": "<p>膳食史法的优点是可以进行具有代表性的膳食模式的调查，并且样本量大，费用低，使用人力少，一般不影响调查对象的膳食习惯和进餐方式。与24h回顾法相比，膳食史法是一种抽象的方法，进行这样的调查需要营养专家的指导。另外，该方法能得到人们日常习惯性的膳食模式，所以对调查对象也提出了更高的要求。故选A。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc1873d_yzVLXivB0A44",
+            "id": "op_900066c6cafc184f8_vjWk",
+            "content": "<p>膳食史法调查可以将调查表发给调查对象自己填写，对调查员的要求不高</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc1873d_yzVLXivB0A44",
+            "id": "op_900066c6cafc18555_FFOH",
+            "content": "<p>可以进行具有代表性膳食模式的调查</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc1873d_yzVLXivB0A44",
+            "id": "op_900066c6cafc185a3_0OQa",
+            "content": "<p>不影响被调查者的膳食习惯和进餐方式</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc1873d_yzVLXivB0A44",
+            "id": "op_900066c6cafc185f3_NpOy",
+            "content": "<p>可适用于大样本的调查，费用低，使用人力低</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "下列关于膳食史法说法不正确的是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc126e4_E0rw6rV91A2",
+        "type": 1,
+        "sort": 44,
+        "content": "<p>有一份膳食调查报告，调查对象有100人，结果描述了食物摄入状况、调查对象膳食能量和主要营养素的分析，以及调查对象膳食结构分析。请分析还缺乏()内容</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc094d9_9qaM"
+          ],
+          [
+            "op_900066c6cafc0953a_BnCK"
+          ],
+          [
+            "op_900066c6cafc0958f_lyq5"
+          ],
+          [
+            "op_900066c6cafc095da_ZwEW"
+          ],
+          [
+            "op_900066c6cafc09623_hA9h"
+          ]
+        ],
+        "analysis": "<p>-份完整的膳食调查报告包括背景,目标、调查方法、被调查的群体人口基本情况、食物摄入状况、膳食能量和主要营养素的分析、膳食结构分析、结果、讨论等。此调查报告还缺乏背景、目标，调查方法描述，在结果部分还缺乏群体人口基本情况，101人如何选出及其代表性等。故选ABCDE</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc126e4_E0rw6rV91A2",
+            "id": "op_900066c6cafc094d9_9qaM",
+            "content": "<p>背景</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc126e4_E0rw6rV91A2",
+            "id": "op_900066c6cafc0953a_BnCK",
+            "content": "<p>调查方法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc126e4_E0rw6rV91A2",
+            "id": "op_900066c6cafc0958f_lyq5",
+            "content": "<p>群体人口基本情况</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc126e4_E0rw6rV91A2",
+            "id": "op_900066c6cafc095da_ZwEW",
+            "content": "<p>目标</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc126e4_E0rw6rV91A2",
+            "id": "op_900066c6cafc09623_hA9h",
+            "content": "<p>结果</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "有一份膳食调查报告，调查对象有100人，结果描述了食物摄入状况、调查对象膳食能量和主要营养素的分析，以及调查对象膳食结构分析。请分析还缺乏()内容",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc12694_7KQ7l1PC1A3",
+        "type": 1,
+        "sort": 45,
+        "content": "<p>利用24h回顾法进行膳食调查，工作程序包括()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc097b6_pfxb"
+          ],
+          [
+            "op_900066c6cafc0980e_IlDX"
+          ],
+          [
+            "op_900066c6cafc0986b_Scq0"
+          ],
+          [
+            "op_900066c6cafc098b9_uP4T"
+          ]
+        ],
+        "analysis": "<p>程序1:入户说明来意。首先应该自我介绍，并说明来意，与被调查对象作简短沟通，使其了解调查的目的、意义，建立起信任，以取得对方的积极配合。简短回顾一天从事的活动，为后面的问题做铺垫。询问调查对象的姓名、电话和联系方式。程序2:说明调查内容。调查内容应包括调查者的基本信息、就餐时间、食物名称、原料名称、原料重量及就餐地点等。程序3:调查和记录。按进餐顺序分别询问食用的食物和数量。摄入的所有食物的种类和数量:包括饮料、但不包括调味品。在外(餐馆、单位或学校食堂等)用餐种类和数量以及零食。程序4:引导回顾记录要点。根据调查对象的回顾如实填写调查表格。回顾不清，设法利用食物图谱或容器帮助回顾。注意三餐之外的各种水果和零食的回顾并记录摄入量。程序5:弥补调查不足。调查结束时，再称量各种调味品的消耗量。程序6:资料的核查调查结束后对调查表内容进行检查和复核。录入调查数据时，双份录入。程序8:致谢。故选ABCD。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc12694_7KQ7l1PC1A3",
+            "id": "op_900066c6cafc097b6_pfxb",
+            "content": "<p>说明调查内容:基本信息、就餐时间、食物名称、原料名称等</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc12694_7KQ7l1PC1A3",
+            "id": "op_900066c6cafc0980e_IlDX",
+            "content": "<p>对调查资料进行核查，采取双份录入</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc12694_7KQ7l1PC1A3",
+            "id": "op_900066c6cafc0986b_Scq0",
+            "content": "<p>入户说明来意，建立起信任，以取得对方的积极配合</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc12694_7KQ7l1PC1A3",
+            "id": "op_900066c6cafc098b9_uP4T",
+            "content": "<p>调查和记录食用的食物和数量</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "利用24h回顾法进行膳食调查，工作程序包括()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc12643_blCzHMLT1A4",
+        "type": 1,
+        "sort": 46,
+        "content": "<p>设计家庭记账法调查表的具体工作步骤包括()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc099ef_MIrz"
+          ],
+          [
+            "op_900066c6cafc09abc_SE0c"
+          ],
+          [
+            "op_900066c6cafc09b09_sJCC"
+          ]
+        ],
+        "analysis": "<p>程序1:确定调查对象和家庭成员。调查对象的基本内容包括个人家庭基本情况、住址和联系方式，以便后期联系和修改。调查日期也是重要记录内容。程序2:确定需要调查家庭食物的种类。程序3:确定需要调查的天数。通常采用连续3天的称重记账法。程序4:记录每种食物数量:包括食物名称、结存数量、购入食物量、剩余数量、废弃数量、实际总消耗量等。程序5:设计家庭成员每人每日用餐登记表。确定家庭成员数，并记录家庭成员的基本情况。程序6:确定调查天数和用餐人数总数。通常进行连续3日调查，记录每日每个家庭成员的用餐人次和餐次比。程序7:修改表格的格式。把表中的文字、表头、字号等进行修改和格式调整，以达到美观和印刷要求。程序9:表格试用和完善，检查表格的完整性和方便性。故选ACD。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc12643_blCzHMLT1A4",
+            "id": "op_900066c6cafc099ef_MIrz",
+            "content": "<p>设计家庭成员每人每日用餐登记表</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc12643_blCzHMLT1A4",
+            "id": "op_900066c6cafc09a3e_kCj9",
+            "content": "<p>试用和完善表格并评价</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc12643_blCzHMLT1A4",
+            "id": "op_900066c6cafc09abc_SE0c",
+            "content": "<p>确定调查对象和家庭成员</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc12643_blCzHMLT1A4",
+            "id": "op_900066c6cafc09b09_sJCC",
+            "content": "<p>确定需要调查的天数和用餐人数总数</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "设计家庭记账法调查表的具体工作步骤包括()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc125f1_UqxHru001A5",
+        "type": 1,
+        "sort": 47,
+        "content": "<p>家庭记账法调查表的设计应能够记录下列内容()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc09c53_JwFk"
+          ],
+          [
+            "op_900066c6cafc09ca7_F0PS"
+          ],
+          [
+            "op_900066c6cafc09d57_1tUb"
+          ],
+          [
+            "op_900066c6cafc09da1_BYSZ"
+          ]
+        ],
+        "analysis": "<p>家庭记账法调查表设计时，(1)家庭食物量登记表:包括食物编码、食物名称、开始调查前结存食物的种类和数量、每日购入食物数量和种类、调查期间废弃食物的种类和数量、调查结束时剩余食物的种类和数量、实际总消费量。故A正确。(3)家庭成员每人每日用餐登记表:①确定家庭成员人数:在登记表中要记录所有家庭成员在调查期间是否在家中进餐，以便计算总人日数和平均摄入量。②记录家庭成员的基本情况:根据调查需要，调查时还要记录每个家庭成员的年龄，性别、劳动强度、生理状态等信息。故选ABDE。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc125f1_UqxHru001A5",
+            "id": "op_900066c6cafc09c53_JwFk",
+            "content": "<p>对结存、购进、废弃、剩余食物量进行登记</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc125f1_UqxHru001A5",
+            "id": "op_900066c6cafc09ca7_F0PS",
+            "content": "<p>家庭成员人数</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc125f1_UqxHru001A5",
+            "id": "op_900066c6cafc09d05_L3qE",
+            "content": "<p>家庭成员的就餐地点</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc125f1_UqxHru001A5",
+            "id": "op_900066c6cafc09d57_1tUb",
+            "content": "<p>家庭成员在家就餐的餐次登记</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc125f1_UqxHru001A5",
+            "id": "op_900066c6cafc09da1_BYSZ",
+            "content": "<p>家庭成员的基本情况</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "家庭记账法调查表的设计应能够记录下列内容()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc125a3_8bnUl68o1A6",
+        "type": 1,
+        "sort": 48,
+        "content": "<p>在进行膳食能量评价时，属于纯热能的食物有()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc09f04_Jtqn"
+          ],
+          [
+            "op_900066c6cafc09f4e_FN4g"
+          ],
+          [
+            "op_900066c6cafc09fc7_vfjh"
+          ]
+        ],
+        "analysis": "<p>在进行能量食物来源计算时，常把食物分为谷类及其制品、豆类、薯类、动物性食物(包括畜肉类及制品、离肉类及制品、乳类及制品、蛋类及制品和鱼虾类)、纯热能食物(包括植物油、动物油、食里糖、淀粉和酒类)、其他(除上述五类食物之外的所有食物)六大类。故选BCE。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc125a3_8bnUl68o1A6",
+            "id": "op_900066c6cafc09eb7_k1zY",
+            "content": "<p>谷类</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc125a3_8bnUl68o1A6",
+            "id": "op_900066c6cafc09f04_Jtqn",
+            "content": "<p>植物油</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc125a3_8bnUl68o1A6",
+            "id": "op_900066c6cafc09f4e_FN4g",
+            "content": "<p>动物油</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc125a3_8bnUl68o1A6",
+            "id": "op_900066c6cafc09f7e_0FP2",
+            "content": "<p>薯类</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc125a3_8bnUl68o1A6",
+            "id": "op_900066c6cafc09fc7_vfjh",
+            "content": "<p>淀粉</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "在进行膳食能量评价时，属于纯热能的食物有()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc12554_V649HVyx1A7",
+        "type": 1,
+        "sort": 49,
+        "content": "<p>下列关于24h回顾法的叙述正确的是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc0a0cd_PhV7"
+          ],
+          [
+            "op_900066c6cafc0a119_YdoR"
+          ],
+          [
+            "op_900066c6cafc0a210_CBZN"
+          ]
+        ],
+        "analysis": "<p>(1)24h回顾法的主要优点是所用时间短调查对象不需要具备较高文化水平，就能得到个体的膳食营养素摄入状况，便于与其他相关因素进行分析比较，这种膳食调查结果对于人群营养状况的原因分析也是非常有价值的。故A正确。(2)由于24h回顾法的信息是通过调查者引导性提问获得的，因此调查者一定要经过认真培训，要掌握某些引导方法以帮助调查对象回忆起一天内消耗的所有食物。在询问过程中，要求调查者不但要有熟练的专业技巧，还要有诚恳的态度，才能获得准确的食物消费资料。故B正确。(3)无论是大型的全国膳食调查，还是小型的研究课题，都可以采用24h回顾法来评估个体的膳食摄入情况。故排除C。(4)个人人日数计算在调查家庭和集体人员且每日吃饭人数不同时会用到。故排除D。(5)24h膳食回顾调查表主要包括以下7个方面内容:食物名称、原料名称、原料编码，原料重量、进餐时间、进餐地点和加工地点。故E正确。故选ABE。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc12554_V649HVyx1A7",
+            "id": "op_900066c6cafc0a0cd_PhV7",
+            "content": "<p>所需时间短，应答者不需要较高文化</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc12554_V649HVyx1A7",
+            "id": "op_900066c6cafc0a119_YdoR",
+            "content": "<p>询问时，调查员不但要专业技巧熟练，还要态度诚恳</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc12554_V649HVyx1A7",
+            "id": "op_900066c6cafc0a16c_zGsb",
+            "content": "<p>适用于个体的膳食调查，不适用于大范围人群的膳食调查</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc12554_V649HVyx1A7",
+            "id": "op_900066c6cafc0a1c4_ulAQ",
+            "content": "<p>24h回顾法不存在人日数问题</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc12554_V649HVyx1A7",
+            "id": "op_900066c6cafc0a210_CBZN",
+            "content": "<p>24h回顾法调查时应同时调查进餐地点</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "下列关于24h回顾法的叙述正确的是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc12501_U476ncAp1A8",
+        "type": 1,
+        "sort": 50,
+        "content": "<p>下列24h膳食回顾调查表应包括的内容为()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc0a330_UwlY"
+          ],
+          [
+            "op_900066c6cafc0a35b_b06m"
+          ],
+          [
+            "op_900066c6cafc0a3a4_bYAX"
+          ],
+          [
+            "op_900066c6cafc0a3ee_H5fc"
+          ],
+          [
+            "op_900066c6cafc0a438_JA8a"
+          ]
+        ],
+        "analysis": "<p>24h膳食回顾调查表主要包括以下6金方面内容:食物名称、原料名称、原料编码、原料重量,进餐时间、进餐地点。故选ABCDE。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc12501_U476ncAp1A8",
+            "id": "op_900066c6cafc0a330_UwlY",
+            "content": "<p>食物名称</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc12501_U476ncAp1A8",
+            "id": "op_900066c6cafc0a35b_b06m",
+            "content": "<p>原料名称</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc12501_U476ncAp1A8",
+            "id": "op_900066c6cafc0a3a4_bYAX",
+            "content": "<p>原料编码</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc12501_U476ncAp1A8",
+            "id": "op_900066c6cafc0a3ee_H5fc",
+            "content": "<p>原料重量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc12501_U476ncAp1A8",
+            "id": "op_900066c6cafc0a438_JA8a",
+            "content": "<p>进餐时间、地点</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "下列24h膳食回顾调查表应包括的内容为()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc124a6_VQ8885SN1A9",
+        "type": 1,
+        "sort": 51,
+        "content": "<p>关于膳食史法的描述正确的是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc0a539_0YIn"
+          ],
+          [
+            "op_900066c6cafc0a585_oD25"
+          ],
+          [
+            "op_900066c6cafc0a5d1_nCkY"
+          ]
+        ],
+        "analysis": "<p>膳食史法的优点是可以进行具有代表性的膳食模式的调查，并且样本量大，费用低，使用人力少，一般不影响调查对象的膳食习惯和进餐方式。与24h回顾法相比，膳食史法是一种抽象的方法，进行这样的调查需要营养专家的指导。另外，该方法能得到人们日常习惯性的膳食模式，所以对调查对象也提出了更高的要求。故选ABC.</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc124a6_VQ8885SN1A9",
+            "id": "op_900066c6cafc0a539_0YIn",
+            "content": "<p>可以进行具有代表性的膳食模式的调查</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc124a6_VQ8885SN1A9",
+            "id": "op_900066c6cafc0a585_oD25",
+            "content": "<p>样本量大</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc124a6_VQ8885SN1A9",
+            "id": "op_900066c6cafc0a5d1_nCkY",
+            "content": "<p>费用低</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc124a6_VQ8885SN1A9",
+            "id": "op_900066c6cafc0a625_AIRN",
+            "content": "<p>使用人力多</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc124a6_VQ8885SN1A9",
+            "id": "op_900066c6cafc0a672_SW8Z",
+            "content": "<p>会影响调查者的膳食习惯和进餐方式</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "关于膳食史法的描述正确的是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc12460_KldxX05K1A10",
+        "type": 1,
+        "sort": 52,
+        "content": "<p>回顾法调查的误差来源有()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc0a791_Xc4l"
+          ],
+          [
+            "op_900066c6cafc0a7de_KrTQ"
+          ],
+          [
+            "op_900066c6cafc0a828_6baB"
+          ],
+          [
+            "op_900066c6cafc0a871_FT8j"
+          ],
+          [
+            "op_900066c6cafc0a8c4_YoTm"
+          ]
+        ],
+        "analysis": "<p>回顾法调查存在的误差只要包括:(1)膳食摄入量的漏报或低估:(2)对食物大小或摄入量进行错误估计;(3)调查对象的主观因素。另外，24h回顾法多用于家庭中个体的食物消耗状况调查，对调查者的要求比较高，需要掌握一定的调查技巧，并加上诚恳的态度，才能获得准确的食物消费信息。故选ABCDE.</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc12460_KldxX05K1A10",
+            "id": "op_900066c6cafc0a791_Xc4l",
+            "content": "<p>膳食摄入量的漏报</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc12460_KldxX05K1A10",
+            "id": "op_900066c6cafc0a7de_KrTQ",
+            "content": "<p>膳食摄入量的低估</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc12460_KldxX05K1A10",
+            "id": "op_900066c6cafc0a828_6baB",
+            "content": "<p>未对食物的大小或多少进行准确估计</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc12460_KldxX05K1A10",
+            "id": "op_900066c6cafc0a871_FT8j",
+            "content": "<p>调查员缺乏积极性</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc12460_KldxX05K1A10",
+            "id": "op_900066c6cafc0a8c4_YoTm",
+            "content": "<p>调查员缺乏耐心</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "回顾法调查的误差来源有()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc1240b_Z5PY5Qki1A11",
+        "type": 1,
+        "sort": 53,
+        "content": "<p>关于记账法的描述正确的是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc0a9de_098n"
+          ],
+          [
+            "op_900066c6cafc0aa33_UNhO"
+          ],
+          [
+            "op_900066c6cafc0aa8c_5I7O"
+          ],
+          [
+            "op_900066c6cafc0aae4_phGs"
+          ],
+          [
+            "op_900066c6cafc0ab46_H0yF"
+          ]
+        ],
+        "analysis": "<p>记账法调查的注意事项:(1)如果食物消费量随季节变化较大，应在不同季节内开展多次短期调查，则结果比较可靠。(2)如果被调查单位人员的劳动强度、性别、年龄等组成不同，不能以人群的平均值作为每人每日营养素摄入水平，必须用混合系数的折算方法算出“标准人”的每人每日营养素摄入量，再做比较与评价。故A正确。(3)在调查过程中，要注意摄入自制的食品时也要分别登记原料、产品及其食用数量。故B正确。(4)记账法中注意要称量各种食物的可食部。如果调查的某种食物大市品重(毛重),计算食物营养成分应按市品计算。根据需要也可以按《食物成分表》中各种食物可食的百分比转换成可食部数量。故C正确。(5)在调查期间，不要疏忽各种小杂粮和零食的登记，如绿豆、蛋类、糖果等，否则调查期间若摄入了这类食物易被漏掉。故E正确。(6)单纯记账法一般不能调查调味品包括油、盐、味精等的摄入量，通常可结合食物称重法来调查这些调味品的消费种类和量。另外，记账法缺点是调查结果只能得到全家或集体中人均的膳食入量，难以分析个体膳食摄入情况。故排除D。故选ABCE。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc1240b_Z5PY5Qki1A11",
+            "id": "op_900066c6cafc0a9de_098n",
+            "content": "<p>如果被调查人员的劳动强度、性别、年龄等组成不同，则必须用混合系数的折算方法算出相应的标准人”的每人每日营养素摄入量，再做比较与评价</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc1240b_Z5PY5Qki1A11",
+            "id": "op_900066c6cafc0aa33_UNhO",
+            "content": "<p>在调查过程中，要注意自制的食品也要登记原料、产品及其食用量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc1240b_Z5PY5Qki1A11",
+            "id": "op_900066c6cafc0aa8c_5I7O",
+            "content": "<p>记账法中注意要称量各种食物的可食部</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc1240b_Z5PY5Qki1A11",
+            "id": "op_900066c6cafc0aae4_phGs",
+            "content": "<p>记账法可以分析个体膳食摄入情况</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc1240b_Z5PY5Qki1A11",
+            "id": "op_900066c6cafc0ab46_H0yF",
+            "content": "<p>在调查期间，不要疏忽各种小杂粮和零食的登记</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "关于记账法的描述正确的是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc123ad_aiUgVHsM1A12",
+        "type": 1,
+        "sort": 54,
+        "content": "<p>称重记账法的特点包括()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc0ad04_IKm1"
+          ],
+          [
+            "op_900066c6cafc0ad50_uVzY"
+          ],
+          [
+            "op_900066c6cafc0add3_7qVv"
+          ]
+        ],
+        "analysis": "<p>(1)称重记账法是称重法和记账法相结合的一种膳食调查方法。这种膳食调查方法兼具了称重法的准确和记账法的简便，是目前应用非常广泛的一种膳食调查方法。在我国开展的四次全国营养调查中，均采用了该种方法。它是由调查对象或研究者称量记录一定时期内的食物消费总量，通常用于调查集体伙食单位或家庭中食物消费。通过现场称重和询问可以搜集到一定时期内的食物消费量和进餐人数登记情况，利用一些计算和分析方法，可以获得平均食物摄入量和营养素摄入量等信息。故B正确，排除A。(2)记账法和称重法一起使用，可以调查较长时期的膳食，而且适合于进行全年不同季节的调查。但是记账法调查的结果只能得到全家或集体中人均的膳食摄入量，难以分析个体膳食摄入情况。故D正确，排除E。(3)称重记账法的基础是膳食账目，根据该单位每日购买食物的发票和账目，就餐人数的记录做膳食调查，不依赖调查对象的短期记忆，遗漏少。故C正确。故选BCD，</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc123ad_aiUgVHsM1A12",
+            "id": "op_900066c6cafc0acb4_iCQ5",
+            "content": "<p>该法较称重法操作复杂，所需费用多，但适合大样本的调查</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc123ad_aiUgVHsM1A12",
+            "id": "op_900066c6cafc0ad04_IKm1",
+            "content": "<p>记录较单纯记账法精确，能够得到较准确的结果</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc123ad_aiUgVHsM1A12",
+            "id": "op_900066c6cafc0ad50_uVzY",
+            "content": "<p>此法较少依赖记账人员的记忆，食物遗漏少</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc123ad_aiUgVHsM1A12",
+            "id": "op_900066c6cafc0add3_7qVv",
+            "content": "<p>适合进行全年不同季节的调查</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc123ad_aiUgVHsM1A12",
+            "id": "op_900066c6cafc0ae2d_Wgrv",
+            "content": "<p>可用于分析个体膳食摄入情况</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "称重记账法的特点包括()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc12350_8rjomK2g1A13",
+        "type": 1,
+        "sort": 55,
+        "content": "<p>下列膳食调查中常用的公式描述正确的是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc0aff4_Tb4q"
+          ],
+          [
+            "op_900066c6cafc0b0b9_UEc4"
+          ],
+          [
+            "op_900066c6cafc0b105_YO5I"
+          ]
+        ],
+        "analysis": "<p>(1)家庭每种食物实际消耗量=食物结存量+购进食物总量-废弃食物总量-剩余食物总量，故排除A。(2)家庭平均每人每日每种食物摄入量=实际消费量:家庭总人日数，故C错误。(3)标准人的平均每星某营养素摄入量=平均每人每日某营养素摄入量:标准人系数，其余正确。故选BDE。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc12350_8rjomK2g1A13",
+            "id": "op_900066c6cafc0afa4_F4g5",
+            "content": "<p>家庭每种食物实际消耗量=食物结存量+购进食物总量-剩余总量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc12350_8rjomK2g1A13",
+            "id": "op_900066c6cafc0aff4_Tb4q",
+            "content": "<p>食物中某营养素含量=食物量(g)x可食部比例x每百克食物中营养素含量/100</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc12350_8rjomK2g1A13",
+            "id": "op_900066c6cafc0b064_XcXD",
+            "content": "<p>家庭平均每人每日每种食物摄入量=实际消耗量-家庭总人数</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc12350_8rjomK2g1A13",
+            "id": "op_900066c6cafc0b0b9_UEc4",
+            "content": "<p>标准人日=标准人系数x人日数</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc12350_8rjomK2g1A13",
+            "id": "op_900066c6cafc0b105_YO5I",
+            "content": "<p>标准人的平均每日某营养素摄入量=平均每人每日某营养素摄入量:混合人系数</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "下列膳食调查中常用的公式描述正确的是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc122fc_K2Y1IAlr1A14",
+        "type": 1,
+        "sort": 56,
+        "content": "<p>我国居民传统膳食结构的特点是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc0b215_vv9L"
+          ],
+          [
+            "op_900066c6cafc0b2ac_drIu"
+          ],
+          [
+            "op_900066c6cafc0b34f_ftrB"
+          ]
+        ],
+        "analysis": "<p>我国居民的传统膳食以植物性食物为主，谷类、薯类和蔬菜的摄入量较高，肉类的摄入量较低，豆类制品摄入总是不高且随地区而不同，奶类摄入量在大多数地区都不高。这种膳食结构的特点是高碳水化合物、高膳食纤维和低动物脂肪。故选ACE</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc122fc_K2Y1IAlr1A14",
+            "id": "op_900066c6cafc0b215_vv9L",
+            "content": "<p>高碳水化合物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc122fc_K2Y1IAlr1A14",
+            "id": "op_900066c6cafc0b261_FeTc",
+            "content": "<p>低碳水化合物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc122fc_K2Y1IAlr1A14",
+            "id": "op_900066c6cafc0b2ac_drIu",
+            "content": "<p>高膳食纤维</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc122fc_K2Y1IAlr1A14",
+            "id": "op_900066c6cafc0b302_bxqo",
+            "content": "<p>低膳食纤维</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc122fc_K2Y1IAlr1A14",
+            "id": "op_900066c6cafc0b34f_ftrB",
+            "content": "<p>低动物脂肪</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "我国居民传统膳食结构的特点是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc122b2_VMj3c1gy1A15",
+        "type": 1,
+        "sort": 57,
+        "content": "<p>我国居民的传统膳食结构特点是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc0b474_XYSq"
+          ],
+          [
+            "op_900066c6cafc0b554_TeGh"
+          ],
+          [
+            "op_900066c6cafc0b59d_23Wd"
+          ]
+        ],
+        "analysis": "<p>基础知识P205。我国居民的传统膳食以植物性食物为主，谷类、薯类和蔬菜的摄入量较高，肉类的摄入量较低，豆类制品摄入总量不高且随地区而不同，奶类摄入量在大多数地区都不高。这种膳食结构的特点是高碳水化合物、高膳食纤维和低动物脂肪。故选ADE.</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc122b2_VMj3c1gy1A15",
+            "id": "op_900066c6cafc0b474_XYSq",
+            "content": "<p>以植物性食物为主</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc122b2_VMj3c1gy1A15",
+            "id": "op_900066c6cafc0b4c1_r8NA",
+            "content": "<p>谷类、薯类和蔬菜的摄入量较低</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc122b2_VMj3c1gy1A15",
+            "id": "op_900066c6cafc0b50b_74n5",
+            "content": "<p>肉类的摄入量较高</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc122b2_VMj3c1gy1A15",
+            "id": "op_900066c6cafc0b554_TeGh",
+            "content": "<p>豆类制品摄入总量不高且随地区而不同</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc122b2_VMj3c1gy1A15",
+            "id": "op_900066c6cafc0b59d_23Wd",
+            "content": "<p>奶类摄入量在大多数地区都不高</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "我国居民的传统膳食结构特点是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc1226b_nNui6Gi41A16",
+        "type": 1,
+        "sort": 58,
+        "content": "<p>下列描述正确的是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc0b69a_BeEE"
+          ],
+          [
+            "op_900066c6cafc0b764_UwGe"
+          ],
+          [
+            "op_900066c6cafc0b7bc_L5vk"
+          ],
+          [
+            "op_900066c6cafc0b81e_ETsk"
+          ]
+        ],
+        "analysis": "<p>(1)膳食结构评价的依据是《平衡膳食宝塔》。评价方法是根据24h膳食调查结果将食物按9类进行分类，统计各类食物的摄入总量。将调查对象的劳动强度按低、中、高的不同水平与《平衡膳食宝塔》建议的不同能量膳食的各类食物参考摄入量进行比较，分析判断各类食物摄入是否满足人体要求。故AD正确，(2)在进行食物归类时应注意，有些食物要进行折算才能相加。例如，计算乳类摄入量时，不能将鲜奶与奶粉的消费量直接相加，应按蛋白质含量将奶粉量折算成鲜奶量后再相加;各种豆制品也同样需要折算成大豆的量，才能相加。故C正确。(3)将调查对象24h各类食物的消费量和相应的《平衡膳食宝塔》建议的量进行比较，一方面评价食物的种类是否齐全，是否做到了食物种类多样化;另一方面需要评价各类食物的消费量是否充足。故B错误。(4)《平衡膳食宝塔》给出了一天中各类食物摄入量的建议，还要注意合理分配三餐食物量。三餐食物量的分配及间隔时间应与作息时间积劳动状况相匹配。特殊情况可以适当调整。故E正确。故选ACDE.</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc1226b_nNui6Gi41A16",
+            "id": "op_900066c6cafc0b69a_BeEE",
+            "content": "<p>膳食模式评价的依据是中国居民膳食平衡宝塔</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc1226b_nNui6Gi41A16",
+            "id": "op_900066c6cafc0b6ef_g1Y4",
+            "content": "<p>将被调查者24h各类食物的消费量与相应的平衡膳食宝塔建议的量进行比较时，只需评价各类食物的消费量是否充足即可</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc1226b_nNui6Gi41A16",
+            "id": "op_900066c6cafc0b764_UwGe",
+            "content": "<p>在进行食物归类时应注意有些食物雪要进行折算才能相加</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc1226b_nNui6Gi41A16",
+            "id": "op_900066c6cafc0b7bc_L5vk",
+            "content": "<p>进行膳食结构评价时通常将食物分为9类</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc1226b_nNui6Gi41A16",
+            "id": "op_900066c6cafc0b81e_ETsk",
+            "content": "<p>平衡膳食宝塔给出了一天中各类食物摄入量的建议，还要注意合理分配三餐食量</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "下列描述正确的是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc12225_VPJudFk11A17",
+        "type": 1,
+        "sort": 59,
+        "content": "<p>下列各项中属于优质蛋白的是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc0b9fa_Z8Ws"
+          ],
+          [
+            "op_900066c6cafc0ba59_6sNo"
+          ]
+        ],
+        "analysis": "<p>动物性蛋白和豆类蛋白属于优质蛋白质。故选BC。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc12225_VPJudFk11A17",
+            "id": "op_900066c6cafc0b9aa_4h1B",
+            "content": "<p>谷类蛋白质</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc12225_VPJudFk11A17",
+            "id": "op_900066c6cafc0b9fa_Z8Ws",
+            "content": "<p>豆类蛋白质</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc12225_VPJudFk11A17",
+            "id": "op_900066c6cafc0ba59_6sNo",
+            "content": "<p>动物性蛋白</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc12225_VPJudFk11A17",
+            "id": "op_900066c6cafc0baa6_arP1",
+            "content": "<p>蔬菜中的蛋白质</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc12225_VPJudFk11A17",
+            "id": "op_900066c6cafc0bac3_Ctsz",
+            "content": "<p>水果中的蛋白质</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "下列各项中属于优质蛋白的是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc121de_NXHHOaMG1A18",
+        "type": 1,
+        "sort": 60,
+        "content": "<p>人群膳食调查报告的主体内容应包括()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc0bbe6_fchb"
+          ],
+          [
+            "op_900066c6cafc0bc37_AhAh"
+          ],
+          [
+            "op_900066c6cafc0bc84_kIzv"
+          ],
+          [
+            "op_900066c6cafc0bccf_xVI0"
+          ],
+          [
+            "op_900066c6cafc0bd19_s1hv"
+          ]
+        ],
+        "analysis": "<p>膳食调查是调查目标人群一定时间内通过膳食所摄取的能量和各种营养素的数量和质量以此来评定该调查对象正常营养需要能得到满足的程度。膳食调查报告主体内容包括:(1)居民食物摄入状况。(2)居民能量和主要营养素摄入状况。(3)居民膳食能量、蛋白质、脂肪的来源。(4)居民膳食结构状况与膳食指南的比较。故选ABCDE</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc121de_NXHHOaMG1A18",
+            "id": "op_900066c6cafc0bbe6_fchb",
+            "content": "<p>居民食物摄入状况</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc121de_NXHHOaMG1A18",
+            "id": "op_900066c6cafc0bc37_AhAh",
+            "content": "<p>居民能量和主要营养素摄入状况</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc121de_NXHHOaMG1A18",
+            "id": "op_900066c6cafc0bc84_kIzv",
+            "content": "<p>居民能量、蛋白质、脂肪的来源</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc121de_NXHHOaMG1A18",
+            "id": "op_900066c6cafc0bccf_xVI0",
+            "content": "<p>居民膳食结构状况与膳食指南的比较</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc121de_NXHHOaMG1A18",
+            "id": "op_900066c6cafc0bd19_s1hv",
+            "content": "<p>针对存在问题提出建议</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "人群膳食调查报告的主体内容应包括()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc12196_rVmuFh3N1A19",
+        "type": 1,
+        "sort": 61,
+        "content": "<p>膳食调查数据库应该包括()变量</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc0be50_ZSZj"
+          ],
+          [
+            "op_900066c6cafc0beb1_QXAP"
+          ],
+          [
+            "op_900066c6cafc0bf03_JkHK"
+          ],
+          [
+            "op_900066c6cafc0bf4e_08Za"
+          ],
+          [
+            "op_900066c6cafc0bf98_jRkO"
+          ]
+        ],
+        "analysis": "<p>依据调查表建立数据库，数据库应该包括五个变量:(1)调查对象编码，(2)食物编码，(3)食物的重量，(4)进餐时间，(5)进餐地点，故选ABCDE.</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc12196_rVmuFh3N1A19",
+            "id": "op_900066c6cafc0be50_ZSZj",
+            "content": "<p>被调查者编码</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc12196_rVmuFh3N1A19",
+            "id": "op_900066c6cafc0beb1_QXAP",
+            "content": "<p>食物编码</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc12196_rVmuFh3N1A19",
+            "id": "op_900066c6cafc0bf03_JkHK",
+            "content": "<p>食物的重量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc12196_rVmuFh3N1A19",
+            "id": "op_900066c6cafc0bf4e_08Za",
+            "content": "<p>进餐时间</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc12196_rVmuFh3N1A19",
+            "id": "op_900066c6cafc0bf98_jRkO",
+            "content": "<p>进餐地点</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "膳食调查数据库应该包括()变量",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc1214c_02Nwg5AC1A20",
+        "type": 1,
+        "sort": 62,
+        "content": "<p>关于膳食调查数据库的变量的描述正确的是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc0c136_cgPD"
+          ],
+          [
+            "op_900066c6cafc0c230_0Cro"
+          ]
+        ],
+        "analysis": "<p>依据调查表建立数据库，数据库应该包括五个变量:(1)调查对象编码，变量名为ID,变量的长度至少为两位。(2)食物编码，变量名为D1,变量长度为6位。食物编码是在《食物成分表》中规定的编码，查《食物成分表》即可得到相应食物的食物编码。《食分表(2002)》中采用的是6位数字编码的方法，前2位数字是食物的类别编码，第3位数字是食物的亚类别编码，最后3位数字是食物在亚类中的排列序号。(3)食物的质量，变量名为D2,变量长度为3位。(4)进餐时间。变量名为D3,变量长度为1位。(5)进餐地点，变量名位D4,变量长度为1位。故选BE.</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc1214c_02Nwg5AC1A20",
+            "id": "op_900066c6cafc0c0c7_NMvJ",
+            "content": "<p>被调查者编码，变量名为ID,变量长度至少为3位</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc1214c_02Nwg5AC1A20",
+            "id": "op_900066c6cafc0c136_cgPD",
+            "content": "<p>食物编码，变量名为D1,变量长度为6位</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc1214c_02Nwg5AC1A20",
+            "id": "op_900066c6cafc0c18b_4BnP",
+            "content": "<p>食物的质量，变量名称D2,变量长度为4位</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc1214c_02Nwg5AC1A20",
+            "id": "op_900066c6cafc0c1db_ApM8",
+            "content": "<p>进餐时间，变量名称D3,变量长度为2位</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc1214c_02Nwg5AC1A20",
+            "id": "op_900066c6cafc0c230_0Cro",
+            "content": "<p>进餐地点，变量名称D4,变量长度为1位</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "关于膳食调查数据库的变量的描述正确的是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc120ff_DrS6heOG1A21",
+        "type": 1,
+        "sort": 63,
+        "content": "<p>关于概念数据层的描述正确的是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc0c3de_S9Tz"
+          ],
+          [
+            "op_900066c6cafc0c44a_xRAr"
+          ],
+          [
+            "op_900066c6cafc0c588_vKau"
+          ]
+        ],
+        "analysis": "<p>概念数据层，它是数据库的中间一层是数据库的整体逻辑表示，指出了每个数据的逻辑定义及数据间的逻辑联系，是存储记录的集合，它所涉及的是数据库所有对象的逻辑关系，而不是它们的物理情况，是数据库管理员概，念下的数据库。故选ABE.</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc120ff_DrS6heOG1A21",
+            "id": "op_900066c6cafc0c3de_S9Tz",
+            "content": "<p>概念数据层是膳食调查数据库的中间一层</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc120ff_DrS6heOG1A21",
+            "id": "op_900066c6cafc0c44a_xRAr",
+            "content": "<p>概念数据层是数据库的整体逻辑表示</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc120ff_DrS6heOG1A21",
+            "id": "op_900066c6cafc0c4cc_nCjC",
+            "content": "<p>概念数据层是逻辑记录的集合</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc120ff_DrS6heOG1A21",
+            "id": "op_900066c6cafc0c524_CniZ",
+            "content": "<p>概念数据层所涉及的是数据库所有对象的物理情况，而不是它们的逻辑关系</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc120ff_DrS6heOG1A21",
+            "id": "op_900066c6cafc0c588_vKau",
+            "content": "<p>概念数据层是数据库管理员概念下的数据库</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "关于概念数据层的描述正确的是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc12092_LygnaIkD1A22",
+        "type": 1,
+        "sort": 64,
+        "content": "<p>关于逻辑数据层描述正确的是( )</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc0c6f4_3HHO"
+          ],
+          [
+            "op_900066c6cafc0c7f6_Qt15"
+          ]
+        ],
+        "analysis": "<p>数据库的基本结构分为三个层次，反映了观察数据库的三种不同角度。(1)原始数据:(2)概念数据层:(3)逻辑数据层，它是用户所看到和使用的数据库，表示一个或一些特定用户使用的数据集合，即逻辑记录的集合。故选AD</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc12092_LygnaIkD1A22",
+            "id": "op_900066c6cafc0c6f4_3HHO",
+            "content": "<p>逻辑数据层是膳食调查数据库的基本结构之一</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc12092_LygnaIkD1A22",
+            "id": "op_900066c6cafc0c74e_JlyF",
+            "content": "<p>逻辑数据层指出了每个数据的逻辑定义及数据间的逻辑关系</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc12092_LygnaIkD1A22",
+            "id": "op_900066c6cafc0c7b0_NNts",
+            "content": "<p>逻辑数据层所涉及的是数据库所有对象的逻辑关系，而不是它们的物理情况</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc12092_LygnaIkD1A22",
+            "id": "op_900066c6cafc0c7f6_Qt15",
+            "content": "<p>逻辑数据层表示了一个或一些特定用户使用的数据集合，即逻辑记录集合</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc12092_LygnaIkD1A22",
+            "id": "op_900066c6cafc0c85e_3GB8",
+            "content": "<p>逻辑数据层是数据库管理员概念下的数据库</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "关于逻辑数据层描述正确的是( )",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc12037_f6X1ddYV1A23",
+        "type": 1,
+        "sort": 65,
+        "content": "<p>数据库的基本结构包括()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc0ca22_6fFX"
+          ],
+          [
+            "op_900066c6cafc0d39f_hMPj"
+          ],
+          [
+            "op_900066c6cafc0d40d_Ccg3"
+          ]
+        ],
+        "analysis": "<p>数据库的基本结构分为三个层次，豆映了观察数据库的三种不同角度。(1)原始数据，(2)概念数据层，(3)逻辑数据层，故选ACD</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc12037_f6X1ddYV1A23",
+            "id": "op_900066c6cafc0ca22_6fFX",
+            "content": "<p>原始数据</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc12037_f6X1ddYV1A23",
+            "id": "op_900066c6cafc0d313_zAP4",
+            "content": "<p>数据说明</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc12037_f6X1ddYV1A23",
+            "id": "op_900066c6cafc0d39f_hMPj",
+            "content": "<p>概念数据层</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc12037_f6X1ddYV1A23",
+            "id": "op_900066c6cafc0d40d_Ccg3",
+            "content": "<p>逻辑数据层</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc12037_f6X1ddYV1A23",
+            "id": "op_900066c6cafc0d466_HqiE",
+            "content": "<p>数据共享</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "数据库的基本结构包括()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc11fe3_8wE8vEfe1A24",
+        "type": 1,
+        "sort": 66,
+        "content": "<p>数据库的主要特点有()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc0d5f7_WhEJ"
+          ],
+          [
+            "op_900066c6cafc0d65e_xeBz"
+          ],
+          [
+            "op_900066c6cafc0d712_JcOa"
+          ]
+        ],
+        "analysis": "<p>。数据库不同层次之间的联系是通过映射进行转换的。数据库应具有以下主要特点:(1)实现数据共享。(2)减少数据的冗余度。(3)数据的独立性(4)数据实现集中控制。(5)数据的一致性和可维护性，故选ABD.</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc11fe3_8wE8vEfe1A24",
+            "id": "op_900066c6cafc0d5f7_WhEJ",
+            "content": "<p>实现数据共享</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11fe3_8wE8vEfe1A24",
+            "id": "op_900066c6cafc0d65e_xeBz",
+            "content": "<p>减少数据的冗余度</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11fe3_8wE8vEfe1A24",
+            "id": "op_900066c6cafc0d6bb_HKHJ",
+            "content": "<p>数据间相互影响</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11fe3_8wE8vEfe1A24",
+            "id": "op_900066c6cafc0d712_JcOa",
+            "content": "<p>数据实现集中控制</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11fe3_8wE8vEfe1A24",
+            "id": "op_900066c6cafc0d762_2dlA",
+            "content": "<p>数据一致性和不可维护性</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "数据库的主要特点有()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc11f80_fpbZMGFf1A25",
+        "type": 1,
+        "sort": 67,
+        "content": "<p>属于数据的一致性和可维护性的内容有()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc0d996_11b4"
+          ],
+          [
+            "op_900066c6cafc0da00_A7fI"
+          ],
+          [
+            "op_900066c6cafc0da7b_LWpD"
+          ]
+        ],
+        "analysis": "<p>数据的一致性和可维护性，以确保数据的安全性和可靠性。主要包括:1)安全性控制。2宝整性控制。3)并发控制。4)故障的发现和恢复。故选CDE.</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc11f80_fpbZMGFf1A25",
+            "id": "op_900066c6cafc0d8b4_GHEp",
+            "content": "<p>数据共享</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11f80_fpbZMGFf1A25",
+            "id": "op_900066c6cafc0d927_QIv8",
+            "content": "<p>数据集中控制</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11f80_fpbZMGFf1A25",
+            "id": "op_900066c6cafc0d996_11b4",
+            "content": "<p>安全性控制</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11f80_fpbZMGFf1A25",
+            "id": "op_900066c6cafc0da00_A7fI",
+            "content": "<p>完整性控制</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11f80_fpbZMGFf1A25",
+            "id": "op_900066c6cafc0da7b_LWpD",
+            "content": "<p>事故的发现和恢复</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "属于数据的一致性和可维护性的内容有()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc11f13_Xu7q7xu41A26",
+        "type": 1,
+        "sort": 68,
+        "content": "<p>24h回顾法的特点是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc0dc3a_FUdJ"
+          ],
+          [
+            "op_900066c6cafc0dcad_RkeD"
+          ]
+        ],
+        "analysis": "<p>(1)24h回顾法的主要优点是所用时间短、调查对象不需要具备较高文化水平，就能得到个体的膳食营养素摄入状况，便于与其他相关因素进行分析比较。缺点是调查对象的回顾依赖于短期记忆，对调查者要严格培训，不然调查者之间的差别很难标准化。故AB正确。(2)在实际工作中，24h回顾法一般选用与膳食史结合的方法，或者采用3天连续调查方法(每天入户回顾24h进餐情况，连续进行3天)。故排除E。(3)记账法的基础是膳食账目，所以要求被调查单位的伙食账目完整，数据可靠。记账法调查的结果只能得到全家或集体中人均的膳食摄入量，难以分析个体膳食摄入情况。故排除CD。故选AB.</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc11f13_Xu7q7xu41A26",
+            "id": "op_900066c6cafc0dc3a_FUdJ",
+            "content": "<p>所用时间短</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11f13_Xu7q7xu41A26",
+            "id": "op_900066c6cafc0dcad_RkeD",
+            "content": "<p>应答者不需要较高文化</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11f13_Xu7q7xu41A26",
+            "id": "op_900066c6cafc0dd0f_0afm",
+            "content": "<p>只能得到群体的食物摄取情况</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11f13_Xu7q7xu41A26",
+            "id": "op_900066c6cafc0dd67_4yh9",
+            "content": "<p>需要有账目</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11f13_Xu7q7xu41A26",
+            "id": "op_900066c6cafc0ddbb_aks5",
+            "content": "<p>只要进行1天调查就可以了</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "24h回顾法的特点是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc11eaa_kLhDPEy61A27",
+        "type": 1,
+        "sort": 69,
+        "content": "<p>膳食调查数据库的作用有()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc0e004_lT3p"
+          ],
+          [
+            "op_900066c6cafc0e0fe_kMp3"
+          ]
+        ],
+        "analysis": "<p>依据各种膳食调查表格的结构，设计相应的膳食调查数据录入程序，把膳食调查数据录入到数据库中，从而建立膳食调查数据库。该数据库的建立方面可以便于膳食调查资料的档案管理，另一方面为进步进行膳食调查数据分析奠定了基础。故选AD</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc11eaa_kLhDPEy61A27",
+            "id": "op_900066c6cafc0e004_lT3p",
+            "content": "<p>便于膳食调查资料的档案管理</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11eaa_kLhDPEy61A27",
+            "id": "op_900066c6cafc0e062_rXUM",
+            "content": "<p>减少调查的误差</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11eaa_kLhDPEy61A27",
+            "id": "op_900066c6cafc0e0b2_ZyZY",
+            "content": "<p>增加调查的可信度</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11eaa_kLhDPEy61A27",
+            "id": "op_900066c6cafc0e0fe_kMp3",
+            "content": "<p>为进一步进行膳食调查数据分析奠定基础</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11eaa_kLhDPEy61A27",
+            "id": "op_900066c6cafc0e151_nrGm",
+            "content": "<p>可以省掉保存纸质文档的麻烦</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "膳食调查数据库的作用有()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc11e50_bBLpAp6Z1A28",
+        "type": 1,
+        "sort": 70,
+        "content": "<p>膳食调查报告的格式内容包括()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc0e308_vu6e"
+          ],
+          [
+            "op_900066c6cafc0e35b_iD5x"
+          ],
+          [
+            "op_900066c6cafc0e3b0_h0FJ"
+          ],
+          [
+            "op_900066c6cafc0e40c_rRDf"
+          ],
+          [
+            "op_900066c6cafc0e459_se9N"
+          ]
+        ],
+        "analysis": "<p>膳食调查报告的格式内容包括题目、报告撰写者姓名和单位、前言、主体(人群对象、材料方法、结果)、讨论、结语、参考文献、致谢等。故选ABCDE</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc11e50_bBLpAp6Z1A28",
+            "id": "op_900066c6cafc0e308_vu6e",
+            "content": "<p>前言</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11e50_bBLpAp6Z1A28",
+            "id": "op_900066c6cafc0e35b_iD5x",
+            "content": "<p>主体</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11e50_bBLpAp6Z1A28",
+            "id": "op_900066c6cafc0e3b0_h0FJ",
+            "content": "<p>讨论</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11e50_bBLpAp6Z1A28",
+            "id": "op_900066c6cafc0e40c_rRDf",
+            "content": "<p>结语</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11e50_bBLpAp6Z1A28",
+            "id": "op_900066c6cafc0e459_se9N",
+            "content": "<p>题目</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "膳食调查报告的格式内容包括()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc11df7_6cZ5XCj71A29",
+        "type": 1,
+        "sort": 71,
+        "content": "<p>以提供能量为主的食物为纯能量食物，包括()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc0e59d_ZYbz"
+          ],
+          [
+            "op_900066c6cafc0e5f6_4z1j"
+          ],
+          [
+            "op_900066c6cafc0e647_Lpd6"
+          ],
+          [
+            "op_900066c6cafc0e6f6_aJUI"
+          ]
+        ],
+        "analysis": "<p>在进行能量食物来源计算时，常把食物分为谷类及其制品、豆类、薯类、动物性食物(包括畜肉类及制品、离肉类及制品、乳类及制品、蛋类及制品和鱼虾类)、纯热能食物(包括植物油、动物油、食里糖、淀粉和酒类)、其他(除上述五类食物之外的所有食物)六大类。故选ABCE。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc11df7_6cZ5XCj71A29",
+            "id": "op_900066c6cafc0e59d_ZYbz",
+            "content": "<p>动植物油</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11df7_6cZ5XCj71A29",
+            "id": "op_900066c6cafc0e5f6_4z1j",
+            "content": "<p>淀粉</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11df7_6cZ5XCj71A29",
+            "id": "op_900066c6cafc0e647_Lpd6",
+            "content": "<p>食用糖</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11df7_6cZ5XCj71A29",
+            "id": "op_900066c6cafc0e69d_R7e3",
+            "content": "<p>牛奶</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11df7_6cZ5XCj71A29",
+            "id": "op_900066c6cafc0e6f6_aJUI",
+            "content": "<p>高度酒</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "以提供能量为主的食物为纯能量食物，包括()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc11d9d_qps6xwQz1A30",
+        "type": 1,
+        "sort": 72,
+        "content": "<p>下列关于称重记账法的说法正确的是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc0e85a_MuBr"
+          ],
+          [
+            "op_900066c6cafc0e8f5_wdmV"
+          ],
+          [
+            "op_900066c6cafc0e968_iYpv"
+          ]
+        ],
+        "analysis": "<p>(1)记账法多用于建有伙食账目的集体食堂等单位，根据该单位每日购买食物的发票和账目、就餐人数的记录，得到在一定时期内的各种食物消费总量和就餐者的人日数，从而计算出平均每人每日的食物消费量，再按照《食物成分表》计算这些食物所供给的能量和营养素数量。故B正确，排除A。(2)对就餐人数应统计准确并要求按年龄、性别和工种、生理状态等分别登记，如果调查对象个体之间差异不大，进餐人数登记表可以简化。故D正确。(3)单纯记账法一般不能调查调味品包括油、盐、味精等的摄入量，通常可结合食物称重法来调查这些调味品的消费种类和数量。使用称重记账法在调查期间要特别注意油盐酱醋等调味品的实际称量重量。故E正确。(4)家庭每种食物实际消耗量=物结存量+购进食物总量一废弃食物总量一剩余食物总量，故排除C。故选BDE。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc11d9d_qps6xwQz1A30",
+            "id": "op_900066c6cafc0e80c_BgQT",
+            "content": "<p>记账法适合于个人膳食营养状况调查</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11d9d_qps6xwQz1A30",
+            "id": "op_900066c6cafc0e85a_MuBr",
+            "content": "<p>记账法必须进行进餐人数的登记</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11d9d_qps6xwQz1A30",
+            "id": "op_900066c6cafc0e8a5_WMxA",
+            "content": "<p>家庭每种食物实际消耗量=食物结存量+购进食物总量-剩余总量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11d9d_qps6xwQz1A30",
+            "id": "op_900066c6cafc0e8f5_wdmV",
+            "content": "<p>要对进餐人的一般情况如性别、劳动强度等进行登记</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11d9d_qps6xwQz1A30",
+            "id": "op_900066c6cafc0e968_iYpv",
+            "content": "<p>要特别注意油盐酱醋等调味品的实际称量重量</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "下列关于称重记账法的说法正确的是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc11d48_Atx8GMIo1A31",
+        "type": 1,
+        "sort": 73,
+        "content": "<p>记账法调查表的设计栏目应包括()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc0eacc_nrrQ"
+          ],
+          [
+            "op_900066c6cafc0eb27_JW1R"
+          ],
+          [
+            "op_900066c6cafc0eb7c_uUGv"
+          ],
+          [
+            "op_900066c6cafc0ebd6_3neg"
+          ],
+          [
+            "op_900066c6cafc0ec26_SEEC"
+          ]
+        ],
+        "analysis": "<p>记账法调查表的栏目应包括食物编码和食物名称、开始调查前结存食物的种类和数量、每日购入食物数量和种类、调查期间废弃食物的种类和数景、调查结束时剩余食物的种类和数量、实际总消费量。故选ABCDE.</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc11d48_Atx8GMIo1A31",
+            "id": "op_900066c6cafc0eacc_nrrQ",
+            "content": "<p>调查开始前结存食物的种类和数量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11d48_Atx8GMIo1A31",
+            "id": "op_900066c6cafc0eb27_JW1R",
+            "content": "<p>调查期间废弃食物的种类和数量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11d48_Atx8GMIo1A31",
+            "id": "op_900066c6cafc0eb7c_uUGv",
+            "content": "<p>每日购进食物的种类和数量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11d48_Atx8GMIo1A31",
+            "id": "op_900066c6cafc0ebd6_3neg",
+            "content": "<p>调查结束时剩余食物的种类和数量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11d48_Atx8GMIo1A31",
+            "id": "op_900066c6cafc0ec26_SEEC",
+            "content": "<p>食物名称和食物编码</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "记账法调查表的设计栏目应包括()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc11cf2_DZEkJABI1A32",
+        "type": 1,
+        "sort": 74,
+        "content": "<p>在应用膳食平衡宝塔进行膳食结构评价时应注意()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc0ed37_5h5F"
+          ],
+          [
+            "op_900066c6cafc0ee07_IhRw"
+          ],
+          [
+            "op_900066c6cafc0ee55_Nyve"
+          ]
+        ],
+        "analysis": "<p>在应用膳食平衡宝塔进行膳食结构评价时的注意事项:(1)在进行食物归类时应注意，有些食物如奶制品和豆制品需要进行折算才能相加。(2)《平衡膳食宝塔》建议的各类食物摄入量是一个平均值和比例，日常生活无须每天都样样照此，但是要经常遵循宝塔各层各类食物的大体比例。(3)《平衡膳食宝塔》给出了一天中各类食物摄入量的建议，还要注意合理分配三餐食物量。三餐食物量的分配及间隔时间应与作息时间和劳动状况相匹配。特殊情况可以适当调整。故选ADE。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc11cf2_DZEkJABI1A32",
+            "id": "op_900066c6cafc0ed37_5h5F",
+            "content": "<p>奶制品和豆制品需要进行折算后才能相加</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11cf2_DZEkJABI1A32",
+            "id": "op_900066c6cafc0ed90_AaEZ",
+            "content": "<p>每天必须严格遵守平衡膳食宝塔的数量和比例摄取食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11cf2_DZEkJABI1A32",
+            "id": "op_900066c6cafc0edbb_calZ",
+            "content": "<p>只要能满足平衡膳食宝塔的总量就可以，不必考虑三餐分配问题</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11cf2_DZEkJABI1A32",
+            "id": "op_900066c6cafc0ee07_IhRw",
+            "content": "<p>食物的选择因人因地而异，特殊情况可以适当调整</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11cf2_DZEkJABI1A32",
+            "id": "op_900066c6cafc0ee55_Nyve",
+            "content": "<p>只要经常遵循宝塔各层各类食物的大体比例就可以</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "在应用膳食平衡宝塔进行膳食结构评价时应注意()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc11c94_FkUAcgYW1A33",
+        "type": 1,
+        "sort": 75,
+        "content": "<p>下列关于膳食史法说法正确的是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc0efa0_q0px"
+          ],
+          [
+            "op_900066c6cafc0eff2_uiGP"
+          ],
+          [
+            "op_900066c6cafc0f08b_uOtk"
+          ],
+          [
+            "op_900066c6cafc0f0e1_4tWD"
+          ]
+        ],
+        "analysis": "<p>(1)膳食史法已被广泛用于营养流行病学调查研究，当食物消费种类多、随季节变化大时采用膳食史法可以更加全面地了解居民膳食的摄入情况。对于许多慢性疾病而言(如心血管疾病、糖尿病肿瘤及慢性营养不良等),研究过去的膳食状况比研究现在的更有意义。故A正确。(2)膳食史法的优点是可以进行具有代表性的膳食模式的调查，并且样本量大，费用低，使用人力少，一般不影响调查对象的膳食习惯和进餐方式。故B正确。(3)与24h回顾法相比，膳食史法是一种抽象的方法，进行这样的调查需要营养专家的指导。另外，该方法能得到人们日常习惯性的膳食模式所以对调查对象也提出了更高的要求。故排除C。(4)两种调查方法结合使用能较全面地反映出人群膳食调查的结果，并发挥询问调查法的优势。故D正确。(5)24h回顾法和膳食史法都是开放式的调查，可以容纳调查对象所提到的任何一种食物或食物组合，并对有关食物的种类、来源、加工和处理方法、对食物的详细描述及食物量等反映食物特性的信息都没有限定。另外，这种结合方法表现食物和饮食习惯的范围非常广泛，因此特别适合于对不同文化群体的摄入量估计。当调查不同的个体时，也易于看到文化差异的影响。故E正确。故选ABDE.</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc11c94_FkUAcgYW1A33",
+            "id": "op_900066c6cafc0efa0_q0px",
+            "content": "<p>膳食史法可用于慢性病的营养流行病学调查</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11c94_FkUAcgYW1A33",
+            "id": "op_900066c6cafc0eff2_uiGP",
+            "content": "<p>可以进行具有代表性膳食模式的调查</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11c94_FkUAcgYW1A33",
+            "id": "op_900066c6cafc0f03e_TIp3",
+            "content": "<p>膳食史法调查可以将调查表发给调查对象自己填写，对调查员的要求不高</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11c94_FkUAcgYW1A33",
+            "id": "op_900066c6cafc0f08b_uOtk",
+            "content": "<p>与24h回顾法结合使用能较全面地反映出人群的膳食摄入情况</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11c94_FkUAcgYW1A33",
+            "id": "op_900066c6cafc0f0e1_4tWD",
+            "content": "<p>膳食史法属于开放式的调查</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "下列关于膳食史法说法正确的是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc11c40_atJXADJ91A34",
+        "type": 1,
+        "sort": 76,
+        "content": "<p>数据库的主要特点有()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc0f26f_BSUo"
+          ],
+          [
+            "op_900066c6cafc0f2c3_1tSF"
+          ],
+          [
+            "op_900066c6cafc0f376_26P3"
+          ],
+          [
+            "op_900066c6cafc0f3ca_eGZ4"
+          ]
+        ],
+        "analysis": "<p>数据库不同层次之间的联系是通过映射进行转换的。数据库应具有以下主要特点:(1)实现数据共享。(2)减少数据的冗余度。(3)数据的独立性.(4)数据实现集中控制。(5)数据的一致性和可维护性，以确保数据的安全性和可靠性。故选ABDE.</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc11c40_atJXADJ91A34",
+            "id": "op_900066c6cafc0f26f_BSUo",
+            "content": "<p>实现数据共享</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11c40_atJXADJ91A34",
+            "id": "op_900066c6cafc0f2c3_1tSF",
+            "content": "<p>数据的独立性</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11c40_atJXADJ91A34",
+            "id": "op_900066c6cafc0f31d_GAEk",
+            "content": "<p>数据间相互影响</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11c40_atJXADJ91A34",
+            "id": "op_900066c6cafc0f376_26P3",
+            "content": "<p>数据实现集中控制</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11c40_atJXADJ91A34",
+            "id": "op_900066c6cafc0f3ca_eGZ4",
+            "content": "<p>数据的安全性和可靠性</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "数据库的主要特点有()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc11bdb_0nqy7Gb91A35",
+        "type": 1,
+        "sort": 77,
+        "content": "<p>下列关于膳食史法说法正确的有()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc0f4f1_5gh3"
+          ],
+          [
+            "op_900066c6cafc0f54c_fRKV"
+          ],
+          [
+            "op_900066c6cafc0f599_A1rX"
+          ],
+          [
+            "op_900066c6cafc0f5fd_cK5J"
+          ]
+        ],
+        "analysis": "<p>(1)膳食史法已被广泛用于营养流行病学调查研究，当食物消费种类多、随季节变化大时采用膳食史法可以更加全面地了解居民膳食的摄入情况。对于许多慢性疾病而言(如心血管疾病、糖尿病,肿瘤及慢性营养不良等),研究过去的膳食状况比研究现在的更有意义。故A正确。(2)膳食史法的优点是可以进行具有代表性的膳食模式的调查，并且样本量大，费用低，使用人力少，一般不影响调查对象的膳食习惯和进餐方式。故BCD正确。(3)与24h回顾法相比，膳食史法是一种抽象的方法，进行这样的调查需要营养专家的指导。另外，该方法能得到人们日常习惯性的膳食式所以对调查对象也提出了更高的要求。故排除E。故选ABCD,</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc11bdb_0nqy7Gb91A35",
+            "id": "op_900066c6cafc0f4f1_5gh3",
+            "content": "<p>采用膳食史法可更加全面地了解居民膳食的摄入情况</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11bdb_0nqy7Gb91A35",
+            "id": "op_900066c6cafc0f54c_fRKV",
+            "content": "<p>可以进行具有代表性膳食模式的调查</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11bdb_0nqy7Gb91A35",
+            "id": "op_900066c6cafc0f599_A1rX",
+            "content": "<p>不影响被调查者的膳食习惯和进餐方式</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11bdb_0nqy7Gb91A35",
+            "id": "op_900066c6cafc0f5fd_cK5J",
+            "content": "<p>可适用于大样本量的调查，费用低，使用人力低</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11bdb_0nqy7Gb91A35",
+            "id": "op_900066c6cafc0f64d_xc1A",
+            "content": "<p>膳食史法调查可以将调查表发给调查对象自己填写，对调查员的</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "下列关于膳食史法说法正确的有()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc11b8a_AjODbzTb1A36",
+        "type": 1,
+        "sort": 78,
+        "content": "<p>下面关于24h回顾法的描述正确的是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc0f7db_JCgX"
+          ],
+          [
+            "op_900066c6cafc0f82a_dphX"
+          ],
+          [
+            "op_900066c6cafc0f967_NMyq"
+          ]
+        ],
+        "analysis": "<p>(1)无论是大型的全国膳食调查，还是小型的课题研究，都可采用24h回顾法来评估个体的膳食摄入情况。故排除A。(2)近年来，我国全国性的住户调查中个人食物摄入状况的调查均采用24h回顾法对所有家庭成员进行连续3天个人食物摄入量的调查，在实际生活中，工作日和休息日的膳食常常有很大差异。为了使调查结果能更好的反映调查对象的一般膳食情况，3天24h回顾法通常选择两个工作日和一个休息日进行，故BE正确。(3)具体的询问获得信息的方式也有很多种，包括面对面询问，使用开放式表格或事先编好的调查表通过电话、录音机等进行询问，其中最典型的方法是使用开放式调查表进行面对面的询问。故C正确，(4)24h回顾法的主要优点是所用时间短、调查对象不需要具备较高文化水平，就能得到个体的膳食营养素摄入状况，便于与其他相关因素进行分析比较。缺点是调查对象的回顾依赖于短期记忆，对调查者要严格培训，不然调查者之间的差别很难标准化。故排除D。故选BCE.</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc11b8a_AjODbzTb1A36",
+            "id": "op_900066c6cafc0f77c_B9pU",
+            "content": "<p>24h回顾调查法可用于小型的课题研究，但不适用于大型的全国膳食调查</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11b8a_AjODbzTb1A36",
+            "id": "op_900066c6cafc0f7db_JCgX",
+            "content": "<p>在实际工作中一般选用3天连续调查方法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11b8a_AjODbzTb1A36",
+            "id": "op_900066c6cafc0f82a_dphX",
+            "content": "<p>具体询问获得信息的方式有很多种，其中最典型的方法是使用开放式调查表进行面对面的询问</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11b8a_AjODbzTb1A36",
+            "id": "op_900066c6cafc0f893_1OQH",
+            "content": "<p>24h回顾法对被调查者的文化程度要求较高</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11b8a_AjODbzTb1A36",
+            "id": "op_900066c6cafc0f967_NMyq",
+            "content": "<p>3天24h回顾法调查通常选择两个工作日和一个休息日</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "下面关于24h回顾法的描述正确的是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc11b39_X89cWUM51A37",
+        "type": 1,
+        "sort": 79,
+        "content": "<p>《食物成分表》中的食物编码有6位，对其含义描述正确的是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc0fb22_kusi"
+          ],
+          [
+            "op_900066c6cafc0fbd8_YNGC"
+          ],
+          [
+            "op_900066c6cafc0fc31_WGxE"
+          ]
+        ],
+        "analysis": "<p>食物编码是在《食物成分表》中规定的编码，查《食物成分表》即可得到相应食物的食物编码。《食物成分表》中采用的是6位数字编码的方法前2位数字是食物的类别编码，第3位数字是食物的亚类别编码，最后3位数字是食物在亚类中的排列序号。故选ACD。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc11b39_X89cWUM51A37",
+            "id": "op_900066c6cafc0fb22_kusi",
+            "content": "<p>第3位是亚类编码</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11b39_X89cWUM51A37",
+            "id": "op_900066c6cafc0fb7f_w8cO",
+            "content": "<p>代表食物类别编码的是前3位</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11b39_X89cWUM51A37",
+            "id": "op_900066c6cafc0fbd8_YNGC",
+            "content": "<p>代表食物类别编码的是前2位</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11b39_X89cWUM51A37",
+            "id": "op_900066c6cafc0fc31_WGxE",
+            "content": "<p>代表食物在亚类中的排列序号的是后3位</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11b39_X89cWUM51A37",
+            "id": "op_900066c6cafc0fc8d_C4Uc",
+            "content": "<p>代表食物在亚类中的排列序号的是后2位</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "《食物成分表》中的食物编码有6位，对其含义描述正确的是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc11adf_juvZ5Qz41A38",
+        "type": 1,
+        "sort": 80,
+        "content": "<p>膳食史法是一种()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc0ff28_zaus"
+          ],
+          [
+            "op_900066c6cafc10019_ewC6"
+          ]
+        ],
+        "analysis": "<p>与24h回顾法相比，膳食史法是一种抽象的方法，进行这样的调查需要营养专家的指导。另外，该方法能得到人们日常习惯性的膳食模式，所以对调查对象也提出了更高的要求。两种调查方法结合使用能较全面地反映出人群膳食调查的结果，并发挥询问调查法的优势。故选CE。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc11adf_juvZ5Qz41A38",
+            "id": "op_900066c6cafc0fe50_IG9U",
+            "content": "<p>具体的调查方法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11adf_juvZ5Qz41A38",
+            "id": "op_900066c6cafc0fec5_Pj7V",
+            "content": "<p>形象的调查方法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11adf_juvZ5Qz41A38",
+            "id": "op_900066c6cafc0ff28_zaus",
+            "content": "<p>抽象的调查方法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11adf_juvZ5Qz41A38",
+            "id": "op_900066c6cafc0ff9b_FUwo",
+            "content": "<p>费用较高的调查方法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11adf_juvZ5Qz41A38",
+            "id": "op_900066c6cafc10019_ewC6",
+            "content": "<p>膳食史调查方法一般需要营养专家的指导</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "膳食史法是一种()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc11a79_YhlBEQBv1A39",
+        "type": 1,
+        "sort": 81,
+        "content": "<p>下列()属于膳食调查的常用方法</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc101bf_QHih"
+          ],
+          [
+            "op_900066c6cafc1028f_9rCK"
+          ],
+          [
+            "op_900066c6cafc102e7_n7cB"
+          ],
+          [
+            "op_900066c6cafc10336_Ydgy"
+          ]
+        ],
+        "analysis": "<p>膳食调查通常采用的方法有称重法、账法、化学分析法、询问法和食物频率法等。询问法包括24h回顾法和膳食史法。故选ACDE.</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc11a79_YhlBEQBv1A39",
+            "id": "op_900066c6cafc101bf_QHih",
+            "content": "<p>称重法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11a79_YhlBEQBv1A39",
+            "id": "op_900066c6cafc1022c_B0RR",
+            "content": "<p>机体营养状况检查</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11a79_YhlBEQBv1A39",
+            "id": "op_900066c6cafc1028f_9rCK",
+            "content": "<p>24h回顾法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11a79_YhlBEQBv1A39",
+            "id": "op_900066c6cafc102e7_n7cB",
+            "content": "<p>记账法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11a79_YhlBEQBv1A39",
+            "id": "op_900066c6cafc10336_Ydgy",
+            "content": "<p>化学分析法</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "下列()属于膳食调查的常用方法",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc11a10_rhXGSbDe1A40",
+        "type": 1,
+        "sort": 82,
+        "content": "<p>下列关于24h回顾法说法不正确的是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc1049b_wqKW"
+          ],
+          [
+            "op_900066c6cafc104fe_uXo2"
+          ],
+          [
+            "op_900066c6cafc105c5_J6hk"
+          ]
+        ],
+        "analysis": "<p>(1)由于调查主要是依靠调查对象的记忆能力来回忆和描述他们的膳食种类和摄入量，因此不适合于年龄在7岁以下的儿童和年龄在75岁及以上的老人。对于回忆不清楚的人群，可以询问其看护人。故A说法不正确。(2)3天的24h回顾法的调查时间原则上是从周一到周日随机抽选3天，但是在实际生活中，工作日和休息日的膳食常常有很大差异。为了使调查结果能更好的反映调查对象的一般膳食情况，3天24h回顾法通常选择两个工作日和一个休息日进行。故B说法不正确。(3)24h回顾法常用来评价全人群的膳食摄入量，也适台描述不同个体的膳食平均摄入量。故C说法正确。(4)个人人日数计算在调查家庭和集体人员且每日吃饭人数不同时会用到。故D说法不正确。(5)由于24h回顾法的信息是通过调查者引导性提问获得的，因此调查者定要经过认真培训，要掌握某些引导方法以帮助调查对象回忆起一天内消耗的所有食物。故E描述正确。故选ABD。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc11a10_rhXGSbDe1A40",
+            "id": "op_900066c6cafc1049b_wqKW",
+            "content": "<p>婴幼儿膳食调查不能用24h回顾法，因婴幼儿无法准确回忆前一天所吃的食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11a10_rhXGSbDe1A40",
+            "id": "op_900066c6cafc104fe_uXo2",
+            "content": "<p>3天24h回顾法不必包括休息日</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11a10_rhXGSbDe1A40",
+            "id": "op_900066c6cafc1055b_gefH",
+            "content": "<p>24h回顾法既可用来评价人群的膳食摄入量也适合描述不同个体的膳食平均摄入量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11a10_rhXGSbDe1A40",
+            "id": "op_900066c6cafc105c5_J6hk",
+            "content": "<p>24h回顾法不存在人日数计算的问题</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11a10_rhXGSbDe1A40",
+            "id": "op_900066c6cafc10617_6tCS",
+            "content": "<p>24h回顾法对调查员的要求较高</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "下列关于24h回顾法说法不正确的是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc119c4_MnRzKGUn1A41",
+        "type": 1,
+        "sort": 83,
+        "content": "<p>在人群膳食调查报告中对居民膳食能量摄入状况可从()方面进行描述</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc10794_49KQ"
+          ],
+          [
+            "op_900066c6cafc107ea_XQJt"
+          ],
+          [
+            "op_900066c6cafc10845_rLIj"
+          ],
+          [
+            "op_900066c6cafc1089d_lqmI"
+          ]
+        ],
+        "analysis": "<p>在人群膳食调查报告中对居民膳食能量摄入状况的描述包括:(1)不同地区能量的摄入及分布。(2)不同性别、年龄居民能量的摄入状况。(3)查同家庭人均收入水平居民能量的摄入状况。(4)不同地区居民能量摄入量与DRIs比较。故选ABCD。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc119c4_MnRzKGUn1A41",
+            "id": "op_900066c6cafc10794_49KQ",
+            "content": "<p>不同地区能量的摄入量分布</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc119c4_MnRzKGUn1A41",
+            "id": "op_900066c6cafc107ea_XQJt",
+            "content": "<p>不同性别年龄居民能量的摄入状况</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc119c4_MnRzKGUn1A41",
+            "id": "op_900066c6cafc10845_rLIj",
+            "content": "<p>不同家庭人均年收入水平居民能量的摄入状况</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc119c4_MnRzKGUn1A41",
+            "id": "op_900066c6cafc1089d_lqmI",
+            "content": "<p>不同地区居民能量摄入量与DRIs的比较</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc119c4_MnRzKGUn1A41",
+            "id": "op_900066c6cafc108ff_cI7J",
+            "content": "<p>三大热能营养素的供热比</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "在人群膳食调查报告中对居民膳食能量摄入状况可从()方面进行描述",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc1197a_UxhTZipn1A42",
+        "type": 1,
+        "sort": 84,
+        "content": "<p>下列关于膳食调查数据库建立的描述正确的是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc10a55_sXKL"
+          ],
+          [
+            "op_900066c6cafc10ac4_tEq7"
+          ],
+          [
+            "op_900066c6cafc10b19_2XUr"
+          ]
+        ],
+        "analysis": "<p>膳食调查数据库建立的注意事项:(1)不同的膳食调查方法有相应的膳食调查表，应该根据各种调查表特有的结构建立数据库结构。(2)数据录入软件允许限定变量的取值范围，这也需要在建立数据库结构的过程中加以设定。设定取值范围可以避免数据录入错误，提高数据质量。故选ABC.</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc1197a_UxhTZipn1A42",
+            "id": "op_900066c6cafc10a55_sXKL",
+            "content": "<p>不同膳食调查方法的数据库结构是不同的</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc1197a_UxhTZipn1A42",
+            "id": "op_900066c6cafc10ac4_tEq7",
+            "content": "<p>变量的取值范围应在建立数据库过程中加以设定</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc1197a_UxhTZipn1A42",
+            "id": "op_900066c6cafc10b19_2XUr",
+            "content": "<p>设定取值范围可以避免数据录入错误</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc1197a_UxhTZipn1A42",
+            "id": "op_900066c6cafc10b6b_hUe2",
+            "content": "<p>设定取值范围是为了使调查数据更加真实</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc1197a_UxhTZipn1A42",
+            "id": "op_900066c6cafc10bb9_j0X9",
+            "content": "<p>建立膳食调查数据库时不同膳食调查方法的数据库结构是相同的</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "下列关于膳食调查数据库建立的描述正确的是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc1192d_k9PtHH6K1A43",
+        "type": 1,
+        "sort": 85,
+        "content": "<p>膳食调查数据库建立对变量设定的要求正确的是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc10d70_tx6j"
+          ],
+          [
+            "op_900066c6cafc10e21_iVcO"
+          ]
+        ],
+        "analysis": "<p>依据调查表建立数据库，数据库应该包括五个变量:(1)调查对象编码，变量名为ID,变量的长度至少为两位。(2)食物编码，变量名为D1,变量长度为6位。《食物成分表(2002)》中采用的是6位数字编码的方法，前2位数字是食物的类别编码，第3位数字是食物的亚类别编码，最后3位数字是食物在亚类中的排列序号。(3)食物的质量，变量名为D2,变量长度为3位。(4)进餐时间，变量名为D3,变量长度为1位。(4)进餐地点，变量名位D4,变量长度为1位。故选BD。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc1192d_k9PtHH6K1A43",
+            "id": "op_900066c6cafc10d07_V1QT",
+            "content": "<p>被调查者编码变量的长度至少设定为3位</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc1192d_k9PtHH6K1A43",
+            "id": "op_900066c6cafc10d70_tx6j",
+            "content": "<p>食物编码的变量长度为6位</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc1192d_k9PtHH6K1A43",
+            "id": "op_900066c6cafc10dc2_V9XG",
+            "content": "<p>食物的重量的变量长度为6位</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc1192d_k9PtHH6K1A43",
+            "id": "op_900066c6cafc10e21_iVcO",
+            "content": "<p>进餐时间的变量长度为1位</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc1192d_k9PtHH6K1A43",
+            "id": "op_900066c6cafc10e85_PKIp",
+            "content": "<p>进餐地点的变量长度为2位</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "膳食调查数据库建立对变量设定的要求正确的是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc118dd_NJf9M8aw1A44",
+        "type": 1,
+        "sort": 86,
+        "content": "<p>膳食调查结果计算与分析包括()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc10fb0_URlQ"
+          ],
+          [
+            "op_900066c6cafc10fff_xbaU"
+          ],
+          [
+            "op_900066c6cafc11049_7IGl"
+          ],
+          [
+            "op_900066c6cafc11094_rSJr"
+          ],
+          [
+            "op_900066c6cafc110de_aNR0"
+          ]
+        ],
+        "analysis": "<p>膳食调查结果的计算与分析工作程序包括:(1)核对膳食摄入记录表;(2)计算食物摄入量计算。(3)计算各类营养素摄入量。(4)计算能量食物来源。(5)计算三大产能营养素供能比。(6)计算蛋白.的食物来源分配。(7)计算脂肪的食物来源分配。(8)初步结果分析和记录。(9)储存计算结果。故选ABCDE。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc118dd_NJf9M8aw1A44",
+            "id": "op_900066c6cafc10fb0_URlQ",
+            "content": "<p>食物摄入量的计算</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc118dd_NJf9M8aw1A44",
+            "id": "op_900066c6cafc10fff_xbaU",
+            "content": "<p>能量食物来源的计算</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc118dd_NJf9M8aw1A44",
+            "id": "op_900066c6cafc11049_7IGl",
+            "content": "<p>三大营养素供能比的计算</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc118dd_NJf9M8aw1A44",
+            "id": "op_900066c6cafc11094_rSJr",
+            "content": "<p>蛋白质食物来源的计算</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc118dd_NJf9M8aw1A44",
+            "id": "op_900066c6cafc110de_aNR0",
+            "content": "<p>脂肪食物来源的计算</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "膳食调查结果计算与分析包括()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc11896_wDz3HNoI1A45",
+        "type": 1,
+        "sort": 87,
+        "content": "<p>下列描述正确的是()</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc1121f_01hB"
+          ],
+          [
+            "op_900066c6cafc11274_Q1Yz"
+          ],
+          [
+            "op_900066c6cafc112cc_xgjJ"
+          ],
+          [
+            "op_900066c6cafc11337_8qyJ"
+          ]
+        ],
+        "analysis": "<p>(1)能量的食物来源分布计算:将食物分为谷类、豆类、薯类、动物性食物、纯热能食物和其他六大。(2)能量的营养素来源分布计算:根据蛋白质脂肪、碳水化合物的能量折算系数，可以分别计算出蛋白质、脂肪、碳水化合物三种营养素提供的能量及占总能量的比例。(3)蛋白质的食物来源分布计算:首先分别计算各类食物提供的蛋白质摄入量及蛋白质总和。然后再计算各类食物提供的蛋白质占总蛋白质的百分比，尤其是动物性及豆类蛋白质占总蛋白质的比例。(4)脂肪的食物来源分布计算:1)将食物分为动物性食物和植物性食物两大类;2)分别计算动物性食物和植物性食物提供的脂肪摄入量和脂肪总量;3)计算各类食物提供的脂肪占总脂肪的百分比。(5)从能量、蛋白质、脂肪的食物来源分布可以看出调查对象的基本食物结构。6)纯热能食物包括植物油、动物油、食用糖、淀粉和酒类。故选ABCD，</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc11896_wDz3HNoI1A45",
+            "id": "op_900066c6cafc1121f_01hB",
+            "content": "<p>从能量、蛋白质、脂肪的食物来源分布可以看出调查对象的基本食物结构</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11896_wDz3HNoI1A45",
+            "id": "op_900066c6cafc11274_Q1Yz",
+            "content": "<p>在计算脂肪食物来源时将食物分为动物性食物和植物性食物两大类</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11896_wDz3HNoI1A45",
+            "id": "op_900066c6cafc112cc_xgjJ",
+            "content": "<p>三大营养素供能比的计算需要三大热能营养素的生热系数</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11896_wDz3HNoI1A45",
+            "id": "op_900066c6cafc11337_8qyJ",
+            "content": "<p>优质蛋白质是指动物性蛋白质和豆类蛋白质</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11896_wDz3HNoI1A45",
+            "id": "op_900066c6cafc11390_AyHh",
+            "content": "<p>纯热能食物不包括酒类</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "下列描述正确的是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_66c6cafc11842_JHZVTJct1A46",
+        "type": 1,
+        "sort": 88,
+        "content": "<p>目前世界上膳食结构可分为()。</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900066c6cafc1156e_u8UW"
+          ],
+          [
+            "op_900066c6cafc115c8_WmRs"
+          ],
+          [
+            "op_900066c6cafc11621_3LlP"
+          ],
+          [
+            "op_900066c6cafc116d7_0kPB"
+          ]
+        ],
+        "analysis": "<p>可以将世界不同地区的膳食结构分为:动植物性食物平衡的膳食结构、以植物性食物为主的膳食结构、以动物性食物为主的膳食结构和地中海膳食结构。故选ABCE。</p>",
+        "option": [
+          {
+            "question_id": "qs_66c6cafc11842_JHZVTJct1A46",
+            "id": "op_900066c6cafc1156e_u8UW",
+            "content": "<p>动植物食物平衡的膳食结构</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11842_JHZVTJct1A46",
+            "id": "op_900066c6cafc115c8_WmRs",
+            "content": "<p>以植物性食物为主的膳食结构</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11842_JHZVTJct1A46",
+            "id": "op_900066c6cafc11621_3LlP",
+            "content": "<p>以动物性食物为主的膳食结构</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11842_JHZVTJct1A46",
+            "id": "op_900066c6cafc11681_Sy6g",
+            "content": "<p>以豆类为主的膳食结构</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_66c6cafc11842_JHZVTJct1A46",
+            "id": "op_900066c6cafc116d7_0kPB",
+            "content": "<p>地中海膳食结构</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "目前世界上膳食结构可分为()。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      }
+    ]
+  }
+}

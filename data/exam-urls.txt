@@ -1,0 +1,5 @@
+# 每行两列，Tab 分隔：① xe.exam.question_list  ② xe.exam.result.conf
+# 以 # 开头为注释，空行忽略。使用：npm run import:all（需项目根目录有 cookie.txt）
+
+https://appa8aiyxhk5189.h5.tcm.xiaoeknow.com/xe.exam.question_list/1.0.0?app_id=appA8AIyXhk5189&content_app_id=&exam_id=ex_6904b0f4d1d73_jxOqYRgG&uexam_id=uexam_69ef071d4b39c_SeOBttks9O&is_analysis_page=1	https://appa8aiyxhk5189.h5.tcm.xiaoeknow.com/xe.exam.result.conf/1.0.0?exam_id=ex_6904b0f4d1d73_jxOqYRgG&app_id=appA8AIyXhk5189
+https://appa8aiyxhk5189.h5.tcm.xiaoeknow.com/xe.exam.question_list/1.0.0?app_id=appA8AIyXhk5189&content_app_id=&exam_id=ex_6904b1996b037_NYU3BanE&uexam_id=uexam_69ef0e24af01a_4CLvvEmCHE&is_analysis_page=1	https://appa8aiyxhk5189.h5.tcm.xiaoeknow.com/xe.exam.result.conf/1.0.0?exam_id=ex_6904b1996b037_NYU3BanE&app_id=appA8AIyXhk5189

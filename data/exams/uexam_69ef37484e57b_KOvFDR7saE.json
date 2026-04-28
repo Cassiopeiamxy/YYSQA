@@ -1,0 +1,3884 @@
+{
+  "id": "uexam_69ef37484e57b_KOvFDR7saE",
+  "title": "职业技能八",
+  "sourceUrl": "https://appa8aiyxhk5189.h5.tcm.xiaoeknow.com/xe.exam.question_list/1.0.0?app_id=appA8AIyXhk5189&content_app_id=&exam_id=ex_66c6d7b3f1bd9_mi7M0hsu&uexam_id=uexam_69ef37484e57b_KOvFDR7saE&is_analysis_page=1",
+  "sourceConfUrl": "https://appa8aiyxhk5189.h5.tcm.xiaoeknow.com/xe.exam.result.conf/1.0.0?exam_id=ex_66c6d7b3f1bd9_mi7M0hsu&app_id=appA8AIyXhk5189",
+  "sourceNote": "import",
+  "importedAt": "2026-04-27T13:38:56.678Z",
+  "questions": [
+    {
+      "id": "qs_66c6d7593681b_4o00nnKP0A2",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 1,
+      "stem": "<p>调查表编制的基本原则不包括()</p>",
+      "stemText": "调查表编制的基本原则不包括()",
+      "options": [
+        {
+          "id": "op_900066c6d7592fb7b_PNCb",
+          "text": "<p>相关性</p>",
+          "textPlain": "相关性",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7592fbca_mYC7",
+          "text": "<p>全面性</p>",
+          "textPlain": "全面性",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7592fc14_gH89",
+          "text": "<p>适宜性</p>",
+          "textPlain": "适宜性",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7592fc67_aiK5",
+          "text": "<p>专业性</p>",
+          "textPlain": "专业性",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d7592fc67_aiK5"
+      ],
+      "correctAnswer": "op_900066c6d7592fc67_aiK5",
+      "analysis": "<p>调查表编制的基本原则:(1)相关性(2)客观性。(3)适宜性。(4)全面性。(5)设计合理性。(6)可比性。故D。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d759367d5_tUXgc5S40A3",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 2,
+      "stem": "<p>在调查表编辑中，()不提供可选择的答案，让应答者自由地用自己的语言来回答或解释</p>",
+      "stemText": "在调查表编辑中，()不提供可选择的答案，让应答者自由地用自己的语言来回答或解释",
+      "options": [
+        {
+          "id": "op_900066c6d7592fd7b_RJ0u",
+          "text": "<p>开放式问题</p>",
+          "textPlain": "开放式问题",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592fdcd_u8Qu",
+          "text": "<p>封闭式问题</p>",
+          "textPlain": "封闭式问题",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7592fe2b_BOWZ",
+          "text": "<p>选择式问题</p>",
+          "textPlain": "选择式问题",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7592fe80_ROS1",
+          "text": "<p>填空式问题</p>",
+          "textPlain": "填空式问题",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d7592fd7b_RJ0u"
+      ],
+      "correctAnswer": "op_900066c6d7592fd7b_RJ0u",
+      "analysis": "<p>调查表从形式上看，问卷中的问题可分成开放式问题、封闭式问题和量表应答式问题。(1)开放式问题:是一种不提供可择的答案，让调查对象自由地用自己的语言来回答或解释有关想法的问类型。(2)封闭式问题:是一种需要调查对象从一系列应答项中做出择的问题。有优点是容易回答、省时，且便于统计分析，但有时不能得到全部答案。故A。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d7593678e_OBVlANSh0A4",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 3,
+      "stem": "<p>在调查表的答案设计中除了要与问题一致外，还要注意做到答案具有穷尽性和()</p>",
+      "stemText": "在调查表的答案设计中除了要与问题一致外，还要注意做到答案具有穷尽性和()",
+      "options": [
+        {
+          "id": "op_900066c6d7592ff9b_6NId",
+          "text": "<p>可比性</p>",
+          "textPlain": "可比性",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7592fffe_Mbbf",
+          "text": "<p>互斥性</p>",
+          "textPlain": "互斥性",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7593004c_EaxX",
+          "text": "<p>包含性</p>",
+          "textPlain": "包含性",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75930096_mBcL",
+          "text": "<p>重叠性</p>",
+          "textPlain": "重叠性",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d7592fffe_Mbbf"
+      ],
+      "correctAnswer": "op_900066c6d7592fffe_Mbbf",
+      "analysis": "<p>在调查表的答案设计中除了要与问一致外，还要注意做到答案具有穷尽性和互斥性。故B。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d75936746_GEmn7sfV0A5",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 4,
+      "stem": "<p>对于一些事实性的能定量的问题，\"常选用()基本格式来进行封闭式问题答案的设计</p>",
+      "stemText": "对于一些事实性的能定量的问题，\"常选用()基本格式来进行封闭式问题答案的设计",
+      "options": [
+        {
+          "id": "op_900066c6d759301cd_OAnt",
+          "text": "<p>填空式</p>",
+          "textPlain": "填空式",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7593022d_HS6T",
+          "text": "<p>二项择式</p>",
+          "textPlain": "二项择式",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75930292_VgX4",
+          "text": "<p>排序式</p>",
+          "textPlain": "排序式",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d759302f2_VwuZ",
+          "text": "<p>尺度式</p>",
+          "textPlain": "尺度式",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d759301cd_OAnt"
+      ],
+      "correctAnswer": "op_900066c6d759301cd_OAnt",
+      "analysis": "<p>封闭式问答案设计的基本格式包括:(1)填空式:常用于一些事实性的能定量的问。如“您!通常一周有天吃早饭?”(2)两项选择式:在问题后给出“是”和“否”两个答案，或者是两个相互排斥的答案。(3)多项选择式:在问题后给出2个以上备选答案(4)排序式:让调查对象对列出的答案进行排序，以了解其对某些事情重要性的看法。例如:“请将影响您选择食物的因素按照影响力大小从1(影响最大)到5(影响最小)排列:卫生，营养，价格，口味，颜色”。(5)尺度式:将答案分成两个极端，中间分成若干个等距离线故选A。段，要求调查对象在适当位置上打“√\"</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d759366fb_MNrf90RR0A6",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 5,
+      "stem": "<p>在调查表的编制过程中，以下说法不正确的是()</p>",
+      "stemText": "在调查表的编制过程中，以下说法不正确的是()",
+      "options": [
+        {
+          "id": "op_900066c6d759304ac_sF1R",
+          "text": "<p>主体问题从形式上可分为开放式问题、封闭式问题和量表应答式问题</p>",
+          "textPlain": "主体问题从形式上可分为开放式问题、封闭式问题和量表应答式问题",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75930519_f9zm",
+          "text": "<p>对于问题的排列，一般将开放式问题放在调查表的最前面</p>",
+          "textPlain": "对于问题的排列，一般将开放式问题放在调查表的最前面",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d75930570_ysCg",
+          "text": "<p>问题的数量和调查表的长度要适中，通常以20min内完成为宜</p>",
+          "textPlain": "问题的数量和调查表的长度要适中，通常以20min内完成为宜",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d759305bd_sUo4",
+          "text": "<p>答案的穷尽性是指答案要包括所有可能的情况</p>",
+          "textPlain": "答案的穷尽性是指答案要包括所有可能的情况",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d75930519_f9zm"
+      ],
+      "correctAnswer": "op_900066c6d75930519_f9zm",
+      "analysis": "<p>(1)调查表从形式上看，问卷中的问题可分成开放式问题、封闭式问题和量表应答式问题。开放式问题:是一种不提供可选择答案，让调查对象自由地用自己的语言来回答或解程有关想法的问题类型②封闭式问题:是一种需要调查对象从一系列应答项中做出选择的问题。故A说法正确。(2)问题的数量和调查表的长度要适中，通常以20min内完成为宣，最多不超过30min。问题的排列原则:一般将简单问题放在前面，复杂难答问题放在后面:同类问题和有关联的问题放在一起;引起调查对象兴趣的问题放在前面，容易引起他们紧张或产生顾虑的放在后面;一般先问行为方面的问题，再问态度、意见和看法的问题;开放式问题放在调查表的最后。故C说法正确，B说法错误。(3)在调查表的答案设计中除了要与问题一致外，还要注意做到答案具有穷尽性和互斥性。穷尽性是指答案要包括所有可能的情况。答案的互斥性是指答案相互之间不能交叉重善或相包含。故D说法正确。故B。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d759366b3_bvLh85gi0A7",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 6,
+      "stem": "<p>信息收集方法可分为二手资料法、实验法和()</p>",
+      "stemText": "信息收集方法可分为二手资料法、实验法和()",
+      "options": [
+        {
+          "id": "op_900066c6d7593070e_di2y",
+          "text": "<p>调查法</p>",
+          "textPlain": "调查法",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75930766_KPRT",
+          "text": "<p>采集法</p>",
+          "textPlain": "采集法",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d759307c2_Pnaf",
+          "text": "<p>访问法</p>",
+          "textPlain": "访问法",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d75930833_e57U",
+          "text": "<p>描述法</p>",
+          "textPlain": "描述法",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d759307c2_Pnaf"
+      ],
+      "correctAnswer": "op_900066c6d759307c2_Pnaf",
+      "analysis": "<p>信息收集方法总体上可分为二手资料法、实验法和访问法。故C。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d7593666d_F5aghQQ40A8",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 7,
+      "stem": "<p>行为调查表设计原则中不正确的是()</p>",
+      "stemText": "行为调查表设计原则中不正确的是()",
+      "options": [
+        {
+          "id": "op_900066c6d75930994_rcKQ",
+          "text": "<p>调查表所列目的的含义、定义、标准必须明确</p>",
+          "textPlain": "调查表所列目的的含义、定义、标准必须明确",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d759309fd_hgDb",
+          "text": "<p>调查表所列项目内容在资料统计分析上定性即可以</p>",
+          "textPlain": "调查表所列项目内容在资料统计分析上定性即可以",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d75930a5b_8JJW",
+          "text": "<p>调查表问要针对性</p>",
+          "textPlain": "调查表问要针对性",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75930ab1_rqUJ",
+          "text": "<p>调查表项目应避免带有强制性的提问</p>",
+          "textPlain": "调查表项目应避免带有强制性的提问",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d759309fd_hgDb"
+      ],
+      "correctAnswer": "op_900066c6d759309fd_hgDb",
+      "analysis": "<p>行为调查表的设计原则包括:(1)调查表中所列项目的含义、定义、标准必须明确，不致使人误解，以保证结果的统一。(2)调查表中所列项目内容在资料统计分析时要求既能定性，又能定量。如调查吸烟和饮酒时，不仅要调查“是”与“否”(吸烟或饮酒)而且还应调查每天吸烟、饮酒量及持续时间。(3)调查表中所列项目的用词应简明扼要，令调查对象易于理解，易于回答。避免使用专业术语，应适合不同文化层次的调查对象。择式调查表通常设计成可编码形式，以便于将调查信息录入和储存于计算机中，也为数据的处理分析提供便利。必要时还应附填表说明。(4)调查表中提出的问应尽可能确切，针对性要强，避免出现含糊不清、模棱两可的问，以免令调查对象产生误解或多解，或分析时出现困难。(5)调查表中列出的项目应避避免带有诱导性的提问或强制性的提问，以免使所获得的资料、信息出现偏倚;或令调查对象反感，使所获得的资料、信息失真。故B。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d75936624_domKxLuX0A9",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 8,
+      "stem": "<p>以下()不属于健康状况信息</p>",
+      "stemText": "以下()不属于健康状况信息",
+      "options": [
+        {
+          "id": "op_900066c6d75930c7c_zdfw",
+          "text": "<p>个人疾病史</p>",
+          "textPlain": "个人疾病史",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75930cc9_9oPB",
+          "text": "<p>体检信息</p>",
+          "textPlain": "体检信息",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75930d19_awMG",
+          "text": "<p>生化指标</p>",
+          "textPlain": "生化指标",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75930d7d_th2K",
+          "text": "<p>行为信息</p>",
+          "textPlain": "行为信息",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d75930d7d_th2K"
+      ],
+      "correctAnswer": "op_900066c6d75930d7d_th2K",
+      "analysis": "<p>(1)对个体而言，i调查人群健康为主的相关信息内容主要包括基本情况、健康状况、家族史疾病史、个人膳食情况，相关行为和运动量等。(2)健康状况信息包括个人疾病史(如为女性还包括月经史生育史等)、家族疾病史、近期体检信息及生化指标，故D，</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d759365d6_VTSq3qkQ0A10",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 9,
+      "stem": "<p>居民营养健康信息调查表编制的准备工作不包括()</p>",
+      "stemText": "居民营养健康信息调查表编制的准备工作不包括()",
+      "options": [
+        {
+          "id": "op_900066c6d75930f02_P59L",
+          "text": "<p>确定调查主题</p>",
+          "textPlain": "确定调查主题",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75930f4f_0DvC",
+          "text": "<p>确定变量</p>",
+          "textPlain": "确定变量",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75930fbf_TPFr",
+          "text": "<p>探索性工作</p>",
+          "textPlain": "探索性工作",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75931036_9Qqf",
+          "text": "<p>调查表修订</p>",
+          "textPlain": "调查表修订",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d75931036_9Qqf"
+      ],
+      "correctAnswer": "op_900066c6d75931036_9Qqf",
+      "analysis": "<p>个人营养健康信息调查表所覆盖的调查项目是根据调查目的编制的。因此，其准备工作包括:(1)确定调查主题:立目标是调查表编制的指南和灵魂。一切变量都应围绕其设定。(2)确定变量:根据研究目的，收集并列出在该项调查中需详细调查的主或所需测量的变量。(3)探索性工作。故选D。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d75936586_yC6ABwtu0A11",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 10,
+      "stem": "<p>不属于数值变量资料的是()</p>",
+      "stemText": "不属于数值变量资料的是()",
+      "options": [
+        {
+          "id": "op_900066c6d7593118d_8Q4E",
+          "text": "<p>身高</p>",
+          "textPlain": "身高",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d759311eb_5Ow9",
+          "text": "<p>体重</p>",
+          "textPlain": "体重",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7593123f_TLwb",
+          "text": "<p>血型</p>",
+          "textPlain": "血型",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7593128a_7sE1",
+          "text": "<p>年龄</p>",
+          "textPlain": "年龄",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d7593123f_TLwb"
+      ],
+      "correctAnswer": "op_900066c6d7593123f_TLwb",
+      "analysis": "<p>社区健康调查统计资料通常可分为数值变量和分类变量。各种资料可根据需要进行相互转化。不同类型的资料应采用不同的统计分析方法。(1)数值变量资料:是对每个观察位用定量的方法测定某项指标(特征)的是指大小所得的变量，一般带有度量衡位。故亦称计量资料，定量变量。如身高175cm,体重80kg等。(2)分类变量资料:一般无度量衡位，是将观察位按某种属性或类别进行分组，清点各组观察位所得的资料。又称定性变量，计数资料。如性别、血型等资料。(3)等级资料:将观察位按某种属性或类别的等级顺序进行分组，清点各组观察位，有等级顺序。如清点病人接受治疗后分别为治愈、好转、无效的人数。C属于计数资料。故C。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d75936566_uN245zTz0A12",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 11,
+      "stem": "<p>()可以按照某种属性或类别的顺序分组，各组观察单位数有等级顺序</p>",
+      "stemText": "()可以按照某种属性或类别的顺序分组，各组观察单位数有等级顺序",
+      "options": [
+        {
+          "id": "op_900066c6d759313f9_qif2",
+          "text": "<p>等级资料</p>",
+          "textPlain": "等级资料",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d75931458_58dV",
+          "text": "<p>数值资料</p>",
+          "textPlain": "数值资料",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d759314b7_5gWE",
+          "text": "<p>定量资料</p>",
+          "textPlain": "定量资料",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75931511_yVPQ",
+          "text": "<p>分类资料</p>",
+          "textPlain": "分类资料",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d759313f9_qif2"
+      ],
+      "correctAnswer": "op_900066c6d759313f9_qif2",
+      "analysis": "<p>社区健康调查统计资料通常可分为数直变量和分类变量。(1)数值变量资料:是对每个观察位用定量的方法测定某项指标(特征)的是指大小所得的变量，一般带有度量衡位。故亦称计量资料，定量变量。如身高175cm,体重80kg等。(2)分类变量资料:-般无度量衡位，是将观察位按某种属性或类别进行分组，清点各组观察位所得的资料。又称定性变量，计数资料。如性别、血型等资料。(3)等级资料:将观察位按某种属性或类别的等级顺序进行分组，清点各组观察位，有等级顺序。如清点病人接受治疗后分别为治愈、好转、无效的人数。故A。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d75936521_ULBKriHo0A13",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 12,
+      "stem": "<p>以下属于分类资料的是()</p>",
+      "stemText": "以下属于分类资料的是()",
+      "options": [
+        {
+          "id": "op_900066c6d7593168a_Td25",
+          "text": "<p>身高</p>",
+          "textPlain": "身高",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d759316e6_9KuJ",
+          "text": "<p>年龄</p>",
+          "textPlain": "年龄",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75931741_IElK",
+          "text": "<p>盘夯富裕程度</p>",
+          "textPlain": "盘夯富裕程度",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7593178d_3w4q",
+          "text": "<p>性别</p>",
+          "textPlain": "性别",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d7593178d_3w4q"
+      ],
+      "correctAnswer": "op_900066c6d7593178d_3w4q",
+      "analysis": "<p>社区健康调查统计资料通常可分为数值变量和分类变量。(1)数值变量资料:是对每个观察位用定量的方法测定某项指标(特征)的是指大小所得的变量，一般带有度量衡位。故亦称计量资料，定量变量。如身高175cm,体重80kg等。(2)分类变量资料:-般无度量衡位，是将观察位按某种属性或类别进行分组，清点各组观察位所得的资料。又称定性变量，计数资料。如性别、血型等资料。(3)等级资料:将观察位按某种属性或类别的等级顺序进行分组，清点各组观察位，有等级顺序。如清点病人接受治疗后分别为治愈好转、无效的人数。AB属于计量资料，C属于等级资料。故D。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d759364da_34kQ0rGb0A14",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 13,
+      "stem": "<p>以下()不是调查的具体方法</p>",
+      "stemText": "以下()不是调查的具体方法",
+      "options": [
+        {
+          "id": "op_900066c6d759318da_k06Z",
+          "text": "<p>观察法</p>",
+          "textPlain": "观察法",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7593193f_PNbr",
+          "text": "<p>实验法</p>",
+          "textPlain": "实验法",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d75931998_NROu",
+          "text": "<p>访谈法</p>",
+          "textPlain": "访谈法",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d759319e5_skcK",
+          "text": "<p>专小组讨论法</p>",
+          "textPlain": "专小组讨论法",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d7593193f_PNbr"
+      ],
+      "correctAnswer": "op_900066c6d7593193f_PNbr",
+      "analysis": "<p>确定调查方法常按调查范围分为普查(亦称全面调查)和非全面调查，后者又以抽样调查和典型调查最为常用。调查的具体方法有:(1)观察法。(2)访谈法。(3)自填问卷法。(4)专小组讨论法。故B.</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d75936493_4VTzjxyY0A15",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 14,
+      "stem": "<p>()适用于一些个人隐私和不易公开的项目</p>",
+      "stemText": "()适用于一些个人隐私和不易公开的项目",
+      "options": [
+        {
+          "id": "op_900066c6d75931b38_ID1U",
+          "text": "<p>自填问卷法</p>",
+          "textPlain": "自填问卷法",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d75931b92_J4bM",
+          "text": "<p>专小组讨论法</p>",
+          "textPlain": "专小组讨论法",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75931bc4_1rZH",
+          "text": "<p>观察法</p>",
+          "textPlain": "观察法",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75931c10_7LFc",
+          "text": "<p>访谈法</p>",
+          "textPlain": "访谈法",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d75931b38_ID1U"
+      ],
+      "correctAnswer": "op_900066c6d75931b38_ID1U",
+      "analysis": "<p>确定调查方法常按调查范围分为普查(亦称全面调查)和非全面调查，后者又以抽样调查和典型调查最为常用。调查的具体方法有:(1)观察法:通过对事件或研究对象的行为及其影响因素等进行直接的观察来收集数据，是定性研究方法中收集非语言行为等资料的一种主要方法。(2)访谈法:调查者与调查对象之间进行面对面交谈或通过电话交谈，以获取所需信息的一种资料收集方法。调查者按表上提出的问逐项询问，并记录其结果。优点是获得的信息资料准确性较高，资料收集快捷。缺点是费时、费力、费经费。(3)自填问卷法:又称信访法，是社会调查研究中广泛应用的一种资料收集方法。本法要求调查对象在规定的时间内自行完成问卷填写。填写好的问卷可由调查对象寄回或由研究者统一回收。优点是保密性好，适用于对一些个人隐私或不易公开的项目(如性知识、性生活、性病、婚姻状况等)的调查。缺点是应答率较低，准确性也较差。(4)专小组讨论法:根据调查目的确定讨论主，在主持人的领导下，调查对象在1h左右的时间长围绕主进行讨论并由记录员现场记录论内容。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d7593644b_X1ErI3Ua0A16",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 15,
+      "stem": "<p>对每个观察单位用定量方法测定某项指标数值的大小而得到的资料，是()</p>",
+      "stemText": "对每个观察单位用定量方法测定某项指标数值的大小而得到的资料，是()",
+      "options": [
+        {
+          "id": "op_900066c6d75931d9d_vz8x",
+          "text": "<p>计数资料</p>",
+          "textPlain": "计数资料",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75931df8_jGhk",
+          "text": "<p>计量资料</p>",
+          "textPlain": "计量资料",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d75931e4a_gAUE",
+          "text": "<p>等级资料</p>",
+          "textPlain": "等级资料",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75931e93_qOWR",
+          "text": "<p>无序资料</p>",
+          "textPlain": "无序资料",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d75931df8_jGhk"
+      ],
+      "correctAnswer": "op_900066c6d75931df8_jGhk",
+      "analysis": "<p>社区健康调查统计资料通常可分为数值变量和分类变量。(1)数值变量资料:是对每个观察位用定量的方法测定某项指标(特征)的是指大小所得的变量，一般带有度量衡位。故亦称计量资料，定量变量。如身高175cm,体重80kg等。(2)分类变量资料:-般无度量衡位，是将观察位按某种属性或类别进行分组，清点各组观察位所得的资料。又称定性变量，计数资料。如性别、血型等资料。(3)等级资料:将观察位按某种属性或类别的等级顺序进行分组，清点各组观察位，有等级顺序。如清点病人接受治疗后分别为治意、好转、无效的人数。故B。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d75936407_cNAlXeap0A17",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 16,
+      "stem": "<p>常见的计量资料不包括()</p>",
+      "stemText": "常见的计量资料不包括()",
+      "options": [
+        {
+          "id": "op_900066c6d75931f9f_M4pi",
+          "text": "<p>身高(cm)</p>",
+          "textPlain": "身高(cm)",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75931ff1_20Om",
+          "text": "<p>体重(kg)</p>",
+          "textPlain": "体重(kg)",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7593203d_sK74",
+          "text": "<p>血压(mmHg)</p>",
+          "textPlain": "血压(mmHg)",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75932094_P6bD",
+          "text": "<p>某人群患骨质疏松的人数</p>",
+          "textPlain": "某人群患骨质疏松的人数",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d75932094_P6bD"
+      ],
+      "correctAnswer": "op_900066c6d75932094_P6bD",
+      "analysis": "<p>社区健康调查统计资料通常可分为数值变量和分类变量。(1)数值变量资料:是对每个观察位用定量的方法测定某项指标(特征)的是指大小所得的变量，一般带有度量衡位。故亦称计量资料，定量变量。如身高175cm,体重80kg等。(2)分类变量资料:一般无度量衡位，是将观察位按某种属性或类别进行分组，清点各组观察位所得的资料。又称定性变量，计数资料。如性别、血型等资料。(3)等级资料:将观察位按某种属性或类别的等级顺序进行分组，清点各组观察位，有等级顺序。如清点病人接受治疗后分别为治愈、好转、无效的人数。D为计数资料。故D。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d759363c5_eKYYKj7Q0A18",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 17,
+      "stem": "<p>常见的计数资料不包括()</p>",
+      "stemText": "常见的计数资料不包括()",
+      "options": [
+        {
+          "id": "op_900066c6d759321f2_4Y6V",
+          "text": "<p>身高(cm)</p>",
+          "textPlain": "身高(cm)",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d75932250_MBNq",
+          "text": "<p>某人群的缺铁性贫血的人数</p>",
+          "textPlain": "某人群的缺铁性贫血的人数",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d759322a4_SYLa",
+          "text": "<p>某人群患骨质疏松的人数</p>",
+          "textPlain": "某人群患骨质疏松的人数",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d759322f8_afxJ",
+          "text": "<p>某人群患高血压人数</p>",
+          "textPlain": "某人群患高血压人数",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d759321f2_4Y6V"
+      ],
+      "correctAnswer": "op_900066c6d759321f2_4Y6V",
+      "analysis": "<p>社区健康调查统计资料通常可分为数值变量和分类变量。(1)数值变量资料:是对每个观察位用定量的方法测定某项指标(特征)的是指大小所得的变量，一般带有度量衡位。故亦称计量资料，定量变量。如身高175cm,体重80kg等。(2)分类变量资料:-般无度量衡位，是将观察位按某种属性或类别进行分组，清点各组观察位所得的资料。又称定性变量，计数资料。如性别、血型等资料。(3)等级资料:将观察位按某种属性或类别的等级顺序进行分组，清点各组观察位，有等级顺序。如清点病人接受治疗后分别为治愈，好转、无效的人数。A为计量资料。故A。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d75936382_SCX9dRU20A19",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 18,
+      "stem": "<p>表示某一事物内部各组成部分所占的比重或频率，指的是()</p>",
+      "stemText": "表示某一事物内部各组成部分所占的比重或频率，指的是()",
+      "options": [
+        {
+          "id": "op_900066c6d7593242c_SVaI",
+          "text": "<p>比</p>",
+          "textPlain": "比",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75932478_LrUd",
+          "text": "<p>率</p>",
+          "textPlain": "率",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d759324c9_sEtq",
+          "text": "<p>构成比</p>",
+          "textPlain": "构成比",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d75932541_QnED",
+          "text": "<p>频率</p>",
+          "textPlain": "频率",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d759324c9_sEtq"
+      ],
+      "correctAnswer": "op_900066c6d759324c9_sEtq",
+      "analysis": "<p>(1)构成比:表示某一事物内部各组成部分所占的比重或频率，常以百分数表示。计算公式构成比=某一组成部分的数值/同一事物各组成部分的数值总和x100%。(2)比:又称相对比，是表示两个数相除所得的值，说明两者的相对水平，常用倍数或百分数表示。相对比=甲指标/乙指标，也可用百分数表示(x100%)。男女比例是一种相对的比例。(3)率:是表示在一定的条件下某现象实际发生的例数与可能发生该现象的总例数之比，来说明位时间内某现象发生的频率或强度。一般用百分率、千分率、万分率或10万分率。(4)频率是描述周期运动频繁程度的量，表示位时间内完成周期性变化的次数。故C。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d75936340_sfrfoay90A20",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 19,
+      "stem": "<p>比的计算公式是()</p>",
+      "stemText": "比的计算公式是()",
+      "options": [
+        {
+          "id": "op_900066c6d759326ae_Z7J9",
+          "text": "<p>某一组成部分的数值:同一事物各组成部分的数值总和x100%</p>",
+          "textPlain": "某一组成部分的数值:同一事物各组成部分的数值总和x100%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d759326fe_Cf21",
+          "text": "<p>某现象实际发生的例数=可能发生该现象的总人数xk(k=100%,1000%)</p>",
+          "textPlain": "某现象实际发生的例数=可能发生该现象的总人数xk(k=100%,1000%)",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7593274a_zTw4",
+          "text": "<p>甲指标÷乙指标</p>",
+          "textPlain": "甲指标÷乙指标",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7593276f_ASZ0",
+          "text": "<p>特定时期某人群中某病新旧病例数=同期观察人数xk(k=100%,1000%。)</p>",
+          "textPlain": "特定时期某人群中某病新旧病例数=同期观察人数xk(k=100%,1000%。)",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d7593274a_zTw4"
+      ],
+      "correctAnswer": "op_900066c6d7593274a_zTw4",
+      "analysis": "<p>(1)构成比:表示某一事物内部各组成部分所占的比重或频率，常以百分数表示。计算公式构成比=某一组成部分的数值/同一事物各组成部分的数值总和x100%。(2)比:又称相对比，是表示两个数相除所得的值，说明两者的相对水平，常用倍数或百分数表示。相对比=甲指标/乙指标，也可用百分数表示(x100%)。男女比例是一种相对的比例。(3)率:是表示在一定的条件下某现象实际发生的例数与可能发生该现象的总例数之比，来说明位时间内某现象发生的频率或强度。一般用百分率、千分率、万分率或10万分率。(4)发病率:一定时期内某特定人群中某种疾病新病例出现的频率。计算公式为:发病率=一定时期某人群中某病新病例数/同期暴露人口数xk(k=100%,1000%.)。(5)患病率:亦称现患率、流行率，是指在特定时间内一定人群中某病新旧病例数所占的比例，计算公式为:患病率=特定时间某人群中某病新旧病例数/同期观察人口数xk(k=100%1000%。,10000/万或100000/10万)。A为构成比，B为率，D为患病率。故C。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d759362fe_UUdaDItm0A21",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 20,
+      "stem": "<p>构成比的计算公式是()</p>",
+      "stemText": "构成比的计算公式是()",
+      "options": [
+        {
+          "id": "op_900066c6d759328db_dR8k",
+          "text": "<p>某一组成部分的数值:同一事物各组成部分的数值总和x100%</p>",
+          "textPlain": "某一组成部分的数值:同一事物各组成部分的数值总和x100%",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d75932937_u3xJ",
+          "text": "<p>某现象实际发生的例数=可能发生该现象的总人数xk(k=100%,1000%。)</p>",
+          "textPlain": "某现象实际发生的例数=可能发生该现象的总人数xk(k=100%,1000%。)",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7593298d_cuLO",
+          "text": "<p>甲指标÷乙指标</p>",
+          "textPlain": "甲指标÷乙指标",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d759329eb_i7tx",
+          "text": "<p>特定时期某人群中某病新旧病例数:同期观察人数xk(k=100%,1000%)</p>",
+          "textPlain": "特定时期某人群中某病新旧病例数:同期观察人数xk(k=100%,1000%)",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d759328db_dR8k"
+      ],
+      "correctAnswer": "op_900066c6d759328db_dR8k",
+      "analysis": "<p>(1)构成比:表示某一事物内部各组成部分所占的比重或频率，常以百分数表示。计算公式!构成比=某一组成部分的数值/同一事物各组成部分的数值总和x100%。(2)比:又称相对比，是表示两个数相除所得的值，说明两者的相对水平，常用倍数或百分数表示。相对比=甲指标/乙指标，也可用百分数表示(x100%)。男女比例是一种相对的比例。(3)率:是表示在一定的条件下某现象实际发生的例数与可能发生该现象的总例数之比，来说明位时间内某现象发生的频率或强度。一般用百分率、千分率、万分率或10万分率。(4)发病率:一定时期内某特定人群中某种疾病新病例出现的频率。计算公式为:发病率=一定时期某人群中某病新病例数/同期暴露人口数xk(k=100%,1000%..)。(5)患病率:亦称现患率、流行率，是指在特定时间内一定人群中某病新旧病例数所占的比例，计算公式为:患病率=特定时间某人群中某病新旧病例数/同期观察人口数xk(k=100%,1000%,10000/万或100000/10万)。B为率，C为相对比，D为患病率。故A。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d759362bb_WghSPS0Q0A22",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 21,
+      "stem": "<p>一定时期内某特定人群中某种疾病新病例出现的频率指的是()</p>",
+      "stemText": "一定时期内某特定人群中某种疾病新病例出现的频率指的是()",
+      "options": [
+        {
+          "id": "op_900066c6d75932b48_fTcH",
+          "text": "<p>患病率</p>",
+          "textPlain": "患病率",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75932bb4_qnYB",
+          "text": "<p>罹患率</p>",
+          "textPlain": "罹患率",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75932bff_d6ea",
+          "text": "<p>发病率</p>",
+          "textPlain": "发病率",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d75932c4f_RPiT",
+          "text": "<p>病死率</p>",
+          "textPlain": "病死率",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d75932bff_d6ea"
+      ],
+      "correctAnswer": "op_900066c6d75932bff_d6ea",
+      "analysis": "<p>(1)发病率:一定时期内某特定人群中某种疾病新病例出现的频率。计算公式为:发病率=-定时期某人群中某病新病例数/同期暴露人口数xk(k=100%,1000%)。(2)患病率:亦称现患率、流行率，是指在特定时间内一定人群中某病新旧病例数所占的比例，计算公式为:患病率=特定时间某人群中某病新旧病例数/同期观察人口数xk(k=100%1000%,10000/万或100000/10万)。(3)病死率:病死率表示一定时期内患某病的全部患者中因该病而死亡的比例。病死率=一定时期内因某病死亡人数/同期确诊的该病病例数)xk。(4)罹患率:表示某人群某病新病例发生频率的指标，通常多指在某一局限范围，短时间内的发病频率。计算公式为:罹患率=(观京期内某人群中某病新发病例数=同期暴露人口数)xk,其中k通常取100%。霍患率通常观察时间较短，可以日、周、旬、月为位，使用比较灵活。优点是能根据暴露程度叫精确地测量发病频率。在食物中毒、职业中毒或传染病的暴发及流行中，经常使用该指标。故C。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d75936277_RaYPF1i70A23",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 22,
+      "stem": "<p>惠病率的特点不包括()</p>",
+      "stemText": "惠病率的特点不包括()",
+      "options": [
+        {
+          "id": "op_900066c6d75932db0_Lmy8",
+          "text": "<p>分子为特定时间所调查人群中某病新旧病例数</p>",
+          "textPlain": "分子为特定时间所调查人群中某病新旧病例数",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75932e04_ubb8",
+          "text": "<p>分子为一定时期暴露人群中新发生的病例数</p>",
+          "textPlain": "分子为一定时期暴露人群中新发生的病例数",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d75932e50_b1PM",
+          "text": "<p>由横断面调查获得的疾病频率</p>",
+          "textPlain": "由横断面调查获得的疾病频率",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75932ea5_RCWr",
+          "text": "<p>是一种静态指标</p>",
+          "textPlain": "是一种静态指标",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d75932e04_ubb8"
+      ],
+      "correctAnswer": "op_900066c6d75932e04_ubb8",
+      "analysis": "<p>(1)患病率，亦称现患率、流行率，是指在特定时间内一定人群中某病新旧病例数所占的比例，计算公式为:患病率=特定时间某人群中某病新日病例数/同期观察人口数xk(k=100%,1000%,10000/万或100000/10万)。(2)患病率与发病率的区别:①患病率的分子为特定时间所调查人群中某病新旧病例数，而不管这些病例的发病时间:发病率的分子为一定时期暴露人群中新发生的病例数。②患病率是由横断面调查获得的疾病频率，衡量疾病的存在或流行情况，是一种静态指标。而发病率是由发病报告或队列研究获得的疾病频率，衡量疾病的出现，为动态指标。故B。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d75936233_nmAS6MIb0A24",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 23,
+      "stem": "<p>个人健康问题记录不包括()</p>",
+      "stemText": "个人健康问题记录不包括()",
+      "options": [
+        {
+          "id": "op_900066c6d75932fe6_HX8r",
+          "text": "<p>基本资料</p>",
+          "textPlain": "基本资料",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7593304a_Uu8A",
+          "text": "<p>问题目录</p>",
+          "textPlain": "问题目录",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d759330a5_audy",
+          "text": "<p>问题描述</p>",
+          "textPlain": "问题描述",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d759330f2_CWtQ",
+          "text": "<p>周期性健康检查记录</p>",
+          "textPlain": "周期性健康检查记录",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d759330f2_CWtQ"
+      ],
+      "correctAnswer": "op_900066c6d759330f2_CWtQ",
+      "analysis": "<p>个人健康档案的内容包括以问题为中心的个人健康问记录和以预防为导向的周期性健康检查记录。前者由基本资料、问题目录、问描述、病情流程表等组成。后者是指运用格式化的健康体检表针对不同年龄、性别而进行的周期性健康检查的结果记录。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d759361e6_IYAOnto90A25",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 24,
+      "stem": "<p>数据录入一般采取(),以保证录入结果的准确性</p>",
+      "stemText": "数据录入一般采取(),以保证录入结果的准确性",
+      "options": [
+        {
+          "id": "op_900066c6d75933227_tZxr",
+          "text": "<p>双轨录入</p>",
+          "textPlain": "双轨录入",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7593327b_PA20",
+          "text": "<p>单轨录入</p>",
+          "textPlain": "单轨录入",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d759332b6_Irbu",
+          "text": "<p>固定录入</p>",
+          "textPlain": "固定录入",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75933306_C7gJ",
+          "text": "<p>选择录入</p>",
+          "textPlain": "选择录入",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d75933227_tZxr"
+      ],
+      "correctAnswer": "op_900066c6d75933227_tZxr",
+      "analysis": "<p>原始数据是数据汇总、分析的基础首先要对其内容进行复查，其次对数据的完整性和准确性进行复核，检查有无漏项和编码错误等，核查后方可保存文本档案或将数据录入计算机。数据录入要建立文档，按栏目输入，可采用两人同时录入，然后比较两人的录入结果来保持准确性，必要时要进行核对。故A。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d75936188_VpYqYH2p0A26",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 25,
+      "stem": "<p>健康档案的内容中问题描述是将每一个问题依序号顺序逐一以“S-O-A-P”的形式进行描述，其中字母A代表()</p>",
+      "stemText": "健康档案的内容中问题描述是将每一个问题依序号顺序逐一以“S-O-A-P”的形式进行描述，其中字母A代表()",
+      "options": [
+        {
+          "id": "op_900066c6d7593348f_DBa2",
+          "text": "<p>主观资料</p>",
+          "textPlain": "主观资料",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d759334f0_FqOi",
+          "text": "<p>评估</p>",
+          "textPlain": "评估",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d75933542_ECO1",
+          "text": "<p>客观资料</p>",
+          "textPlain": "客观资料",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7593358d_EVFJ",
+          "text": "<p>计划</p>",
+          "textPlain": "计划",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d759334f0_FqOi"
+      ],
+      "correctAnswer": "op_900066c6d759334f0_FqOi",
+      "analysis": "<p>问描述即将问表中的每一问依序号顺序逐一以“S-O-A-P”的形式进行描述。S代表病人的主观资料(Subjective Data),如病人的主诉、症状、病史等;O代表客观资料(Objective Data),如实验室检查以及病人的态度、行为等;A代表评估(Assessment)完整的评估应包括诊断、鉴别诊断、与其他问的关系,问的轻重程度及愈后等:P代表计划(Plan),是针对问提出的，每一问都有一相应的计划，包括诊断计划、治疗计划、病人指导等。故B。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d75936131_LYm7pkBd0A27",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 26,
+      "stem": "<p>档案的报存中，温度一般控制在()°C为好，不适宜的温度会影响存放时间</p>",
+      "stemText": "档案的报存中，温度一般控制在()°C为好，不适宜的温度会影响存放时间",
+      "options": [
+        {
+          "id": "op_900066c6d759336ff_Uu4G",
+          "text": "<p>14~24</p>",
+          "textPlain": "14~24",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7593374f_y8iT",
+          "text": "<p>10~20</p>",
+          "textPlain": "10~20",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7593379f_LhfN",
+          "text": "<p>24~30</p>",
+          "textPlain": "24~30",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d759337eb_eqqE",
+          "text": "<p>5~10</p>",
+          "textPlain": "5~10",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d759336ff_Uu4G"
+      ],
+      "correctAnswer": "op_900066c6d759336ff_Uu4G",
+      "analysis": "<p>档案在存放过程中应注意对室内温湿度的调节，不适宜的温湿度，特别是高温高湿，会加快纸张水解和字迹褪变的速度，提高有害气体和灰尘的吸附能力，导致害虫的滋生和霉菌的蔓延，这都会给档案造成严重的危害，一般温度控制在14~24°C,相对湿度为45%~60%。为了掌握房间的温度和湿度，一般用仪表进行测量，常用的是水银温度计和湿度表，控制和调节房间温湿度的措施主要是密闭、通风、吸潮。房间门窗密闭，可以防止室外不适宜的温湿度对室内发生影响，以使屋内适宜的温湿度保持稳定。根据空气流动的规律，有计划地使室内外的空气进行交换，以达到调节室内空气温湿度的目的，采用自然通风措施，简便易行，比较经济。吸潮是调节房间湿度的重要方法，一般使用吸潮剂或机械设备来除去室内空气中的部分水蒸气。故A。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d759360ae_YAsNfAll0A28",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 27,
+      "stem": "<p>以特定区域的全体居民为调查对象，进行数据的收集以下()数据收集方法可了解人群的健康状况及社会因素等对人群健康的影响</p>",
+      "stemText": "以特定区域的全体居民为调查对象，进行数据的收集以下()数据收集方法可了解人群的健康状况及社会因素等对人群健康的影响",
+      "options": [
+        {
+          "id": "op_900066c6d7593395e_vK6V",
+          "text": "<p>利用现存资料</p>",
+          "textPlain": "利用现存资料",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d759339b4_Uyx7",
+          "text": "<p>经常性工作记录</p>",
+          "textPlain": "经常性工作记录",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75933a09_PbcA",
+          "text": "<p>社区调查(现况)</p>",
+          "textPlain": "社区调查(现况)",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d75933a57_YJFb",
+          "text": "<p>健康筛查</p>",
+          "textPlain": "健康筛查",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d75933a09_PbcA"
+      ],
+      "correctAnswer": "op_900066c6d75933a09_PbcA",
+      "analysis": "<p>健康数据收集有:(1)利用现存资料:各个部门和系统都有常规性的报表，如保键卡、体检表等，从中可以得到大量信息。(2)经常性工作记录:例如医院的病例记录、卫生监测记录，定期对这些资料进行分析，就会发现一些规律，但是由于这些工作记录受各种条件限制，有一定的局限性。(3)社区调查:以特定社区的全体居民为调查对象，可了解该社区人群的健康状况及社会因素、自然条件、遗传因素对人群健康的影响，大规模的人群调查可以得到较为全面和可靠的信息。(4)健康筛查:通过一项或几项专科查，确定受检者有无疾病、身体缺点和健康同及其轻重程度，以便采取必要的防治对策和措施，保护人们的身心健康。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d7593605a_wCwqQV4M0A29",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 28,
+      "stem": "<p>档案的存放过程中，湿度一般控制在()</p>",
+      "stemText": "档案的存放过程中，湿度一般控制在()",
+      "options": [
+        {
+          "id": "op_900066c6d75933b92_Tg0g",
+          "text": "<p>14%~24%</p>",
+          "textPlain": "14%~24%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75933bdd_58Uq",
+          "text": "<p>45%~60%</p>",
+          "textPlain": "45%~60%",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d75933c25_xa5F",
+          "text": "<p>60%~70%</p>",
+          "textPlain": "60%~70%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75933c6b_dTeq",
+          "text": "<p>25%~45%</p>",
+          "textPlain": "25%~45%",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d75933bdd_58Uq"
+      ],
+      "correctAnswer": "op_900066c6d75933bdd_58Uq",
+      "analysis": "<p>档案在存放过程中应注意对室内温湿度的调节，不适宜的温湿度，特别是高温高湿，会加快纸张水解和字迹褪变的速度，提高有害气体和灰尘的吸附能力，导致害虫的滋生和霉菌的莫延，这都会给档案造成严重的危害，一般温度控制在14~24°℃,相对湿度为45%~60%。为了掌握房间的温度和湿度，一般用仪表进行测量，常用的是水银温度计和湿度表，控制和调节房间温湿度的措施主要是密闭、通风、吸。房间门窗密闭，可以防止室外不适宜的温湿度对室内发生影响，以使屋内适宜的温湿度保持稳定。根据空气流动的规律，有计划地使室内外的空气进行交换，以达到调书室内空气温湿度的目的，采用自然通风措施，简便易行，比较经济。吸潮是调节房间湿度的重要方法，一般使用吸潮剂或机械设备来除去室内空气中的部分水蒸气。故B。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d75936004_IWYRmiTP0A30",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 29,
+      "stem": "<p>常见的社区营养问题有()</p>",
+      "stemText": "常见的社区营养问题有()",
+      "options": [
+        {
+          "id": "op_900066c6d75933d7b_TjSJ",
+          "text": "<p>营养不良</p>",
+          "textPlain": "营养不良",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75933dca_6Foo",
+          "text": "<p>铁缺乏和缺铁性贫血</p>",
+          "textPlain": "铁缺乏和缺铁性贫血",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75933e1e_vsXu",
+          "text": "<p>超重和肥胖</p>",
+          "textPlain": "超重和肥胖",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75933e6b_kADF",
+          "text": "<p>以上均是</p>",
+          "textPlain": "以上均是",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d75933e6b_kADF"
+      ],
+      "correctAnswer": "op_900066c6d75933e6b_kADF",
+      "analysis": "<p>社区常见的营养问包括:(1)营养不良:①营养缺乏病:由于营养素摄入不足所导致的疾病，目前世界上流行的四大营养缺乏病是蛋白质-能量营养不良、缺铁性贫血、碘缺乏病、维生素A缺乏病。②营养过剩性疾病:由于营养素摄入过多所产生的疾病。如肥胖症、血脂异常、冠心病、糖尿病等。(2)铁缺乏和缺铁性贫血。(3)钙与维生素D缺乏症。(4)锌缺乏。(5)维生素A缺乏。(6)超重和肥胖。(7)骨质疏松症。(8)其他与营养有关的慢性疾病。故D。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d75935fad_aK24OwpK0A31",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 30,
+      "stem": "<p>佝偻病是婴幼儿常见的营养缺乏病之一，其主要原因是日光照色不足以及膳食中缺少()</p>",
+      "stemText": "佝偻病是婴幼儿常见的营养缺乏病之一，其主要原因是日光照色不足以及膳食中缺少()",
+      "options": [
+        {
+          "id": "op_900066c6d75933fb3_9yIq",
+          "text": "<p>锌</p>",
+          "textPlain": "锌",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75933fff_1rZG",
+          "text": "<p>维生素A</p>",
+          "textPlain": "维生素A",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75934048_bmPi",
+          "text": "<p>维生素D</p>",
+          "textPlain": "维生素D",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7593408f_xyMp",
+          "text": "<p>钙</p>",
+          "textPlain": "钙",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d75934048_bmPi"
+      ],
+      "correctAnswer": "op_900066c6d75934048_bmPi",
+      "analysis": "<p>佝偻病是婴幼儿常见的营养缺乏病其主要原因是日光照射不足(缺少户外活动)以及膳食中缺少维生素D和钙等。多做户外活动、多晒太阳、择富含维生素D和钙的食物是预防向偻病最简有效的措施建立和健全社区卫生保健组织，并开展行之有效的工作，是预防易感人群中向偻病发生的有效手段，应从新生儿时期就开始定期家访和体检，并普及防治向偻病的知识。新生儿出生数日给予维生素D的补充。故选C。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d75935f58_WeUMKxWg0A32",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 31,
+      "stem": "<p>营养干预中的类实验设计，不是因为()而为的</p>",
+      "stemText": "营养干预中的类实验设计，不是因为()而为的",
+      "options": [
+        {
+          "id": "op_900066c6d75934194_8eh7",
+          "text": "<p>人群没法随机分配</p>",
+          "textPlain": "人群没法随机分配",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d759341e0_DObb",
+          "text": "<p>人力不足</p>",
+          "textPlain": "人力不足",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7593422d_5NzJ",
+          "text": "<p>实验过程未设计同期对照</p>",
+          "textPlain": "实验过程未设计同期对照",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75934265_h1Ad",
+          "text": "<p>不能开展平行随机对照试验</p>",
+          "textPlain": "不能开展平行随机对照试验",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d759341e0_DObb"
+      ],
+      "correctAnswer": "op_900066c6d759341e0_DObb",
+      "analysis": "<p>营养干预试验设计的类型在研究层面上置采取随机对照试验和类实验。(1)随机对照试验。如果一个人群能随机分成两部分，则可采取平行随机对照设计方案，即把干预人群随机分成两组，一组施加干预措施，另一组施加对照措施，然后追踪观察两组人群的结局。此种试验如严格遵循盲法、随机、对照的设计原则，可得到较真实可信的结果，但设计和操作比较复杂，花费较多。(2)类实验。如果人群没法随机分配，不能开展平行随机对照试验，或者在干预措施实施过程中未设同期对照，则把此类实验设计称为类实验。当研究结束后，可将干预后的研究结果与干预前的结果或国内处同一类研究结果进行比较。此种实验设计简，但有时结果评价时的可比性较差。但它适合于实际工作中应用。故B。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d75935f01_K8GkM6r60A33",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 32,
+      "stem": "<p>干预的策略常见的包括()</p>",
+      "stemText": "干预的策略常见的包括()",
+      "options": [
+        {
+          "id": "op_900066c6d7593438f_5Qvy",
+          "text": "<p>营养教育干预</p>",
+          "textPlain": "营养教育干预",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d759343da_1dj6",
+          "text": "<p>行为干预</p>",
+          "textPlain": "行为干预",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75934422_XUbM",
+          "text": "<p>食物营养干预</p>",
+          "textPlain": "食物营养干预",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75934469_ZI4B",
+          "text": "<p>以上均是</p>",
+          "textPlain": "以上均是",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d75934469_ZI4B"
+      ],
+      "correctAnswer": "op_900066c6d75934469_ZI4B",
+      "analysis": "<p>营养干预策略包括:(1)政策环境。(2)营养教育干预。(3)行为干预。(4)食物营养干预。(5)控油减盐干预措施。故D。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d75935eae_VGPZerFQ0A34",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 33,
+      "stem": "<p>营养干预的步骤是()</p>",
+      "stemText": "营养干预的步骤是()",
+      "options": [
+        {
+          "id": "op_900066c6d7593458d_avJu",
+          "text": "<p>制定目标，社区诊断，确定目标人群，营养干预计划</p>",
+          "textPlain": "制定目标，社区诊断，确定目标人群，营养干预计划",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d759345e2_avIH",
+          "text": "<p>确定目标人群，制定目标，社区诊断，营养干预计划</p>",
+          "textPlain": "确定目标人群，制定目标，社区诊断，营养干预计划",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7593462c_Z8fT",
+          "text": "<p>社区诊断，制定目标，确定目标人群，营养干预计划</p>",
+          "textPlain": "社区诊断，制定目标，确定目标人群，营养干预计划",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d75934690_m9RW",
+          "text": "<p>社区诊断，!制定目标，营养干预计划和选择，确定目标人群</p>",
+          "textPlain": "社区诊断，!制定目标，营养干预计划和选择，确定目标人群",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d7593462c_Z8fT"
+      ],
+      "correctAnswer": "op_900066c6d7593462c_Z8fT",
+      "analysis": "<p>营养干预的步骤包括:(1)社区诊断,(2)制定目标:①总目标:即总的长期目标。②分目标:通过一定时间干预能达到的可测的目标。应包括5个w(when,where,who,what,How much),即何时.何地、对谁、达到什么变化、变化多少。(3)确定目标人群:①-级目标人群:指建议健康行为改变的实施对象，即受影响最大或处于该营养问的高危人群。②二级目标人群:指对一级目标人群有重要影响(如能激发教育、支持和加强一级目标人群的信念和行为)的人如卫生保健人员、家庭成员等。③三级目标人群:包括决策者、领导、提供资助者等。分类列出目标人群，包括年龄分类、职业分类、经济水平、民族、文化程度、居住情况等。(4)营养干预计划和择。故C。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d75935e59_FC4HZtb10A35",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 34,
+      "stem": "<p>社区营养干预措施的基本原则是( )</p>",
+      "stemText": "社区营养干预措施的基本原则是( )",
+      "options": [
+        {
+          "id": "op_900066c6d759347b1_424s",
+          "text": "<p>考虑营养问题的重要程度</p>",
+          "textPlain": "考虑营养问题的重要程度",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d759347ff_XoMD",
+          "text": "<p>考虑对解决营养问题的作用大</p>",
+          "textPlain": "考虑对解决营养问题的作用大",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75934849_A41L",
+          "text": "<p>考虑实施干预的难易程度等</p>",
+          "textPlain": "考虑实施干预的难易程度等",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75934894_58ux",
+          "text": "<p>以上均是</p>",
+          "textPlain": "以上均是",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d75934894_58ux"
+      ],
+      "correctAnswer": "op_900066c6d75934894_58ux",
+      "analysis": "<p>择社区营养干预措施的基本原则:①考虑营养问题的重要程度。②考虑对解决营养问题的作用大小。③考虑实施干预的难易程度、参与性和成本效益以及对干预措施评估的难易程度和可持续发展等。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d75935e05_xKIeqsOp0A36",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 35,
+      "stem": "<p>营养干预的主要场所不包括()</p>",
+      "stemText": "营养干预的主要场所不包括()",
+      "options": [
+        {
+          "id": "op_900066c6d75934995_8AcP",
+          "text": "<p>社区</p>",
+          "textPlain": "社区",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d759349e0_87po",
+          "text": "<p>工厂</p>",
+          "textPlain": "工厂",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75934a4d_6EYM",
+          "text": "<p>医院</p>",
+          "textPlain": "医院",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d75934a9e_dnl9",
+          "text": "<p>学校</p>",
+          "textPlain": "学校",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d75934a4d_6EYM"
+      ],
+      "correctAnswer": "op_900066c6d75934a4d_6EYM",
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d75935db1_aSuGnPXP0A37",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 36,
+      "stem": "<p>()是贯穿于干预的始终，其目的是通过评价监测干预活动的进展情况和效果，进行信息反馈，以及时调整计划，达到预期目标</p>",
+      "stemText": "()是贯穿于干预的始终，其目的是通过评价监测干预活动的进展情况和效果，进行信息反馈，以及时调整计划，达到预期目标",
+      "options": [
+        {
+          "id": "op_900066c6d75934bbb_oOtB",
+          "text": "<p>项目评价</p>",
+          "textPlain": "项目评价",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d75934c07_5WSe",
+          "text": "<p>制定经费预算</p>",
+          "textPlain": "制定经费预算",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75934c4f_AheY",
+          "text": "<p>.制定营养干预策略</p>",
+          "textPlain": ".制定营养干预策略",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75934c97_9lXB",
+          "text": "<p>制定项目目标</p>",
+          "textPlain": "制定项目目标",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d75934bbb_oOtB"
+      ],
+      "correctAnswer": "op_900066c6d75934bbb_oOtB",
+      "analysis": "<p>营养干预的评价是社区营养干预的重要组成部分，是贯穿于干预的始终，其目的是通过评价监测干预活动的进展情况和效果，进行信息反馈，以及时调整计划，达到预期目标。所以，在设计营养干预方案时，应包括项目评价方法和指标的设计。故A。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d75935d5a_NaBqS2C30A38",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 37,
+      "stem": "<p>运动的四要素不包括()</p>",
+      "stemText": "运动的四要素不包括()",
+      "options": [
+        {
+          "id": "op_900066c6d75934daf_HCU7",
+          "text": "<p>运动类型</p>",
+          "textPlain": "运动类型",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75934dfb_NbP7",
+          "text": "<p>运动速度</p>",
+          "textPlain": "运动速度",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d75934e53_cDCf",
+          "text": "<p>运动强度</p>",
+          "textPlain": "运动强度",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75934e9e_UhiE",
+          "text": "<p>运动频率</p>",
+          "textPlain": "运动频率",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d75934dfb_NbP7"
+      ],
+      "correctAnswer": "op_900066c6d75934dfb_NbP7",
+      "analysis": "<p>运动处方的基本原则即FITT-VP原则即包括运动的频率、强度、时间和类型等身体活动四个基本要素，以及运动量也即身体活动量和进度两个要素。故B。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d75935d05_cTZnUgGa0A39",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 38,
+      "stem": "<p>运动的四要素包括()</p>",
+      "stemText": "运动的四要素包括()",
+      "options": [
+        {
+          "id": "op_900066c6d75934f9a_Bivz",
+          "text": "<p>运动类型</p>",
+          "textPlain": "运动类型",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75935008_MwXg",
+          "text": "<p>运动强度</p>",
+          "textPlain": "运动强度",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7593505a_jSt0",
+          "text": "<p>运动持续时间与频率</p>",
+          "textPlain": "运动持续时间与频率",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d759350a6_Apv4",
+          "text": "<p>以上均是</p>",
+          "textPlain": "以上均是",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d759350a6_Apv4"
+      ],
+      "correctAnswer": "op_900066c6d759350a6_Apv4",
+      "analysis": "<p>运动处方的基本原则即FITT-VP原则即包括运动的频率、强度、时间和类型等身体活动四个基本要素，以及运动量也即身体活动量和进度两个要素。故D。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d75935cbb_ebqSEuY40A40",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 39,
+      "stem": "<p>以下不符合普通人的运动指南的是()</p>",
+      "stemText": "以下不符合普通人的运动指南的是()",
+      "options": [
+        {
+          "id": "op_900066c6d759351a8_7TJ4",
+          "text": "<p>运动类型以有氧运动和耐力运动为主</p>",
+          "textPlain": "运动类型以有氧运动和耐力运动为主",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d759351fa_XBjE",
+          "text": "<p>运动频率以每周5~7次为宜，最好每天1次</p>",
+          "textPlain": "运动频率以每周5~7次为宜，最好每天1次",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7593524a_kntC",
+          "text": "<p>运动时间以每天30~60min,或每周150min以下为宜</p>",
+          "textPlain": "运动时间以每天30~60min,或每周150min以下为宜",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7593529d_qE8B",
+          "text": "<p>高强度运动对改善心肺机能有良好作用</p>",
+          "textPlain": "高强度运动对改善心肺机能有良好作用",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d7593524a_kntC"
+      ],
+      "correctAnswer": "op_900066c6d7593524a_kntC",
+      "analysis": "<p>针对普通成人的运动指南如下:(1)运动类型:有氧运动和耐力运动为主。(2)运动强度:中等强度，4~7kca l/min,如快走(5.5~6km/h),相当于最大心率的60%~70%。自觉疲劳程度:有一点累或稍累。每天运动消耗的能量为150~300kcal。耐力型中等强度有氧运动有利于改善脂质代谢，减少腹部脂肪预防和控制肥胖症。高强度运动对改善心、肺机能有良好的作用。(3)运动时间:每天30~60min,或每周150min以上。每天运动时间可以累积计算，但每次运动时间应在10min以上，例如:每天30min,可以分3次完成，每次10min。(4)运动频率:每周5~7天，最好每天1次。关键是养成每天都有一定身体活动的良好运动习惯，即有规律的运动。故C。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d75935c71_g9Akx6jJ0A41",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 40,
+      "stem": "<p>以下说法不符合安全运动条件的是()</p>",
+      "stemText": "以下说法不符合安全运动条件的是()",
+      "options": [
+        {
+          "id": "op_900066c6d759353ae_cH5u",
+          "text": "<p>一开始不要做剧烈的运动</p>",
+          "textPlain": "一开始不要做剧烈的运动",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d759353fc_05RN",
+          "text": "<p>炎热或酷暑气候坚持运动能有效消耗能量</p>",
+          "textPlain": "炎热或酷暑气候坚持运动能有效消耗能量",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d75935451_E671",
+          "text": "<p>水分的补给要充足</p>",
+          "textPlain": "水分的补给要充足",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7593549f_8iIo",
+          "text": "<p>身体不适时要休息</p>",
+          "textPlain": "身体不适时要休息",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d759353fc_05RN"
+      ],
+      "correctAnswer": "op_900066c6d759353fc_05RN",
+      "analysis": "<p>安全运动的条件:(1)遵守自己的步调。(2)一开始不要做剧烈的运动。(3)适宜的运动服装和鞋子。(4)炎热或酷寒气候要避免运动。(5)水分的补给要充足。(6)注意运动负荷。(7)营养与睡眠充足。(8)身体不适时要休息。故B。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d75935c2c_MiXx9vvz0A42",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 41,
+      "stem": "<p>制定运动处方，需要根据以下因素，除()以外</p>",
+      "stemText": "制定运动处方，需要根据以下因素，除()以外",
+      "options": [
+        {
+          "id": "op_900066c6d759355c3_qgWN",
+          "text": "<p>确定运动目标</p>",
+          "textPlain": "确定运动目标",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d759355e8_bDgj",
+          "text": "<p>择运动方式</p>",
+          "textPlain": "择运动方式",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75935635_qCxF",
+          "text": "<p>确定运动速度</p>",
+          "textPlain": "确定运动速度",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7593567e_ZpK5",
+          "text": "<p>确定运动时间和频率</p>",
+          "textPlain": "确定运动时间和频率",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d75935635_qCxF"
+      ],
+      "correctAnswer": "op_900066c6d75935635_qCxF",
+      "analysis": "<p>运动处方的基本原则即FITT-VP原则即包括运动的频率、强度、时间和类型等身体活动四个基本要素，以及运动量也即身体活动量和进度两个要素。故C。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d75935be8_pnFIjpfB0A43",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 42,
+      "stem": "<p>出现()的情况不需要停止运动</p>",
+      "stemText": "出现()的情况不需要停止运动",
+      "options": [
+        {
+          "id": "op_900066c6d759357b3_lyEP",
+          "text": "<p>不正常的心跳</p>",
+          "textPlain": "不正常的心跳",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75935800_K3nG",
+          "text": "<p>感到有些疲劳</p>",
+          "textPlain": "感到有些疲劳",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7593584e_nGJF",
+          "text": "<p>特别眩晕</p>",
+          "textPlain": "特别眩晕",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7593589a_F3tP",
+          "text": "<p>严重气短</p>",
+          "textPlain": "严重气短",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d75935800_K3nG"
+      ],
+      "correctAnswer": "op_900066c6d75935800_K3nG",
+      "analysis": "<p>运动注意事项:(1)运动能量消耗即运动目标的制定一定考虑性别差异、体重差异、个人身体活动水平差异。(2)运动方案制定要特别考虑可行性。运动开始立是个人目前活动水平和能力。(3)重视运动前的准备活动和运动后的恢复活动。缺乏日常锻炼的人，运动量应从小到大，循序渐进，逐渐增加运动量，(4)对于惠有可能影响运动能力疾病的人，应在医生指导下进行运动，或通过运动实验对身体工作能力进行评价后，确定适宜的身体活动量。(5)注意穿着合适的衣服和鞋袜。预防运动损伤。避免过量运动。(6)运动调节能量平衡，必须同时对饮食进行调整。(7)停止运动的指征。如有以下症状之一者，立即停止运动:①不正常的心跳:如不规则心跳和过快的心跳、心悸、扑动、快脉搏突然变慢。②运动中或运动后即刻出现胸部、上臂或咽喉部疼痛或沉重感觉。③特别眩壘或轻度头痛意识素乱、出冷汗、晕厥。④严重气短。身体任何部分突然疼痛或麻木。⑥上腹部区疼痛或“烧心”。故</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d75935b9c_ER9TcHsU0A44",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 43,
+      "stem": "<p>比较不同性别高血压患病率，宣择的图形为()</p>",
+      "stemText": "比较不同性别高血压患病率，宣择的图形为()",
+      "options": [
+        {
+          "id": "op_900066c6d759359cb_TzcG",
+          "text": "<p>直方图</p>",
+          "textPlain": "直方图",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75935a17_9RVt",
+          "text": "<p>直条图</p>",
+          "textPlain": "直条图",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d75935a5f_zcwS",
+          "text": "<p>圆图</p>",
+          "textPlain": "圆图",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d75935aa6_GxkK",
+          "text": "<p>普通线图</p>",
+          "textPlain": "普通线图",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d75935a17_9RVt"
+      ],
+      "correctAnswer": "op_900066c6d75935a17_9RVt",
+      "analysis": "<p>直条图常用于比较统计指标数值的大小和对比关系，各等宽直条间隔排布，直条高度表示统计指标的数值大小。直方图是以等宽矩形的面积表示频数的多少，用于表示连续变量的频数分布。不同性别高血压患病率不能反映连续性。故B。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d7592fa0a_oxG1aFVf1A2",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 44,
+      "stem": "<p>社区营养工作的主要内容包括()</p>",
+      "stemText": "社区营养工作的主要内容包括()",
+      "options": [
+        {
+          "id": "op_900066c6d75929962_nseh",
+          "text": "<p>营养与疾病调查和信息收集</p>",
+          "textPlain": "营养与疾病调查和信息收集",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d759299bf_cldU",
+          "text": "<p>保健和营养干预</p>",
+          "textPlain": "保健和营养干预",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d75929a0c_dOhn",
+          "text": "<p>营养教育和咨询服务</p>",
+          "textPlain": "营养教育和咨询服务",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d75929a62_FeA6",
+          "text": "<p>社区人群膳食营养状况监测和指导</p>",
+          "textPlain": "社区人群膳食营养状况监测和指导",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d75929962_nseh",
+        "op_900066c6d759299bf_cldU",
+        "op_900066c6d75929a0c_dOhn",
+        "op_900066c6d75929a62_FeA6"
+      ],
+      "correctAnswer": [
+        "op_900066c6d75929962_nseh",
+        "op_900066c6d759299bf_cldU",
+        "op_900066c6d75929a0c_dOhn",
+        "op_900066c6d75929a62_FeA6"
+      ],
+      "analysis": "<p>社区营养工作的主要内容包括:(1)社区人群膳食营养状况监测和指导。(2)营养与疾病调查和信息收集。(3)保健和营养干预。(4)营养教育和咨询服务。故选ABCD。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d7592f9c2_8Sl6sHzA1A3",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 45,
+      "stem": "<p>一般调查表包括()</p>",
+      "stemText": "一般调查表包括()",
+      "options": [
+        {
+          "id": "op_900066c6d75929c10_99hP",
+          "text": "<p>调查表名称</p>",
+          "textPlain": "调查表名称",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d75929c70_BXZ8",
+          "text": "<p>被调查者基本情况</p>",
+          "textPlain": "被调查者基本情况",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d75929cbc_gSnu",
+          "text": "<p>主体问题</p>",
+          "textPlain": "主体问题",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d75929d04_nTbo",
+          "text": "<p>封面信</p>",
+          "textPlain": "封面信",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d75929d4b_2TIQ",
+          "text": "<p>调查员姓名</p>",
+          "textPlain": "调查员姓名",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d75929c10_99hP",
+        "op_900066c6d75929c70_BXZ8",
+        "op_900066c6d75929cbc_gSnu",
+        "op_900066c6d75929d04_nTbo",
+        "op_900066c6d75929d4b_2TIQ"
+      ],
+      "correctAnswer": [
+        "op_900066c6d75929c10_99hP",
+        "op_900066c6d75929c70_BXZ8",
+        "op_900066c6d75929cbc_gSnu",
+        "op_900066c6d75929d04_nTbo",
+        "op_900066c6d75929d4b_2TIQ"
+      ],
+      "analysis": "<p>一般调查表均包括调查表名称、封面信,指导语、调查对象基本情况、主体问题，答案、编码作业证明记载等。作业证明记载是指最后注明调查者姓名、访问日期、联系电话等。故ABCDE.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d7592f972_o0LyGZeX1A4",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 46,
+      "stem": "<p>封闭式问题答案设计的基本格式包括()</p>",
+      "stemText": "封闭式问题答案设计的基本格式包括()",
+      "options": [
+        {
+          "id": "op_900066c6d75929eb7_vbWV",
+          "text": "<p>填空式</p>",
+          "textPlain": "填空式",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d75929f07_Ui24",
+          "text": "<p>二项选择式</p>",
+          "textPlain": "二项选择式",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d75929f50_YXGD",
+          "text": "<p>排序式</p>",
+          "textPlain": "排序式",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d75929f98_F1by",
+          "text": "<p>尺度式</p>",
+          "textPlain": "尺度式",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d75929fdf_WpJK",
+          "text": "<p>多项选择式</p>",
+          "textPlain": "多项选择式",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d75929eb7_vbWV",
+        "op_900066c6d75929f07_Ui24",
+        "op_900066c6d75929f50_YXGD",
+        "op_900066c6d75929f98_F1by",
+        "op_900066c6d75929fdf_WpJK"
+      ],
+      "correctAnswer": [
+        "op_900066c6d75929eb7_vbWV",
+        "op_900066c6d75929f07_Ui24",
+        "op_900066c6d75929f50_YXGD",
+        "op_900066c6d75929f98_F1by",
+        "op_900066c6d75929fdf_WpJK"
+      ],
+      "analysis": "<p>封闭式问答案设计的基本格式包括:(1)填空式。(2)两项选择式。(3)多项选择式。(4)排序式。(5)尺度式。故选ABCDE</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d7592f927_OtxFLKz91A5",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 47,
+      "stem": "<p>信息资料的收集方法，总体可分为()</p>",
+      "stemText": "信息资料的收集方法，总体可分为()",
+      "options": [
+        {
+          "id": "op_900066c6d7592a179_7zPy",
+          "text": "<p>二手资料</p>",
+          "textPlain": "二手资料",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592a1d2_Ob1s",
+          "text": "<p>访问法资料</p>",
+          "textPlain": "访问法资料",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592a21d_brKo",
+          "text": "<p>实验资料</p>",
+          "textPlain": "实验资料",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592a266_x921",
+          "text": "<p>描述性资料</p>",
+          "textPlain": "描述性资料",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7592a28d_DMtS",
+          "text": "<p>分析性资料</p>",
+          "textPlain": "分析性资料",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d7592a179_7zPy",
+        "op_900066c6d7592a1d2_Ob1s",
+        "op_900066c6d7592a21d_brKo"
+      ],
+      "correctAnswer": [
+        "op_900066c6d7592a179_7zPy",
+        "op_900066c6d7592a1d2_Ob1s",
+        "op_900066c6d7592a21d_brKo"
+      ],
+      "analysis": "<p>信息收集方法总体上可分为二手资料法、实验法和访问法。故ABC.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d7592f8e0_C1LS3Pt21A6",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 48,
+      "stem": "<p>社区健康调查资料可分为()</p>",
+      "stemText": "社区健康调查资料可分为()",
+      "options": [
+        {
+          "id": "op_900066c6d7592a39c_8ffC",
+          "text": "<p>分析性资料</p>",
+          "textPlain": "分析性资料",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7592a3e8_vvWB",
+          "text": "<p>数值变量资料</p>",
+          "textPlain": "数值变量资料",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592a431_k62S",
+          "text": "<p>分类变量资料</p>",
+          "textPlain": "分类变量资料",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592a478_Uznn",
+          "text": "<p>等级资料</p>",
+          "textPlain": "等级资料",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592a4d7_Fuuy",
+          "text": "<p>转化资料</p>",
+          "textPlain": "转化资料",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d7592a3e8_vvWB",
+        "op_900066c6d7592a431_k62S",
+        "op_900066c6d7592a478_Uznn"
+      ],
+      "correctAnswer": [
+        "op_900066c6d7592a3e8_vvWB",
+        "op_900066c6d7592a431_k62S",
+        "op_900066c6d7592a478_Uznn"
+      ],
+      "analysis": "<p>社区健康调查统计资料通常可分为数值变量和分类变量。(1)数值变量资料。(2)分类变量资料。又称定性变量，计数资料。(3)等级资料。故BCD.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d7592f898_k8xStyMW1A7",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 49,
+      "stem": "<p>调查的具体方法包括()</p>",
+      "stemText": "调查的具体方法包括()",
+      "options": [
+        {
+          "id": "op_900066c6d7592a69a_mLHb",
+          "text": "<p>观察法</p>",
+          "textPlain": "观察法",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592a6f1_KMcl",
+          "text": "<p>自填问卷法</p>",
+          "textPlain": "自填问卷法",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592a73c_IOBD",
+          "text": "<p>访谈法</p>",
+          "textPlain": "访谈法",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592a786_SJFI",
+          "text": "<p>专小组讨论法</p>",
+          "textPlain": "专小组讨论法",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592a7d0_SxHp",
+          "text": "<p>电话法</p>",
+          "textPlain": "电话法",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d7592a69a_mLHb",
+        "op_900066c6d7592a6f1_KMcl",
+        "op_900066c6d7592a73c_IOBD",
+        "op_900066c6d7592a786_SJFI"
+      ],
+      "correctAnswer": [
+        "op_900066c6d7592a69a_mLHb",
+        "op_900066c6d7592a6f1_KMcl",
+        "op_900066c6d7592a73c_IOBD",
+        "op_900066c6d7592a786_SJFI"
+      ],
+      "analysis": "<p>确定调查方法常按调查范围分为普查(亦称全面调查)和非全面调查，后者又以抽样调查和典型调查最为常用。调查的具体方法有:(1)观察法。(2访谈法。(3)自填问卷法:又称信访法。(4)专小组讨论法。故ABCD.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d7592f846_ByTH9ozo1A8",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 50,
+      "stem": "<p>下列指标不是比的有()</p>",
+      "stemText": "下列指标不是比的有()",
+      "options": [
+        {
+          "id": "op_900066c6d7592a8e3_mcnl",
+          "text": "<p>某地性别比例是105%</p>",
+          "textPlain": "某地性别比例是105%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7592a946_Z8GG",
+          "text": "<p>某地2005年盘血发病率为8%</p>",
+          "textPlain": "某地2005年盘血发病率为8%",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592a9af_vV8Y",
+          "text": "<p>某小区高血压的患病率是10%</p>",
+          "textPlain": "某小区高血压的患病率是10%",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592aa0e_RJlq",
+          "text": "<p>某班女生人数占全班的56.9%</p>",
+          "textPlain": "某班女生人数占全班的56.9%",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592aa51_bhdV",
+          "text": "<p>某班性别比例是105:100</p>",
+          "textPlain": "某班性别比例是105:100",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d7592a946_Z8GG",
+        "op_900066c6d7592a9af_vV8Y",
+        "op_900066c6d7592aa0e_RJlq"
+      ],
+      "correctAnswer": [
+        "op_900066c6d7592a946_Z8GG",
+        "op_900066c6d7592a9af_vV8Y",
+        "op_900066c6d7592aa0e_RJlq"
+      ],
+      "analysis": "<p>比，又称相对比，是表示两个数相除所得的值，说明两者的相对水平，常用倍数或百分数表示。相对比=甲指标/乙指标，也可用百分数表示(x100%)。男女比例是一种相对的比例。故BCD</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d7592f7e9_sKnbiDME1A9",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 51,
+      "stem": "<p>患病率的特点有()</p>",
+      "stemText": "患病率的特点有()",
+      "options": [
+        {
+          "id": "op_900066c6d7592abad_Unma",
+          "text": "<p>分子为特定时间所调查人群中某病新旧病例数</p>",
+          "textPlain": "分子为特定时间所调查人群中某病新旧病例数",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592abfe_t1Gt",
+          "text": "<p>分子为一定时期暴露人群中新发生的病例数</p>",
+          "textPlain": "分子为一定时期暴露人群中新发生的病例数",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7592ac4a_Dst1",
+          "text": "<p>由横断面调查获得的疾病频率</p>",
+          "textPlain": "由横断面调查获得的疾病频率",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592ac94_pAcd",
+          "text": "<p>是一种静态指标</p>",
+          "textPlain": "是一种静态指标",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592acde_v4ws",
+          "text": "<p>指现患率和流行率</p>",
+          "textPlain": "指现患率和流行率",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d7592abad_Unma",
+        "op_900066c6d7592ac4a_Dst1",
+        "op_900066c6d7592ac94_pAcd",
+        "op_900066c6d7592acde_v4ws"
+      ],
+      "correctAnswer": [
+        "op_900066c6d7592abad_Unma",
+        "op_900066c6d7592ac4a_Dst1",
+        "op_900066c6d7592ac94_pAcd",
+        "op_900066c6d7592acde_v4ws"
+      ],
+      "analysis": "<p>(1)患病率，亦称现患率、流行率，是指在特定时间内一定人群中某病新旧病例数所占的比例，计算公式为:患病率=特定时间某人群中某病新1日病例数/同期观察人囗数xk(k=100%,1000%,10000/万或100000/10万)。(2)患病率与发病率的区别:患病率的分子为特定时间所调查人群中某病新旧病例数，而不管这些病例的发病时间;发病率的分子为一定时期暴露人群中新发生的病例数。②患病率是由横断面调查获得的疾病频率，衡量疾病的存在或流行情况，是一种静态指标。而发病率是由发病报告或队列研究获得的疾病频率，衡量疾病的出现，为动态指标。故ACDE</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d7592f7a4_YCvC6h3N1A10",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 52,
+      "stem": "<p>个人健康档案的基本资料一般包括()</p>",
+      "stemText": "个人健康档案的基本资料一般包括()",
+      "options": [
+        {
+          "id": "op_900066c6d7592ae3b_q6e3",
+          "text": "<p>人口学资料</p>",
+          "textPlain": "人口学资料",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592ae95_ssYz",
+          "text": "<p>健康行为资料</p>",
+          "textPlain": "健康行为资料",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592aee1_boJD",
+          "text": "<p>临床资料</p>",
+          "textPlain": "临床资料",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592af2b_fWnq",
+          "text": "<p>问题目录</p>",
+          "textPlain": "问题目录",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7592af73_rWI2",
+          "text": "<p>生活资料</p>",
+          "textPlain": "生活资料",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d7592ae3b_q6e3",
+        "op_900066c6d7592ae95_ssYz",
+        "op_900066c6d7592aee1_boJD"
+      ],
+      "correctAnswer": [
+        "op_900066c6d7592ae3b_q6e3",
+        "op_900066c6d7592ae95_ssYz",
+        "op_900066c6d7592aee1_boJD"
+      ],
+      "analysis": "<p>(1)个人健康档案的内容包括以问为中心的个人健康问记录和以预防为导向的周期性健康检查记录。前者由基本资料、问题目录、问描述、病情流程表等组成。后者是指运用格式化的健康体检表针对不同年龄、性别而进行的周期性健康检查的结果记录。(2)基本资料一般包括:①人口学资料。包括年龄、性别、文化程度、职业、婚姻状况、民族、家庭关系、社会经济状况、宗教信仰、身份证号码及家庭住址等。②健康行为资料。包括吸烟、酗酒、滥用药物、饮食习惯、运动、精神状态评价等。③生物学基础资料。指身高、体重、血压、血型等指标。④临床资料。如主诉、现病史、既往史、家族史、个人史(药物过敏、月经、生育史等)、各种检查结果、心理评估等资料。故ABC,</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d7592f75f_1kgAUTW81A11",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 53,
+      "stem": "<p>健康档案的收集方式包括()</p>",
+      "stemText": "健康档案的收集方式包括()",
+      "options": [
+        {
+          "id": "op_900066c6d7592b0a2_8NKO",
+          "text": "<p>利用现存资料</p>",
+          "textPlain": "利用现存资料",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592b0f7_Cx8s",
+          "text": "<p>经常性工作记录</p>",
+          "textPlain": "经常性工作记录",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592b15f_xSsT",
+          "text": "<p>社区调查</p>",
+          "textPlain": "社区调查",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592b1af_Qx5Y",
+          "text": "<p>健康筛查</p>",
+          "textPlain": "健康筛查",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592b200_AQxR",
+          "text": "<p>小组讨论</p>",
+          "textPlain": "小组讨论",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d7592b0a2_8NKO",
+        "op_900066c6d7592b0f7_Cx8s",
+        "op_900066c6d7592b15f_xSsT",
+        "op_900066c6d7592b1af_Qx5Y"
+      ],
+      "correctAnswer": [
+        "op_900066c6d7592b0a2_8NKO",
+        "op_900066c6d7592b0f7_Cx8s",
+        "op_900066c6d7592b15f_xSsT",
+        "op_900066c6d7592b1af_Qx5Y"
+      ],
+      "analysis": "<p>健康数据收集有:(1)利用现存资料(2)经常性工作记录。(3)社区调查。((4)健康筛查。故ABCD.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d7592f71b_Np8JJsMx1A12",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 54,
+      "stem": "<p>在研究层面上，营养干预试验的类型有()</p>",
+      "stemText": "在研究层面上，营养干预试验的类型有()",
+      "options": [
+        {
+          "id": "op_900066c6d7592b322_IgTZ",
+          "text": "<p>随机对照试验</p>",
+          "textPlain": "随机对照试验",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592b385_ECjG",
+          "text": "<p>类实验</p>",
+          "textPlain": "类实验",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592b3e2_IlRH",
+          "text": "<p>临床试验</p>",
+          "textPlain": "临床试验",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7592b43a_fr3e",
+          "text": "<p>动物实验</p>",
+          "textPlain": "动物实验",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7592b490_gPUA",
+          "text": "<p>人体试验</p>",
+          "textPlain": "人体试验",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d7592b322_IgTZ",
+        "op_900066c6d7592b385_ECjG"
+      ],
+      "correctAnswer": [
+        "op_900066c6d7592b322_IgTZ",
+        "op_900066c6d7592b385_ECjG"
+      ],
+      "analysis": "<p>营养干预试验设计的类型在研究层面上置采取随机对照试验和类实验。故AB。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d7592f6d7_T5LgNj4F1A13",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 55,
+      "stem": "<p>营养干预的策略主要有()</p>",
+      "stemText": "营养干预的策略主要有()",
+      "options": [
+        {
+          "id": "op_900066c6d7592b60d_pkBV",
+          "text": "<p>政策干预策略</p>",
+          "textPlain": "政策干预策略",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592b675_FMo5",
+          "text": "<p>营养教育</p>",
+          "textPlain": "营养教育",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592b6d6_lIbn",
+          "text": "<p>行为干预</p>",
+          "textPlain": "行为干预",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592b733_Hs2r",
+          "text": "<p>家庭干预</p>",
+          "textPlain": "家庭干预",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7592b78d_yonu",
+          "text": "<p>食物营养干预</p>",
+          "textPlain": "食物营养干预",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d7592b60d_pkBV",
+        "op_900066c6d7592b675_FMo5",
+        "op_900066c6d7592b6d6_lIbn",
+        "op_900066c6d7592b78d_yonu"
+      ],
+      "correctAnswer": [
+        "op_900066c6d7592b60d_pkBV",
+        "op_900066c6d7592b675_FMo5",
+        "op_900066c6d7592b6d6_lIbn",
+        "op_900066c6d7592b78d_yonu"
+      ],
+      "analysis": "<p>营养干预策略包括:(1)政策环境(指制定有利于营养干预的政策、规定等)。(2)营养教育干预(指通过公共信息、人际交流等进行传播，提高人群的营养知识，促进人们态度和行为的改变)。(3)行为干预(通过提供信息、示范、咨询等，帮助人们进行健康生活方式的择，改变行为的必要技能，促进不良饮食行为的改变和保持良好的生活方式，改变个人行为和技能)。(4)食物营养干预(通过改变人们的膳食结构来达到减少营养缺病、慢性病的目的，如庭院种植计划、会物供应计划、食品强化、营素补充剂等)。(5)控油减盐干预措施。故ABCE.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d7592f692_7YMJmNt61A14",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 56,
+      "stem": "<p>以下说法符合安全运动条件的是()</p>",
+      "stemText": "以下说法符合安全运动条件的是()",
+      "options": [
+        {
+          "id": "op_900066c6d7592b947_Ig8s",
+          "text": "<p>一开始不要做剧烈的运动</p>",
+          "textPlain": "一开始不要做剧烈的运动",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592b9a3_mKsE",
+          "text": "<p>饿了也要坚持运动</p>",
+          "textPlain": "饿了也要坚持运动",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7592b9ee_xCds",
+          "text": "<p>水分的补给充足</p>",
+          "textPlain": "水分的补给充足",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592ba3b_2Op3",
+          "text": "<p>.身体不适时要休息</p>",
+          "textPlain": ".身体不适时要休息",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592ba8f_ZVYY",
+          "text": "<p>可以长时间进行室内运动</p>",
+          "textPlain": "可以长时间进行室内运动",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d7592b947_Ig8s",
+        "op_900066c6d7592b9ee_xCds",
+        "op_900066c6d7592ba3b_2Op3"
+      ],
+      "correctAnswer": [
+        "op_900066c6d7592b947_Ig8s",
+        "op_900066c6d7592b9ee_xCds",
+        "op_900066c6d7592ba3b_2Op3"
+      ],
+      "analysis": "<p>安全运动的条件:(1)遵守自己的步调。(2)一开始不要做剧烈的运动。(3)适宜的运动服装和鞋子。(4)炎热或酷寒气候要避免运动。(5)水分的补给要充足。(6)注意运动负荷(7)营养与睡眠充足。(8)身体不适时要休息。故ACD。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d7592f64e_TCLOkCmW1A15",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 57,
+      "stem": "<p>出现()情况需要停止运动</p>",
+      "stemText": "出现()情况需要停止运动",
+      "options": [
+        {
+          "id": "op_900066c6d7592bc20_lCeI",
+          "text": "<p>不正常的心跳</p>",
+          "textPlain": "不正常的心跳",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592bc94_K4rC",
+          "text": "<p>上腹部区疼痛或“烧心”</p>",
+          "textPlain": "上腹部区疼痛或“烧心”",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592bcef_ZYGI",
+          "text": "<p>特别眩晕</p>",
+          "textPlain": "特别眩晕",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592bd5f_6wk3",
+          "text": "<p>严重气短</p>",
+          "textPlain": "严重气短",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592bdc0_VL6E",
+          "text": "<p>时间超过计划20min</p>",
+          "textPlain": "时间超过计划20min",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d7592bc20_lCeI",
+        "op_900066c6d7592bc94_K4rC",
+        "op_900066c6d7592bcef_ZYGI",
+        "op_900066c6d7592bd5f_6wk3"
+      ],
+      "correctAnswer": [
+        "op_900066c6d7592bc20_lCeI",
+        "op_900066c6d7592bc94_K4rC",
+        "op_900066c6d7592bcef_ZYGI",
+        "op_900066c6d7592bd5f_6wk3"
+      ],
+      "analysis": "<p>运动注意事项:(1)运动能量消耗即运动目标的制定一定考虑性别差异、体重差异、个人身体活动水平差异。(2)运动方案制定要特别考虑可行性运动开始立足个人目前活动水平和能力。(3)重视运动前的准备活动和运动后的恢复活动。缺乏日常锻炼的人，运动量应从小到大，循序渐进，逐渐增加运动量，(4)对于惠有可能影响运动能力疾病的人，应在医生指导下进行运动，或通过运动实验对身体工作能力进行评价后，确定适宜的身体活动量。(5)注意穿着合适的衣服和鞋袜。预防运动损伤。避免过量运动。(6)运动调节能量平衡，必须同时对饮食进行调整。(7)停止运动的指征。如有以下症状之一者，立即停止运动:①不正常的心跳:如不规则心跳和过快的心跳、心悸、扑动、快脉搏突然变慢。②运动中或运动后即刻出现胸部、上譬或咽喉部疼痛或沉重感觉。③特别眩晕或轻度头痛意识素乱、出冷汗、晕厥。④严重气短。⑤身体任何部分突然疼痛或麻木。⑥上腹部区疼痛或“烧心”。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d7592f60a_6TJOAAuM1A16",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 58,
+      "stem": "<p>计量资料是指()</p>",
+      "stemText": "计量资料是指()",
+      "options": [
+        {
+          "id": "op_900066c6d7592bf61_ZThO",
+          "text": "<p>每个观察单位用定量方法测定某项指标数值</p>",
+          "textPlain": "每个观察单位用定量方法测定某项指标数值",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592bfb1_RPYN",
+          "text": "<p>一般为无序变量</p>",
+          "textPlain": "一般为无序变量",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7592bffb_Cyzb",
+          "text": "<p>观察单位个数所得的资料</p>",
+          "textPlain": "观察单位个数所得的资料",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7592c044_ysqa",
+          "text": "<p>如身高、体重等</p>",
+          "textPlain": "如身高、体重等",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592c08f_rH5M",
+          "text": "<p>一般有单位为有序变量</p>",
+          "textPlain": "一般有单位为有序变量",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d7592bf61_ZThO",
+        "op_900066c6d7592c044_ysqa",
+        "op_900066c6d7592c08f_rH5M"
+      ],
+      "correctAnswer": [
+        "op_900066c6d7592bf61_ZThO",
+        "op_900066c6d7592c044_ysqa",
+        "op_900066c6d7592c08f_rH5M"
+      ],
+      "analysis": "<p>社区健康调查统计资料通常可分为数值变量和分类变量。各种资料可根据需要进行相互转化。不同类型的资料应采用不同的统计分析方法。(1)数值变量资料:是对每个观察位用定量的方法测定某项指标(特征)的是指大小所得的变量，一般带有度量衡位。故亦称计量资料，定量变量。如身高175cm,体重80kg等。(2)分类变量资料:一般无度量衡位，是将观察位按某种属性或类别进行分组，清点各组观察位所得的资料。又称定性变量，计数资料。如性别、血型等资料。计数资料属于无序变量，故排除B。(3)等级资料将观察位按某种属性或类别的等级顺序进行分组，请点各组观察单位，有等级顺序。如清点病人接受治疗后分别为治愈、好转、无效的人数。故ADE.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d7592f5c8_kG8vsrNa1A17",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 59,
+      "stem": "<p>计数资料是指()</p>",
+      "stemText": "计数资料是指()",
+      "options": [
+        {
+          "id": "op_900066c6d7592c1b7_r6Ka",
+          "text": "<p>将观察单位按某种属性或类别分组，然后观察位个数的资料</p>",
+          "textPlain": "将观察单位按某种属性或类别分组，然后观察位个数的资料",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592c248_GSLT",
+          "text": "<p>一般为无序变量</p>",
+          "textPlain": "一般为无序变量",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592c295_ewfn",
+          "text": "<p>观察单位个数所得的资料</p>",
+          "textPlain": "观察单位个数所得的资料",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592c2de_uBQl",
+          "text": "<p>如缺乏病人数等</p>",
+          "textPlain": "如缺乏病人数等",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592c326_HDzC",
+          "text": "<p>一般有单位为有序变量</p>",
+          "textPlain": "一般有单位为有序变量",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d7592c1b7_r6Ka",
+        "op_900066c6d7592c248_GSLT",
+        "op_900066c6d7592c295_ewfn",
+        "op_900066c6d7592c2de_uBQl"
+      ],
+      "correctAnswer": [
+        "op_900066c6d7592c1b7_r6Ka",
+        "op_900066c6d7592c248_GSLT",
+        "op_900066c6d7592c295_ewfn",
+        "op_900066c6d7592c2de_uBQl"
+      ],
+      "analysis": "<p>社区健康调查统计资料通常可分为数值变量和分类变量。各种资料可根据需要进行相互转化。不同类型的资料应采用不同的统计分析方法。(1)数值变量资料:是对每个观察位用定量的方法测定某项指标(特征)的是指大小所得的变量，一般带有度量衡位。故亦称计量资料，定量变量。如身高175cm,体重80kg等。(2)分类变量资料:一般无度量衡位，是将观察位按某种属性或类别进行分组，清点各组观察位所得的资料。又称定性变量，计数资料。如性别、血型等资料。各类别间无程度上的差别，计数资料属于无序分类变量。(3)等级资料:将观察位按某种属性或类别的等级顺序进行分组，清点各组观察位，有等级顺序。各类别间有程度上的差别，等级资料属于有序分类变量，如清点病人接受治疗后分别为治愈、好转、无效的人数。故ABCD，</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d7592f584_iVofRSd01A18",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 60,
+      "stem": "<p>构成比和相对比的正确描述是()</p>",
+      "stemText": "构成比和相对比的正确描述是()",
+      "options": [
+        {
+          "id": "op_900066c6d7592c444_zgEN",
+          "text": "<p>构成比说明两者相对水平</p>",
+          "textPlain": "构成比说明两者相对水平",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7592c496_8SBs",
+          "text": "<p>相对比说明两者相对水平</p>",
+          "textPlain": "相对比说明两者相对水平",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592c4e1_I1dX",
+          "text": "<p>构成比说明各个组分所占的比重</p>",
+          "textPlain": "构成比说明各个组分所占的比重",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592c531_8heH",
+          "text": "<p>构成比分母包含了分子</p>",
+          "textPlain": "构成比分母包含了分子",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592c57a_bfIJ",
+          "text": "<p>构成比的分子包含在分母部分</p>",
+          "textPlain": "构成比的分子包含在分母部分",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d7592c496_8SBs",
+        "op_900066c6d7592c4e1_I1dX",
+        "op_900066c6d7592c531_8heH",
+        "op_900066c6d7592c57a_bfIJ"
+      ],
+      "correctAnswer": [
+        "op_900066c6d7592c496_8SBs",
+        "op_900066c6d7592c4e1_I1dX",
+        "op_900066c6d7592c531_8heH",
+        "op_900066c6d7592c57a_bfIJ"
+      ],
+      "analysis": "<p>(1)构成比:表示某一事物内部各组成部分所占的比重或频率，常以百分数表示。计算公式:构成比=某一组成部分的数值/同一事物各组成部分的数值总和x100%。(2)比:又称相对比，是表示两个数相除所得的值，说明两者的相对水平，常用倍数或分数表示。相对比=甲指标/乙指标，也可用百分数表示(x100%)。男女比例是一种相对的比例。故BCDE</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d7592f53a_YTBPd6xF1A19",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 61,
+      "stem": "<p>公共营养师主要从事的工作内容包括()</p>",
+      "stemText": "公共营养师主要从事的工作内容包括()",
+      "options": [
+        {
+          "id": "op_900066c6d7592c6ee_RWss",
+          "text": "<p>进行人体营养状况评价、管理和指导</p>",
+          "textPlain": "进行人体营养状况评价、管理和指导",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592c73c_YuxE",
+          "text": "<p>进行膳食营养评价、管理和指导</p>",
+          "textPlain": "进行膳食营养评价、管理和指导",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592c786_aIO9",
+          "text": "<p>对食品及配方进行营养评价检测</p>",
+          "textPlain": "对食品及配方进行营养评价检测",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592c7ce_aKyD",
+          "text": "<p>进行营养知识的咨询与宣教</p>",
+          "textPlain": "进行营养知识的咨询与宣教",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592c821_05Vv",
+          "text": "<p>疾病治疗</p>",
+          "textPlain": "疾病治疗",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d7592c6ee_RWss",
+        "op_900066c6d7592c73c_YuxE",
+        "op_900066c6d7592c786_aIO9",
+        "op_900066c6d7592c7ce_aKyD"
+      ],
+      "correctAnswer": [
+        "op_900066c6d7592c6ee_RWss",
+        "op_900066c6d7592c73c_YuxE",
+        "op_900066c6d7592c786_aIO9",
+        "op_900066c6d7592c7ce_aKyD"
+      ],
+      "analysis": "<p>疾病治疗是医生的工作内容，公共营养师不涉及疾病治疗。故ABCD。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d7592f4eb_jM7eDfG81A20",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 62,
+      "stem": "<p>营养强化是()的主要措施之一</p>",
+      "stemText": "营养强化是()的主要措施之一",
+      "options": [
+        {
+          "id": "op_900066c6d7592c931_VnxT",
+          "text": "<p>营养干预</p>",
+          "textPlain": "营养干预",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592c97c_32eK",
+          "text": "<p>治疗疾病</p>",
+          "textPlain": "治疗疾病",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7592c9ab_zsya",
+          "text": "<p>营养宣教</p>",
+          "textPlain": "营养宣教",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592c9f6_ydCJ",
+          "text": "<p>食疗</p>",
+          "textPlain": "食疗",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7592ca48_BWZu",
+          "text": "<p>预防全民某些营养缺乏病</p>",
+          "textPlain": "预防全民某些营养缺乏病",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d7592c931_VnxT",
+        "op_900066c6d7592c9ab_zsya",
+        "op_900066c6d7592ca48_BWZu"
+      ],
+      "correctAnswer": [
+        "op_900066c6d7592c931_VnxT",
+        "op_900066c6d7592c9ab_zsya",
+        "op_900066c6d7592ca48_BWZu"
+      ],
+      "analysis": "<p>(1)营养强化是营养干预的主要措施之一，在改善人群的营养状况中发挥着巨大的作用。例如，对缺碘地区的人采取食盐加碘可大大降低甲状腺肿的发病率，用维生素B1防治食米地区的维生素B1缺乏病等。营养强化食品对于改善营养缺乏不仅效果良好，而且价格低廉，适于大面积推广。(2)营养教育的目的是消除或减轻影响健康的膳食营养的危险因素，改善营养状况，预防营养性疾病的发生，促进人们的健康水平和提高生活质量。营养强化作为一种改善措施，有助于营养缺乏疾病的预防。故ACE。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d7592f4a2_ioYK9teD1A21",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 63,
+      "stem": "<p>以玉米为主食的人群容易发生癞皮病的主要原因是()</p>",
+      "stemText": "以玉米为主食的人群容易发生癞皮病的主要原因是()",
+      "options": [
+        {
+          "id": "op_900066c6d7592cbca_GQfh",
+          "text": "<p>玉米中的烟酸游离型</p>",
+          "textPlain": "玉米中的烟酸游离型",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7592cc27_umlv",
+          "text": "<p>玉米中的烟酸为结合型</p>",
+          "textPlain": "玉米中的烟酸为结合型",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592cc6c_qPue",
+          "text": "<p>色氢酸含量低</p>",
+          "textPlain": "色氢酸含量低",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592cccb_24g2",
+          "text": "<p>蛋氨酸含量低</p>",
+          "textPlain": "蛋氨酸含量低",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7592cd26_dePP",
+          "text": "<p>.以上均对</p>",
+          "textPlain": ".以上均对",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d7592cc27_umlv",
+        "op_900066c6d7592cc6c_qPue"
+      ],
+      "correctAnswer": [
+        "op_900066c6d7592cc27_umlv",
+        "op_900066c6d7592cc6c_qPue"
+      ],
+      "analysis": "<p>玉米中含烟酸并不低，甚至高于小麦粉，但以玉米为主食的人群容易发生癞皮病，其原因为玉米中烟酸呈结合型，不易被人体消化吸收;并且氨酸含量低。加碱处理后可使烟酸由结合型转变为游离型，被人体吸收利用。故BC。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d7592f457_2rrVeyHR1A22",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 64,
+      "stem": "<p>人体内水的来源包括饮水、食物中的水及内生水，通常每人每日()</p>",
+      "stemText": "人体内水的来源包括饮水、食物中的水及内生水，通常每人每日()",
+      "options": [
+        {
+          "id": "op_900066c6d7592ce82_l1zL",
+          "text": "<p>饮水约1600mL</p>",
+          "textPlain": "饮水约1600mL",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7592ced1_EYR8",
+          "text": "<p>饮水约1200mL</p>",
+          "textPlain": "饮水约1200mL",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592cf30_tA01",
+          "text": "<p>内生水约600ml</p>",
+          "textPlain": "内生水约600ml",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7592cf9a_Xc1w",
+          "text": "<p>内生水约300mL</p>",
+          "textPlain": "内生水约300mL",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592cfed_tXfU",
+          "text": "<p>饮水约1500mL</p>",
+          "textPlain": "饮水约1500mL",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d7592ced1_EYR8",
+        "op_900066c6d7592cf9a_Xc1w"
+      ],
+      "correctAnswer": [
+        "op_900066c6d7592ced1_EYR8",
+        "op_900066c6d7592cf9a_Xc1w"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d7592f400_WuXB2Jlt1A23",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 65,
+      "stem": "<p>营养素强化剂是()</p>",
+      "stemText": "营养素强化剂是()",
+      "options": [
+        {
+          "id": "op_900066c6d7592d135_0WIt",
+          "text": "<p>以食物为对象和载体</p>",
+          "textPlain": "以食物为对象和载体",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592d18b_2snx",
+          "text": "<p>维生素、矿物质和氨基酸等加入食物</p>",
+          "textPlain": "维生素、矿物质和氨基酸等加入食物",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592d1f5_2awr",
+          "text": "<p>食物和营养素品种的使用范围和剂量有特定限制</p>",
+          "textPlain": "食物和营养素品种的使用范围和剂量有特定限制",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592d24b_RXJR",
+          "text": "<p>针对特定人群的营养问题，如母乳化奶粉</p>",
+          "textPlain": "针对特定人群的营养问题，如母乳化奶粉",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7592d2a7_1RUO",
+          "text": "<p>针对全民普遍存在的某些特定营养问，如碘盐</p>",
+          "textPlain": "针对全民普遍存在的某些特定营养问，如碘盐",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d7592d135_0WIt",
+        "op_900066c6d7592d18b_2snx",
+        "op_900066c6d7592d1f5_2awr",
+        "op_900066c6d7592d2a7_1RUO"
+      ],
+      "correctAnswer": [
+        "op_900066c6d7592d135_0WIt",
+        "op_900066c6d7592d18b_2snx",
+        "op_900066c6d7592d1f5_2awr",
+        "op_900066c6d7592d2a7_1RUO"
+      ],
+      "analysis": "<p>(1)食品营养强化是根据不同人群的营养需要，向食品中添加天然或人工台成的营养素和其他营养成分，以提高食品的营养价值，使之更适合人类营养需要的一种食品深加工。被强化的食品称为载体，所添加的营养素称为营养强化剂。营养强化剂常为必需氨基酸类、维生素类、矿物质类。常用的强化载体包括谷类及其制品、奶制品、饮料、豆制品、调味品和儿童食品。(2)食品营养强化应符合相关法律、法规和卫生标准，严格依照《食品安全国家标准食品营养强化剂使用标准(GB14880-2012)》规定的营养强化剂种类、品种、使用范围、最大使用量进行生产加工，并按照《食品安全国家标准食品添加剂使用标准(GB2760-2014)》的规定进行严格管理。(3)营养强化是营养干预的主要措施之一，在改善人群的营养状况中发挥着巨大的作用。例如，对缺碘地区的人采取食盐加碘可大大降低甲状腺肿的发病率，用维生素B1防治食米地区的维生素B1缺乏病等。故ABCE.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d7592f3bc_Ai2KWldE1A24",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 66,
+      "stem": "<p>《中国居民膳食指南》中提出食物多样，这种食物包括()</p>",
+      "stemText": "《中国居民膳食指南》中提出食物多样，这种食物包括()",
+      "options": [
+        {
+          "id": "op_900066c6d7592d3c8_WwkK",
+          "text": "<p>谷类及薯类，主要提供碳水化合物、蛋白质、膳食纤维、B族维生素</p>",
+          "textPlain": "谷类及薯类，主要提供碳水化合物、蛋白质、膳食纤维、B族维生素",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592d409_Z2eY",
+          "text": "<p>动物性食品，主要提供蛋白质、脂肪、矿物质,B族维生素、维生素A</p>",
+          "textPlain": "动物性食品，主要提供蛋白质、脂肪、矿物质,B族维生素、维生素A",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592d45f_0HWF",
+          "text": "<p>.大豆及其制品，主要提供蛋白质、脂肪、矿物质、膳食纤维、B族维生素</p>",
+          "textPlain": ".大豆及其制品，主要提供蛋白质、脂肪、矿物质、膳食纤维、B族维生素",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592d4ad_pEkw",
+          "text": "<p>蔬菜、水果，主要提供膳食纤维、矿物质、维生素C、胡萝卜素</p>",
+          "textPlain": "蔬菜、水果，主要提供膳食纤维、矿物质、维生素C、胡萝卜素",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592d4f8_YJRz",
+          "text": "<p>奶制品，主要提供蛋白质、矿物质、维生素C.胡萝卜素</p>",
+          "textPlain": "奶制品，主要提供蛋白质、矿物质、维生素C.胡萝卜素",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d7592d3c8_WwkK",
+        "op_900066c6d7592d409_Z2eY",
+        "op_900066c6d7592d45f_0HWF",
+        "op_900066c6d7592d4ad_pEkw"
+      ],
+      "correctAnswer": [
+        "op_900066c6d7592d3c8_WwkK",
+        "op_900066c6d7592d409_Z2eY",
+        "op_900066c6d7592d45f_0HWF",
+        "op_900066c6d7592d4ad_pEkw"
+      ],
+      "analysis": "<p>食物种类多种多样，各种食物所含的营养成分不完全相同，没有一种天然食物包含人体所需要的所有营养素。由于各类食物所含营养素不尽相同，要择多样食物的搭配才能满是人体对多种营养素的需要。根据食物特性和主要营养物质分布，食物大致可以分为五大类:(1)谷类及薯类:包括米面杂粮、马铃薯，甘薯，木薯等，主要含有多量的碳水化合物，也含有蛋白质、膳食纤维、少量脂肪、矿物质和B族维生素等。(2)动性食物，如鸡鸭鱼肉、奶、蛋、虾贝等主要含蛋白质的食物，也含有脂肪、矿物质、维生素A和B族维生素等。(3)大豆及其他干豆制品，含有优质蛋白质、脂肪、膳食纤维。(4)蔬菜水果类，包括鲜豆、根茎、叶菜、茄果等，主要提供膳食纤维、矿物质、维生素C和胡萝卜素。(5)纯能量食物，包括动植物油、淀粉、食糖和酒，主要提供能量。植物油还可提供维生素E和必雪脂肪酸。胡萝卜素存在于植物性食物中，故排除E。故ABCD。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d7592f379_PKWgk8mr1A25",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 67,
+      "stem": "<p>关于当今世界膳食结构模型说法正确的是()</p>",
+      "stemText": "关于当今世界膳食结构模型说法正确的是()",
+      "options": [
+        {
+          "id": "op_900066c6d7592d631_zH1g",
+          "text": "<p>经济发达国家模型的膳食结构比较合理</p>",
+          "textPlain": "经济发达国家模型的膳食结构比较合理",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7592d691_QpnQ",
+          "text": "<p>东方型膳食是以植物性食物为主、动物性食品为辅的膳食类型</p>",
+          "textPlain": "东方型膳食是以植物性食物为主、动物性食品为辅的膳食类型",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592d6e7_zixm",
+          "text": "<p>经济发达国家模型属于高热能、高脂肪、高蛋白的营养过剩类型</p>",
+          "textPlain": "经济发达国家模型属于高热能、高脂肪、高蛋白的营养过剩类型",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592d734_YEEH",
+          "text": "<p>日本模式膳食结构比较合理</p>",
+          "textPlain": "日本模式膳食结构比较合理",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592d77e_OU5t",
+          "text": "<p>我国膳食模式本质上属于高碳水化合物、高膳食纤维、低蛋白质的类型</p>",
+          "textPlain": "我国膳食模式本质上属于高碳水化合物、高膳食纤维、低蛋白质的类型",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d7592d691_QpnQ",
+        "op_900066c6d7592d6e7_zixm",
+        "op_900066c6d7592d734_YEEH",
+        "op_900066c6d7592d77e_OU5t"
+      ],
+      "correctAnswer": [
+        "op_900066c6d7592d691_QpnQ",
+        "op_900066c6d7592d6e7_zixm",
+        "op_900066c6d7592d734_YEEH",
+        "op_900066c6d7592d77e_OU5t"
+      ],
+      "analysis": "<p>(1)以动植物食物为主的平衡膳食结构:膳食中动物性食物与植物性食物比例比较适当。日本人的膳食可以作为该类型的代表。该类型膳食的特点是:能量能够满足人体需要，又不至过剩。蛋白质、脂肪和碳水化合物的供能比例合理。来自于植物性食物的膳食纤维和来自于动物性食物的营养素(如铁、钙等)均比较充足，同时动物脂肪又不高，有利于避免营养缺乏病和营养过剩性疾病，促进健康。此类膳食结构已经成为世界各国调整膳食结构的参考。(2)以植物性食物为主的膳食结构:膳食构成以植物性食物为主，动物性食物为辅。大多数发展中国家的膳食属此类型。其特点是:谷物食品消费量大，动物性食品消数量小。动物性蛋白质一般占蛋白质总量的10%~20%,植物性食物提供的能量占总能量近90%。该类型的膳食能量基本可满足人体需要，但蛋白质、脂肪摄入量均低，主要来自动物性食物的营养素(如铁、钙、维生素A等)摄入不足。营养缺乏病是这些国家人群的主要营养问。但从另一方面看，以植物性食物为主的膳食结构，膳食纤维充足、动物性脂肪较低，有利于冠心病和高脂血症的预防。(3)以动物性食物为主的膳食结构:这种膳食结构是多数欧美发达国家的典型膳食结构，属于营养过剩型的膳食。主要特点是提供高能量、高脂肪、高蛋白质而含有膳食纤较低。与植物性为主的膳食结构相比，营养过剩是此类膳食结构国家人群所面临的主要健康问。(4)地中海膳食结构:该膳食结构的特点是居住在地中海地区的居民所特有的，意大利希腊可作为该种膳食结构的代表。故BCDE。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d7592f336_IXQTa6ca1A26",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 68,
+      "stem": "<p>针对缺铁性盘血，膳食干预中应多补充()</p>",
+      "stemText": "针对缺铁性盘血，膳食干预中应多补充()",
+      "options": [
+        {
+          "id": "op_900066c6d7592d8c3_984j",
+          "text": "<p>黄绿色蔬菜</p>",
+          "textPlain": "黄绿色蔬菜",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7592d8f0_EGbb",
+          "text": "<p>动物的全血与肝脏</p>",
+          "textPlain": "动物的全血与肝脏",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592d941_cmNV",
+          "text": "<p>奶类、豆类及其制品</p>",
+          "textPlain": "奶类、豆类及其制品",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7592d98a_q225",
+          "text": "<p>畜离鱼肉类食品</p>",
+          "textPlain": "畜离鱼肉类食品",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592d9d8_ghFg",
+          "text": "<p>柑橘类水果</p>",
+          "textPlain": "柑橘类水果",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d7592d8f0_EGbb",
+        "op_900066c6d7592d98a_q225",
+        "op_900066c6d7592d9d8_ghFg"
+      ],
+      "correctAnswer": [
+        "op_900066c6d7592d8f0_EGbb",
+        "op_900066c6d7592d98a_q225",
+        "op_900066c6d7592d9d8_ghFg"
+      ],
+      "analysis": "<p>(1)铁广泛存在于各种食物中，但分布极不均衡，吸收率相差也极大，一般动物性食物铁的含量和吸收率都较高，因此膳食中铁的良好来源主要为动物肝脏、动物全血、畜离肉类、鱼类。植物性食中铁吸收率较动物性食物为低。(2)柑橘类水果富含维生素C,可以促进铁的吸收。故BDE.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d7592f2f3_VTUinVSI1A27",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 69,
+      "stem": "<p>()是选择强化食物载体的标准</p>",
+      "stemText": "()是选择强化食物载体的标准",
+      "options": [
+        {
+          "id": "op_900066c6d7592dae0_H3ip",
+          "text": "<p>食物的摄入量均衡</p>",
+          "textPlain": "食物的摄入量均衡",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592db2b_xtM6",
+          "text": "<p>不因强化而改变品质及口感</p>",
+          "textPlain": "不因强化而改变品质及口感",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592db75_eXLQ",
+          "text": "<p>人群消费量的变异系数大</p>",
+          "textPlain": "人群消费量的变异系数大",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7592dbbf_nv9H",
+          "text": "<p>食物的消费覆盖率高</p>",
+          "textPlain": "食物的消费覆盖率高",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592dc07_AAcC",
+          "text": "<p>不因强化而改变食品的稳定性</p>",
+          "textPlain": "不因强化而改变食品的稳定性",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d7592dae0_H3ip",
+        "op_900066c6d7592db2b_xtM6",
+        "op_900066c6d7592dbbf_nv9H",
+        "op_900066c6d7592dc07_AAcC"
+      ],
+      "correctAnswer": [
+        "op_900066c6d7592dae0_H3ip",
+        "op_900066c6d7592db2b_xtM6",
+        "op_900066c6d7592dbbf_nv9H",
+        "op_900066c6d7592dc07_AAcC"
+      ],
+      "analysis": "<p>目前，以食盐为载体强化碘，以动物油、植物油、食糖、牛奶、奶制品、谷类食物为载体强化维生素A,以面粉、谷类食品、断奶食品、饼干、面包等为载体强化铁方面已得到广泛应用与发展。食物载体的择标准:(1)食物的消费覆盖率高:载体食物的消费覆盖率指应用人群广泛与否的程度，特别是应能覆盖营养素缺乏最普遍的农村和盆困人群而且这种食物可以工业化生产。(2)食物的摄入量均衡:稳定的或者相似的消费量是便于比较和方便准确地计算营养素添加量的基础，尤其是能避免由于大量摄入(如软饮料，零食)而发生过量的可能性。(3)不同人群消费量的变异数小:地区间和个体间消费水平变异小，制作方式和食用方法的相对变化较小。(4)不因强化而改变品质:注意载体食物和强化营养素之间的匹配，防止由于强化所造或的强化剂或者载体食物在质量上的改变。(5)不因强化而改变口感。故ABDE。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d7592f2b1_yqxoVQlV1A28",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 70,
+      "stem": "<p>营养强化剂的要求包括()</p>",
+      "stemText": "营养强化剂的要求包括()",
+      "options": [
+        {
+          "id": "op_900066c6d7592dd55_kUGF",
+          "text": "<p>在强化过程中，对改变食物原有感官性状影响</p>",
+          "textPlain": "在强化过程中，对改变食物原有感官性状影响",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7592dda3_GDu0",
+          "text": "<p>终产品中强营养元素的生物利用率</p>",
+          "textPlain": "终产品中强营养元素的生物利用率",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592ddee_DoT7",
+          "text": "<p>储藏过程中稳定性良好</p>",
+          "textPlain": "储藏过程中稳定性良好",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592de38_Z3gm",
+          "text": "<p>强化剂与载体亲和性</p>",
+          "textPlain": "强化剂与载体亲和性",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592de81_MyoQ",
+          "text": "<p>营养素间是否发生拮抗作用</p>",
+          "textPlain": "营养素间是否发生拮抗作用",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d7592dda3_GDu0",
+        "op_900066c6d7592ddee_DoT7",
+        "op_900066c6d7592de38_Z3gm",
+        "op_900066c6d7592de81_MyoQ"
+      ],
+      "correctAnswer": [
+        "op_900066c6d7592dda3_GDu0",
+        "op_900066c6d7592ddee_DoT7",
+        "op_900066c6d7592de38_Z3gm",
+        "op_900066c6d7592de81_MyoQ"
+      ],
+      "analysis": "<p>择营养强化剂的基本要求:能够集中加工:强化的营养素和强化工艺应该成本低，操作简便;在强化过程中不改变食物原有的感官性状;维生素和某些氢基酸等在食品加工及制品的保存过程中损失较少终产品中微量营养素的稳定性高，储藏过程中稳定性良好;终产品中强化剂的生物利用率高:强化剂和载体亲和性高，营养素将不发生不良的相互作用，食品强化的费用尽量降低。故BCDE.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d7592f26d_73Q9WEtW1A29",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 71,
+      "stem": "<p>我国常见的营养强化剂一般不包括()</p>",
+      "stemText": "我国常见的营养强化剂一般不包括()",
+      "options": [
+        {
+          "id": "op_900066c6d7592dfc0_8pPA",
+          "text": "<p>维生素A</p>",
+          "textPlain": "维生素A",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7592e00d_ckfw",
+          "text": "<p>维生素B2</p>",
+          "textPlain": "维生素B2",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7592e055_hK3h",
+          "text": "<p>脂肪酸</p>",
+          "textPlain": "脂肪酸",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592e0a9_SCHG",
+          "text": "<p>碘</p>",
+          "textPlain": "碘",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7592e105_8g4v",
+          "text": "<p>蛋白质</p>",
+          "textPlain": "蛋白质",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d7592e055_hK3h",
+        "op_900066c6d7592e105_8g4v"
+      ],
+      "correctAnswer": [
+        "op_900066c6d7592e055_hK3h",
+        "op_900066c6d7592e105_8g4v"
+      ],
+      "analysis": "<p>食品营养强化是根据不同人群的营养需要，向食品中添加天然或人工合成的营养素和其他营养成分，以提高食品的营养价值，使之更适合人类营养需要的一种食品深加工。被强化的食品称为载体，所添加的营养素称为营养强化剂。营养强化剂常为必需氨基酸类、维生素类、矿物质类。常用的强化载体包括谷类及其制品、奶制品、饮料、豆制品、调味品和儿童食品。故CE。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d7592f229_lFqB4N8K1A30",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 72,
+      "stem": "<p>个人健康档案应包括()</p>",
+      "stemText": "个人健康档案应包括()",
+      "options": [
+        {
+          "id": "op_900066c6d7592e21e_vN1C",
+          "text": "<p>基本情况</p>",
+          "textPlain": "基本情况",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592e269_mVIJ",
+          "text": "<p>个人疾病史</p>",
+          "textPlain": "个人疾病史",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592e2b2_afkq",
+          "text": "<p>家庭疾患史</p>",
+          "textPlain": "家庭疾患史",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592e435_DvaR",
+          "text": "<p>膳食史</p>",
+          "textPlain": "膳食史",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592e494_2kQP",
+          "text": "<p>体育锻炼情况</p>",
+          "textPlain": "体育锻炼情况",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d7592e21e_vN1C",
+        "op_900066c6d7592e269_mVIJ",
+        "op_900066c6d7592e2b2_afkq",
+        "op_900066c6d7592e435_DvaR",
+        "op_900066c6d7592e494_2kQP"
+      ],
+      "correctAnswer": [
+        "op_900066c6d7592e21e_vN1C",
+        "op_900066c6d7592e269_mVIJ",
+        "op_900066c6d7592e2b2_afkq",
+        "op_900066c6d7592e435_DvaR",
+        "op_900066c6d7592e494_2kQP"
+      ],
+      "analysis": "<p>个人健康档案中基本资料一般包括!①人口学资料。包括年龄、性别、文化程度、职业、婚姻状况、民族、家庭关系、社会经济状况、宗教信仰身份证号码及家庭住址等。②健康行为资料。包括吸烟、酗酒、滥用药物、饮食习惯、运动、精神状态评价等。③生物学基础资料。指身高、体重、血压、血型等指标。④临床资料。如主诉、现病史、既往史、家族史、个人史(药物过敏、月经、生育史等)、各种检查结果、心理评估等资料。故ABCDE。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d7592f1e4_Xzb2Z5LQ1A31",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 73,
+      "stem": "<p>膳食中淀粉的主要来源是()</p>",
+      "stemText": "膳食中淀粉的主要来源是()",
+      "options": [
+        {
+          "id": "op_900066c6d7592e62a_D2B4",
+          "text": "<p>肉类</p>",
+          "textPlain": "肉类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7592e69e_bdMM",
+          "text": "<p>奶类</p>",
+          "textPlain": "奶类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7592e70d_3mxG",
+          "text": "<p>粮谷类</p>",
+          "textPlain": "粮谷类",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592e76e_pHLn",
+          "text": "<p>薯类</p>",
+          "textPlain": "薯类",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592e7c3_upPW",
+          "text": "<p>蛋类</p>",
+          "textPlain": "蛋类",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d7592e70d_3mxG",
+        "op_900066c6d7592e76e_pHLn"
+      ],
+      "correctAnswer": [
+        "op_900066c6d7592e70d_3mxG",
+        "op_900066c6d7592e76e_pHLn"
+      ],
+      "analysis": "<p>根据食物特性和主要营养物质分布，食物大致可以分为五大类:(1)谷类及薯类:包括米面杂粮、马铃薯，甘薯，不薯等，主要含有多量的碳水化合物，也含有蛋质、膳食纤维、少量脂肪、矿物质和B族维生素等。(2)动性食物，如鸡鸭鱼肉、奶、蛋、虾贝等主要含蛋白质的食物，也含有脂肪、矿物质、维生素A和B族维生素等。(3)大豆及其他干豆制品，含有优质蛋白质、脂肪、膳食纤维。(4)蔬菜水果类，包括鲜豆、根茎、叶菜、茄果等，主要提供膳食纤维、矿物质、维生素C和胡萝 卜素。(5)纯能量食物，包括动植物油、淀粉、意糖和酒，主要提供能量。植物油还可提供维生素E和必需脂肪酸。故CD。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d7592f192_4v9BwKEJ1A32",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 74,
+      "stem": "<p>营养咨询和营养教育的共同点是()</p>",
+      "stemText": "营养咨询和营养教育的共同点是()",
+      "options": [
+        {
+          "id": "op_900066c6d7592e994_SlTY",
+          "text": "<p>营养信息交流</p>",
+          "textPlain": "营养信息交流",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592e9e3_Lr37",
+          "text": "<p>知识提高</p>",
+          "textPlain": "知识提高",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592ea2e_MAmz",
+          "text": "<p>态度改变</p>",
+          "textPlain": "态度改变",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592ea76_x4B5",
+          "text": "<p>行为改变</p>",
+          "textPlain": "行为改变",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592eabe_KnLa",
+          "text": "<p>沟通技巧</p>",
+          "textPlain": "沟通技巧",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d7592e994_SlTY",
+        "op_900066c6d7592e9e3_Lr37",
+        "op_900066c6d7592ea2e_MAmz",
+        "op_900066c6d7592ea76_x4B5",
+        "op_900066c6d7592eabe_KnLa"
+      ],
+      "correctAnswer": [
+        "op_900066c6d7592e994_SlTY",
+        "op_900066c6d7592e9e3_Lr37",
+        "op_900066c6d7592ea2e_MAmz",
+        "op_900066c6d7592ea76_x4B5",
+        "op_900066c6d7592eabe_KnLa"
+      ],
+      "analysis": "<p>(1)营养咨询和教育是通过营养信息的交流，帮助个体和群体获得食物与营养知识，培养健康生活方式的活动和过程。其目的是提高各类人群对营养与健康的认识，消除或减少不利于健康的膳食因素，改善营养状况，预防营养性疾病的发生，提高人们的健康水平和生活质量。营养咨询和教育除了传播营养知识，还提供促使个体、群体和社会改变膳食行为所必需的营养知识、操作技能和服务能力。故AB正确。(2)营养咨询常被认为是对个体面对面的指导形式，是营养教育的种常见形式，具有较强的针对性。沟通技巧在人际传播中发挥着重要的作用。故E正确。(3)知信行理论模式是健康健康教育中运用较多也比较成熟的行为理论。该理论模式认为行为的改变有三个关键步骤:接受知识，确立信念和改变行为。这种理论模式直观明了，应用广泛。故CD正确。故ABCDE.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d7592f14c_xnuZOK2D1A33",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 75,
+      "stem": "<p>下列关于知信行的叙述正确的是()</p>",
+      "stemText": "下列关于知信行的叙述正确的是()",
+      "options": [
+        {
+          "id": "op_900066c6d7592ec18_Mzwd",
+          "text": "<p>“知”是知识，“行”指“信”是正确的信念，的是行动</p>",
+          "textPlain": "“知”是知识，“行”指“信”是正确的信念，的是行动",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592ec69_ZR45",
+          "text": "<p>行为改变的关键步骤是确立信念</p>",
+          "textPlain": "行为改变的关键步骤是确立信念",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592eccf_PsK4",
+          "text": "<p>只要获得了知识和信息，最终总会导致行为改变</p>",
+          "textPlain": "只要获得了知识和信息，最终总会导致行为改变",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7592ed37_SQYB",
+          "text": "<p>也可以说是知识、态度和行为</p>",
+          "textPlain": "也可以说是知识、态度和行为",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592ed92_QauB",
+          "text": "<p>知识是行为的基础</p>",
+          "textPlain": "知识是行为的基础",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d7592ec18_Mzwd",
+        "op_900066c6d7592ec69_ZR45",
+        "op_900066c6d7592ed37_SQYB",
+        "op_900066c6d7592ed92_QauB"
+      ],
+      "correctAnswer": [
+        "op_900066c6d7592ec18_Mzwd",
+        "op_900066c6d7592ec69_ZR45",
+        "op_900066c6d7592ed37_SQYB",
+        "op_900066c6d7592ed92_QauB"
+      ],
+      "analysis": "<p>(1)知信行理论模式(KAP)将人们行为的改变分为获取知识、产生信念及形成行为3个连续过程。”知”是知识和学习，”信”是正确的信念和积极的态度，“行“是基于”知””信”而采取的行动。故AB叙述正确。(2)知信行模式认为:卫生保健知识和信息是建立积极、正确的信念和态度，进而改变健康相关行为的基础，而信念和态度则是行为改变的动力。故DE叙述正确。(3)要使知识转化为行为改变，是一个长而复杂的过程，有很多因素可能影响知识到行为的顺利转化，任何一个因素都有可能导致行为/改变的失败。在教育实践中，“知而不信”、“信而不行”则不能产生行动。故C叙述不正确。只有人们了解了健事知识，正确的态度，才能主动形成有益于健康的行为，改变危害健康的行为。故ABDE.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d7592f102_aDQCYUk71A34",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 76,
+      "stem": "<p>营养素补充剂的补充目的有()</p>",
+      "stemText": "营养素补充剂的补充目的有()",
+      "options": [
+        {
+          "id": "op_900066c6d7592eec1_GalH",
+          "text": "<p>预防营养缺乏</p>",
+          "textPlain": "预防营养缺乏",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592ef0e_o8h3",
+          "text": "<p>降低发生某些慢性退行性疾病的危险性</p>",
+          "textPlain": "降低发生某些慢性退行性疾病的危险性",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592ef59_fqQp",
+          "text": "<p>补充膳食供给的不足</p>",
+          "textPlain": "补充膳食供给的不足",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d7592efa2_6aXO",
+          "text": "<p>特定维生素</p>",
+          "textPlain": "特定维生素",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d7592eff2_CIRy",
+          "text": "<p>不提供能量</p>",
+          "textPlain": "不提供能量",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d7592eec1_GalH",
+        "op_900066c6d7592ef0e_o8h3",
+        "op_900066c6d7592ef59_fqQp"
+      ],
+      "correctAnswer": [
+        "op_900066c6d7592eec1_GalH",
+        "op_900066c6d7592ef0e_o8h3",
+        "op_900066c6d7592ef59_fqQp"
+      ],
+      "analysis": "<p>营养素补充剂是指以补充维生素、矿物质等营养物质保!健功能而不以提供能量为目的的产品。其作用是补充膳食供给的不足，预防营养缺乏和降低发生某些慢性退行性疾病的风险。故ABC.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    }
+  ],
+  "scoring": {
+    "exam": {
+      "fullScore": null,
+      "passScore": null
+    },
+    "fromQuestions": {
+      "leafQuestionCount": 76,
+      "totalConfiguredScore": 76
+    }
+  },
+  "_stats": {
+    "questionCount": 76,
+    "leafQuestionCount": 76,
+    "totalConfiguredScore": 76
+  }
+}

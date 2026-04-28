@@ -1,0 +1,4727 @@
+{
+  "id": "uexam_69ef61dd90f86_Ij2Tscav3P",
+  "title": "职业技能二",
+  "sourceUrl": "https://appa8aiyxhk5189.h5.tcm.xiaoeknow.com/xe.exam.question_list/1.0.0?app_id=appA8AIyXhk5189&content_app_id=&exam_id=ex_66c6c63f2c519_mclvKTjN&uexam_id=uexam_69ef61dd90f86_Ij2Tscav3P&is_analysis_page=1",
+  "sourceConfUrl": "https://appa8aiyxhk5189.h5.tcm.xiaoeknow.com/xe.exam.result.conf/1.0.0?exam_id=ex_66c6c63f2c519_mclvKTjN&app_id=appA8AIyXhk5189",
+  "sourceNote": "import",
+  "importedAt": "2026-04-27T13:47:09.311Z",
+  "questions": [
+    {
+      "id": "qs_66c6c620e5192_lim9YLox0A2",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 1,
+      "stem": "<p>一个25岁女性，身高167cm，体重55kg，膳食问卷调查发现其三日内摄入的食物如下:大米690g，瘦猪肉240g，编鱼100g，面粉210g，鸡蛋60g，豆腐759g西红柿600g，菠菜1200g，色拉油35g，豆油30g。计算该女性摄入的大米中蛋白质、碳水化合物、钙和维生素A的实际摄取量)。(查询食物成分表，100g大米所含的能量为346kcal，蛋白质7.9g、脂肪0.9g、碳水化合物77.29、钙8g、维生素A和维生素C均为()</p>",
+      "stemText": "一个25岁女性，身高167cm，体重55kg，膳食问卷调查发现其三日内摄入的食物如下:大米690g，瘦猪肉240g，编鱼100g，面粉210g，鸡蛋60g，豆腐759g西红柿600g，菠菜1200g，色拉油35g，豆油30g。计算该女性摄入的大米中蛋白质、碳水化合物、钙和维生素A的实际摄取量)。(查询食物成分表，100g大米所含的能量为346kcal，蛋白质7.9g、脂肪0.9g、碳水化合物77.29、钙8g、维生素A和维生素C均为()",
+      "options": [
+        {
+          "id": "op_900066c6c620daba7_mHdb",
+          "text": "<p>54.5g，532.7g，55.2mg，0ugRAE</p>",
+          "textPlain": "54.5g，532.7g，55.2mg，0ugRAE",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620dabfb_OgfK",
+          "text": "<p>532.7g，0g，54.5mg，55.2μgRAE</p>",
+          "textPlain": "532.7g，0g，54.5mg，55.2μgRAE",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dac47_BXVp",
+          "text": "<p>54.5g，55.2g，532.7mg，OμgRAE</p>",
+          "textPlain": "54.5g，55.2g，532.7mg，OμgRAE",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dac94_m35t",
+          "text": "<p>54.5g，55.2mg，0g，532.7μgRAE</p>",
+          "textPlain": "54.5g，55.2mg，0g，532.7μgRAE",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620daba7_mHdb"
+      ],
+      "correctAnswer": "op_900066c6c620daba7_mHdb",
+      "analysis": "<p>根据《食物成分表》每个食物100g的营养素含量，可以计算每种食物营养素的实际摄入量。食物中某营养素含量=》[食物量(g)x可食部比例x食物中某营养素素含量/100g]。依次为:能60大米能690x346%=2346kcal，蛋白质690x7.9%=54.51g，脂肪690x0.9%=6.219、碳水化合物690x77.2=532.68g，钙690x8=55.2mg，维生素A为Oug RAE。故选 A。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e5145_XvVj8ods0A3",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 2,
+      "stem": "<p>某县疾病预防控制中心，共有营养工作者7人，为了解营养教育后人群近期膳食变化和主要营养素摄入情况，选择了A村(实验村)和B村(对照村)观察人群进行膳食调查，并计划在两周内完成，每个村镇大约1000户。基于人力物力的考虑，计划在每个村镇随机抽取一半家庭进行膳食调查，请指出用()调查方法最适合</p>",
+      "stemText": "某县疾病预防控制中心，共有营养工作者7人，为了解营养教育后人群近期膳食变化和主要营养素摄入情况，选择了A村(实验村)和B村(对照村)观察人群进行膳食调查，并计划在两周内完成，每个村镇大约1000户。基于人力物力的考虑，计划在每个村镇随机抽取一半家庭进行膳食调查，请指出用()调查方法最适合",
+      "options": [
+        {
+          "id": "op_900066c6c620dae1a_5CZ2",
+          "text": "<p>24h回顾法</p>",
+          "textPlain": "24h回顾法",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dae6e_ftWc",
+          "text": "<p>记账称重法</p>",
+          "textPlain": "记账称重法",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620daeba_Iyp5",
+          "text": "<p>记账法</p>",
+          "textPlain": "记账法",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620daf09_Mva9",
+          "text": "<p>24h回顾法和膳食史结合法</p>",
+          "textPlain": "24h回顾法和膳食史结合法",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620daf09_Mva9"
+      ],
+      "correctAnswer": "op_900066c6c620daf09_Mva9",
+      "analysis": "<p>(1)24h回顾法是由接受过培训的调查员通过访谈的形式收集膳食信息的一种回顾性的膳食调查方法，是目前获得个人膳食摄入量资料的最常用的一种调查方法，通过询问被调查对象过去24h实际的膳食情况，可以对其食物摄入量进行计算和评价。不论是大型的全国膳食调查，还是小型的研究课题都可以采用这种方法来评估个体的膳食摄入情况。24h回顾调查法可用于家庭中个体的食物消耗状况调查，也适用于描述不同人群个体的食物摄入情况，包括一些散居的特殊人群调查。在实际工作中一般选用3天连续调查方法(每天入户回顾24进餐情况，连续进行3天)。(2)膳食史是询问受访者过去一段时间一般的膳食方式、长时期的膳食习惯的一种调查方法。另外该法要得到一个习惯性膳食模式，所以对被调查者也提出了更高的要求。两种调查方法结合使用能较全面地反映出人群膳食调查的结果发挥询问调查法的优势。故选D。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e50f6_IDSMR24A0A4",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 3,
+      "stem": "<p>赵某抱着6个月大的婴儿到儿童保健门诊体检、想了解孩子的营养状况，以观察6个月来混合喂养对该婴儿生长发育状况的影响。如婴幼儿哭闹无法进行体重测量时可采用()进行测量</p>",
+      "stemText": "赵某抱着6个月大的婴儿到儿童保健门诊体检、想了解孩子的营养状况，以观察6个月来混合喂养对该婴儿生长发育状况的影响。如婴幼儿哭闹无法进行体重测量时可采用()进行测量",
+      "options": [
+        {
+          "id": "op_900066c6c620db044_UdEH",
+          "text": "<p>减差法</p>",
+          "textPlain": "减差法",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620db092_ipr1",
+          "text": "<p>扣除衣物法</p>",
+          "textPlain": "扣除衣物法",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620db0de_ieLb",
+          "text": "<p>直接称重法</p>",
+          "textPlain": "直接称重法",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620db129_gS3L",
+          "text": "<p>间接测量法</p>",
+          "textPlain": "间接测量法",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620db044_UdEH"
+      ],
+      "correctAnswer": "op_900066c6c620db044_UdEH",
+      "analysis": "<p>在测量体重时如果被测婴幼儿哭闹厉害无法独立配合完成体重测量，可采用减差法进行测量故选A。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e50a2_cXffL1DD0A5",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 4,
+      "stem": "<p>赵某抱着6个月大的婴儿到儿童保健门诊体检、想了解孩子的营养状况，以观察6个月来混合喂养对该婴儿生长发育状况的影响。婴幼儿体重测量记录单位和数据保留小数点位数是()</p>",
+      "stemText": "赵某抱着6个月大的婴儿到儿童保健门诊体检、想了解孩子的营养状况，以观察6个月来混合喂养对该婴儿生长发育状况的影响。婴幼儿体重测量记录单位和数据保留小数点位数是()",
+      "options": [
+        {
+          "id": "op_900066c6c620db249_5umu",
+          "text": "<p>.kg，小数点后两位</p>",
+          "textPlain": ".kg，小数点后两位",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620db298_n7L8",
+          "text": "<p>g，小数点后两位</p>",
+          "textPlain": "g，小数点后两位",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620db2e3_1BKR",
+          "text": "<p>g，小数点后一位</p>",
+          "textPlain": "g，小数点后一位",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620db32e_PvTD",
+          "text": "<p>.kg，小数点后一位</p>",
+          "textPlain": ".kg，小数点后一位",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620db249_5umu"
+      ],
+      "correctAnswer": "op_900066c6c620db249_5umu",
+      "analysis": "<p>被测婴幼儿事先排空大小便，测量时脱去外衣、鞋袜和帽子，只穿背心和短裤。读数以k为单位，记录至小数点后2位。故选A。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e5057_UnKkEW680A6",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 5,
+      "stem": "<p>赵某抱着6个月大的婴儿到儿童保健门诊体检、想了解孩子的营养状况，以观察6个月来混合喂养对该婴儿生长发育状况的影响。婴幼儿头围测量软尺零点应固定在头部()</p>",
+      "stemText": "赵某抱着6个月大的婴儿到儿童保健门诊体检、想了解孩子的营养状况，以观察6个月来混合喂养对该婴儿生长发育状况的影响。婴幼儿头围测量软尺零点应固定在头部()",
+      "options": [
+        {
+          "id": "op_900066c6c620db469_i0cb",
+          "text": "<p>枕骨粗隆</p>",
+          "textPlain": "枕骨粗隆",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620db4c8_KCC7",
+          "text": "<p>左侧眉弓上缘</p>",
+          "textPlain": "左侧眉弓上缘",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620db51c_zQhq",
+          "text": "<p>右侧眉弓上缘</p>",
+          "textPlain": "右侧眉弓上缘",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620db56a_4ghl",
+          "text": "<p>右侧眉弓下缘</p>",
+          "textPlain": "右侧眉弓下缘",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620db51c_zQhq"
+      ],
+      "correctAnswer": "op_900066c6c620db51c_zQhq",
+      "analysis": "<p>被测婴幼儿取坐位或仰卧位，测量者位于婴幼儿右侧或前方，用左手拇指将软尺零点固定于头部右侧眉弓上缘处，软尺经后脑勺枕骨粗隆及左侧眉弓上缘回至零点，读取软尺与零点重合处的读数，以为记录单位，保留小数点后1位。故选C</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e5004_CeNSActE0A7",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 6,
+      "stem": "<p>赵某抱着6个月大的婴儿到儿童保健门诊体检、想了解孩子的营养状况，以观察6个月来混合喂养对该婴儿生长发育状况的影响。婴幼儿胸围测量软尺零点应固定在被测婴幼儿()</p>",
+      "stemText": "赵某抱着6个月大的婴儿到儿童保健门诊体检、想了解孩子的营养状况，以观察6个月来混合喂养对该婴儿生长发育状况的影响。婴幼儿胸围测量软尺零点应固定在被测婴幼儿()",
+      "options": [
+        {
+          "id": "op_900066c6c620db686_N43h",
+          "text": "<p>后背两肩胛下角下缘</p>",
+          "textPlain": "后背两肩胛下角下缘",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620db6d4_7MJg",
+          "text": "<p>胸前右侧乳头下缘</p>",
+          "textPlain": "胸前右侧乳头下缘",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620db71d_35PE",
+          "text": "<p>后背两肩胛下角上缘</p>",
+          "textPlain": "后背两肩胛下角上缘",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620db768_UB9k",
+          "text": "<p>胸前左侧乳头下缘</p>",
+          "textPlain": "胸前左侧乳头下缘",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620db6d4_7MJg"
+      ],
+      "correctAnswer": "op_900066c6c620db6d4_7MJg",
+      "analysis": "<p>被测婴幼儿取仰卧位，自然平躺，处于平静状态。测量者立于婴幼儿右方，用左手拇指将软尺零点固定于被测婴幼儿胸前右侧乳头下缘，右手拉软尺使其绕经右侧后背以两肩胛骨下角下缘为准，经左侧回至零点。读取软尺与零点重合处的读数，以c为记录单位保留小数点后1位。故选B.</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e4fba_CUub8XiO0A8",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 7,
+      "stem": "<p>赵某抱着6个月大的婴儿到儿童保健门诊体检、想了解孩子的营养状况，以观察6个月来混合喂养对该要儿生长发育状况的影响。测量婴幼儿胸围时，皮下脂肪较厚的婴幼儿软尺应()</p>",
+      "stemText": "赵某抱着6个月大的婴儿到儿童保健门诊体检、想了解孩子的营养状况，以观察6个月来混合喂养对该要儿生长发育状况的影响。测量婴幼儿胸围时，皮下脂肪较厚的婴幼儿软尺应()",
+      "options": [
+        {
+          "id": "op_900066c6c620db866_zFax",
+          "text": "<p>轻轻接触皮肤</p>",
+          "textPlain": "轻轻接触皮肤",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620db8b3_kAkK",
+          "text": "<p>与皮肤接触稍紧些</p>",
+          "textPlain": "与皮肤接触稍紧些",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620db901_qxEL",
+          "text": "<p>紧贴皮肤</p>",
+          "textPlain": "紧贴皮肤",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620db94d_33tS",
+          "text": "<p>与皮肤接触松弛一些</p>",
+          "textPlain": "与皮肤接触松弛一些",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620db8b3_kAkK"
+      ],
+      "correctAnswer": "op_900066c6c620db8b3_kAkK",
+      "analysis": "<p>测量婴幼儿胸围时各处软尺轻轻接触皮肤，皮下脂肪较厚的婴幼儿，软尺接触皮肤宜稍紧些取婴幼儿平静呼吸时的中间读数。故选B。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e4f6a_TQk88a7b0A9",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 8,
+      "stem": "<p>请景描述:李大姐从菜市场买了一捆油菜。以下是她在家中烹调该菜的情景。李大姐在切菜板上切菜，然后接了一盆水，将切碎的油菜泡进去。半小时后，开始炒菜。李大姐将锅烧得冒烟，倒进两大勺油。她认为火旺油大，菜才好吃，并且植物油多吃一些也没关系。李大姐还在饭店学了一招，炒青菜时加点食用碱，可以保持菜的碧绿好看。她除了向锅里加了一小勺碱外，还加了一碗水，这是因为她牙口不好，希望把菜煮得烂糊些，才好消化。李大姐最后说:“吃盐多不健康，加点酱油，再多点味精调调味就可”。李大姐京调过程中存在的错误和误区，不包括()</p>",
+      "stemText": "请景描述:李大姐从菜市场买了一捆油菜。以下是她在家中烹调该菜的情景。李大姐在切菜板上切菜，然后接了一盆水，将切碎的油菜泡进去。半小时后，开始炒菜。李大姐将锅烧得冒烟，倒进两大勺油。她认为火旺油大，菜才好吃，并且植物油多吃一些也没关系。李大姐还在饭店学了一招，炒青菜时加点食用碱，可以保持菜的碧绿好看。她除了向锅里加了一小勺碱外，还加了一碗水，这是因为她牙口不好，希望把菜煮得烂糊些，才好消化。李大姐最后说:“吃盐多不健康，加点酱油，再多点味精调调味就可”。李大姐京调过程中存在的错误和误区，不包括()",
+      "options": [
+        {
+          "id": "op_900066c6c620dba87_IpV6",
+          "text": "<p>炒菜的油温过高</p>",
+          "textPlain": "炒菜的油温过高",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dbad3_1U7M",
+          "text": "<p>炒青菜加食用碱</p>",
+          "textPlain": "炒青菜加食用碱",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dbb1b_fhgB",
+          "text": "<p>青菜先切后泡，而且泡了半小时</p>",
+          "textPlain": "青菜先切后泡，而且泡了半小时",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dbb63_pOoF",
+          "text": "<p>吃盐多不健康</p>",
+          "textPlain": "吃盐多不健康",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620dbb63_pOoF"
+      ],
+      "correctAnswer": "op_900066c6c620dbb63_pOoF",
+      "analysis": "<p>11\\主共4刀日泡，而且泡了半小时;(2)炒菜的油温也不能太高以避免水溶性维生素的流失。(2)植物油也不能放得太多，否则会造成脂肪的摄入量过高。(3)烹调蔬菜不能加碱，否则会造成营养素的破坏。(4)炒青菜最好不要加水长时间煮，为了保存蔬菜营养素少受破坏蔬菜的科学烹调方法讲究急火快炒。(5)味精、酱油中钠含量高，应控制用量。故选D，</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e4f22_jhCkLRT10A10",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 9,
+      "stem": "<p>情景描述:李大姐从菜市场买了一捆油菜。以下是她在家中烹调该菜的情景。李大姐在切菜板上切菜，然后接了一盆水，将切碎的油菜泡进去。半小时后，开始炒菜。李大姐将锅烧得冒烟，倒进两大勺油。她认为火旺油大，菜才好吃，并且植物油多吃一些也没关系。李大姐还在饭店学了一招，炒青菜时加点食用碱，可以保持菜的碧绿好看。她除了向锅里加了一小勺碱外，还加了碗水，这是因为她牙口不好，希望把菜煮得烂糊一些，才好消化。李大姐最后说:“吃盐多不健康，加点酱油，再多点味精调调味就可””。正确烹调绿叶蔬菜不正确的操作是()</p>",
+      "stemText": "情景描述:李大姐从菜市场买了一捆油菜。以下是她在家中烹调该菜的情景。李大姐在切菜板上切菜，然后接了一盆水，将切碎的油菜泡进去。半小时后，开始炒菜。李大姐将锅烧得冒烟，倒进两大勺油。她认为火旺油大，菜才好吃，并且植物油多吃一些也没关系。李大姐还在饭店学了一招，炒青菜时加点食用碱，可以保持菜的碧绿好看。她除了向锅里加了一小勺碱外，还加了碗水，这是因为她牙口不好，希望把菜煮得烂糊一些，才好消化。李大姐最后说:“吃盐多不健康，加点酱油，再多点味精调调味就可””。正确烹调绿叶蔬菜不正确的操作是()",
+      "options": [
+        {
+          "id": "op_900066c6c620dbc74_2L0A",
+          "text": "<p>浸泡时间长一些</p>",
+          "textPlain": "浸泡时间长一些",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620dbcc2_g0sS",
+          "text": "<p>先洗后切</p>",
+          "textPlain": "先洗后切",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dbd18_Ct5P",
+          "text": "<p>旺火急炒</p>",
+          "textPlain": "旺火急炒",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dbd68_799L",
+          "text": "<p>避免用碱</p>",
+          "textPlain": "避免用碱",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620dbc74_2L0A"
+      ],
+      "correctAnswer": "op_900066c6c620dbc74_2L0A",
+      "analysis": "<p>蔬菜在烹调时营养素多少会受到一些破坏，这是不能完全避免的，但如果采取一些保护性措施，则能使菜着保存更多的营养素。(1)选择新鲜、无腐烂变质的蔬菜，去掉烂叶、黄叶和不可食部。(2)青菜应该先清洗，再切配，这样能减少水溶性营养素的损失。而且应该现切现炒能使营养素少受损失。(3)菜不但要熟，而且加热时间要短，烹调时应尽量采用热锅凉油、旺火急炒的方法。原料通过旺火急炒，能缩短菜着成熟时间，从而隆低营养素的损失率(4)碱能破怀维牛麦等多种营养素。因此，在炒菜时最好避免用碱(苏打)，可以加点醋。(5)尽量选用营养素破坏比较少的烹调方法，如凉拌、焯、急火快炒等;(6)清淡少油。故选A。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e4eda_lPKWvET20A11",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 10,
+      "stem": "<p>某食品标签为:配料:植物油、面粉、葡萄糖酸锌、葡萄糖、香草等。营养成分表:每100g含水分43.0g，能量1454kJ，蛋白质16.59，脂肪28.4g，碳水化合物6.5g，灰分5.69，锌3.5mg。下列描述正确的是()</p>",
+      "stemText": "某食品标签为:配料:植物油、面粉、葡萄糖酸锌、葡萄糖、香草等。营养成分表:每100g含水分43.0g，能量1454kJ，蛋白质16.59，脂肪28.4g，碳水化合物6.5g，灰分5.69，锌3.5mg。下列描述正确的是()",
+      "options": [
+        {
+          "id": "op_900066c6c620dbe8f_NNWH",
+          "text": "<p>能量来源分布合理性好</p>",
+          "textPlain": "能量来源分布合理性好",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dbedd_Dm2L",
+          "text": "<p>核心营养素齐全</p>",
+          "textPlain": "核心营养素齐全",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dbf31_Gh9B",
+          "text": "<p>灰分高说明杂质高</p>",
+          "textPlain": "灰分高说明杂质高",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dbf83_rUCS",
+          "text": "<p>根据配料表，说明原料以植物油为主</p>",
+          "textPlain": "根据配料表，说明原料以植物油为主",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620dbf83_rUCS"
+      ],
+      "correctAnswer": "op_900066c6c620dbf83_rUCS",
+      "analysis": "<p>(1)碳水化合物NRV%:6.5-300x100%=2.2%≤5g/100g(固体)或100mL(液体)可以声称低糖≤0.59/100g(固体)或100mL(液体)可以声称无糖。故A选项述错误。(2)营养成分表缺少钠，故B选项述错误(3)灰分说明矿物质高低，而不是杂质高低，故C选项述错误。(4)配料表按递减顺序写出，故D描述正确。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e4e95_vQjCe9670A12",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 11,
+      "stem": "<p>某食品标签为:配料:植物油、面粉、葡萄糖酸锌、葡萄糖、香草等。营养成分表:每100g含水分43.0g，能量1454k)，蛋白质16.5g，脂肪28.4g，碳水化合物6.5g，灰分5.6g，锌3.5mg。下列描述正确的是()</p>",
+      "stemText": "某食品标签为:配料:植物油、面粉、葡萄糖酸锌、葡萄糖、香草等。营养成分表:每100g含水分43.0g，能量1454k)，蛋白质16.5g，脂肪28.4g，碳水化合物6.5g，灰分5.6g，锌3.5mg。下列描述正确的是()",
+      "options": [
+        {
+          "id": "op_900066c6c620dc0ad_PyKa",
+          "text": "<p>能量来源分布合理性好</p>",
+          "textPlain": "能量来源分布合理性好",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dc0fd_kLZT",
+          "text": "<p>核心营养素齐全</p>",
+          "textPlain": "核心营养素齐全",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dc148_LZA9",
+          "text": "<p>葡萄糖酸锌是营养强化剂</p>",
+          "textPlain": "葡萄糖酸锌是营养强化剂",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620dc194_DkW6",
+          "text": "<p>配料中无糖</p>",
+          "textPlain": "配料中无糖",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620dc148_LZA9"
+      ],
+      "correctAnswer": "op_900066c6c620dc148_LZA9",
+      "analysis": "<p>(1)碳水化合物NRV%:6.5-300x100%=2.2%≤5g/100g(固体)或100mL(液体)可以声称低糖。≤0.5g/100g(固体)或100mL(液体)可以声称无糖。故A选项描述错误。(2)营养成分表缺少钠，故B选项描述错误。(3)葡萄糖酸锌是营养强化剂，故C描述正确。(4)葡萄糖属于糖，故D选项描述错误。故选C。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e4e4e_msZj1ykc0A13",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 12,
+      "stem": "<p>《中国居民膳食指南》是是指导中国人合理膳食的工具书，请根据膳食指南，给一位临近退休男性教师设计一日食谱，他的身高175cm，体重72kg。一日食为:早餐，鸡蛋灌饼一个(面粉150g，鸡蛋1个，大豆油8g,食用盐2g)，牛奶300ml。午餐，米饭(大米100g)，猪肉炒青椒(猪肉54g，青椒123g，大豆油10g，食用盐2g)，醋溜大白菜(大白菜166g，大豆油59，食用盐2g)。晚餐，馒头(面粉190g)，凉拌芹菜(芹菜134g大豆油59，食用盐2g)，素炒油菜(油菜1319，大豆油79，食用盐2g)。按照膳食指南食物多样建议摄入的主要食物品类数(种)，这份食谱涉及食物的种类是()</p>",
+      "stemText": "《中国居民膳食指南》是是指导中国人合理膳食的工具书，请根据膳食指南，给一位临近退休男性教师设计一日食谱，他的身高175cm，体重72kg。一日食为:早餐，鸡蛋灌饼一个(面粉150g，鸡蛋1个，大豆油8g,食用盐2g)，牛奶300ml。午餐，米饭(大米100g)，猪肉炒青椒(猪肉54g，青椒123g，大豆油10g，食用盐2g)，醋溜大白菜(大白菜166g，大豆油59，食用盐2g)。晚餐，馒头(面粉190g)，凉拌芹菜(芹菜134g大豆油59，食用盐2g)，素炒油菜(油菜1319，大豆油79，食用盐2g)。按照膳食指南食物多样建议摄入的主要食物品类数(种)，这份食谱涉及食物的种类是()",
+      "options": [
+        {
+          "id": "op_900066c6c620dc29f_VFLq",
+          "text": "<p>9种，满足</p>",
+          "textPlain": "9种，满足",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dc2f1_Cd2R",
+          "text": "<p>9种,未满足</p>",
+          "textPlain": "9种,未满足",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620dc346_8kIv",
+          "text": "<p>满足12种</p>",
+          "textPlain": "满足12种",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dc39d_d4YN",
+          "text": "<p>未满足 12种</p>",
+          "textPlain": "未满足 12种",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620dc2f1_Cd2R"
+      ],
+      "correctAnswer": "op_900066c6c620dc2f1_Cd2R",
+      "analysis": "<p>《中国居民膳食指南》推介食物每周25种以上，合理搭配。其中谷类、薯类、杂豆类每天3种以上，每周5种以上:蔬菜、水果类每天4种以上，每周10种以上:畜、离、鱼、蛋类每天3种以上，每周5种以上:奶、大豆、坚果类每天2种以上，每周5种以上:烹调油和调味品不计算在内。故选B。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e4e07_B2hekRJB0A14",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 13,
+      "stem": "<p>《中国居民膳食指南》是指导中国人合理膳食的工具书，请根据膳食指南，给一位临近退休男性教师设计一日食谱，他的身高175cm，体重72kg。一日膳食为:早餐，鸡蛋灌饼一个(面粉150g，鸡蛋1个，大豆油8g,食用盐2g)，牛奶300ml。午餐，米饭(大米100g)，猪肉炒青椒(猪肉54g，青椒123g，大豆油10g，食用盐2g)，醋溜大白菜(大白菜166g，大豆油5g，食用盐2g)。晚餐，馒头(面粉190g)，凉拌芹菜(芹菜134g大豆油59，食用盐2g)，素炒油菜(油菜1319，大豆油79，食用盐2g)。在食谱编制前，除了上述信息外，通过问询不能获得()信息</p>",
+      "stemText": "《中国居民膳食指南》是指导中国人合理膳食的工具书，请根据膳食指南，给一位临近退休男性教师设计一日食谱，他的身高175cm，体重72kg。一日膳食为:早餐，鸡蛋灌饼一个(面粉150g，鸡蛋1个，大豆油8g,食用盐2g)，牛奶300ml。午餐，米饭(大米100g)，猪肉炒青椒(猪肉54g，青椒123g，大豆油10g，食用盐2g)，醋溜大白菜(大白菜166g，大豆油5g，食用盐2g)。晚餐，馒头(面粉190g)，凉拌芹菜(芹菜134g大豆油59，食用盐2g)，素炒油菜(油菜1319，大豆油79，食用盐2g)。在食谱编制前，除了上述信息外，通过问询不能获得()信息",
+      "options": [
+        {
+          "id": "op_900066c6c620dc4b3_F3Rl",
+          "text": "<p>病史、个人史</p>",
+          "textPlain": "病史、个人史",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dc501_1WT5",
+          "text": "<p>饮食喜好和习惯</p>",
+          "textPlain": "饮食喜好和习惯",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dc54d_OTF3",
+          "text": "<p>膳食史</p>",
+          "textPlain": "膳食史",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dc596_sKmm",
+          "text": "<p>体格测量、实验室检查指标</p>",
+          "textPlain": "体格测量、实验室检查指标",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620dc596_sKmm"
+      ],
+      "correctAnswer": "op_900066c6c620dc596_sKmm",
+      "analysis": "<p>营关学评价包括言叽指标评价和主观指标评价，客观指标主要包括体格检查、人体测量和实验室检查所获得的结果，主观指标则主要通过病史、主诉的询问获得。膳食史属于询问法的一种方法。故选D。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e4dbf_wjROYN7P0A15",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 14,
+      "stem": "<p>&lt;&lt;中国居民膳食指南》是指导中国人合理膳食的工具书，请根据膳食指南，给一位临近退休男性教师设计一日食谱，他的身高175cm，体重72kg。该男性教师的体力劳动等级以及食谱中每日能量摄入量为()</p>",
+      "stemText": "&lt;&lt;中国居民膳食指南》是指导中国人合理膳食的工具书，请根据膳食指南，给一位临近退休男性教师设计一日食谱，他的身高175cm，体重72kg。该男性教师的体力劳动等级以及食谱中每日能量摄入量为()",
+      "options": [
+        {
+          "id": "op_900066c6c620dc69e_2ALk",
+          "text": "<p>轻体力劳动，2050kcal</p>",
+          "textPlain": "轻体力劳动，2050kcal",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dc6ec_YWAe",
+          "text": "<p>中体力劳动，2350kcal</p>",
+          "textPlain": "中体力劳动，2350kcal",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dc73f_2ypM",
+          "text": "<p>轻体力劳动，1950kcal</p>",
+          "textPlain": "轻体力劳动，1950kcal",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620dc78a_bmfK",
+          "text": "<p>中体力劳动，2450kca</p>",
+          "textPlain": "中体力劳动，2450kca",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620dc73f_2ypM"
+      ],
+      "correctAnswer": "op_900066c6c620dc73f_2ypM",
+      "analysis": "<p>教师为轻体力劳动，男性教师退休年龄一般为60岁根据《中国居民膳食营养素参考摄入量》可知每日能量摄入量为1950kcal。故选 C.</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e4d76_GXwZN4ap0A16",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 15,
+      "stem": "<p>&lt;&lt;中国居民膳食指南》是是指导中国人合理膳食的工具书，请根据膳食指南，给一位临近退休男性教师设计一日食谱，他的身高175cm，体重72kg。营养师为该教师只做了一日食谱，并做了计算了能量和营养素的结果以便核査，该日膳食使用粳米100g，小麦粉340g，大白菜166g，芹菜134g，油菜1319，青椒1239，猪瘦肉54g，牛奶300g,，鸡蛋60g，植物油35g，食盐10g。提供能量2334.4 kcal，蛋白质78.2g，脂肪60g，碳水化合物362.9g。请回答:能量是否超标?如果让你调整食谱，你首先想到的是减少/增加()的用量</p>",
+      "stemText": "&lt;&lt;中国居民膳食指南》是是指导中国人合理膳食的工具书，请根据膳食指南，给一位临近退休男性教师设计一日食谱，他的身高175cm，体重72kg。营养师为该教师只做了一日食谱，并做了计算了能量和营养素的结果以便核査，该日膳食使用粳米100g，小麦粉340g，大白菜166g，芹菜134g，油菜1319，青椒1239，猪瘦肉54g，牛奶300g,，鸡蛋60g，植物油35g，食盐10g。提供能量2334.4 kcal，蛋白质78.2g，脂肪60g，碳水化合物362.9g。请回答:能量是否超标?如果让你调整食谱，你首先想到的是减少/增加()的用量",
+      "options": [
+        {
+          "id": "op_900066c6c620dc887_99B1",
+          "text": "<p>否，增加食用油</p>",
+          "textPlain": "否，增加食用油",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dc8d4_3Hqt",
+          "text": "<p>否，增加瘦肉</p>",
+          "textPlain": "否，增加瘦肉",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dc91f_3KVc",
+          "text": "<p>是，去掉鸡蛋</p>",
+          "textPlain": "是，去掉鸡蛋",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dc969_4VIi",
+          "text": "<p>是，减少食用油</p>",
+          "textPlain": "是，减少食用油",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620dc969_4VIi"
+      ],
+      "correctAnswer": "op_900066c6c620dc969_4VIi",
+      "analysis": "<p>该教师为轻体力劳动，男性教师退休身高175cm，体重72kg，提供的能量为2334.4kcal,2334:推介1950x100%=112%，超了10%，排除AB。(2)能量来源于碳水化合物、脂肪和蛋白质，食谱中植物油提供量为35g，超过了膳食宝塔推荐的25~30g，故减少食用油的用量。故选D，</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e4d2d_UB8zUBwB0A17",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 16,
+      "stem": "<p>某远航客轮在海上遇到风暴，没有按期返航。由于所带的蔬菜、水果已经全部食用完，完全靠罐头食品维持日常饮食近4个月，结果成年人大多出现面色白，倦怠无力、食欲减退等症状，儿童则表现出易怒、低热、呕吐和腹泻等体征。此艘轮船上乘客的症状可能是()营养素缺乏引起的</p>",
+      "stemText": "某远航客轮在海上遇到风暴，没有按期返航。由于所带的蔬菜、水果已经全部食用完，完全靠罐头食品维持日常饮食近4个月，结果成年人大多出现面色白，倦怠无力、食欲减退等症状，儿童则表现出易怒、低热、呕吐和腹泻等体征。此艘轮船上乘客的症状可能是()营养素缺乏引起的",
+      "options": [
+        {
+          "id": "op_900066c6c620dca70_CAfp",
+          "text": "<p>锌</p>",
+          "textPlain": "锌",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dcabd_BBZX",
+          "text": "<p>蛋白质</p>",
+          "textPlain": "蛋白质",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dcb07_rAtd",
+          "text": "<p>维生素C</p>",
+          "textPlain": "维生素C",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620dcb51_jRo7",
+          "text": "<p>铁</p>",
+          "textPlain": "铁",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620dcb07_rAtd"
+      ],
+      "correctAnswer": "op_900066c6c620dcb07_rAtd",
+      "analysis": "<p>可能是由维生素C缺乏引起的。其判断要点包括:(1)个人史:吸收不良;其他代谢疾病或消化疾病;服用影响维生素C吸收的药物或食物。(2)临床表现疲芳、困倦;牙龈肿胀出血、皮下出血、瘀斑:关节液渗出;关节疼痛。(3)食物/营养史:长期富含维生素C的食物摄入不足:喂养不当;节合和/或限制合物米别偏含:含物选择不当和/或不良的活、膳食行为。(4)实验室检查:维生素C血浆浓度&lt;0.2mg/dL(11.4umol/L)。故选C。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e4cde_XHE74fNK0A18",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 17,
+      "stem": "<p>某远航客轮在海上遇到风暴，没有按期返航。由于所带的蔬菜、水果已经全部食用完，完全靠罐头食品维持日常饮食近4个月，结果成年人大多出现面色白，倦怠无力、食欲减退等症状，儿童则表现出易怒、低热、呕吐和腹泻等体征。经分析判断为维生素C缺乏，该种营养素缺乏的分析判断要点错误的是()</p>",
+      "stemText": "某远航客轮在海上遇到风暴，没有按期返航。由于所带的蔬菜、水果已经全部食用完，完全靠罐头食品维持日常饮食近4个月，结果成年人大多出现面色白，倦怠无力、食欲减退等症状，儿童则表现出易怒、低热、呕吐和腹泻等体征。经分析判断为维生素C缺乏，该种营养素缺乏的分析判断要点错误的是()",
+      "options": [
+        {
+          "id": "op_900066c6c620dcc5b_btcf",
+          "text": "<p>长期摄入不足</p>",
+          "textPlain": "长期摄入不足",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dccaa_3yXX",
+          "text": "<p>倦怠无力、皮下瘀斑等表现</p>",
+          "textPlain": "倦怠无力、皮下瘀斑等表现",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dccf5_Ymid",
+          "text": "<p>手足镯</p>",
+          "textPlain": "手足镯",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620dcd49_W8Xm",
+          "text": "<p>维生素C血浆浓度&lt;0.2mg/dl</p>",
+          "textPlain": "维生素C血浆浓度&lt;0.2mg/dl",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620dccf5_Ymid"
+      ],
+      "correctAnswer": "op_900066c6c620dccf5_Ymid",
+      "analysis": "<p>食物/营养史:富含维生素C的食物长期摄入不足，节食或限制食物类别、偏食;食物选择不当和/或不良的膳食行为</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e4c8c_wKWFc7kr0A19",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 18,
+      "stem": "<p>老张今年60岁了，他试图减重并强壮身体，因此每天登山、爬楼、推大车超过2h，为加强运动，不管是夏天或是冬天他都会坚持这些运动。有一天他正在登山时，而突然腿疼，并发心肌梗死而被送往医院。老张的运动方案是否合理()</p>",
+      "stemText": "老张今年60岁了，他试图减重并强壮身体，因此每天登山、爬楼、推大车超过2h，为加强运动，不管是夏天或是冬天他都会坚持这些运动。有一天他正在登山时，而突然腿疼，并发心肌梗死而被送往医院。老张的运动方案是否合理()",
+      "options": [
+        {
+          "id": "op_900066c6c620dce87_AHs9",
+          "text": "<p>不合理，应以剧烈运动为主</p>",
+          "textPlain": "不合理，应以剧烈运动为主",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dcee3_Q1dy",
+          "text": "<p>合理</p>",
+          "textPlain": "合理",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dcf30_BQRg",
+          "text": "<p>不合理，应以有氧运动为主</p>",
+          "textPlain": "不合理，应以有氧运动为主",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620dcf7e_78nJ",
+          "text": "<p>不合理，运动时间应该在2h以上</p>",
+          "textPlain": "不合理，运动时间应该在2h以上",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620dcf30_BQRg"
+      ],
+      "correctAnswer": "op_900066c6c620dcf30_BQRg",
+      "analysis": "<p>不合理。因为中老年人运动应以有氧运动和耐力运动为主，而他以剧烈运动为主;每天运动30~60min比较合适，而他运动时间较长，超过2h;而且在炎热或酷寒气候要避免运动。故选C</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e4c42_vwtAiXTC0A20",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 19,
+      "stem": "<p>老张今年60岁了，他试图减重并强壮身体，因此每天登山、爬楼、推大车超过2h为加强运动，不管是夏天或是冬天他都会坚持这些运动。有一天他正在登山时而突然腿疼，并发心肌梗死而被送往医院。针对普通成人应该遵守的运动指南不包括()</p>",
+      "stemText": "老张今年60岁了，他试图减重并强壮身体，因此每天登山、爬楼、推大车超过2h为加强运动，不管是夏天或是冬天他都会坚持这些运动。有一天他正在登山时而突然腿疼，并发心肌梗死而被送往医院。针对普通成人应该遵守的运动指南不包括()",
+      "options": [
+        {
+          "id": "op_900066c6c620dd08e_K126",
+          "text": "<p>中等强度，自觉感觉有一点累或稍累</p>",
+          "textPlain": "中等强度，自觉感觉有一点累或稍累",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dd0dd_Wcd2",
+          "text": "<p>运动类型以有氧运动和耐力运动为主</p>",
+          "textPlain": "运动类型以有氧运动和耐力运动为主",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dd138_qXDx",
+          "text": "<p>每周运动1~3天</p>",
+          "textPlain": "每周运动1~3天",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620dd190_itE0",
+          "text": "<p>每天累计运动30~60min，或每周150min以上</p>",
+          "textPlain": "每天累计运动30~60min，或每周150min以上",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620dd138_qXDx"
+      ],
+      "correctAnswer": "op_900066c6c620dd138_qXDx",
+      "analysis": "<p>①运动类型:有氧运动和耐力运动为主如走路、骑车、慢跑、游泳、爬山等。②运动强度:中等强度4~7kcal/min，如快走(5.5~6km/h)相当于最大心率的60%~70%。自觉疲劳程度:有一点累、稍累。(运动时间:每天30~60mn，或每周150min以上。每周运动时间可以累计计算，但与次运动时间应在10min以上。④运动频率:每周5~7天，最好每天1次。故选C。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e4bf9_PXk24vsn0A21",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 20,
+      "stem": "<p>王强是名学生，身材适中，喜欢运动，并注意自己的体力活动水平。他记录了一天的活动内容:睡觉470分钟快走155分钟，准备游泳5分钟，游泳前后活动10分钟，循环游泳20分钟，准备上课15分钟，上课学习450分钟，听报告60分钟，洗澡穿衣共计55分钟，吃饭65分钟，准备睡觉15分钟，购物20分钟，站着聊天20分钟，上网40分钟，看电视40分钟。王强希望咨询机构能给出一个评价，24h的活动中高活动强度是()分钟</p>",
+      "stemText": "王强是名学生，身材适中，喜欢运动，并注意自己的体力活动水平。他记录了一天的活动内容:睡觉470分钟快走155分钟，准备游泳5分钟，游泳前后活动10分钟，循环游泳20分钟，准备上课15分钟，上课学习450分钟，听报告60分钟，洗澡穿衣共计55分钟，吃饭65分钟，准备睡觉15分钟，购物20分钟，站着聊天20分钟，上网40分钟，看电视40分钟。王强希望咨询机构能给出一个评价，24h的活动中高活动强度是()分钟",
+      "options": [
+        {
+          "id": "op_900066c6c620dd2b5_PP5Y",
+          "text": "<p>195</p>",
+          "textPlain": "195",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dd305_udnD",
+          "text": "<p>175</p>",
+          "textPlain": "175",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620dd351_aFzR",
+          "text": "<p>215</p>",
+          "textPlain": "215",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dd39e_6YVK",
+          "text": "<p>155</p>",
+          "textPlain": "155",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620dd305_udnD"
+      ],
+      "correctAnswer": "op_900066c6c620dd305_udnD",
+      "analysis": "<p>全天中等强度活动为快走155min，高强度活动为循环游泳20min，中高强度活动时间一共为175min。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e4bb2_bKpe0wQM0A22",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 21,
+      "stem": "<p>王强是名学生，身材适中，喜欢运动，并注意自己的体力活动水平。他记录了一天的活动内容:睡觉470分钟快走155分钟，准备游泳5分钟，游泳前后活动10分钟，循环游泳20分钟，准备上课15分钟，上课学习450分钟，听报告60分钟，洗澡穿衣共计55分钟，吃饭65分钟，准备睡觉15分钟，购物20分钟，站着聊天20分钟，上网40分钟，看电视40分钟。快走每分钟每千克消耗能0.052kcal，游泳每分钟每干克消耗能0.07kcal。王强的进行中高强度活动，其能量消耗为()kcal.</p>",
+      "stemText": "王强是名学生，身材适中，喜欢运动，并注意自己的体力活动水平。他记录了一天的活动内容:睡觉470分钟快走155分钟，准备游泳5分钟，游泳前后活动10分钟，循环游泳20分钟，准备上课15分钟，上课学习450分钟，听报告60分钟，洗澡穿衣共计55分钟，吃饭65分钟，准备睡觉15分钟，购物20分钟，站着聊天20分钟，上网40分钟，看电视40分钟。快走每分钟每千克消耗能0.052kcal，游泳每分钟每干克消耗能0.07kcal。王强的进行中高强度活动，其能量消耗为()kcal.",
+      "options": [
+        {
+          "id": "op_900066c6c620dd4a5_jyeh",
+          "text": "<p>782</p>",
+          "textPlain": "782",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dd4fc_FyRv",
+          "text": "<p>857</p>",
+          "textPlain": "857",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dd55c_OK6b",
+          "text": "<p>0.564</p>",
+          "textPlain": "0.564",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dd5af_PgBr",
+          "text": "<p>662</p>",
+          "textPlain": "662",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620dd5af_PgBr"
+      ],
+      "correctAnswer": "op_900066c6c620dd5af_PgBr",
+      "analysis": "<p>陈强身材适中，可看做能量消耗的平均水平或按照70kg计算。其全天中等强度155min，高强度20min。①走路为每分钟每干克消耗能0.052kcal，因此得0.052kcalx70kgx155min=564kcal。②游泳:20minx0.07 kcalx70kg=98kcal。因此，消耗能量为:564kcal+98kcal=662kcal，大约消耗662kcal。故选D。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e4b6b_CQ3x0fLu0A23",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 22,
+      "stem": "<p>一个25岁女性，身高167cm，体重55kg，膳食问卷调查发现其三日内摄入的食物如下:大米690g，瘦猪肉240g，编鱼100g，面粉210g，鸡蛋60g，豆腐75g西红柿600g，菠菜1200g，色拉油359，豆油30g。经计算三日实际摄入的总能量为4786kcal，蛋白质1979，脂肪111g，碳水化合物770g，钙1128mg，维生素A3227μgRAE，维生素C468mg。计算该女性膳食组成中能量和蛋白质的每日平均摄入量()</p>",
+      "stemText": "一个25岁女性，身高167cm，体重55kg，膳食问卷调查发现其三日内摄入的食物如下:大米690g，瘦猪肉240g，编鱼100g，面粉210g，鸡蛋60g，豆腐75g西红柿600g，菠菜1200g，色拉油359，豆油30g。经计算三日实际摄入的总能量为4786kcal，蛋白质1979，脂肪111g，碳水化合物770g，钙1128mg，维生素A3227μgRAE，维生素C468mg。计算该女性膳食组成中能量和蛋白质的每日平均摄入量()",
+      "options": [
+        {
+          "id": "op_900066c6c620dd6d2_D5b5",
+          "text": "<p>1075kcal，66g</p>",
+          "textPlain": "1075kcal，66g",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dd721_PwCI",
+          "text": "<p>1595kcal，66g</p>",
+          "textPlain": "1595kcal，66g",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620dd76d_usa2",
+          "text": "<p>1595kcal，376g</p>",
+          "textPlain": "1595kcal，376g",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dd7b9_KydG",
+          "text": "<p>1075kcal，376g</p>",
+          "textPlain": "1075kcal，376g",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620dd721_PwCI"
+      ],
+      "correctAnswer": "op_900066c6c620dd721_PwCI",
+      "analysis": "<p>(1)每日能量平均摄入量为:4786:3=1595.3kCal。(2)每日蛋白质平均摄入量为:197:3=65.6g。故选B.</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e4b24_QCg477xF0A24",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 23,
+      "stem": "<p>一个25岁女性，身高167cm，体重55kg，膳食问卷调查发现其三日内摄入的食物如下:大米690g，瘦猪肉240g，编鱼100g，面粉210g，鸡蛋60g，豆腐75g西红柿600g，菠菜1200g，色拉油35g，豆油30g。计算该女性膳食动物性维生素A食物来源和植物性维生素A的食物来源()(100g大米所含的维生素A为0ugRAE，100g瘦猪肉所含的维生素A为22ugRAE100g编鱼所含的维生素A为14UgRAE，100g面粉所含的维生素A为OμgRAE，100g鸡蛋所含的维生素A为97HgRAE，100g豆腐所含的维生素A为Tr，100g西红柿所含的维生素A为31UgRAE，100g波菜所含的维生素A为243ugRAE，100g色拉油所含的维生素A为0μgRAE，100g豆油所含的维生素A为Oug RAE)</p>",
+      "stemText": "一个25岁女性，身高167cm，体重55kg，膳食问卷调查发现其三日内摄入的食物如下:大米690g，瘦猪肉240g，编鱼100g，面粉210g，鸡蛋60g，豆腐75g西红柿600g，菠菜1200g，色拉油35g，豆油30g。计算该女性膳食动物性维生素A食物来源和植物性维生素A的食物来源()(100g大米所含的维生素A为0ugRAE，100g瘦猪肉所含的维生素A为22ugRAE100g编鱼所含的维生素A为14UgRAE，100g面粉所含的维生素A为OμgRAE，100g鸡蛋所含的维生素A为97HgRAE，100g豆腐所含的维生素A为Tr，100g西红柿所含的维生素A为31UgRAE，100g波菜所含的维生素A为243ugRAE，100g色拉油所含的维生素A为0μgRAE，100g豆油所含的维生素A为Oug RAE)",
+      "options": [
+        {
+          "id": "op_900066c6c620dd8c3_5exT",
+          "text": "<p>2.1%，97.9%</p>",
+          "textPlain": "2.1%，97.9%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dd911_JNH2",
+          "text": "<p>.15.2%，84.8%</p>",
+          "textPlain": ".15.2%，84.8%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dd95c_JdmF",
+          "text": "<p>3.9%，96.1%</p>",
+          "textPlain": "3.9%，96.1%",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620dd9a6_sD0R",
+          "text": "<p>96.1%，3.9%</p>",
+          "textPlain": "96.1%，3.9%",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620dd95c_JdmF"
+      ],
+      "correctAnswer": "op_900066c6c620dd95c_JdmF",
+      "analysis": "<p>(1)各种食物中所含维生素A分别为:大米0ugRAE，瘦猪肉240x22%=52.8UgRAE，编鱼100x14%=14ugRAE，面粉0UgRAE，鸡蛋60x97%=58.2ugRAE，豆腐为Tr，西红柿600x31%=186ugRAE，菠菜1200x243%=2916UgRAE，色拉油和豆油所含的维生素A均为0ugRAE。(2)3日摄入的食物中维生素含量为:52.8+14+58.2+186+2916=3227UgRAE。(3)分别计算动物性食物中的维生素A的量和其他植物性食物的量，被总数相除即为来源构成分布。①动物性食物来源:(52.8+14+58.2)-3227x100%=3.9%。(2)植物性食物来源:(186+2916):3227x100%=96.1%。故选C.</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e4adb_TaceO72l0A25",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 24,
+      "stem": "<p>一个25岁女性，身高167cm，体重55kg，轻体力活动，膳食问卷调查发现其三日内摄入的食物如下:大米690g，瘦猪肉240g，编鱼100g，面粉210g，鸡蛋60g，豆腐759，西红柿600g，波菜1200g，色拉油359g，豆油30g。经计算三日实际摄入的总能量为4786kcal，蛋白质197g，脂肪111g，碳水化合物770g，钙1128mg，维生素A3227μgRAE，维生素C468mg。指出其膳食组成存在的不合理之处()</p>",
+      "stemText": "一个25岁女性，身高167cm，体重55kg，轻体力活动，膳食问卷调查发现其三日内摄入的食物如下:大米690g，瘦猪肉240g，编鱼100g，面粉210g，鸡蛋60g，豆腐759，西红柿600g，波菜1200g，色拉油359g，豆油30g。经计算三日实际摄入的总能量为4786kcal，蛋白质197g，脂肪111g，碳水化合物770g，钙1128mg，维生素A3227μgRAE，维生素C468mg。指出其膳食组成存在的不合理之处()",
+      "options": [
+        {
+          "id": "op_900066c6c620ddae1_6XYw",
+          "text": "<p>能量摄入不足</p>",
+          "textPlain": "能量摄入不足",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620ddb35_aQI2",
+          "text": "<p>蛋白质摄入不足</p>",
+          "textPlain": "蛋白质摄入不足",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620ddb81_C1Pq",
+          "text": "<p>维生素A摄入不足</p>",
+          "textPlain": "维生素A摄入不足",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620ddbce_DLP6",
+          "text": "<p>钙摄入不足</p>",
+          "textPlain": "钙摄入不足",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620ddbce_DLP6"
+      ],
+      "correctAnswer": "op_900066c6c620ddbce_DLP6",
+      "analysis": "<p>(1)每日能量和主要营养素平均摄入量:能量4786:3=1595kcal，蛋白质197:3=65.6g，脂肪111:3=379，碳水化台物770:3=257g，钙1128:3=376mg，维生素A3227-3=1076UgRAE维生素C468:3=156mg。(2)《中国居民膳食营养素参考摄入量》中18~49岁女性，能量1700kcal，蛋白质55g，钙800mg，维生素A660ugRAE，维生素C100mg。所以能量1595:1700X100%=93.8%，蛋白质65.6:55X100%=119%，钙376:800X100%=47%，维生素A1070:000&gt;&lt;10070-10370，维生素C156:100X100%=156%。故该女子膳食中钙摄入不足。故选D。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e4a94_2RLoNUOb0A26",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 25,
+      "stem": "<p>一名60多岁的老人(男性)因腰背部和下肢疼痛，尤其在活动时加剧，在上楼梯或从座位上站起来时吃力，病情严重时走路困难。根据症状分析该老人可能缺乏的营养素是()</p>",
+      "stemText": "一名60多岁的老人(男性)因腰背部和下肢疼痛，尤其在活动时加剧，在上楼梯或从座位上站起来时吃力，病情严重时走路困难。根据症状分析该老人可能缺乏的营养素是()",
+      "options": [
+        {
+          "id": "op_900066c6c620ddceb_kHdd",
+          "text": "<p>钙</p>",
+          "textPlain": "钙",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620ddd3b_JeNY",
+          "text": "<p>维生素D</p>",
+          "textPlain": "维生素D",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620ddd86_x5CL",
+          "text": "<p>镁</p>",
+          "textPlain": "镁",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dddd3_cC3h",
+          "text": "<p>维生素K2</p>",
+          "textPlain": "维生素K2",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620ddd3b_JeNY"
+      ],
+      "correctAnswer": "op_900066c6c620ddd3b_JeNY",
+      "analysis": "<p>根据以上症状分析该老人患有骨软化病，为维生素D缺乏。骨软化病的判断要点包括:(1)个人史:吸收不良;其他代谢疾病或消化疾病:服用影响维生素D和钙吸收的药物或食物;骨质疏松、骨折次数;日光照射不足;生育次数多。(2)人体测量:身高是否有改变。(3)临床表现:手足疼李症(抽搐、惊厥)、肌无力。(4)食物/营养史:长期富含维生素D或钙的食物摄入不足;食物选择不当和/或不良的膳食行为。(5)实验至及基他检查:①低皿钙、低皿磷、维生索 D:25-(OH)D3&lt;20mmol/L;②血清碱性磷酸酶活性升高;③X射线检查改变。故选 B</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e4a49_YK9D96Ju0A27",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 26,
+      "stem": "<p>一名60多岁的老人(男性)因腰背部和下肢疼痛，尤其在活动时加剧，在上楼梯或从座位上站起来时吃力，病情严重时走路困难，医生诊断为骨软化病，诊断依据错误的是()</p>",
+      "stemText": "一名60多岁的老人(男性)因腰背部和下肢疼痛，尤其在活动时加剧，在上楼梯或从座位上站起来时吃力，病情严重时走路困难，医生诊断为骨软化病，诊断依据错误的是()",
+      "options": [
+        {
+          "id": "op_900066c6c620ddf14_bAxD",
+          "text": "<p>25-(OH)D3&lt;20mmol/L</p>",
+          "textPlain": "25-(OH)D3&lt;20mmol/L",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620ddf73_hbxm",
+          "text": "<p>日光照射不足</p>",
+          "textPlain": "日光照射不足",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620ddfc9_Zohn",
+          "text": "<p>骨压痛、肌无力、骨质疏松</p>",
+          "textPlain": "骨压痛、肌无力、骨质疏松",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620de01e_NZWG",
+          "text": "<p>阴囊炎</p>",
+          "textPlain": "阴囊炎",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620de01e_NZWG"
+      ],
+      "correctAnswer": "op_900066c6c620de01e_NZWG",
+      "analysis": "<p>根据骨软化病的判断要点来诊断其为维生素D缺乏。骨软化病的判断要点包括:(1)个人史:吸收不良;其他代谢疾病或消化疾病;服用影响维生素D和钙吸收的药物或食物;骨质疏松、骨折次数;日光照射不足生育次数多。(2)人体测量:身高是否有改变。(3)临床表现:手足痉挛症(抽搐、惊厥)、肌无力。(4)食物/营养史长期富含维生素D或钙的食物摄入不足;食物选择不当和/或不良的膳食行为。(5)实验至及基他检查:①低业钙、低皿磷、维生系 D:25-(OH)D3&lt;20mmol/L;②奥</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e49f1_pfN4T2nI0A28",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 27,
+      "stem": "<p>2015年4月12日，某地三个多镇所辖的5所小学和5所幼儿园的1176名学生中，有473人在课间饮用了由某牛奶公司生产的批号为20150412的消毒牛奶或橘味牛奶(以下称牛奶饮料)，于当天先后有88人发病。发病学生中年龄最小的4岁，最大的11岁。最短潜伏期2h，最长11.5h，潜伏期中位数为3.5h。各小学、幼儿园停止学生饮用上述牛奶饮料后，发病很快停止，无发病余波。中毒患者以恶心、呕吐为主要症状，呕吐一般为3~4次，最多达数十次，部分病人有腹痛，仅2人有轻腹泻，不发烧或有低热，经对症治疗后，病情迅速得到好转;所有病人于2天内痊愈，无死亡病例。试判断最可能是()食物中毒</p>",
+      "stemText": "2015年4月12日，某地三个多镇所辖的5所小学和5所幼儿园的1176名学生中，有473人在课间饮用了由某牛奶公司生产的批号为20150412的消毒牛奶或橘味牛奶(以下称牛奶饮料)，于当天先后有88人发病。发病学生中年龄最小的4岁，最大的11岁。最短潜伏期2h，最长11.5h，潜伏期中位数为3.5h。各小学、幼儿园停止学生饮用上述牛奶饮料后，发病很快停止，无发病余波。中毒患者以恶心、呕吐为主要症状，呕吐一般为3~4次，最多达数十次，部分病人有腹痛，仅2人有轻腹泻，不发烧或有低热，经对症治疗后，病情迅速得到好转;所有病人于2天内痊愈，无死亡病例。试判断最可能是()食物中毒",
+      "options": [
+        {
+          "id": "op_900066c6c620de1a4_fNkH",
+          "text": "<p>葡萄球菌肠毒素食物中毒</p>",
+          "textPlain": "葡萄球菌肠毒素食物中毒",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620de1fa_6fFn",
+          "text": "<p>肉毒梭菌毒素食物中毒</p>",
+          "textPlain": "肉毒梭菌毒素食物中毒",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620de254_En0j",
+          "text": "<p>副溶血弧菌食物中毒</p>",
+          "textPlain": "副溶血弧菌食物中毒",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620de2ab_C0xV",
+          "text": "<p>沙门氏菌食物中毒</p>",
+          "textPlain": "沙门氏菌食物中毒",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620de1a4_fNkH"
+      ],
+      "correctAnswer": "op_900066c6c620de1a4_fNkH",
+      "analysis": "<p>.根据发病特点和中毒表现，试判断为葡萄球菌肠毒素食物中毒。肉毒梭菌毒素食物中毒的中毒食品主要为家庭自制的发酵豆、谷类制品，其次为肉类和罐头食品。副溶血弧菌食物中毒的中毒食品主要是海产品，其次为咸菜、熟肉类、离肉、蛋类等。沙门氏菌食物中毒中毒食品以动物性食品为多见，主要是肉类，也可有鱼、离、奶、蛋类食品引起。故选A。清碱性磷酸酶活性升高:③X射线检查改变</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e49ab_dfFxoal20A29",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 28,
+      "stem": "<p>案例描述:2015年4月12日，某地三个多镇所辖的5所小学和5所幼儿园的1176名学生中，有473人在课间饮用了由某牛奶公司生产的批号为20150412的消毒牛奶或橘味牛奶(以下称牛奶饮料)，于当天先后有88人发病。发病学生中年龄最小的4岁，最大的11岁。最短港伏期2h，最长11.5h，潜伏期中位数为3.5h。各小学、幼儿园停止学生饮用上述牛奶饮料后，发病很快停止，无发病余波。中毒患者以恶心、呕吐为主要症状，呕吐一般为3~4次，最多达数十次，部分病人有腹痛，仅2人有轻度腹泻，不发烧或有低热，经对症治疗后，病情迅速得到好转;所有病人于2天内痊愈，无死亡病例。试判断最可能是葡萄球菌肠毒素食物中毒，判断的依据，错误的是()</p>",
+      "stemText": "案例描述:2015年4月12日，某地三个多镇所辖的5所小学和5所幼儿园的1176名学生中，有473人在课间饮用了由某牛奶公司生产的批号为20150412的消毒牛奶或橘味牛奶(以下称牛奶饮料)，于当天先后有88人发病。发病学生中年龄最小的4岁，最大的11岁。最短港伏期2h，最长11.5h，潜伏期中位数为3.5h。各小学、幼儿园停止学生饮用上述牛奶饮料后，发病很快停止，无发病余波。中毒患者以恶心、呕吐为主要症状，呕吐一般为3~4次，最多达数十次，部分病人有腹痛，仅2人有轻度腹泻，不发烧或有低热，经对症治疗后，病情迅速得到好转;所有病人于2天内痊愈，无死亡病例。试判断最可能是葡萄球菌肠毒素食物中毒，判断的依据，错误的是()",
+      "options": [
+        {
+          "id": "op_900066c6c620de433_ih9d",
+          "text": "<p>有传染性</p>",
+          "textPlain": "有传染性",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620de489_2dnD",
+          "text": "<p>潜伏期短</p>",
+          "textPlain": "潜伏期短",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620de4d6_pmXN",
+          "text": "<p>腹泻较轻</p>",
+          "textPlain": "腹泻较轻",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620de521_stHR",
+          "text": "<p>一般不发烧</p>",
+          "textPlain": "一般不发烧",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620de433_ih9d"
+      ],
+      "correctAnswer": "op_900066c6c620de433_ih9d",
+      "analysis": "<p>中毒食品主要为乳类及其制品、蛋及蛋制品、各类熟肉制品;中毒表现为潜伏期短、吐比泻重、般不发烧。故选A</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e4965_NNA3Oveh0A30",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 29,
+      "stem": "<p>案例描述:2015年4月12日，某地三个乡镇所辖的5所小学和5所幼儿园的1176名学生中，有473人在课间饮用了由某牛奶公司生产的批号为20150412的消毒牛奶或橘味牛奶(以下称牛奶饮料)，于当天先后有88人发病发病学生中年龄最小的4岁，最大的11岁。最短港伏期2h，最长11.5h，潜伏期中位数为3.5h。各小学、幼儿园停止学生饮用上述牛奶饮料后，发病很快停止，无发病余波。中毒患者以恶心、呕吐为主要症状，呕吐一般为3~4次，最多达数十次，部分病人有腹痛，仅2人有轻度腹泻，不发烧或有低热，经对症治疗后，病情迅速得到好转:所有病人于2天内痊愈，无死亡病例。试判断最可能是葡萄球菌肠毒素食物中毒，这种病原物质进入牛奶的途径，不可能有的途径是()</p>",
+      "stemText": "案例描述:2015年4月12日，某地三个乡镇所辖的5所小学和5所幼儿园的1176名学生中，有473人在课间饮用了由某牛奶公司生产的批号为20150412的消毒牛奶或橘味牛奶(以下称牛奶饮料)，于当天先后有88人发病发病学生中年龄最小的4岁，最大的11岁。最短港伏期2h，最长11.5h，潜伏期中位数为3.5h。各小学、幼儿园停止学生饮用上述牛奶饮料后，发病很快停止，无发病余波。中毒患者以恶心、呕吐为主要症状，呕吐一般为3~4次，最多达数十次，部分病人有腹痛，仅2人有轻度腹泻，不发烧或有低热，经对症治疗后，病情迅速得到好转:所有病人于2天内痊愈，无死亡病例。试判断最可能是葡萄球菌肠毒素食物中毒，这种病原物质进入牛奶的途径，不可能有的途径是()",
+      "options": [
+        {
+          "id": "op_900066c6c620de643_ABEd",
+          "text": "<p>挤奶前的感染</p>",
+          "textPlain": "挤奶前的感染",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620de692_qL2k",
+          "text": "<p>奶牛乳房表面带菌</p>",
+          "textPlain": "奶牛乳房表面带菌",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620de6de_niLZ",
+          "text": "<p>空气带菌</p>",
+          "textPlain": "空气带菌",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620de72a_pefw",
+          "text": "<p>患有炭疽杆菌病</p>",
+          "textPlain": "患有炭疽杆菌病",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620de72a_pefw"
+      ],
+      "correctAnswer": "op_900066c6c620de72a_pefw",
+      "analysis": "<p>病原进入牛奶的途径包括:(1)挤奶前的感染:主要是动物本身的致病菌通过乳腺进入奶中。(2)挤奶后的污染:包括挤奶时和奶挤出后至食用前的各个环节里可能受到的污染。致病菌主要来源于带菌的手、挤奶用具、容器、空气和水，以及畜体表面。故选D，</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e491d_1QkvEo3E0A31",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 30,
+      "stem": "<p>案例描述:2015年4月12日，某地三个多镇所辖的5所小学和5所幼儿园的1176名学生中，有473人在课间饮用了由某牛奶公司生产的批号为20150412的消毒牛奶或橘味牛奶(以下称牛奶饮料)，于当天先后有88人发病,发病学生中年龄最小的4岁，最大的11岁。最短潜伏期2h，最长11.5h，潜伏期中位数为3.5h。各小学、幼儿园停止学生饮用上述牛奶饮料后，发病很快停上，无发病余波。中毒患者以恶心、呕吐为主要症状，呕吐一般为3~4次，最多达数十次，部分病人有腹痛，仅2人有轻度腹泻，不发烧或有低热，经对症治疗后，病情迅速得到好转;所有病人于2天内痊愈，无死亡病例。试判断最可能是葡萄球菌肠毒素食物中毒，防止该类病原污染食品的措施不包括()</p>",
+      "stemText": "案例描述:2015年4月12日，某地三个多镇所辖的5所小学和5所幼儿园的1176名学生中，有473人在课间饮用了由某牛奶公司生产的批号为20150412的消毒牛奶或橘味牛奶(以下称牛奶饮料)，于当天先后有88人发病,发病学生中年龄最小的4岁，最大的11岁。最短潜伏期2h，最长11.5h，潜伏期中位数为3.5h。各小学、幼儿园停止学生饮用上述牛奶饮料后，发病很快停上，无发病余波。中毒患者以恶心、呕吐为主要症状，呕吐一般为3~4次，最多达数十次，部分病人有腹痛，仅2人有轻度腹泻，不发烧或有低热，经对症治疗后，病情迅速得到好转;所有病人于2天内痊愈，无死亡病例。试判断最可能是葡萄球菌肠毒素食物中毒，防止该类病原污染食品的措施不包括()",
+      "options": [
+        {
+          "id": "op_900066c6c620de844_qvBd",
+          "text": "<p>切断传播途径</p>",
+          "textPlain": "切断传播途径",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620de8a5_xDAD",
+          "text": "<p>防止金黄色葡萄球菌污染食品</p>",
+          "textPlain": "防止金黄色葡萄球菌污染食品",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620de8f2_2PRt",
+          "text": "<p>食用前彻底加热</p>",
+          "textPlain": "食用前彻底加热",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620de940_2cKM",
+          "text": "<p>防止金黄色葡萄球菌肠毒素的生成</p>",
+          "textPlain": "防止金黄色葡萄球菌肠毒素的生成",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620de844_qvBd"
+      ],
+      "correctAnswer": "op_900066c6c620de844_qvBd",
+      "analysis": "<p>防止措施:第一，防止金黄色葡萄球菌污染食品;第二，防止金黄色葡萄球菌肠毒素的生成。在低温、通风良好条件下储存食物不仅防止葡萄球菌生长繁殖，是防止毒素形成的重要条件，在食用前还应彻底加热。故选A。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e48d7_J9Q01P5Y0A32",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 31,
+      "stem": "<p>某糖尿病患者其一份早餐如下:-杯牛奶200mL、一根油条30g、一个花卷50g。牛奶、油条和花卷的GI值分别为:27.6、74.9、88.1。100g牛奶含碳水化合物3.49。100g油条含碳水化合物51.0g，膳食纤维0.99。100g花卷含碳水化合物45.6g，膳食纤维1.59。牛奶、油条和花卷提供的碳水化合物质量百分比，正确的是()</p>",
+      "stemText": "某糖尿病患者其一份早餐如下:-杯牛奶200mL、一根油条30g、一个花卷50g。牛奶、油条和花卷的GI值分别为:27.6、74.9、88.1。100g牛奶含碳水化合物3.49。100g油条含碳水化合物51.0g，膳食纤维0.99。100g花卷含碳水化合物45.6g，膳食纤维1.59。牛奶、油条和花卷提供的碳水化合物质量百分比，正确的是()",
+      "options": [
+        {
+          "id": "op_900066c6c620dea7d_BNl5",
+          "text": "<p>牛奶18.50%</p>",
+          "textPlain": "牛奶18.50%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620deadb_sXPF",
+          "text": "<p>油条34.25%</p>",
+          "textPlain": "油条34.25%",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620deb31_ryVy",
+          "text": "<p>花卷55.25%</p>",
+          "textPlain": "花卷55.25%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620deb8d_bJPm",
+          "text": "<p>无法计算</p>",
+          "textPlain": "无法计算",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620deadb_sXPF"
+      ],
+      "correctAnswer": "op_900066c6c620deadb_sXPF",
+      "analysis": "<p>(1)根据题干中每种食物的碳水化合物和膳食纤维含量，计算可利用碳水化合物含量。牛奶3.4g;油条(g)=51.0-0.9=50.1g;花卷(g)=45.6-1.5=44.19。(2)计算混合膳食提供的碳水化合物量=食物重量x可利用碳水化合物含量。牛奶:200x3.4+-100=6.8g。牛奶:200x3.4-100=6.8g油条:30/100*51=15.3g花卷50x44.1:100=22.05g.(3)混合膳食提供的碳水化合物总量=6.8+15.03+22.05=43.88g.(4)各食物提供的碳水化合物质量百分比为:牛奶:6.8+43.88x100%=15.50%。油条:15.03+43.88x100%=34.25%。花卷:22.05+43.88x100%=50.25%。故选B</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e4890_v8Q9jQQm0A33",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 32,
+      "stem": "<p>某糖尿病患者其一份早餐如下:-杯牛奶200mL、一根油条30g、一个花卷50g。牛奶、油条和花卷的GI值分别为:27.6、74.9、88.1。100g牛奶含碳水化合物3.4g。100g油条含碳水化合物51.0g，膳食纤维0.9g.100g花卷含碳水化合物45.6g，膳食纤维1.59。该混合膳食提供的碳水化合物总量为43.88g牛奶、油条和花卷提供的碳水化合物质量百分比分别为15.50%、34.25%、50.25%。那么该混合膳食的GL是()</p>",
+      "stemText": "某糖尿病患者其一份早餐如下:-杯牛奶200mL、一根油条30g、一个花卷50g。牛奶、油条和花卷的GI值分别为:27.6、74.9、88.1。100g牛奶含碳水化合物3.4g。100g油条含碳水化合物51.0g，膳食纤维0.9g.100g花卷含碳水化合物45.6g，膳食纤维1.59。该混合膳食提供的碳水化合物总量为43.88g牛奶、油条和花卷提供的碳水化合物质量百分比分别为15.50%、34.25%、50.25%。那么该混合膳食的GL是()",
+      "options": [
+        {
+          "id": "op_900066c6c620dece1_QDvj",
+          "text": "<p>32.6</p>",
+          "textPlain": "32.6",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620ded32_rN3V",
+          "text": "<p>44.3</p>",
+          "textPlain": "44.3",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620ded7e_0M3W",
+          "text": "<p>23.6</p>",
+          "textPlain": "23.6",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dedc8_ONji",
+          "text": "<p>74.3</p>",
+          "textPlain": "74.3",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620dece1_QDvj"
+      ],
+      "correctAnswer": "op_900066c6c620dece1_QDvj",
+      "analysis": "<p>(1)计算每种食物的GI值对一餐总G|值的贡献。牛奶:15.50%x27.6=4.3，油条:34.25%x74.9=25.7.花卷:50.25%x88.1=44.3，(2)总GI值=4.3+25.7+44.3=74.3，(3)计算GL值=74.3x43.88:100=32.60，故选A</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e4849_lZg2j3PA0A34",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 33,
+      "stem": "<p>某糖尿病患者其一份早餐如下:-杯牛奶200mL、一根油条30g、一个花卷50g。经计算该混合膳食 Gl为74.3，GL为32，评价该膳食为()</p>",
+      "stemText": "某糖尿病患者其一份早餐如下:-杯牛奶200mL、一根油条30g、一个花卷50g。经计算该混合膳食 Gl为74.3，GL为32，评价该膳食为()",
+      "options": [
+        {
+          "id": "op_900066c6c620deedd_xSMw",
+          "text": "<p>低GL膳食</p>",
+          "textPlain": "低GL膳食",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620def2c_4nIV",
+          "text": "<p>中GL膳食</p>",
+          "textPlain": "中GL膳食",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620def7c_i8Kj",
+          "text": "<p>高GL膳食</p>",
+          "textPlain": "高GL膳食",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620defdd_puvp",
+          "text": "<p>无法评价</p>",
+          "textPlain": "无法评价",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620def7c_i8Kj"
+      ],
+      "correctAnswer": "op_900066c6c620def7c_i8Kj",
+      "analysis": "<p>.该膳食GI值为74.3，高于70，属于高G!食物;GL值=32，属高GL食物，说明此膳食糖尿病人食用量过多。故选C。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e4802_VQyKajkS0A35",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 34,
+      "stem": "<p>某学校医务室在日常工作中发现该校学生缺铁性贫血患病率较高，拟在全校开展盘血干预，以改善学生的营养健康状况。你作为营养师需要给这个学校学生进行一次讲座，下列可以不作为本次讲座重点的是()</p>",
+      "stemText": "某学校医务室在日常工作中发现该校学生缺铁性贫血患病率较高，拟在全校开展盘血干预，以改善学生的营养健康状况。你作为营养师需要给这个学校学生进行一次讲座，下列可以不作为本次讲座重点的是()",
+      "options": [
+        {
+          "id": "op_900066c6c620df116_r6Et",
+          "text": "<p>铁缺乏对健康的危害</p>",
+          "textPlain": "铁缺乏对健康的危害",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620df166_gxNw",
+          "text": "<p>合理选择零食、足量饮水</p>",
+          "textPlain": "合理选择零食、足量饮水",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620df1b3_P7Gm",
+          "text": "<p>规律进餐、不挑食偏食</p>",
+          "textPlain": "规律进餐、不挑食偏食",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620df1ff_4t4K",
+          "text": "<p>合理膳食的重要性，如何做到合理膳食</p>",
+          "textPlain": "合理膳食的重要性，如何做到合理膳食",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620df166_gxNw"
+      ],
+      "correctAnswer": "op_900066c6c620df166_gxNw",
+      "analysis": "<p>膳食教育是有意义的干预手段，通过讲座向学生传播《中国居民平衡膳食指南》、膳食与缺铁性贫血的关系，缺铁性贫血的危害和防止的意义，缺铁性贫血的危险因素等知识，纠正偏食挑食等不良习惯。故选B。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e47bc_qq9MbgrV0A36",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 35,
+      "stem": "<p>某学校医务室在日常工作中发现该校学生缺铁性贫血患病率较高，拟在全校开展盘血干预，以改善学生的营养健康状况。对此学校的学生进行的干预方案的远期目标为()</p>",
+      "stemText": "某学校医务室在日常工作中发现该校学生缺铁性贫血患病率较高，拟在全校开展盘血干预，以改善学生的营养健康状况。对此学校的学生进行的干预方案的远期目标为()",
+      "options": [
+        {
+          "id": "op_900066c6c620df309_HjeS",
+          "text": "<p>提高学生含铁丰富的动物性食物的摄入量</p>",
+          "textPlain": "提高学生含铁丰富的动物性食物的摄入量",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620df359_wLzf",
+          "text": "<p>提高缺铁性贫血学生的就诊率</p>",
+          "textPlain": "提高缺铁性贫血学生的就诊率",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620df3a6_7flT",
+          "text": "<p>提高学生家长营养知识的知晓率</p>",
+          "textPlain": "提高学生家长营养知识的知晓率",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620df3f1_k3gj",
+          "text": "<p>降低学生缺铁性盆血患病率</p>",
+          "textPlain": "降低学生缺铁性盆血患病率",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620df3f1_k3gj"
+      ],
+      "correctAnswer": "op_900066c6c620df3f1_k3gj",
+      "analysis": "<p>(1)项目目标分为总目标和分目标。总目标是总的长期目标。分目标是通过一定时间干预能达到的可测的目标，目标应包括5个W(When，whereWho，what，How much)，即何时、何地、对谁达到什么变化、变化多少。(2)ABC均为分目标，D为远期目标。故选D</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e4775_vIfvPdJl0A37",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 36,
+      "stem": "<p>请景描述:某街道有7个居委会，41767人，其中女性23878人，男性17889人。现将各居委会60岁以上老年人患缺铁性贫血的情况统计和整理如下:A居委会，年平均人数6367人，缺铁性血发病人数658人，缺铁性盘血患病人数2433人。B居委会，年平均人数10455人，缺铁性贫血发病人数890人，缺铁性贫血患病人3033人。C居委会，年平均人数4778人，缺铁性盘血发病人数237人，缺铁性血患病人数1650人。D居委会，年平均人数4111人，缺铁性贫血发病人数213人，缺铁性盘血患病人数1503人。E居委会，年平均人数5391人，缺铁性盘血发病人数245人，缺铁性盘血患病人数1282人。F居委会，年平均人数6394人，缺铁性盘血发病人数546人，缺铁性盘血患病人数1853人。G居委会，年平均人数4271人，缺铁性盆血发病人数198人，缺铁性盘血患病人数1130人。请分析哪三个居委会发病人数最高()</p>",
+      "stemText": "请景描述:某街道有7个居委会，41767人，其中女性23878人，男性17889人。现将各居委会60岁以上老年人患缺铁性贫血的情况统计和整理如下:A居委会，年平均人数6367人，缺铁性血发病人数658人，缺铁性盘血患病人数2433人。B居委会，年平均人数10455人，缺铁性贫血发病人数890人，缺铁性贫血患病人3033人。C居委会，年平均人数4778人，缺铁性盘血发病人数237人，缺铁性血患病人数1650人。D居委会，年平均人数4111人，缺铁性贫血发病人数213人，缺铁性盘血患病人数1503人。E居委会，年平均人数5391人，缺铁性盘血发病人数245人，缺铁性盘血患病人数1282人。F居委会，年平均人数6394人，缺铁性盘血发病人数546人，缺铁性盘血患病人数1853人。G居委会，年平均人数4271人，缺铁性盆血发病人数198人，缺铁性盘血患病人数1130人。请分析哪三个居委会发病人数最高()",
+      "options": [
+        {
+          "id": "op_900066c6c620df513_Zeng",
+          "text": "<p>A，B，F</p>",
+          "textPlain": "A，B，F",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620df561_aEre",
+          "text": "<p>B，F，G</p>",
+          "textPlain": "B，F，G",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620df5ab_mkH3",
+          "text": "<p>C，D，G</p>",
+          "textPlain": "C，D，G",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620df5f5_8hnv",
+          "text": "<p>A，F，G</p>",
+          "textPlain": "A，F，G",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620df513_Zeng"
+      ],
+      "correctAnswer": "op_900066c6c620df513_Zeng",
+      "analysis": "<p>(1)A居委会，658+6367x100%=10.3%。B居委会890÷10455x100%=8.5%。C居委会237:4778x100%=5.0%。D居委会213:4111x100%=5.2%。E居委会245:5391x100%=45%、F居委会546:6394x100%=8.5%，G居委会98:4271x100%=4.5%。故A、B、F居委会缺铁性盘血发病人数最多，发病率最多。故选 A。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e472e_ehhUNwVA0A38",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 37,
+      "stem": "<p>情景描述:某街道有7个居委会，60岁以上老年人共41767人，其中女性23878人，男性17889人。现将各居委会60岁以上老年人惠缺铁性贫血的情况统计和整理如下:A居委会，年平均人数6367人，缺铁性贫血发病人数658人，缺铁性盘血患病人数2433人。B居委会，年平均人数10455人，缺铁性盘血发病人数890人，缺铁性贫血患病人3033人。C居委会，年平均人数4778人，缺铁性盘血发病人数237人，缺铁性血患病人数1650人。D居委会，年平均人数4111人，缺铁性台血发病人数213人，缺铁性盘血患病人数1503人。E居委会，年平均人数5391人，缺铁性盘血发病人数245人，缺铁性盘血患病人数1282人。F居委会，年平均人数6394人，缺铁性盘血发病人数546人，缺铁性血患病人数1853人。G居委会，年平均人数4271人，缺铁性盘血发病人数198人，缺铁性血患病人数1130人。经计算A、B、F三个居委会发病人数最高，估计可能原因不包括()</p>",
+      "stemText": "情景描述:某街道有7个居委会，60岁以上老年人共41767人，其中女性23878人，男性17889人。现将各居委会60岁以上老年人惠缺铁性贫血的情况统计和整理如下:A居委会，年平均人数6367人，缺铁性贫血发病人数658人，缺铁性盘血患病人数2433人。B居委会，年平均人数10455人，缺铁性盘血发病人数890人，缺铁性贫血患病人3033人。C居委会，年平均人数4778人，缺铁性盘血发病人数237人，缺铁性血患病人数1650人。D居委会，年平均人数4111人，缺铁性台血发病人数213人，缺铁性盘血患病人数1503人。E居委会，年平均人数5391人，缺铁性盘血发病人数245人，缺铁性盘血患病人数1282人。F居委会，年平均人数6394人，缺铁性盘血发病人数546人，缺铁性血患病人数1853人。G居委会，年平均人数4271人，缺铁性盘血发病人数198人，缺铁性血患病人数1130人。经计算A、B、F三个居委会发病人数最高，估计可能原因不包括()",
+      "options": [
+        {
+          "id": "op_900066c6c620df72f_1sSJ",
+          "text": "<p>利用率低</p>",
+          "textPlain": "利用率低",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620df783_4OYc",
+          "text": "<p>动物性食品摄入低</p>",
+          "textPlain": "动物性食品摄入低",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620df7ea_Cg20",
+          "text": "<p>铁摄入量低</p>",
+          "textPlain": "铁摄入量低",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620df83a_rRam",
+          "text": "<p>消耗少</p>",
+          "textPlain": "消耗少",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620df83a_rRam"
+      ],
+      "correctAnswer": "op_900066c6c620df83a_rRam",
+      "analysis": "<p>估计原因可能有铁摄入量低、利用率低、动物性食品摄入低，慢性病发病率高、消耗多。故选D.</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e46e8_GqkKhmxt0A39",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 38,
+      "stem": "<p>情景描述:某街道有7个居委会,60岁以上老年人共41767人，其中女性23878人，男性17889人。现将各居委会60岁以上老年人惠缺铁性贫血的情况统计和整理如下:A居委会，年平均人数6367人，缺铁性贫血发病人数658人，缺铁性盘血患病人数2433人。B居委会，年平均人数10455人，缺铁性贫血发病人数890人，缺铁性盆血患病人3033人。C居委会，年平均人数4778人，缺铁性盘血发病人数237人，缺铁性血患病人数1650人。D居委会，年平均人数4111人，缺铁性贫血发病人数213人，缺铁性盘血患病人数1503人，E居委会，年平均人数5391人，缺铁性盘血发病人数245人，缺铁性盘血患病人数1282人。F居委会，年平均人数6394人，缺铁性盘血发病人数546人，缺铁性贫血患病人数1853人。G居委会，年平均人数4271人，缺铁性盘血发病人数198人，缺铁性盘血患病人数1130人。以A、B两居委会为例，若3个月内降低其缺铁性贫血发病率为20%，最经济和覆盖面广的干预措施不包括()，为什么</p>",
+      "stemText": "情景描述:某街道有7个居委会,60岁以上老年人共41767人，其中女性23878人，男性17889人。现将各居委会60岁以上老年人惠缺铁性贫血的情况统计和整理如下:A居委会，年平均人数6367人，缺铁性贫血发病人数658人，缺铁性盘血患病人数2433人。B居委会，年平均人数10455人，缺铁性贫血发病人数890人，缺铁性盆血患病人3033人。C居委会，年平均人数4778人，缺铁性盘血发病人数237人，缺铁性血患病人数1650人。D居委会，年平均人数4111人，缺铁性贫血发病人数213人，缺铁性盘血患病人数1503人，E居委会，年平均人数5391人，缺铁性盘血发病人数245人，缺铁性盘血患病人数1282人。F居委会，年平均人数6394人，缺铁性盘血发病人数546人，缺铁性贫血患病人数1853人。G居委会，年平均人数4271人，缺铁性盘血发病人数198人，缺铁性盘血患病人数1130人。以A、B两居委会为例，若3个月内降低其缺铁性贫血发病率为20%，最经济和覆盖面广的干预措施不包括()，为什么",
+      "options": [
+        {
+          "id": "op_900066c6c620df983_rWGx",
+          "text": "<p>食用强化食品，覆盖率高</p>",
+          "textPlain": "食用强化食品，覆盖率高",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620df9e0_7GR1",
+          "text": "<p>保健食品，性价比高</p>",
+          "textPlain": "保健食品，性价比高",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620dfa35_B7xW",
+          "text": "<p>食用强化食品，可行性好</p>",
+          "textPlain": "食用强化食品，可行性好",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dfa82_7ZNr",
+          "text": "<p>食用强化食品，成本效益好</p>",
+          "textPlain": "食用强化食品，成本效益好",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620df9e0_7GR1"
+      ],
+      "correctAnswer": "op_900066c6c620df9e0_7GR1",
+      "analysis": "<p>三个月内最经济有效的方法是食用强化食品，因为强化食品覆盖率高，接受性好，可行性、成本效益、干预的可持续性好等。故选B。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e46a2_2p5TMrh70A40",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 39,
+      "stem": "<p>一位年龄近70岁的老奶奶，领着一名5岁的男孩到营养咨询门诊，说她孙子不好好吃饭，近期体弱多病、体重未增长，并询问营养师解决的办法。营养师首先询问膳食情况、检查了孩子的身高体重;了解到孩子身高在正常范围之内、但体重在标准数值3SD以下、膳食有营养不平衡问题。根据案例情况，估计该男孩可能缺乏的营养素()</p>",
+      "stemText": "一位年龄近70岁的老奶奶，领着一名5岁的男孩到营养咨询门诊，说她孙子不好好吃饭，近期体弱多病、体重未增长，并询问营养师解决的办法。营养师首先询问膳食情况、检查了孩子的身高体重;了解到孩子身高在正常范围之内、但体重在标准数值3SD以下、膳食有营养不平衡问题。根据案例情况，估计该男孩可能缺乏的营养素()",
+      "options": [
+        {
+          "id": "op_900066c6c620dfba2_Z0eB",
+          "text": "<p>能量</p>",
+          "textPlain": "能量",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dfbf5_nmEx",
+          "text": "<p>蛋白质+碘</p>",
+          "textPlain": "蛋白质+碘",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dfc43_zkrH",
+          "text": "<p>脂肪+维生素E</p>",
+          "textPlain": "脂肪+维生素E",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dfc8e_MnGH",
+          "text": "<p>碳水化合物</p>",
+          "textPlain": "碳水化合物",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dfcd9_4Oow",
+          "text": "<p>能量和蛋白质</p>",
+          "textPlain": "能量和蛋白质",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620dfcd9_4Oow"
+      ],
+      "correctAnswer": "op_900066c6c620dfcd9_4Oow",
+      "analysis": "<p>孩子身高在正常范围之内、但体重在标准数值3SD以下，说明存在中度体重不足，属于消瘦型。并且不好好吃饭造成摄入不足，近期体弱多病。故选E。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e465b_jMkjJf4h0A41",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 40,
+      "stem": "<p>一位年龄近70岁的老奶奶，领着一名5岁的男孩到营养咨询门诊，说她孙子不好好吃饭，近期体弱多病、体重未增长，并询问营养师解决的办法。营养师首先询问膳食情况、检查了孩子的身高体重:了解到孩子身高在正常范围之内、但体重在标准数值3SD以下、膳食有营养不平衡问题。确定该男孩一天应该摄入的能量为()MJ</p>",
+      "stemText": "一位年龄近70岁的老奶奶，领着一名5岁的男孩到营养咨询门诊，说她孙子不好好吃饭，近期体弱多病、体重未增长，并询问营养师解决的办法。营养师首先询问膳食情况、检查了孩子的身高体重:了解到孩子身高在正常范围之内、但体重在标准数值3SD以下、膳食有营养不平衡问题。确定该男孩一天应该摄入的能量为()MJ",
+      "options": [
+        {
+          "id": "op_900066c6c620dfe06_dSeN",
+          "text": "<p>5.86</p>",
+          "textPlain": "5.86",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620dfe55_E1oE",
+          "text": "<p>6.5</p>",
+          "textPlain": "6.5",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dfea8_XXhu",
+          "text": "<p>7.1</p>",
+          "textPlain": "7.1",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dff03_7gkw",
+          "text": "<p>6.06</p>",
+          "textPlain": "6.06",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620dff5d_wY3E",
+          "text": "<p>76</p>",
+          "textPlain": "76",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620dfe06_dSeN"
+      ],
+      "correctAnswer": "op_900066c6c620dfe06_dSeN",
+      "analysis": "<p>《中国居民膳食营养素参考摄入量》推荐5岁男童的EER为5.86MJ。故选A</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e4615_5wn05VTP0A42",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 41,
+      "stem": "<p>在某食堂的调查中，早餐有40名员工进餐、午餐有50名、晚餐有30名，三餐的能量分配比例为早餐30%.午餐40%、晚餐30%,则总人日数为()</p>",
+      "stemText": "在某食堂的调查中，早餐有40名员工进餐、午餐有50名、晚餐有30名，三餐的能量分配比例为早餐30%.午餐40%、晚餐30%,则总人日数为()",
+      "options": [
+        {
+          "id": "op_900066c6c620e0075_a3dX",
+          "text": "<p>40</p>",
+          "textPlain": "40",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e00c3_zmN7",
+          "text": "<p>41</p>",
+          "textPlain": "41",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620e010f_S8Jo",
+          "text": "<p>43</p>",
+          "textPlain": "43",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e0159_hi1q",
+          "text": "<p>45</p>",
+          "textPlain": "45",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620e00c3_zmN7"
+      ],
+      "correctAnswer": "op_900066c6c620e00c3_zmN7",
+      "analysis": "<p>总人日数=早餐餐次总数x早餐餐次比+中餐餐次总数x中餐餐次比+晚餐餐次总数x晚餐餐次比=40x30%+50x40%+30x30%=41人日。故选B.</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e45cd_gPCbmtcE0A43",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 42,
+      "stem": "<p>若规定餐次比是早餐占20%，午餐、晚餐各占40%，如果某一家庭成员某日记录到早餐、午餐,那么该成员的人日数为()</p>",
+      "stemText": "若规定餐次比是早餐占20%，午餐、晚餐各占40%，如果某一家庭成员某日记录到早餐、午餐,那么该成员的人日数为()",
+      "options": [
+        {
+          "id": "op_900066c6c620e0276_TxzJ",
+          "text": "<p>0.4</p>",
+          "textPlain": "0.4",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e02c5_G32a",
+          "text": "<p>0.6</p>",
+          "textPlain": "0.6",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620e0311_iGzy",
+          "text": "<p>0.8</p>",
+          "textPlain": "0.8",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e035b_phpn",
+          "text": "<p>1</p>",
+          "textPlain": "1",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620e02c5_G32a"
+      ],
+      "correctAnswer": "op_900066c6c620e02c5_G32a",
+      "analysis": "<p>个人人日数=早餐餐次总数x早餐餐次比+中餐餐次总数x中餐餐次比+晚餐餐次总数x晚餐餐次比=1x20%+1x40%=0.6人日。故选B。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e457f_9W47yLj40A44",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 43,
+      "stem": "<p>关于24h回顾法的优点描述错误的是()</p>",
+      "stemText": "关于24h回顾法的优点描述错误的是()",
+      "options": [
+        {
+          "id": "op_900066c6c620e047d_D271",
+          "text": "<p>所用时间短， 应答者不需要较高文化</p>",
+          "textPlain": "所用时间短， 应答者不需要较高文化",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e04cc_1rUa",
+          "text": "<p>能得到个体的膳食营养素摄入状况，便于与其他相关因素进行分析比较</p>",
+          "textPlain": "能得到个体的膳食营养素摄入状况，便于与其他相关因素进行分析比较",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e051b_yM46",
+          "text": "<p>调查员不需要严格培训</p>",
+          "textPlain": "调查员不需要严格培训",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620e0568_J45E",
+          "text": "<p>其结果对于人群营养状况分析非常有价值</p>",
+          "textPlain": "其结果对于人群营养状况分析非常有价值",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620e051b_yM46"
+      ],
+      "correctAnswer": "op_900066c6c620e051b_yM46",
+      "analysis": "<p>(1)24h回顾法的主要优点是所用时间短;调查对象不需要具备较高文化水平，就能得到个体的膳食营养素摄入状况，便于与其他相关因素进行分析比较，这种膳食调查结果对于人群营养状况的原因分析也是非常有价值;的。(2)缺点:调查对象的回顾依赖于短期记忆:对调查者要严格培训，不然调查者之间的差别很难标准化。故选C.</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e452f_ruke22Y00A45",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 44,
+      "stem": "<p>我国于()年进行的全国营养调查时开始对24h回顾法进行改进，调味品的资料采用了称重法获得的调味品的数据，即采用称重法修正的24h回顾法</p>",
+      "stemText": "我国于()年进行的全国营养调查时开始对24h回顾法进行改进，调味品的资料采用了称重法获得的调味品的数据，即采用称重法修正的24h回顾法",
+      "options": [
+        {
+          "id": "op_900066c6c620e069b_DdP9",
+          "text": "<p>1959</p>",
+          "textPlain": "1959",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e06eb_AaOg",
+          "text": "<p>1982</p>",
+          "textPlain": "1982",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e0737_Yvck",
+          "text": "<p>1992</p>",
+          "textPlain": "1992",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620e0782_lcN1",
+          "text": "<p>2002</p>",
+          "textPlain": "2002",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620e0737_Yvck"
+      ],
+      "correctAnswer": "op_900066c6c620e0737_Yvck",
+      "analysis": "<p>传统的24h回顾法中包括调味品的摄入量统计。但由于对调味品的回顾误差较大，我国于1992年进行第三次全国营养调查时对24h回顾法进行了改进，调味品的资料采用了称重法获得的调味品的数据，即采用称重法修正的24h回顾法。故选C。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e44e2_hAlLORR00A46",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 45,
+      "stem": "<p>在进行膳食调查结果的计算和分析时，需将奶类食物的摄入量折算成鲜奶的量，计算公式为!鲜奶量=奶制品摄入量x蛋白质含量:3,其中3代表()</p>",
+      "stemText": "在进行膳食调查结果的计算和分析时，需将奶类食物的摄入量折算成鲜奶的量，计算公式为!鲜奶量=奶制品摄入量x蛋白质含量:3,其中3代表()",
+      "options": [
+        {
+          "id": "op_900066c6c620e0898_e8nZ",
+          "text": "<p>奶制品的蛋白质含量是鲜奶的3倍</p>",
+          "textPlain": "奶制品的蛋白质含量是鲜奶的3倍",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e08eb_tYc8",
+          "text": "<p>每百克鲜奶中蛋白质的含量为39</p>",
+          "textPlain": "每百克鲜奶中蛋白质的含量为39",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620e0937_QUaS",
+          "text": "<p>奶制品中蛋白质的含量不应低于39</p>",
+          "textPlain": "奶制品中蛋白质的含量不应低于39",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e0983_K2vF",
+          "text": "<p>每百克奶制品中蛋白质的含量为39</p>",
+          "textPlain": "每百克奶制品中蛋白质的含量为39",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620e08eb_tYc8"
+      ],
+      "correctAnswer": "op_900066c6c620e08eb_tYc8",
+      "analysis": "<p>奶类及其制品摄入量按照每百克各种奶类及其制品中蛋白质的含量与每百克鲜奶中蛋白质的含量(3g)的比作为系数，折算成鲜奶的量。故选B.</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e446e_baz8SYPL0A47",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 46,
+      "stem": "<p>下列关于24h回顾法说法正确的是()</p>",
+      "stemText": "下列关于24h回顾法说法正确的是()",
+      "options": [
+        {
+          "id": "op_900066c6c620e0a8a_kVCS",
+          "text": "<p>婴幼儿膳食调查不能用24h回顾法，因婴幼儿无法准确回忆前一天所吃的食物</p>",
+          "textPlain": "婴幼儿膳食调查不能用24h回顾法，因婴幼儿无法准确回忆前一天所吃的食物",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e0ade_cW8m",
+          "text": "<p>3天24h回顾法不必包括休息日</p>",
+          "textPlain": "3天24h回顾法不必包括休息日",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e0b2d_at4x",
+          "text": "<p>24h回顾法既可用来评价人群的膳食摄入量，也适合描述不同个体的膳食平均摄入量</p>",
+          "textPlain": "24h回顾法既可用来评价人群的膳食摄入量，也适合描述不同个体的膳食平均摄入量",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620e0b82_rkaz",
+          "text": "<p>24h回顾法不存在人日数计算的问题</p>",
+          "textPlain": "24h回顾法不存在人日数计算的问题",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620e0b2d_at4x"
+      ],
+      "correctAnswer": "op_900066c6c620e0b2d_at4x",
+      "analysis": "<p>(1)由于调查主要是依靠调查对象的记忆能力来回忆和描述他们的膳食种类和摄入量，因此不适合于年龄在7岁以下的儿童和年龄在75岁及以上的老人。对于回忆不清楚的人群，可以询问其看护人。故排除A。(2)3天的24h回顾法的调查时间原则上是从周到周日随机抽选3天，但是在实际生活中，工作日和休息日的膳食常常有很大差异。为了使调查结果能更好的反映调查对象的一般膳食情况，3天24h回顾法通常选择两个工作日和一个休息日进行。故排除B。(3)个人人日数计算在调查家庭和集体人员且每日吃饭人数不同时会用到。故排除D。故选C。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e4429_TlADas0W0A48",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 47,
+      "stem": "<p>对某学生的膳食调查表明，全天总蛋白质的摄入量为80g,其中来源于粮谷类的为42g,动物性食物为30g,豆类食物为6g,其他食物来源为2g。该学生膳食中优质蛋白质的比例是()</p>",
+      "stemText": "对某学生的膳食调查表明，全天总蛋白质的摄入量为80g,其中来源于粮谷类的为42g,动物性食物为30g,豆类食物为6g,其他食物来源为2g。该学生膳食中优质蛋白质的比例是()",
+      "options": [
+        {
+          "id": "op_900066c6c620e0cb8_OiGX",
+          "text": "<p>0.475</p>",
+          "textPlain": "0.475",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e0d08_uC1k",
+          "text": "<p>0.525</p>",
+          "textPlain": "0.525",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e0d77_lbNF",
+          "text": "<p>0.45</p>",
+          "textPlain": "0.45",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620e0dcc_uJtu",
+          "text": "<p>0.6</p>",
+          "textPlain": "0.6",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620e0d77_lbNF"
+      ],
+      "correctAnswer": "op_900066c6c620e0d77_lbNF",
+      "analysis": "<p>动物性蛋白质和豆类蛋白为优质蛋白质，(30+6)-80x100%=45%。故选C。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e43e3_O6Pw0I910A49",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 48,
+      "stem": "<p>使用皮褶厚度计的正确方法是()</p>",
+      "stemText": "使用皮褶厚度计的正确方法是()",
+      "options": [
+        {
+          "id": "op_900066c6c620e0ed5_yuSf",
+          "text": "<p>使用右手拇指和食指捏起皮下组织，左手握皮褶计</p>",
+          "textPlain": "使用右手拇指和食指捏起皮下组织，左手握皮褶计",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e0f25_9qzv",
+          "text": "<p>在皮褶提起点的下方1cm处用皮褶厚度计测量其厚度</p>",
+          "textPlain": "在皮褶提起点的下方1cm处用皮褶厚度计测量其厚度",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620e0f77_H2UJ",
+          "text": "<p>在皮褶计指针快速回落并稳定一定时间后读数</p>",
+          "textPlain": "在皮褶计指针快速回落并稳定一定时间后读数",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e0fc5_i3t8",
+          "text": "<p>测量时皮褶计卡钳钳柄充分夹住皮褶</p>",
+          "textPlain": "测量时皮褶计卡钳钳柄充分夹住皮褶",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620e0f25_9qzv"
+      ],
+      "correctAnswer": "op_900066c6c620e0f25_9qzv",
+      "analysis": "<p>皮褶厚度计的使用方法:(1)长时间未使用的皮褶厚度计在使用前必须校正。(2)皮褶厚度计的压力要符合规定标准(10g/cm2)。(3)使用左手拇指和食指将特定解剖部位的皮肤连同皮下组织捏起，右手握皮褶厚度计距左手拇指捏起部位1cm处的皮褶厚度，(4)右手拇指松开皮褶厚度计卡钳钳柄，使钳尖部分充分夹住皮褶。(5)在皮褶厚度计指针快速回落后立即读数。(6)一般要求在同一部位测量3次，取平均值为测量结果。故选B。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e439f_66F4B12E0A50",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 49,
+      "stem": "<p>正确保存尿液的方法是()</p>",
+      "stemText": "正确保存尿液的方法是()",
+      "options": [
+        {
+          "id": "op_900066c6c620e10d3_2kCa",
+          "text": "<p>冷藏于4℃℃</p>",
+          "textPlain": "冷藏于4℃℃",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620e1132_p5Uf",
+          "text": "<p>冷藏于-20°CX</p>",
+          "textPlain": "冷藏于-20°CX",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e1186_J7iu",
+          "text": "<p>加入乙醚</p>",
+          "textPlain": "加入乙醚",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e11d2_SweY",
+          "text": "<p>室温保存</p>",
+          "textPlain": "室温保存",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620e10d3_2kCa"
+      ],
+      "correctAnswer": "op_900066c6c620e10d3_2kCa",
+      "analysis": "<p>尿液是一种良好的细菌培养基，如不冷藏或防腐，在室温下细菌繁殖很快，会引起样品分解腐败:尤其是真天细菌的繁殖更快。因此，尿液留取后应即时检验;若必须推迟检验或收集24h的样本，则应放冰箱冷藏或加防腐剂。尿液的一般检查应在收到标本后迅速进行，如需保存可采用以下方法:(1)冷藏于4°℃冰箱。如果收集的尿液要进行的检测不宜加防腐剂，最好放入4°C冰箱保存;在收集24h尿液样本过程中，每次留取后应立即冷藏。(2)加入化学防腐剂。加入化学防腐剂的作用是抑制细菌生长和维持酸性，有不少化学防腐剂可用来抑制细菌生长，但要注意有些防腐剂可对检验有影响，要选择合适的防腐剂。常用的防腐剂有:福尔马林、甲苯、麝香草酚、浓盐酸、碳酸钠、氯仿、混合防腐剂。故选A。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e435a_Ajq6GZ8m0A51",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 50,
+      "stem": "<p>检查粪便中痢疾阿米巴原虫或滋养体的时间应为()之内</p>",
+      "stemText": "检查粪便中痢疾阿米巴原虫或滋养体的时间应为()之内",
+      "options": [
+        {
+          "id": "op_900066c6c620e12df_1XqQ",
+          "text": "<p>10min</p>",
+          "textPlain": "10min",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620e132d_lYYD",
+          "text": "<p>1h</p>",
+          "textPlain": "1h",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e1378_yg5W",
+          "text": "<p>10h</p>",
+          "textPlain": "10h",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e13c3_ibFr",
+          "text": "<p>1天</p>",
+          "textPlain": "1天",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620e12df_1XqQ"
+      ],
+      "correctAnswer": "op_900066c6c620e12df_1XqQ",
+      "analysis": "<p>粪便本身含有大量细菌、水分、食物残渣、消化道分泌物等，粪便中的有形成分、阿米巴滋养体等容易分解破坏，粪便中的致病菌也容易被优势菌群的过度繁殖所掩盖，因此，粪便标本应尽快送检，尤其是检查痢疾阿米巴原虫或滋养体时应于排便后立即检查，不要超过10min,从脓血和稀软部分取材，寒冷季节标本传送及检查时均需保温。:需要收集1天甚至几天的粪便标本，若地方偏远无条件立即检测时，雪要根据不同检测目的采取不同的保存措施。故选A。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e4315_fvNck8FU0A52",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 51,
+      "stem": "<p>()℃C是食品冷藏的最佳温度，大多数细菌不能在此温度繁殖和生长</p>",
+      "stemText": "()℃C是食品冷藏的最佳温度，大多数细菌不能在此温度繁殖和生长",
+      "options": [
+        {
+          "id": "op_900066c6c620e1522_0Pfa",
+          "text": "<p>0~10</p>",
+          "textPlain": "0~10",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e1573_47fC",
+          "text": "<p>0~8</p>",
+          "textPlain": "0~8",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e15be_Ttwd",
+          "text": "<p>2~8</p>",
+          "textPlain": "2~8",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e1613_KSP6",
+          "text": "<p>0~4</p>",
+          "textPlain": "0~4",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620e1613_KSP6"
+      ],
+      "correctAnswer": "op_900066c6c620e1613_KSP6",
+      "analysis": "<p>低温可降低微生物的繁殖速度和降低化学反应速度。食品冷藏方法可分为冷却和冷冻两类。冷却是指食品温度适当降低(一般降至0~4°℃)的保藏方法(即普通冰箱的冷藏室),而冷冻则是指在0℃C以下使食品冻结的保藏方法(即普通冰箱的冷冻室)。0~4℃C是食品冷藏最佳温度，大多数细菌不能在此温度繁殖和生长。故选D。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e42d0_DZ7F6OfY0A53",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 52,
+      "stem": "<p>冷藏保存时，在0℃左右，鲜鱼和鲜奶能保存()</p>",
+      "stemText": "冷藏保存时，在0℃左右，鲜鱼和鲜奶能保存()",
+      "options": [
+        {
+          "id": "op_900066c6c620e1744_sXbF",
+          "text": "<p>1~2天</p>",
+          "textPlain": "1~2天",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620e1795_OQG1",
+          "text": "<p>3~4天</p>",
+          "textPlain": "3~4天",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e17e0_jVgA",
+          "text": "<p>一周</p>",
+          "textPlain": "一周",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e182c_pRfb",
+          "text": "<p>2周</p>",
+          "textPlain": "2周",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620e1744_sXbF"
+      ],
+      "correctAnswer": "op_900066c6c620e1744_sXbF",
+      "analysis": "<p>各类食品都有适当的保藏期，冷藏只能延缓而不能完全阻止食品的腐败变质，各类食品在不司温度下的保藏期可有很大差异。如在0“C左右冷藏，鲜蛋可保存数月，鲜肉可保存1~2周，而鲜鱼和鲜奶仅能保存1~2天。故选A。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e428a_cMHtjOcJ0A54",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 53,
+      "stem": "<p>菌落总数的食品卫生学意义为()</p>",
+      "stemText": "菌落总数的食品卫生学意义为()",
+      "options": [
+        {
+          "id": "op_900066c6c620e1962_Ty2k",
+          "text": "<p>食品清洁状态和耐贮藏程度的指标</p>",
+          "textPlain": "食品清洁状态和耐贮藏程度的指标",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620e19b3_69E0",
+          "text": "<p>食品被粪便污染的指标</p>",
+          "textPlain": "食品被粪便污染的指标",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e1a00_HV4f",
+          "text": "<p>肠道致病菌污染的指标</p>",
+          "textPlain": "肠道致病菌污染的指标",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e1a4b_17DQ",
+          "text": "<p>食品腐败变质的指标</p>",
+          "textPlain": "食品腐败变质的指标",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620e1962_Ty2k"
+      ],
+      "correctAnswer": "op_900066c6c620e1962_Ty2k",
+      "analysis": "<p>食品中细菌主要来自食品生产、运输、储存、销售各环节的外界污染，它反映食品卫生质量的优劣以及食品卫生措施和管理情况。菌落总数其意义在于，它是判断食品清洁状态和预测食品的耐保藏性的标志。食品中细菌在繁殖过程中可分解食物成分，所以，食品中细菌数量越多，食品腐败变质的速度就越快。故选A。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e4246_2TcpR4aY0A55",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 54,
+      "stem": "<p>某食物蛋白质的第一限制氨基酸与参考蛋白质中同种必需氨基酸的比值乘以(),即为该种蛋白质的氨基酸分</p>",
+      "stemText": "某食物蛋白质的第一限制氨基酸与参考蛋白质中同种必需氨基酸的比值乘以(),即为该种蛋白质的氨基酸分",
+      "options": [
+        {
+          "id": "op_900066c6c620e1b4b_hEsE",
+          "text": "<p>50</p>",
+          "textPlain": "50",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e1b9a_Oc9O",
+          "text": "<p>100</p>",
+          "textPlain": "100",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620e1be6_opKB",
+          "text": "<p>150</p>",
+          "textPlain": "150",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e1c3c_6lpd",
+          "text": "<p>200</p>",
+          "textPlain": "200",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620e1b9a_Oc9O"
+      ],
+      "correctAnswer": "op_900066c6c620e1b9a_Oc9O",
+      "analysis": "<p>在实际计算某种氨基酸分时，首先将被测食物中必需氨基酸与参考蛋白质中的必需氨基酸进行比较，比值较低者，为限制氨基酸。由于限制氨基酸的存在，使食物蛋白质的利用受到限制，被测食物蛋白质的第一限制氨基酸与参考蛋白质中同种必需氨基酸的比值乘以100,即为该种蛋白质的氨基酸分。AAS=被测食物蛋白质每克氨(或蛋白质)氨基酸含量(mg)/参考蛋白质每克氢(或蛋白质)氨基酸含量(mg)x100。故B。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e4201_BNBrkbaB0A56",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 55,
+      "stem": "<p>反映烹调过程中，食物总质量的变化的是()</p>",
+      "stemText": "反映烹调过程中，食物总质量的变化的是()",
+      "options": [
+        {
+          "id": "op_900066c6c620e1d63_MQTP",
+          "text": "<p>重量保留常数(WRC)</p>",
+          "textPlain": "重量保留常数(WRC)",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e1dc1_D9Tt",
+          "text": "<p>重量保留因子(WRF)</p>",
+          "textPlain": "重量保留因子(WRF)",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620e1e11_tD0B",
+          "text": "<p>重量损失系数(WLI)</p>",
+          "textPlain": "重量损失系数(WLI)",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e1e5d_QaLo",
+          "text": "<p>重量损失因子(WLF)</p>",
+          "textPlain": "重量损失因子(WLF)",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620e1dc1_D9Tt"
+      ],
+      "correctAnswer": "op_900066c6c620e1dc1_D9Tt",
+      "analysis": "<p>食物在烹调加工过程中，重量会发生一定的变化。这一因素与加工烹调的方式共同影响食物中营养素含量的变化。重量保留因子(WRF)反映了烹调过程中食物总重量的变化(水分、蛋白质、碳水化合物、脂肪等)。计算公式:WRF%=烹调后食物的重量(g)/烹调前食物的重量(g)x100%。故B。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e41bc_MFrau2P70A57",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 56,
+      "stem": "<p>反映烹调过程中食物中维生素、矿物质等营养素含量变化情况的是()</p>",
+      "stemText": "反映烹调过程中食物中维生素、矿物质等营养素含量变化情况的是()",
+      "options": [
+        {
+          "id": "op_900066c6c620e1f7f_MO5u",
+          "text": "<p>营养素损失系数(VRI)</p>",
+          "textPlain": "营养素损失系数(VRI)",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e1fcf_MtE3",
+          "text": "<p>营养素损失常数(VFC)</p>",
+          "textPlain": "营养素损失常数(VFC)",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e201a_kalt",
+          "text": "<p>营养素损失率(VRF)</p>",
+          "textPlain": "营养素损失率(VRF)",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620e2065_FkXH",
+          "text": "<p>营养素损失比(VRR)</p>",
+          "textPlain": "营养素损失比(VRR)",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620e201a_kalt"
+      ],
+      "correctAnswer": "op_900066c6c620e201a_kalt",
+      "analysis": "<p>营养素保留因子(VRF)直接反映烹调过程中食物中维生素、矿物质等营养素含量的变化情况。它有两种计算方法:AR(表观保留率)和TR(真实保留率)。AR%=烹调后食物中某种维生素含量(干重)/食物原料中该维生素的含量(干重)x100%。TR%=[烹调后食物中某种维生素含量x烹调后食物重量(q)/食物原料中该种维生素含量x烹调前食物重量(g)]x100%。故C。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e4177_kBUNBFnw0A58",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 57,
+      "stem": "<p>如果当地的食物供应以大米、面粉为主，为了提高食物的蛋白质生物价，应在配餐中注意补充()</p>",
+      "stemText": "如果当地的食物供应以大米、面粉为主，为了提高食物的蛋白质生物价，应在配餐中注意补充()",
+      "options": [
+        {
+          "id": "op_900066c6c620e2174_hEq4",
+          "text": "<p>赤小豆</p>",
+          "textPlain": "赤小豆",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e21c1_uja8",
+          "text": "<p>大豆</p>",
+          "textPlain": "大豆",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620e220e_WWYp",
+          "text": "<p>芝麻</p>",
+          "textPlain": "芝麻",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e2257_TaAp",
+          "text": "<p>玉米</p>",
+          "textPlain": "玉米",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620e21c1_uja8"
+      ],
+      "correctAnswer": "op_900066c6c620e21c1_uja8",
+      "analysis": "<p>不同食物来源得蛋白质的营养价值不同，取决于该蛋白质中必需氨基酸的含量与比值。玉房米、面粉、小米、大米的蛋白质中赖氨酸含量较低，氨酸相对较高;而大豆中的蛋白质恰恰相反，混合食用时赖氨酸和蛋氨酸两者可相互补充;若在植物性食物的基础上再添加少量动物性食物，蛋白质的生物价还会提高。故B。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e4130_TfpXth5R0A59",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 58,
+      "stem": "<p>老年人的配餐中，应尽量避免高胆固醇的食物，下列食物胆固醇含量较低的是()</p>",
+      "stemText": "老年人的配餐中，应尽量避免高胆固醇的食物，下列食物胆固醇含量较低的是()",
+      "options": [
+        {
+          "id": "op_900066c6c620e2362_71wF",
+          "text": "<p>猪脑、猪皮</p>",
+          "textPlain": "猪脑、猪皮",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e23b0_jmZx",
+          "text": "<p>鸡蛋黄粉、虾米</p>",
+          "textPlain": "鸡蛋黄粉、虾米",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e23fa_lfLf",
+          "text": "<p>鲍鱼、奶油</p>",
+          "textPlain": "鲍鱼、奶油",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620e2443_Lopl",
+          "text": "<p>鸭肝、鱼片干</p>",
+          "textPlain": "鸭肝、鱼片干",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620e23fa_lfLf"
+      ],
+      "correctAnswer": "op_900066c6c620e23fa_lfLf",
+      "analysis": "<p>胆固醇只存在于动物性食物中，畜肉中胆固醇含量大致相近，肥肉比瘦肉高，内脏又比肥肉高脑中含量最高，一般鱼类的胆固醇和瘦肉相近。鸡蛋的胆固醇主要存在于蛋黄中。故C。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e40eb_V9d0E3Mr0A60",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 59,
+      "stem": "<p>信息收集方法可分为二手资料法、实验法和()</p>",
+      "stemText": "信息收集方法可分为二手资料法、实验法和()",
+      "options": [
+        {
+          "id": "op_900066c6c620e2547_Jgzt",
+          "text": "<p>调查法</p>",
+          "textPlain": "调查法",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e2595_FcjG",
+          "text": "<p>采集法</p>",
+          "textPlain": "采集法",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e25df_ER0x",
+          "text": "<p>访问法</p>",
+          "textPlain": "访问法",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620e262a_Pn9k",
+          "text": "<p>描述法</p>",
+          "textPlain": "描述法",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620e25df_ER0x"
+      ],
+      "correctAnswer": "op_900066c6c620e25df_ER0x",
+      "analysis": "<p>信息收集方法总体上可分为二手资料法、实验法和访问法。故C。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e40a6_pqyhyDkh0A61",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 60,
+      "stem": "<p>行为调查表设计原则中不正确的是( )</p>",
+      "stemText": "行为调查表设计原则中不正确的是( )",
+      "options": [
+        {
+          "id": "op_900066c6c620e272c_RMN0",
+          "text": "<p>调查表所列目的的含义、定义、标准必须明确</p>",
+          "textPlain": "调查表所列目的的含义、定义、标准必须明确",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e277a_OyVb",
+          "text": "<p>调查表所列项目内容在资料统计分析上定性即可以</p>",
+          "textPlain": "调查表所列项目内容在资料统计分析上定性即可以",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620e27c7_NJpJ",
+          "text": "<p>调查表问要针对性</p>",
+          "textPlain": "调查表问要针对性",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e2812_3Qn6",
+          "text": "<p>调查表项目应避免带有强制性的提问</p>",
+          "textPlain": "调查表项目应避免带有强制性的提问",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620e277a_OyVb"
+      ],
+      "correctAnswer": "op_900066c6c620e277a_OyVb",
+      "analysis": "<p>行为调查表的设计原则包括:(1)调查表中所列项目的含义、定义、标准必须明确，不致使人误解，以保证结果的统一。(2)调查表中所列项目内容在资料统计分析时要求既能定性，又能定量。如调查吸烟和饮酒时，不仅要调查“是”与“否”(吸烟或饮酒)而且还应调查每天吸烟、饮酒量及持续时间。(3)调查表中所列项目的用词应简明扼要，令调查对象易于理解，易于回答。避免使用专业术语，应适合不同文化层次的调查对象。择式调查表通常设计成可编码形式，以便于将调查信息录入和储存于计算机中，也为数据的处理分析提供便利。必要时还应附填表说明。(4)调查表中提出的问应尽可能确切，针对性要强，避免出现含糊不清、模棱两可的问，以免令调查对象产生误解或多解，或分析时出现困难。(5)调查表中列出的项目应避免带有诱导性的提问或强制性的提问，以免使所获得的资料、信息出现偏倚;或令调查对象反感，使所获得的资料、信息失真。故B。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e4060_lIUypz870A62",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 61,
+      "stem": "<p>以下()不属于健康状况信息</p>",
+      "stemText": "以下()不属于健康状况信息",
+      "options": [
+        {
+          "id": "op_900066c6c620e2956_JPax",
+          "text": "<p>个人疾病史</p>",
+          "textPlain": "个人疾病史",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e29a4_qbrL",
+          "text": "<p>体检信息</p>",
+          "textPlain": "体检信息",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e29f0_sulI",
+          "text": "<p>生化指标</p>",
+          "textPlain": "生化指标",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e2a3b_83u4",
+          "text": "<p>行为信息</p>",
+          "textPlain": "行为信息",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620e2a3b_83u4"
+      ],
+      "correctAnswer": "op_900066c6c620e2a3b_83u4",
+      "analysis": "<p>(1)对个体而言，调查人群健康为主的相关信息内容主要包括基本情况、健康状况、家族史疾病史、个人膳食情况，相关行为和运动量等。(2)健康状况信息包括个人疾病史(如为女性还包括月经史生育史等)、家族疾病史、近期体检信息及生化指标故D。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e4019_aMBK1BnJ0A63",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 62,
+      "stem": "<p>居民营养健康信息调查表编制的准备工作不包括()</p>",
+      "stemText": "居民营养健康信息调查表编制的准备工作不包括()",
+      "options": [
+        {
+          "id": "op_900066c6c620e2b44_FRch",
+          "text": "<p>确定调查主题</p>",
+          "textPlain": "确定调查主题",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e2b92_BSZu",
+          "text": "<p>确定变量</p>",
+          "textPlain": "确定变量",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e2be0_syXO",
+          "text": "<p>探索性工作</p>",
+          "textPlain": "探索性工作",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e2c33_JnnM",
+          "text": "<p>调查表修订</p>",
+          "textPlain": "调查表修订",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620e2c33_JnnM"
+      ],
+      "correctAnswer": "op_900066c6c620e2c33_JnnM",
+      "analysis": "<p>个人营养健康信息调查表所覆盖的调查项目是根据调查目的编制的。因此，其准备工作包括:(1)确定调查主题:立目标是调查表编制的指南和灵魂。一切变量都应围绕其设定。(2)确定变量:根据研究目的，收集并列出在该项调查中需详细调查的主题所需测量的变量。(3)探索性工作。故选D</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e3fcc_iccmjQIO0A64",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 63,
+      "stem": "<p>健康档案的内容中问题描述是将每一个问题依序号顺序逐-以“S-O-A-P”的形式进行描述，其中字母A代表()</p>",
+      "stemText": "健康档案的内容中问题描述是将每一个问题依序号顺序逐-以“S-O-A-P”的形式进行描述，其中字母A代表()",
+      "options": [
+        {
+          "id": "op_900066c6c620e2d51_orjh",
+          "text": "<p>主观资料</p>",
+          "textPlain": "主观资料",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e2da0_T0qB",
+          "text": "<p>评估</p>",
+          "textPlain": "评估",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620e2dec_V3wn",
+          "text": "<p>客观资料</p>",
+          "textPlain": "客观资料",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e2e37_MyMg",
+          "text": "<p>计划</p>",
+          "textPlain": "计划",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620e2da0_T0qB"
+      ],
+      "correctAnswer": "op_900066c6c620e2da0_T0qB",
+      "analysis": "<p>问描述即将问表中的每一问依序号顺序逐一以“S-O-A-P”的形式进行描述。S代表病人的主观资料(Subjective Data),如病人的主诉、症状、病史等;O代表客观资料(Objective Data),如实验室检查以及病人的态度、行为等:A代表评估(Assessment)完整的评估应包括诊断、鉴别诊断、与其他问的关系问的轻重程度及愈后等;P代表计划(Plan),是针对问提出的，每一问都有一相应的计划，包括诊断计划、治疗计划、病人指导等。故B。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e3f86_0JuTZSqd0A65",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 64,
+      "stem": "<p>档案的报存中，温度一般控制在()C为好，不适宜的温度会影响存放时间</p>",
+      "stemText": "档案的报存中，温度一般控制在()C为好，不适宜的温度会影响存放时间",
+      "options": [
+        {
+          "id": "op_900066c6c620e2f52_hjYo",
+          "text": "<p>14~24</p>",
+          "textPlain": "14~24",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620e2f9e_0Fuh",
+          "text": "<p>10~20</p>",
+          "textPlain": "10~20",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e2fe8_rZQS",
+          "text": "<p>24~30</p>",
+          "textPlain": "24~30",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e3031_RhUX",
+          "text": "<p>5~10</p>",
+          "textPlain": "5~10",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620e2f52_hjYo"
+      ],
+      "correctAnswer": "op_900066c6c620e2f52_hjYo",
+      "analysis": "<p>档案在存放过程中应注意对室内温湿度的调节，不适宜的温湿度，特别是高温高湿，会加快纸张水解和字迹褪变的速度，提高有害气体和灰尘的吸附能力，导致害虫的滋生和霉菌的蔓延，这都会给档案造成严重的危害，一般温度控制在14~24℃℃,相对湿度为45%~60%。为了掌握房间的温度和湿度，一般用仪表进行测量，常用的是水银温度计和湿度表，控制和调节房间温湿度的措施主要是密闭、通风、吸潮。房间门窗密闭，可以防上室外不适宜的温湿度对室内发生影影响，以使屋内适宜的温湿度保持稳定。根据空气流动的规律，有计划地使室内外的空气进行交换，以达到调节室内空气温湿度的目的，采用自然通风措施，简便易行，比较经济。吸潮是调节房间湿度的重要方法，一般使用吸潮剂或机械设备来除去室内空气中的部分水益气。故A。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e3f41_i3EqII4u0A66",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 65,
+      "stem": "<p>以特定区域的全体居民为调查对象，进行数据的收集以下()数据收集方法可了解人群的健康状况及社会因素等对人群健康的影响</p>",
+      "stemText": "以特定区域的全体居民为调查对象，进行数据的收集以下()数据收集方法可了解人群的健康状况及社会因素等对人群健康的影响",
+      "options": [
+        {
+          "id": "op_900066c6c620e314e_koPr",
+          "text": "<p>利用现存资料</p>",
+          "textPlain": "利用现存资料",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e31a9_ZmpL",
+          "text": "<p>经常性工作记录</p>",
+          "textPlain": "经常性工作记录",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e31fd_ytZ4",
+          "text": "<p>社区调查(现况)</p>",
+          "textPlain": "社区调查(现况)",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620e3247_5Z7z",
+          "text": "<p>健康筛查</p>",
+          "textPlain": "健康筛查",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620e31fd_ytZ4"
+      ],
+      "correctAnswer": "op_900066c6c620e31fd_ytZ4",
+      "analysis": "<p>健康数据收集有:(1)利用现存资料:各个部门和系统都有常规性的报表，如保键卡、体检表等，从中可以得到大量信息。(2)经常性工作记录:例如医院的病例记录、卫生监测记录，定期对这些资料进行分析，就会发现一些规律，但是由于这些工作记录受各种条件限制，有一定的局限性。(3)社区调查:以特定社区的全体居民为调查对象，可了解该社区人群的健康状况及社会因素、自然条件、遗传因素对人群健康的影响，大规模的人群调查可以得到较为全面和可靠的信息。(4)健康筛查:通过一项或几项专科查，确定受检者有无疾病、身体缺点和健康同及其轻重程度，以便采取必要的防治对策和措施，保护人们的身心健康。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e3efc_KNvsZH0z0A67",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 66,
+      "stem": "<p>档案的存放过程中，湿度一般控制在()</p>",
+      "stemText": "档案的存放过程中，湿度一般控制在()",
+      "options": [
+        {
+          "id": "op_900066c6c620e336d_nebj",
+          "text": "<p>14%~24%</p>",
+          "textPlain": "14%~24%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e33b8_72oz",
+          "text": "<p>45%~60%</p>",
+          "textPlain": "45%~60%",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620e33ff_NWiD",
+          "text": "<p>60%~70%</p>",
+          "textPlain": "60%~70%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e3448_5lXt",
+          "text": "<p>25%~45%</p>",
+          "textPlain": "25%~45%",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620e33b8_72oz"
+      ],
+      "correctAnswer": "op_900066c6c620e33b8_72oz",
+      "analysis": "<p>档案在存放过程中应注意对室内温湿度的调节，不适宜的温湿度，特别是高温高湿，会加快纸张水解和字迹褪变的速度，提高有害气体和灰尘的吸附能力，导致害虫的滋生和霉菌的蔓延，这都会给档案造成严重的危害，一般温度控制在14~24°℃,相对湿度为45%~60%。为了掌握房间的温度和湿度，一般用仪表进行测量，常用的是水银温度计和湿度表，控制和调节房间温湿度的措施主要是密闭、通风、吸潮。房间门窗密闭，可以防止室外不适宜的温湿度对室内发生影影响，以使屋内适宜的温湿度保持稳定。根据空气流动的规律，有计划地使室内外的空气进行交换，以达到调书室内空气温湿度的目的，采用自然通风措施，简便易行，比较经济。吸潮是调节房间湿度的重要方法，一般使用吸潮剂或机械设备来除去室内空气中的部分水蒸气。故B。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e3eb8_e43pRC8P0A68",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 67,
+      "stem": "<p>我国标准规定:弱筋小麦粉中蛋白质含量(干基)为()</p>",
+      "stemText": "我国标准规定:弱筋小麦粉中蛋白质含量(干基)为()",
+      "options": [
+        {
+          "id": "op_900066c6c620e358d_OdNs",
+          "text": "<p>≤10.0%</p>",
+          "textPlain": "≤10.0%",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620e35d8_jPuW",
+          "text": "<p>≤11.0%</p>",
+          "textPlain": "≤11.0%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e3622_gy1N",
+          "text": "<p>≤12.0%</p>",
+          "textPlain": "≤12.0%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e366b_epZz",
+          "text": "<p>≤13.0%</p>",
+          "textPlain": "≤13.0%",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620e358d_OdNs"
+      ],
+      "correctAnswer": "op_900066c6c620e358d_OdNs",
+      "analysis": "<p>不同规格的同类谷物食品国标还规定了相应的与营养相关的指标要求，如高筋小麦粉蛋白质含量(干基)≥12.2%,弱筋小麦粉蛋白质含量(干基)≤10.0%。故A。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e3e73_U5e53Vjc0A69",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 68,
+      "stem": "<p>食物的能量计算公式正确的是()</p>",
+      "stemText": "食物的能量计算公式正确的是()",
+      "options": [
+        {
+          "id": "op_900066c6c620e3792_VfR4",
+          "text": "<p>能量(kcal)=4x蛋白质(g)+4x碳水化合物(g)+9x脂肪(g)+3x有机酸(g)+7x乙醇(酒精)(g)+4x膳食纤维(g)</p>",
+          "textPlain": "能量(kcal)=4x蛋白质(g)+4x碳水化合物(g)+9x脂肪(g)+3x有机酸(g)+7x乙醇(酒精)(g)+4x膳食纤维(g)",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e37e3_Wght",
+          "text": "<p>能量(kcal)=4x蛋白质(g)+4x碳水化合物(g)+10x脂肪(g)+3x有机酸(g)+7x乙醇(酒精))(g)+0x膳食纤维(g)</p>",
+          "textPlain": "能量(kcal)=4x蛋白质(g)+4x碳水化合物(g)+10x脂肪(g)+3x有机酸(g)+7x乙醇(酒精))(g)+0x膳食纤维(g)",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e3831_Qswb",
+          "text": "<p>能量(kcal)=4x蛋白质(g)+4x碳水化合物(g)+9x脂肪(g)+4x有机酸(g)+6x乙醇(酒精))(g)+2x膳食纤维(g)</p>",
+          "textPlain": "能量(kcal)=4x蛋白质(g)+4x碳水化合物(g)+9x脂肪(g)+4x有机酸(g)+6x乙醇(酒精))(g)+2x膳食纤维(g)",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e3886_0Nxh",
+          "text": "<p>能量(kcal)=4x蛋白质(g)+4x碳水化合物(g)+9x脂肪(g)+3x有机酸(g)+7x乙醇(酒精))(g)+2x膳食纤维(g)</p>",
+          "textPlain": "能量(kcal)=4x蛋白质(g)+4x碳水化合物(g)+9x脂肪(g)+3x有机酸(g)+7x乙醇(酒精))(g)+2x膳食纤维(g)",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620e3886_0Nxh"
+      ],
+      "correctAnswer": "op_900066c6c620e3886_0Nxh",
+      "analysis": "<p>食物的能量是指食品中的供能物质在人体代谢中产生的能。计算公式和折算系数:能量(kcal)=4x蛋日质(g)+4x碳水化合物(g)+9x脂肪(g)+3x有机酸(g)+7x乙醇(酒精)(g)+2x膳食纤维(g)。故D。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e3e2c_jgJP94Wb0A70",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 69,
+      "stem": "<p>通过测定食物中单个()的含量再经加和后即可获得总脂肪的含量</p>",
+      "stemText": "通过测定食物中单个()的含量再经加和后即可获得总脂肪的含量",
+      "options": [
+        {
+          "id": "op_900066c6c620e3981_xGfN",
+          "text": "<p>脂肪酸</p>",
+          "textPlain": "脂肪酸",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620e39ce_BVgi",
+          "text": "<p>不饱和脂肪酸</p>",
+          "textPlain": "不饱和脂肪酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e3a21_Pe6C",
+          "text": "<p>脂肪酸甘油三酯</p>",
+          "textPlain": "脂肪酸甘油三酯",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e3a78_3mRw",
+          "text": "<p>甘油酸酯</p>",
+          "textPlain": "甘油酸酯",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620e3981_xGfN"
+      ],
+      "correctAnswer": "op_900066c6c620e3981_xGfN",
+      "analysis": "<p>关于脂肪和脂肪酸的计算，由于检测方法的不同，脂肪可用粗脂肪或总脂肪表示，在营养标签上均可标示为“脂肪”。(1)粗脂肪:指食品中一大类不溶于水而溶于有机溶剂(乙醛或石油醚)的化合物的总称。除了甘油三酯外，还包括磷脂、固醇、色素等(2)总脂肪:通过测定食物中单个脂肪酸并折算脂肪酸甘油三酯的总和来获得的脂肪总量，称为总脂肪。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620e3ddf_5iLKzx3w0A71",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 70,
+      "stem": "<p>营养标签管理规范规定，营养素含量标示使用每()食品或每份来标识</p>",
+      "stemText": "营养标签管理规范规定，营养素含量标示使用每()食品或每份来标识",
+      "options": [
+        {
+          "id": "op_900066c6c620e3b80_ggwE",
+          "text": "<p>10g或10ml</p>",
+          "textPlain": "10g或10ml",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e3bce_TV07",
+          "text": "<p>100g或100ml</p>",
+          "textPlain": "100g或100ml",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620e3c18_Whlq",
+          "text": "<p>g或ml</p>",
+          "textPlain": "g或ml",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620e3c85_p9r3",
+          "text": "<p>1000g或1000ml</p>",
+          "textPlain": "1000g或1000ml",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620e3bce_TV07"
+      ],
+      "correctAnswer": "op_900066c6c620e3bce_TV07",
+      "analysis": "<p>营养成分表是由三列内容构成的规范性表格:第一列为采用规范术语、顺序列出的营养成分名称，其中能量、蛋白质、脂肪、碳水化合物和钠必须以容显格式进行标注;第二列是以绝对数值标示的位食品(每1009、每100mL或每份)中营养成分含量;第三列以相对数值表示位食品提供的营养素成分含量占每日需要的营养素参考值百分比(NRV%)。NRV%可以方便消费者进行产品横纵向对比。故B。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620da9b8_BkPRPT911A2",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 71,
+      "stem": "<p>某县疾病预防控制中心，共有营养工作者7人，为了解营养教育后人群近期膳食变化和主要营养素摄入情况，选择了A村(实验村)和B村(对照村)观察人群进行膳食调查，并计划在两周内完成，每个村镇大约1000户。基于人力物力的考虑，计划在每个村镇随机抽取一半家庭进行膳食调查，使用24h回顾法和膳食史结合法进行调查，该方法的主要特点和优势包括()</p>",
+      "stemText": "某县疾病预防控制中心，共有营养工作者7人，为了解营养教育后人群近期膳食变化和主要营养素摄入情况，选择了A村(实验村)和B村(对照村)观察人群进行膳食调查，并计划在两周内完成，每个村镇大约1000户。基于人力物力的考虑，计划在每个村镇随机抽取一半家庭进行膳食调查，使用24h回顾法和膳食史结合法进行调查，该方法的主要特点和优势包括()",
+      "options": [
+        {
+          "id": "op_900066c6c620d6117_mDGI",
+          "text": "<p>不同文化群体的摄入量估计特别有用</p>",
+          "textPlain": "不同文化群体的摄入量估计特别有用",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d617f_lO1w",
+          "text": "<p>对食物类型，加工方式等信息有限定</p>",
+          "textPlain": "对食物类型，加工方式等信息有限定",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620d61ce_vSEW",
+          "text": "<p>易看到文化的差异</p>",
+          "textPlain": "易看到文化的差异",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d6219_V9Zm",
+          "text": "<p>膳食史和24h回顾法属于开放式调查</p>",
+          "textPlain": "膳食史和24h回顾法属于开放式调查",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620d6117_mDGI",
+        "op_900066c6c620d61ce_vSEW",
+        "op_900066c6c620d6219_V9Zm"
+      ],
+      "correctAnswer": [
+        "op_900066c6c620d6117_mDGI",
+        "op_900066c6c620d61ce_vSEW",
+        "op_900066c6c620d6219_V9Zm"
+      ],
+      "analysis": "<p>.膳食史和24h回顾法都是开放式的调查所以它们可以容纳受试者所提到的任何一种食物或食物组合，并对有关食物的类型、来源、加工方法、处理方法、其他对食物的详细描述以及食物量等反映食物特性的信息都没有限定。一个列举有限数量食物清单结构式问卷所提供的信息往往难以达到高特异性的要求。另外，膳食回忆表现食物和饮食习惯的范围非常广注，因此对不同文化群体的摄入量估计特别有用。回忆调查个体化，也较易于看到文化的差异。故选ACD</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620da970_0u2YNIBQ1A3",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 72,
+      "stem": "<p>赵某抱着6个月大的婴儿到儿童保健门诊体检、想了解孩子的营养状况，以观察6个月来混合喂养对该婴儿生长发育状况的影响。如果你是公共营养师，需要做()工作</p>",
+      "stemText": "赵某抱着6个月大的婴儿到儿童保健门诊体检、想了解孩子的营养状况，以观察6个月来混合喂养对该婴儿生长发育状况的影响。如果你是公共营养师，需要做()工作",
+      "options": [
+        {
+          "id": "op_900066c6c620d639a_bGlt",
+          "text": "<p>测量身长</p>",
+          "textPlain": "测量身长",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d63e7_WEjQ",
+          "text": "<p>测量体重</p>",
+          "textPlain": "测量体重",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d6430_xyMj",
+          "text": "<p>询问喂养情况</p>",
+          "textPlain": "询问喂养情况",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d6478_fPbT",
+          "text": "<p>测量其他指标</p>",
+          "textPlain": "测量其他指标",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620d639a_bGlt",
+        "op_900066c6c620d63e7_WEjQ",
+        "op_900066c6c620d6430_xyMj",
+        "op_900066c6c620d6478_fPbT"
+      ],
+      "correctAnswer": [
+        "op_900066c6c620d639a_bGlt",
+        "op_900066c6c620d63e7_WEjQ",
+        "op_900066c6c620d6430_xyMj",
+        "op_900066c6c620d6478_fPbT"
+      ],
+      "analysis": "<p>营养状况的测定和评价一般通过膳食查、人体体格测量、营养水平的生化检查以及营养不足或缺乏的临床检查来进行综合的评价。故选ABCD。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620da929_FIPbcfJd1A4",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 73,
+      "stem": "<p>赵某抱着6个月大的婴儿到儿童保健门诊体检、想了解孩子的营养状况，以观察6个月来混合喂养对该婴儿生长发育状况的影响。在测量婴幼儿身长时应注意()</p>",
+      "stemText": "赵某抱着6个月大的婴儿到儿童保健门诊体检、想了解孩子的营养状况，以观察6个月来混合喂养对该婴儿生长发育状况的影响。在测量婴幼儿身长时应注意()",
+      "options": [
+        {
+          "id": "op_900066c6c620d6599_WcjM",
+          "text": "<p>确保婴幼儿头顶至足跟呈一条直线</p>",
+          "textPlain": "确保婴幼儿头顶至足跟呈一条直线",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d65e6_YOeH",
+          "text": "<p>防止出现身体扭动</p>",
+          "textPlain": "防止出现身体扭动",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d6632_x051",
+          "text": "<p>不能用手扶婴幼儿</p>",
+          "textPlain": "不能用手扶婴幼儿",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620d667b_N1s2",
+          "text": "<p>设法扣除衣物重量</p>",
+          "textPlain": "设法扣除衣物重量",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620d6599_WcjM",
+        "op_900066c6c620d65e6_YOeH"
+      ],
+      "correctAnswer": [
+        "op_900066c6c620d6599_WcjM",
+        "op_900066c6c620d65e6_YOeH"
+      ],
+      "analysis": "<p>进行身长测量时，被测婴幼儿脱去帽、鞋、袜，穿单衣仰卧于标准量床底板中线上。由一名助手将婴幼儿头扶正，头顶接触头板。测量者位于婴幼儿右侧，左手握住其双膝，使腿伸直，右手移动滑板使其接触婴幼儿双侧足跟。读取围板上的刻度读数，保留小数点后一位。注意事项:在测量身长过程中应确保器幼儿头顶至足跟呈一条直线，同时防止婴幼儿出现身体扭动等现象。故选AB。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620da8e3_s4ZgtbWC1A5",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 74,
+      "stem": "<p>情景描述:老张今年65岁了，身体BMI&gt;27kg/m2，为减肥他天天进行身体锻炼，每天爬楼梯、登山、快跑运动等2h，不管是炎热的夏天或是酷寒的冬天他都会坚持。可是在今年夏季的一天，他运动时突发膝盖疼痛休息时好转，后他坚持锻炼，并上下楼梯，结果被送往医院。老张的运动方案是否合理()</p>",
+      "stemText": "情景描述:老张今年65岁了，身体BMI&gt;27kg/m2，为减肥他天天进行身体锻炼，每天爬楼梯、登山、快跑运动等2h，不管是炎热的夏天或是酷寒的冬天他都会坚持。可是在今年夏季的一天，他运动时突发膝盖疼痛休息时好转，后他坚持锻炼，并上下楼梯，结果被送往医院。老张的运动方案是否合理()",
+      "options": [
+        {
+          "id": "op_900066c6c620d67c7_KxdH",
+          "text": "<p>不合理，频率高</p>",
+          "textPlain": "不合理，频率高",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d6814_PPYm",
+          "text": "<p>合理</p>",
+          "textPlain": "合理",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620d685d_zpTp",
+          "text": "<p>不合理运动强度大</p>",
+          "textPlain": "不合理运动强度大",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d68a6_L4Vk",
+          "text": "<p>不合理，运动项目不适合老年人</p>",
+          "textPlain": "不合理，运动项目不适合老年人",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620d67c7_KxdH",
+        "op_900066c6c620d685d_zpTp",
+        "op_900066c6c620d68a6_L4Vk"
+      ],
+      "correctAnswer": [
+        "op_900066c6c620d67c7_KxdH",
+        "op_900066c6c620d685d_zpTp",
+        "op_900066c6c620d68a6_L4Vk"
+      ],
+      "analysis": "<p>不合理。运动强度大、频率高，运动项目不适合老年人，登山和爬楼梯都容易损伤韧带。故选ACD。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620da89c_MAZQ1OwH1A6",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 75,
+      "stem": "<p>情景描述:老张今年65岁了，身体BMI&gt;27kg/m2，为减肥他天天进行身体锻炼，每天爬楼梯、登山、快跑运动等2h，不管是炎热的夏天或是酷赛的冬天他都会坚持。可是在今年真季的一天，他运动时突发膝盖疼痛休息时好转，后他坚持锻炼，并上下楼梯，结果被送往医院。老张应如何锻炼()</p>",
+      "stemText": "情景描述:老张今年65岁了，身体BMI&gt;27kg/m2，为减肥他天天进行身体锻炼，每天爬楼梯、登山、快跑运动等2h，不管是炎热的夏天或是酷赛的冬天他都会坚持。可是在今年真季的一天，他运动时突发膝盖疼痛休息时好转，后他坚持锻炼，并上下楼梯，结果被送往医院。老张应如何锻炼()",
+      "options": [
+        {
+          "id": "op_900066c6c620d69c0_aYuL",
+          "text": "<p>可选择骑车、慢跑、做操、游泳、快走等运动类型</p>",
+          "textPlain": "可选择骑车、慢跑、做操、游泳、快走等运动类型",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d6a0d_cLOr",
+          "text": "<p>强度抗阻力锻炼</p>",
+          "textPlain": "强度抗阻力锻炼",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620d6a56_wbJf",
+          "text": "<p>每天30~60分钟</p>",
+          "textPlain": "每天30~60分钟",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d6aa1_ilCN",
+          "text": "<p>中强度运动、有氧运动和耐力运动为主</p>",
+          "textPlain": "中强度运动、有氧运动和耐力运动为主",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620d69c0_aYuL",
+        "op_900066c6c620d6a56_wbJf",
+        "op_900066c6c620d6aa1_ilCN"
+      ],
+      "correctAnswer": [
+        "op_900066c6c620d69c0_aYuL",
+        "op_900066c6c620d6a56_wbJf",
+        "op_900066c6c620d6aa1_ilCN"
+      ],
+      "analysis": "<p>(1)运动应以中强度运动、有氧运动和耐力运动为主如骑车、慢跑、做操、游泳、快走等运动。(2)每天次，每次30~60min;自我感觉稍累。(3)每天运动消耗的能量为150~300kcal。(4)耐力型中等强度有氧运动有利于改善脂质代谢，减少腹部脂肪，预防和控制肥胖症。故选ACD。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620da853_YrtCYUQK1A7",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 76,
+      "stem": "<p>《中国居民膳食指南》是指导中国人合理膳食的工具书，请根据膳食指南，给一位临近退休男性教师调整日食谱，他的身高175cm，体重72kg。一日膳食为:早餐，鸡蛋灌饼一个(面粉150g，鸡蛋1个，大豆油8g食用盐2g)，牛奶300ml。午餐，米饭(大米100g)，猪肉炒青椒(猪肉54g，青椒123g，大豆油10g，食用盐2g)，醋溜大白菜(大白菜1669，大豆油59，食用盐2g)。晚餐，馒头(面粉190g)，凉拌芹菜(芹菜13麦炒油菜(油大豆油50合田0菜1319，大豆油7g，食用盐2g)。根据中国需要对这个食谱进行优化，下居民膳食宝塔，列说法正确的是()</p>",
+      "stemText": "《中国居民膳食指南》是指导中国人合理膳食的工具书，请根据膳食指南，给一位临近退休男性教师调整日食谱，他的身高175cm，体重72kg。一日膳食为:早餐，鸡蛋灌饼一个(面粉150g，鸡蛋1个，大豆油8g食用盐2g)，牛奶300ml。午餐，米饭(大米100g)，猪肉炒青椒(猪肉54g，青椒123g，大豆油10g，食用盐2g)，醋溜大白菜(大白菜1669，大豆油59，食用盐2g)。晚餐，馒头(面粉190g)，凉拌芹菜(芹菜13麦炒油菜(油大豆油50合田0菜1319，大豆油7g，食用盐2g)。根据中国需要对这个食谱进行优化，下居民膳食宝塔，列说法正确的是()",
+      "options": [
+        {
+          "id": "op_900066c6c620d6bbc_mwBI",
+          "text": "<p>注意增加全谷物和薯类食物</p>",
+          "textPlain": "注意增加全谷物和薯类食物",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d6c09_tTrE",
+          "text": "<p>主食采用二米饭</p>",
+          "textPlain": "主食采用二米饭",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d6c51_DQTN",
+          "text": "<p>水果每天200~350克</p>",
+          "textPlain": "水果每天200~350克",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d6c98_EyLx",
+          "text": "<p>每月一次水产品</p>",
+          "textPlain": "每月一次水产品",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620d6bbc_mwBI",
+        "op_900066c6c620d6c09_tTrE",
+        "op_900066c6c620d6c51_DQTN"
+      ],
+      "correctAnswer": [
+        "op_900066c6c620d6bbc_mwBI",
+        "op_900066c6c620d6c09_tTrE",
+        "op_900066c6c620d6c51_DQTN"
+      ],
+      "analysis": "<p>(1)《中国居民膳食宝塔》共分五层，①谷薯类食物位居底层，每人每天应摄入谷类200~300克，其中全谷物和杂豆50-150g,另外薯类50-100g，②蔬菜和水果类居第二层，每天应摄入蔬菜类300~500克和水果类200~350克:③鱼、高、肉、蛋等动物性食物位于第三层推荐每天摄入量共计120~200克(每周至少2次水产品每天1个鸡蛋)，④奶类、大豆和坚果类食物合居第四层推荐奶类每天摄入300~500克，大豆和坚果共计25~35克。⑤第五层塔尖是烹调油和盐，推荐平均每天食用油不超过25~30克，食盐摄入量不超过5克。(2)中国居民膳食指南》(2022)的八条准则:①食物多样，合理搭配;②吃动平衡，健康体重，③多吃蔬果，奶类、全谷、大豆:④适星吃鱼、离、蛋、瘦肉: ⑤少盐少油控糖限酒:⑥规律进餐，足量饮水，⑦会烹会选会看标签;⑧公筷分餐，杜绝浪费。故选ABC。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620da80a_zTOPZOxu1A8",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 77,
+      "stem": "<p>将文本的档案变成电子档案，档案能被更好地保存、更方便被利用。建立电子档案的操作步骤包括()</p>",
+      "stemText": "将文本的档案变成电子档案，档案能被更好地保存、更方便被利用。建立电子档案的操作步骤包括()",
+      "options": [
+        {
+          "id": "op_900066c6c620d6dc9_HvK0",
+          "text": "<p>数据录入</p>",
+          "textPlain": "数据录入",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d6e15_Ftis",
+          "text": "<p>建立文档</p>",
+          "textPlain": "建立文档",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d6e5f_VhCe",
+          "text": "<p>存储</p>",
+          "textPlain": "存储",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d6ea7_BPW2",
+          "text": "<p>数据核查</p>",
+          "textPlain": "数据核查",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620d6dc9_HvK0",
+        "op_900066c6c620d6e15_Ftis",
+        "op_900066c6c620d6e5f_VhCe",
+        "op_900066c6c620d6ea7_BPW2"
+      ],
+      "correctAnswer": [
+        "op_900066c6c620d6dc9_HvK0",
+        "op_900066c6c620d6e15_Ftis",
+        "op_900066c6c620d6e5f_VhCe",
+        "op_900066c6c620d6ea7_BPW2"
+      ],
+      "analysis": "<p>(1)准备工作:装有Excel软开u(2)操作步骤:①文档建立:新建一个Excel文档，建立文档名，文档名要便于查找，可与文件相关，或与习惯相关。如“xx社区健康调查表”。之后建立纵向项目和横向项目，纵向项目包括编号、姓名、性别、年龄、身高、体重，是否患有高血压等。横向项目为10人的基本信息。②数据录入和核查:录入时要求技能熟练。数字位数要;谁确，无丢位和多位。录入完毕要核查，检查准确性，录入调查数据时，双份录入。③存储:注意做好数据督份工作，并定期对计算机进行病毒查杀。故选ABCD，</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620da7c1_SUO6zpS81A9",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 78,
+      "stem": "<p>将文本的档案变成电子档案，档案能被更好地保存、更方便被利用。建立电子档案的注意事项包括()</p>",
+      "stemText": "将文本的档案变成电子档案，档案能被更好地保存、更方便被利用。建立电子档案的注意事项包括()",
+      "options": [
+        {
+          "id": "op_900066c6c620d6fc8_3XE0",
+          "text": "<p>对档案资料实行保密措施</p>",
+          "textPlain": "对档案资料实行保密措施",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d7015_5CdS",
+          "text": "<p>定期收集健康信息资料，对影响健康的主要危险因素进行分析及定期监测和追踪</p>",
+          "textPlain": "定期收集健康信息资料，对影响健康的主要危险因素进行分析及定期监测和追踪",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d7060_avsQ",
+          "text": "<p>对数据进行输入和分析的软件有很多，包括EpiData、SAS、SPSS等</p>",
+          "textPlain": "对数据进行输入和分析的软件有很多，包括EpiData、SAS、SPSS等",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d70aa_dLCe",
+          "text": "<p>社区健康档案应该由专人用计算机进行统一管理</p>",
+          "textPlain": "社区健康档案应该由专人用计算机进行统一管理",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620d6fc8_3XE0",
+        "op_900066c6c620d7015_5CdS",
+        "op_900066c6c620d7060_avsQ",
+        "op_900066c6c620d70aa_dLCe"
+      ],
+      "correctAnswer": [
+        "op_900066c6c620d6fc8_3XE0",
+        "op_900066c6c620d7015_5CdS",
+        "op_900066c6c620d7060_avsQ",
+        "op_900066c6c620d70aa_dLCe"
+      ],
+      "analysis": "<p>①可采取入户或电话调查的方法收集社区人群的健康信息。⑨社区人群的健康信息资料应该定期收集，并对影响健康的主要危险因素进行分析及定期监测和追踪③社区健康档案应该由专人用计算机进行统一管理。④对档案资料实行保密措施。能对数据进行输入和分析的软件有很多，包括EpiData、SAS、SPSS、FoxBase等。故选 ABCD.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620da776_yEEtswHS1A10",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 79,
+      "stem": "<p>某老年公寓食堂设计星期一的食谱为:早餐稀饭、油条、炸荷包鸡蛋、咸菜;午餐米饭、黄焖鸡翅、炒三片、番茄鸡蛋汤;晚餐包子、玉米面糊、香干芹菜炒胡萝卜、酱豆腐、八宝菜。如果食用此膳食一段时间，该食谱结构存在的主要问题是()</p>",
+      "stemText": "某老年公寓食堂设计星期一的食谱为:早餐稀饭、油条、炸荷包鸡蛋、咸菜;午餐米饭、黄焖鸡翅、炒三片、番茄鸡蛋汤;晚餐包子、玉米面糊、香干芹菜炒胡萝卜、酱豆腐、八宝菜。如果食用此膳食一段时间，该食谱结构存在的主要问题是()",
+      "options": [
+        {
+          "id": "op_900066c6c620d71b9_E1uW",
+          "text": "<p>奶类摄入不足</p>",
+          "textPlain": "奶类摄入不足",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d7205_O15q",
+          "text": "<p>油盐量比较合适</p>",
+          "textPlain": "油盐量比较合适",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620d724f_XtFP",
+          "text": "<p>绿色蔬菜少，没有水果</p>",
+          "textPlain": "绿色蔬菜少，没有水果",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d7298_5I7j",
+          "text": "<p>缺少薯类</p>",
+          "textPlain": "缺少薯类",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620d71b9_E1uW",
+        "op_900066c6c620d724f_XtFP",
+        "op_900066c6c620d7298_5I7j"
+      ],
+      "correctAnswer": [
+        "op_900066c6c620d71b9_E1uW",
+        "op_900066c6c620d724f_XtFP",
+        "op_900066c6c620d7298_5I7j"
+      ],
+      "analysis": "<p>食谱结构的主要问题是:①油炸食物多，两餐都有太多咸菜，可能导致油、盐过量。②绿色蔬菜少，没有果。③没有奶类。④维生素 A、维生素C和钙不足。⑤主食比较单一，没有薯类。故选ACD.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620da730_yCHV4IXa1A11",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 80,
+      "stem": "<p>某老年公寓食堂设计星期一的食谱为:早餐稀饭、油条、炸荷包鸡蛋、咸菜;午餐米饭、黄焖鸡翅、炒二片、番站鸡蛋汤:晚餐包子、玉米面糊、香干芹菜炒胡萝卜、酱豆腐、八宝菜。如果食用此膳食一段时间，该食谱结构存在的主要问题是()</p>",
+      "stemText": "某老年公寓食堂设计星期一的食谱为:早餐稀饭、油条、炸荷包鸡蛋、咸菜;午餐米饭、黄焖鸡翅、炒二片、番站鸡蛋汤:晚餐包子、玉米面糊、香干芹菜炒胡萝卜、酱豆腐、八宝菜。如果食用此膳食一段时间，该食谱结构存在的主要问题是()",
+      "options": [
+        {
+          "id": "op_900066c6c620d73af_TAZm",
+          "text": "<p>奶类摄入不足</p>",
+          "textPlain": "奶类摄入不足",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d73fe_DHnV",
+          "text": "<p>油盐量比较合适</p>",
+          "textPlain": "油盐量比较合适",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620d7447_FnHt",
+          "text": "<p>绿色蔬菜少，没有水果</p>",
+          "textPlain": "绿色蔬菜少，没有水果",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d7492_dYyp",
+          "text": "<p>缺少薯类</p>",
+          "textPlain": "缺少薯类",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620d73af_TAZm",
+        "op_900066c6c620d7447_FnHt",
+        "op_900066c6c620d7492_dYyp"
+      ],
+      "correctAnswer": [
+        "op_900066c6c620d73af_TAZm",
+        "op_900066c6c620d7447_FnHt",
+        "op_900066c6c620d7492_dYyp"
+      ],
+      "analysis": "<p>食谱结构的主要问题是:①油炸食物多，两餐都有太多咸菜，可能导致油、盐过量。②绿色蔬菜少，没有果。③没有奶类。④维生素 A、维生素C和钙不足。⑤主食比较单一，没有薯类。故选ACD。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620da6ea_cFbGnku41A12",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 81,
+      "stem": "<p>某学校医务室在日常工作中发现该校学生缺铁性贫血患病率较高，拟在全校开展盆血干预，以改善学生的营养建康状况。干预方案的分目标有()</p>",
+      "stemText": "某学校医务室在日常工作中发现该校学生缺铁性贫血患病率较高，拟在全校开展盆血干预，以改善学生的营养建康状况。干预方案的分目标有()",
+      "options": [
+        {
+          "id": "op_900066c6c620d75ca_vN7G",
+          "text": "<p>提高学校师生及学生家长营养知识的知晓率</p>",
+          "textPlain": "提高学校师生及学生家长营养知识的知晓率",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d7626_skSd",
+          "text": "<p>提高缺铁性贫血学生的就诊率</p>",
+          "textPlain": "提高缺铁性贫血学生的就诊率",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d7682_Z3Bl",
+          "text": "<p>建立学生缺铁性贫血的监测系统</p>",
+          "textPlain": "建立学生缺铁性贫血的监测系统",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d76e2_IyVS",
+          "text": "<p>提高学生含铁丰富的动物性食物的摄入量</p>",
+          "textPlain": "提高学生含铁丰富的动物性食物的摄入量",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620d75ca_vN7G",
+        "op_900066c6c620d7626_skSd",
+        "op_900066c6c620d7682_Z3Bl",
+        "op_900066c6c620d76e2_IyVS"
+      ],
+      "correctAnswer": [
+        "op_900066c6c620d75ca_vN7G",
+        "op_900066c6c620d7626_skSd",
+        "op_900066c6c620d7682_Z3Bl",
+        "op_900066c6c620d76e2_IyVS"
+      ],
+      "analysis": "<p>(1)项目目标分为总目标和分目标。总目标是总的长期目标。分目标是通过一定时间干预能达到的可测的目标，目标应包括5个W(When，where，Who，What，How much)，即何时、何地、对谁.达到什么变化、变化多少。(2)ABCD四个选项均为分目标，故选ABCD。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620da6a2_ie7rdxJz1A13",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 82,
+      "stem": "<p>某学校医务室在日常工作中发现该校学生缺铁性贫血患病率较高，拟在全校开展贫血干预，以改善学生的营养健康状况。对已发现缺铁性盘血的学生，可采取的最有效干预措施包括()</p>",
+      "stemText": "某学校医务室在日常工作中发现该校学生缺铁性贫血患病率较高，拟在全校开展贫血干预，以改善学生的营养健康状况。对已发现缺铁性盘血的学生，可采取的最有效干预措施包括()",
+      "options": [
+        {
+          "id": "op_900066c6c620d7860_qOqO",
+          "text": "<p>均衡膳食</p>",
+          "textPlain": "均衡膳食",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d78ac_gaZp",
+          "text": "<p>补充铁剂和维生素</p>",
+          "textPlain": "补充铁剂和维生素",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d78f7_RxWC",
+          "text": "<p>摄入富含铁的膳食，如动物肝脏、血豆腐</p>",
+          "textPlain": "摄入富含铁的膳食，如动物肝脏、血豆腐",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d7941_4fEG",
+          "text": "<p>营养教育</p>",
+          "textPlain": "营养教育",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620d7860_qOqO",
+        "op_900066c6c620d78ac_gaZp",
+        "op_900066c6c620d78f7_RxWC",
+        "op_900066c6c620d7941_4fEG"
+      ],
+      "correctAnswer": [
+        "op_900066c6c620d7860_qOqO",
+        "op_900066c6c620d78ac_gaZp",
+        "op_900066c6c620d78f7_RxWC",
+        "op_900066c6c620d7941_4fEG"
+      ],
+      "analysis": "<p>缺铁性盆血的预防首先应纠正各种造成缺铁的原因并进行综合防治，可采取的防治措施包括:通过营养教育掌握均衝膳食的原则:多吃含铁丰富的食物，如动物血、肝、瘦肉和蔬菜水果等:对食物进行铁强化，如铁强化酱油、面包等;加强妇幼保健、预防早产、做好喂养指导、纠正偏食等综合防治措施。另外，可以补充铁剂和维生素C来纠正盘血。故选 ABCD，</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620da64f_VjBJsQlw1A14",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 83,
+      "stem": "<p>某学校医务室在日常工作中发现该校学生缺铁性盘血患病率较高，拟在全校开展血干预，以改善学生的营养健康状况。学校针对全体学生可以开展的干预措施有()</p>",
+      "stemText": "某学校医务室在日常工作中发现该校学生缺铁性盘血患病率较高，拟在全校开展血干预，以改善学生的营养健康状况。学校针对全体学生可以开展的干预措施有()",
+      "options": [
+        {
+          "id": "op_900066c6c620d7a4c_SYlj",
+          "text": "<p>安排营养师对学生食堂或者膳食配餐进行指导</p>",
+          "textPlain": "安排营养师对学生食堂或者膳食配餐进行指导",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d7a9a_z7Yk",
+          "text": "<p>把血红蛋白测定纳入到学生的常规体检中</p>",
+          "textPlain": "把血红蛋白测定纳入到学生的常规体检中",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d7ae5_KAs5",
+          "text": "<p>向学生家长宣传多购买烹调铁含量高的食物或者科学使用铁强化食品</p>",
+          "textPlain": "向学生家长宣传多购买烹调铁含量高的食物或者科学使用铁强化食品",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d7b46_D0Km",
+          "text": "<p>开展合理膳食、节约粮食的教育</p>",
+          "textPlain": "开展合理膳食、节约粮食的教育",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620d7a4c_SYlj",
+        "op_900066c6c620d7a9a_z7Yk",
+        "op_900066c6c620d7ae5_KAs5"
+      ],
+      "correctAnswer": [
+        "op_900066c6c620d7a4c_SYlj",
+        "op_900066c6c620d7a9a_z7Yk",
+        "op_900066c6c620d7ae5_KAs5"
+      ],
+      "analysis": "<p>(1)学校:①开展合理膳食教育。②鼓励老师日常教育活动中的点滴教育。③鼓励开展学生营养午餐，安排有专划业知识的人员对学生膳食进行营养指并不定期对食堂炊管人员进行知识培训，加强对营寻，:养午餐的检测和督促。(2)家庭:①对家长进行合理膳食教育。②有计划地宣传家庭使用铁强化酱油必要时建议食用铁补充剂，鼓励庭院养殖和种植，增加食物供应。(3)其他:①控制病因，防止慢性腹泻和肠道寄生虫感染，开展以学校为单位的驱虫治疗。②把血红蛋日测定纳入到学生的常规体检中，建立学生档案，做好缺铁性岔血患病率和治疗率的统计工作。故选ABC</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620da5ea_6NVM6REZ1A15",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 84,
+      "stem": "<p>一位年龄近70岁的老奶奶，领着一名5岁的男孩到营养咨询门诊，说她孙子不好好吃饭，近期体弱多病、体重未增长，并询问营养师解决的办法。营养师首先询问膳食情况、检查了孩子的身高体重;了解到孩子身高在正常范围之内、但体重在标准数值3SD以下、膳食有营养不平衡问题。本案例中，膳食调查方法最合适的是()</p>",
+      "stemText": "一位年龄近70岁的老奶奶，领着一名5岁的男孩到营养咨询门诊，说她孙子不好好吃饭，近期体弱多病、体重未增长，并询问营养师解决的办法。营养师首先询问膳食情况、检查了孩子的身高体重;了解到孩子身高在正常范围之内、但体重在标准数值3SD以下、膳食有营养不平衡问题。本案例中，膳食调查方法最合适的是()",
+      "options": [
+        {
+          "id": "op_900066c6c620d7c77_u0Jv",
+          "text": "<p>称重法</p>",
+          "textPlain": "称重法",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620d7cc5_yX7a",
+          "text": "<p>记账法</p>",
+          "textPlain": "记账法",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620d7d0e_Zdty",
+          "text": "<p>24h回顾法</p>",
+          "textPlain": "24h回顾法",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620d7d56_gV0U",
+          "text": "<p>24h回顾法和膳食史结合法</p>",
+          "textPlain": "24h回顾法和膳食史结合法",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d7d9f_QYP9",
+          "text": "<p>3天24h回顾法</p>",
+          "textPlain": "3天24h回顾法",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620d7d56_gV0U",
+        "op_900066c6c620d7d9f_QYP9"
+      ],
+      "correctAnswer": [
+        "op_900066c6c620d7d56_gV0U",
+        "op_900066c6c620d7d9f_QYP9"
+      ],
+      "analysis": "<p>(1)24h回顾法是通过询问被调查对象过去24h实际的膳食摄入，对其食物摄入量进行计算和评价的一种方法，3天24h回顾法简便易行，可获得调查对象的饮食状况数据。1日往往偏差较大。故C和E，则优选E。②24h回顾法和膳食史结合法使用能较全面地反映生人群膳食调查的结果，并发挥询问调查法的优势。故选DE.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620da598_AA1XRcii1A16",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 85,
+      "stem": "<p>一位年龄近70岁的老奶奶，领着一名5岁的男孩到营养咨询门诊，说她孙子不好好吃饭，近期体弱多病、体重未增长，并询问营养师解决的办法。营养师首先询问膳食情况、检查了孩子的身高体重:了解到孩子身高在正常范围之内、但体重在标准数值3SD以下、膳食有营养不平衡问题。根据案例情况，估计孩子的体重范围为()kg</p>",
+      "stemText": "一位年龄近70岁的老奶奶，领着一名5岁的男孩到营养咨询门诊，说她孙子不好好吃饭，近期体弱多病、体重未增长，并询问营养师解决的办法。营养师首先询问膳食情况、检查了孩子的身高体重:了解到孩子身高在正常范围之内、但体重在标准数值3SD以下、膳食有营养不平衡问题。根据案例情况，估计孩子的体重范围为()kg",
+      "options": [
+        {
+          "id": "op_900066c6c620d7ea3_Qw0g",
+          "text": "<p>18.3</p>",
+          "textPlain": "18.3",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620d7eeb_cZ4q",
+          "text": "<p>12</p>",
+          "textPlain": "12",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d7f36_h8Uu",
+          "text": "<p>15.6</p>",
+          "textPlain": "15.6",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620d7f7e_Mz9r",
+          "text": "<p>12.3</p>",
+          "textPlain": "12.3",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d7fc8_Goie",
+          "text": "<p>15</p>",
+          "textPlain": "15",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620d7eeb_cZ4q",
+        "op_900066c6c620d7f7e_Mz9r"
+      ],
+      "correctAnswer": [
+        "op_900066c6c620d7eeb_cZ4q",
+        "op_900066c6c620d7f7e_Mz9r"
+      ],
+      "analysis": "<p>(1)5岁孩子的标准体重粗略估计为:标准体重(kg)=年龄x2+8=5x2+8=18kg。故排除 A。(2)由于体重在标准数值3SD以下可判断为重度营养不良，根据中国卫生行业标准WS423-2013中5岁-3SD体重为12.4kg。故选BD.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620da550_gyreOoXy1A17",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 86,
+      "stem": "<p>案例:-位年龄近70岁的老奶奶，领着一名5岁的男孩到营养咨询门诊，说她孙子不好好吃饭，近期体弱多病、体重未增长，并询问营养师解决的办法。营养师首先询问膳食情况、检查了孩子的身高体重;了解到孩子身高在正常范围之内、但体重在标准数值3SD以下、膳食有营养不平衡问题。给出膳食指导建议()</p>",
+      "stemText": "案例:-位年龄近70岁的老奶奶，领着一名5岁的男孩到营养咨询门诊，说她孙子不好好吃饭，近期体弱多病、体重未增长，并询问营养师解决的办法。营养师首先询问膳食情况、检查了孩子的身高体重;了解到孩子身高在正常范围之内、但体重在标准数值3SD以下、膳食有营养不平衡问题。给出膳食指导建议()",
+      "options": [
+        {
+          "id": "op_900066c6c620d8101_UhDB",
+          "text": "<p>增加能量摄入量</p>",
+          "textPlain": "增加能量摄入量",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d814c_q5vg",
+          "text": "<p>增加肉类摄入</p>",
+          "textPlain": "增加肉类摄入",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d8195_nLKm",
+          "text": "<p>提高脂肪摄入</p>",
+          "textPlain": "提高脂肪摄入",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620d81dd_6D1m",
+          "text": "<p>提高谷类摄入量</p>",
+          "textPlain": "提高谷类摄入量",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620d8224_0kFu",
+          "text": "<p>增加能量和蛋白质和补充碘</p>",
+          "textPlain": "增加能量和蛋白质和补充碘",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620d8101_UhDB",
+        "op_900066c6c620d814c_q5vg"
+      ],
+      "correctAnswer": [
+        "op_900066c6c620d8101_UhDB",
+        "op_900066c6c620d814c_q5vg"
+      ],
+      "analysis": "<p>对于个体的营养缺乏/生长不良应在鉴别及治疗原发疾病的基础上，给予积极的营养支持，而使营养缺乏/生长不良儿童的生长恢复正常。可以通过改善膳食增加基能量和蛋白质等营养素的摄入，适当增加鱼、离、蛋、瘦肉、豆制品等富含优质蛋白质食物的摄入，经常食用奶及奶制品，每天吃新鲜的蔬菜和水果;并保证吃妇一日三餐，纠正偏食挑食和过度节食等不健康饮食行为保持适宜的身体活动。从而纠正营养缺乏。故选AB</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620da50b_cthfvjOv1A18",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 87,
+      "stem": "<p>某男子，50岁，前来咨询体重问题和膳食指导。经测量，他身高168cm，体重85kg，血甘油三酷增高，血压正常，血胆固醇正常。该男子目前从事轻体力劳动。作为公共营养师，在生活方式方面你会给出的建议()</p>",
+      "stemText": "某男子，50岁，前来咨询体重问题和膳食指导。经测量，他身高168cm，体重85kg，血甘油三酷增高，血压正常，血胆固醇正常。该男子目前从事轻体力劳动。作为公共营养师，在生活方式方面你会给出的建议()",
+      "options": [
+        {
+          "id": "op_900066c6c620d833f_jmsS",
+          "text": "<p>每天步行5000步</p>",
+          "textPlain": "每天步行5000步",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620d838a_AUhy",
+          "text": "<p>每天步行10000步以上达到较高的身体活动水平的锻炼</p>",
+          "textPlain": "每天步行10000步以上达到较高的身体活动水平的锻炼",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d83d4_V0Xx",
+          "text": "<p>没关系，只要少吃一些就行了</p>",
+          "textPlain": "没关系，只要少吃一些就行了",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620d841c_rYOr",
+          "text": "<p>多喝白开水</p>",
+          "textPlain": "多喝白开水",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620d838a_AUhy",
+        "op_900066c6c620d841c_rYOr"
+      ],
+      "correctAnswer": [
+        "op_900066c6c620d838a_AUhy",
+        "op_900066c6c620d841c_rYOr"
+      ],
+      "analysis": "<p>BMI=体重(kg)/[身高(m)]2=85/1.682=30.1，该男性已属于肥胖并伴有高甘油三酯血症，需要较高强度的活动水平，故选每天步行10000步以上达到较高的县体活动水平的锻炼，同时多饮白开水有利于健康。故选BD.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620da4c5_zCJ1b8Jp1A19",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 88,
+      "stem": "<p>某男子，50岁，前来咨询体重问题和膳食指导。经测量，他身高168cm，体重85kg，血甘油三酷增高，血压正常，血胆固醇正常。该男子目前从事轻体力劳动。在膳食安排上，可以给他()的建议</p>",
+      "stemText": "某男子，50岁，前来咨询体重问题和膳食指导。经测量，他身高168cm，体重85kg，血甘油三酷增高，血压正常，血胆固醇正常。该男子目前从事轻体力劳动。在膳食安排上，可以给他()的建议",
+      "options": [
+        {
+          "id": "op_900066c6c620d8555_VgAH",
+          "text": "<p>少吃油腻的食物</p>",
+          "textPlain": "少吃油腻的食物",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d85a1_pLXK",
+          "text": "<p>多吃蔬菜和水果</p>",
+          "textPlain": "多吃蔬菜和水果",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d85ec_S2UE",
+          "text": "<p>完全拒绝吃猪肝和蛋黄</p>",
+          "textPlain": "完全拒绝吃猪肝和蛋黄",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620d8634_dSdY",
+          "text": "<p>多吃粗杂粮</p>",
+          "textPlain": "多吃粗杂粮",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620d8555_VgAH",
+        "op_900066c6c620d85a1_pLXK",
+        "op_900066c6c620d8634_dSdY"
+      ],
+      "correctAnswer": [
+        "op_900066c6c620d8555_VgAH",
+        "op_900066c6c620d85a1_pLXK",
+        "op_900066c6c620d8634_dSdY"
+      ],
+      "analysis": "<p>BMI=体重(kg)/[身高(m)]2=85/1.682=30.1，该男性已属于肥胖并伴有高甘油三酯血症。由于猪肝和蛋黄均为营养价值较高的食物，没必要完全拒绝，只要合理安排，适量摄入也是可以的。故排除C，其余正确。故选ABD.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620da480_arcEMF1R1A20",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 89,
+      "stem": "<p>我国于1959年、1982年、1992年、2002年、2010年-2013年和2015-2017年共开展了六次全国性的营养调查/监测，在反映我国城多居民膳食结构、食物消费、营养状况的流行病学特点及变化规律方面发挥了重要作用。现按照《国家卫生健康委办公厅关于印发中国居民慢性病与营养监测工作方案的通知》(国卫办疾控通(2020)609号)精神，2022年将开展新一轮的中国居民营养与健康监测工作。24小时回顾法调查表主要包括()内容</p>",
+      "stemText": "我国于1959年、1982年、1992年、2002年、2010年-2013年和2015-2017年共开展了六次全国性的营养调查/监测，在反映我国城多居民膳食结构、食物消费、营养状况的流行病学特点及变化规律方面发挥了重要作用。现按照《国家卫生健康委办公厅关于印发中国居民慢性病与营养监测工作方案的通知》(国卫办疾控通(2020)609号)精神，2022年将开展新一轮的中国居民营养与健康监测工作。24小时回顾法调查表主要包括()内容",
+      "options": [
+        {
+          "id": "op_900066c6c620d8762_Zf0c",
+          "text": "<p>进餐时间和地点</p>",
+          "textPlain": "进餐时间和地点",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d87b4_z2lX",
+          "text": "<p>食物名称</p>",
+          "textPlain": "食物名称",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d8802_YoYI",
+          "text": "<p>原料重量</p>",
+          "textPlain": "原料重量",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d884c_zp92",
+          "text": "<p>原料名称和编码</p>",
+          "textPlain": "原料名称和编码",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620d8762_Zf0c",
+        "op_900066c6c620d87b4_z2lX",
+        "op_900066c6c620d8802_YoYI",
+        "op_900066c6c620d884c_zp92"
+      ],
+      "correctAnswer": [
+        "op_900066c6c620d8762_Zf0c",
+        "op_900066c6c620d87b4_z2lX",
+        "op_900066c6c620d8802_YoYI",
+        "op_900066c6c620d884c_zp92"
+      ],
+      "analysis": "<p>24h回顾调查表的内容包括:食物名称:原料名称、原料编码、原料重量、进餐时间、进餐地点,故选ABCD.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620da43a_hO3kf2451A21",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 90,
+      "stem": "<p>我国于1959年、1982年、1992年、2002年、2010年-2013年和2015-2017年共开展了六次全国性的营养调查/监测，在反映我国城多居民膳食结构、食物消费、营养状况的流行病学特点及变化规律方面发挥了重要作用。现按照《国家卫生健康委办公厅关于印发中国居民慢性病与营养监测工作方案的通知》(国卫办疾控通(2020)609号)精神，2022年将开展新一轮的中国居民营养与健康监测工作。开展膳食调查最常见的方法()</p>",
+      "stemText": "我国于1959年、1982年、1992年、2002年、2010年-2013年和2015-2017年共开展了六次全国性的营养调查/监测，在反映我国城多居民膳食结构、食物消费、营养状况的流行病学特点及变化规律方面发挥了重要作用。现按照《国家卫生健康委办公厅关于印发中国居民慢性病与营养监测工作方案的通知》(国卫办疾控通(2020)609号)精神，2022年将开展新一轮的中国居民营养与健康监测工作。开展膳食调查最常见的方法()",
+      "options": [
+        {
+          "id": "op_900066c6c620d8968_6pGp",
+          "text": "<p>24小时回顾法</p>",
+          "textPlain": "24小时回顾法",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d89b4_VM4M",
+          "text": "<p>记账法</p>",
+          "textPlain": "记账法",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d89fd_Iv0h",
+          "text": "<p>食物频率法</p>",
+          "textPlain": "食物频率法",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d8a44_4m9z",
+          "text": "<p>称重法</p>",
+          "textPlain": "称重法",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620d8968_6pGp",
+        "op_900066c6c620d89b4_VM4M",
+        "op_900066c6c620d89fd_Iv0h",
+        "op_900066c6c620d8a44_4m9z"
+      ],
+      "correctAnswer": [
+        "op_900066c6c620d8968_6pGp",
+        "op_900066c6c620d89b4_VM4M",
+        "op_900066c6c620d89fd_Iv0h",
+        "op_900066c6c620d8a44_4m9z"
+      ],
+      "analysis": "<p>常用的膳食调查方法有称重法、记账法化学分析法、询问法、食物频率法。询问法包括24h回顾法和膳食史法。故选 ABCD。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620da3f5_x5d3T2Hu1A22",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 91,
+      "stem": "<p>我国于1959年、1982年、1992年、2002年、2010年-2013年和2015-2017年共开展了六次全国性的营养调查/监测，在反映我国城乡居民膳食结构、食物消费、营养状况的流行病学特点及变化规律方面发挥了重要作用。现按照《国家卫生健康委办公厅关于印发中国居民慢性病与营养监测工作方案的通知》(国卫办疾控通(2020)609号)精神，2022年将开展新一轮的中国居民营养与健康监测工作。在实际调查时，有的食物只能得到熟重量，需要通过食物的生熟重量比值换算成生重量，再做出进一步分析。下列换算正确的是()</p>",
+      "stemText": "我国于1959年、1982年、1992年、2002年、2010年-2013年和2015-2017年共开展了六次全国性的营养调查/监测，在反映我国城乡居民膳食结构、食物消费、营养状况的流行病学特点及变化规律方面发挥了重要作用。现按照《国家卫生健康委办公厅关于印发中国居民慢性病与营养监测工作方案的通知》(国卫办疾控通(2020)609号)精神，2022年将开展新一轮的中国居民营养与健康监测工作。在实际调查时，有的食物只能得到熟重量，需要通过食物的生熟重量比值换算成生重量，再做出进一步分析。下列换算正确的是()",
+      "options": [
+        {
+          "id": "op_900066c6c620d8c37_ZwWt",
+          "text": "<p>110克北豆腐相当于黄豆20克</p>",
+          "textPlain": "110克北豆腐相当于黄豆20克",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620d8c86_ZE1b",
+          "text": "<p>50克奶粉相当于400毫升牛奶</p>",
+          "textPlain": "50克奶粉相当于400毫升牛奶",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d8ccf_s5EO",
+          "text": "<p>110克米饭相当于50克大米</p>",
+          "textPlain": "110克米饭相当于50克大米",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d8d1b_YREh",
+          "text": "<p>200克酸奶相当于250克牛奶</p>",
+          "textPlain": "200克酸奶相当于250克牛奶",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620d8c86_ZE1b",
+        "op_900066c6c620d8ccf_s5EO"
+      ],
+      "correctAnswer": [
+        "op_900066c6c620d8c86_ZE1b",
+        "op_900066c6c620d8ccf_s5EO"
+      ],
+      "analysis": "<p>(1)乳类互换:100g鲜牛奶=100g酸奶=12.5g奶粉=10g干奶酪。乳饮料不属于奶制品。故B正确，D错误。(2)豆类食物互换:50g大豆=145g北豆腐=280g南豆腐=730g豆浆=110g豆腐干=350g内酷豆腐=80g度丝=105g素鸡。故A错误。(3)50克大米煮成米饭大约为110~120克。故C正确。故选BC。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620da3b0_LdD9Nyl11A23",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 92,
+      "stem": "<p>我国于1959年、1982年、1992年、2002年、2010年-2013年和2015-2017年共开展了六次全国性的营养调查/监测，在反映我国城乡居民膳食结构、食物消费、营养状况的流行病学特点及变化规律方面发挥了重要作用。现按照《国家卫生健康委办公厅关于印发中国居民慢性病与营养监测工作方案的通知》(国卫办疾控通(2020)609号)精神，2022年将开展新一轮的中国居民营养与健康监测工作。在膳食调查中，正确地估计食物重量是计算各种食物摄入量的基础，食物重量估计错误将直接导致营养素摄入量计算错误，进而使对个体或群体的膳食评价得出错误的结论。现在的调查中，为了准确估计食物重量，可能需要考虑以下()因素</p>",
+      "stemText": "我国于1959年、1982年、1992年、2002年、2010年-2013年和2015-2017年共开展了六次全国性的营养调查/监测，在反映我国城乡居民膳食结构、食物消费、营养状况的流行病学特点及变化规律方面发挥了重要作用。现按照《国家卫生健康委办公厅关于印发中国居民慢性病与营养监测工作方案的通知》(国卫办疾控通(2020)609号)精神，2022年将开展新一轮的中国居民营养与健康监测工作。在膳食调查中，正确地估计食物重量是计算各种食物摄入量的基础，食物重量估计错误将直接导致营养素摄入量计算错误，进而使对个体或群体的膳食评价得出错误的结论。现在的调查中，为了准确估计食物重量，可能需要考虑以下()因素",
+      "options": [
+        {
+          "id": "op_900066c6c620d8e3f_nkjw",
+          "text": "<p>食物重量是生重还是熟重</p>",
+          "textPlain": "食物重量是生重还是熟重",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d8e8d_86X7",
+          "text": "<p>对于《食物成分表》中查不到的食物，可以用近似食物的营养成分代替，但是要掌握替代原则</p>",
+          "textPlain": "对于《食物成分表》中查不到的食物，可以用近似食物的营养成分代替，但是要掌握替代原则",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d8edc_troc",
+          "text": "<p>食物是净重还是市重(毛重)</p>",
+          "textPlain": "食物是净重还是市重(毛重)",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d8f25_5ark",
+          "text": "<p>食物重量估计平均误差超过±40%，需要重新估计和称重</p>",
+          "textPlain": "食物重量估计平均误差超过±40%，需要重新估计和称重",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620d8e3f_nkjw",
+        "op_900066c6c620d8e8d_86X7",
+        "op_900066c6c620d8edc_troc"
+      ],
+      "correctAnswer": [
+        "op_900066c6c620d8e3f_nkjw",
+        "op_900066c6c620d8e8d_86X7",
+        "op_900066c6c620d8edc_troc"
+      ],
+      "analysis": "<p>(1)估计食物重量要考虑是生重还是熟重，净重还是市重(毛重)。(2)对于《食物成分表》中查不到的食物，可以用近似食物的营养成分代替，但是要掌握替代原则。(3)食物重量估计误差是食物的估计重量和实际称重惠量之差，平均误差超过±20%，需要重新选择食物再估计和称重。故选ABC。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620da36a_qL8tpzQu1A24",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 93,
+      "stem": "<p>在人群膳食调查报告中对居民膳食能量摄入状况可从()方面进行描述。</p>",
+      "stemText": "在人群膳食调查报告中对居民膳食能量摄入状况可从()方面进行描述。",
+      "options": [
+        {
+          "id": "op_900066c6c620d903c_Nhbe",
+          "text": "<p>不同地区能量的摄入量分布</p>",
+          "textPlain": "不同地区能量的摄入量分布",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d9092_efvQ",
+          "text": "<p>不同性别年龄居民能量的摄入状况</p>",
+          "textPlain": "不同性别年龄居民能量的摄入状况",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d90dc_GMwq",
+          "text": "<p>不同家庭人均年收入水平居民能量的摄入状况</p>",
+          "textPlain": "不同家庭人均年收入水平居民能量的摄入状况",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d9126_wPjm",
+          "text": "<p>不同地区居民能量摄入量与DRIs的比较</p>",
+          "textPlain": "不同地区居民能量摄入量与DRIs的比较",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d916e_S3MH",
+          "text": "<p>三大热能营养素的供热比</p>",
+          "textPlain": "三大热能营养素的供热比",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620d903c_Nhbe",
+        "op_900066c6c620d9092_efvQ",
+        "op_900066c6c620d90dc_GMwq",
+        "op_900066c6c620d9126_wPjm"
+      ],
+      "correctAnswer": [
+        "op_900066c6c620d903c_Nhbe",
+        "op_900066c6c620d9092_efvQ",
+        "op_900066c6c620d90dc_GMwq",
+        "op_900066c6c620d9126_wPjm"
+      ],
+      "analysis": "<p>在人群膳食调查报告中对居民膳食能量摄入状况的描述包括:(1)不同地区能量的摄入及分布。(2)不同性别、年龄居民能量的摄入状况。(3)查原家庭人均收入水平居民能量的摄入状况。(4)不同地区居民能量摄入量与DRIS比较。故选ABCD，</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620da325_5RS2QJsW1A25",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 94,
+      "stem": "<p>下列关于膳食调查数据库建立的描述正确的是()</p>",
+      "stemText": "下列关于膳食调查数据库建立的描述正确的是()",
+      "options": [
+        {
+          "id": "op_900066c6c620d926e_KzS5",
+          "text": "<p>不同膳食调查方法的数据库结构是不同的</p>",
+          "textPlain": "不同膳食调查方法的数据库结构是不同的",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d92bb_j4Vf",
+          "text": "<p>变量的取值范围应在建立数据库过程中加以设定</p>",
+          "textPlain": "变量的取值范围应在建立数据库过程中加以设定",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d9306_Bo8r",
+          "text": "<p>设定取值范围可以避免数据录入错误</p>",
+          "textPlain": "设定取值范围可以避免数据录入错误",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d934f_Ctmx",
+          "text": "<p>设定取值范围是为了使调查数据更加真实</p>",
+          "textPlain": "设定取值范围是为了使调查数据更加真实",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620d9397_L1f9",
+          "text": "<p>建立膳食调查数据库时不同膳食调查方法的数据库结构是相同的</p>",
+          "textPlain": "建立膳食调查数据库时不同膳食调查方法的数据库结构是相同的",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620d926e_KzS5",
+        "op_900066c6c620d92bb_j4Vf",
+        "op_900066c6c620d9306_Bo8r"
+      ],
+      "correctAnswer": [
+        "op_900066c6c620d926e_KzS5",
+        "op_900066c6c620d92bb_j4Vf",
+        "op_900066c6c620d9306_Bo8r"
+      ],
+      "analysis": "<p>膳食调查数据库建立的注意事项:(1)不同的膳食调查方法有相应的膳食调查表，应该根据各种调查表特有的结构建立数据库结构。(2)数据录入软件允许限定变量的取值范围，这也需要在建立数据库结构的过程中加以设定。设定取值范围可以避免数据录入错误，提高数据质量。故选ABC。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620da2e0_pFfUuOz91A26",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 95,
+      "stem": "<p>膳食调查数据库建立对变量设定的要求正确的是()</p>",
+      "stemText": "膳食调查数据库建立对变量设定的要求正确的是()",
+      "options": [
+        {
+          "id": "op_900066c6c620d94a0_fGDT",
+          "text": "<p>被调查者编码变量的长度至少设定为3位</p>",
+          "textPlain": "被调查者编码变量的长度至少设定为3位",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620d94ec_odKL",
+          "text": "<p>食物编码的变量长度为6位</p>",
+          "textPlain": "食物编码的变量长度为6位",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d9535_8WPv",
+          "text": "<p>食物的重量的变量长度为6位</p>",
+          "textPlain": "食物的重量的变量长度为6位",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620d957e_6wpT",
+          "text": "<p>进餐时间的变量长度为1位</p>",
+          "textPlain": "进餐时间的变量长度为1位",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d95c5_s2o2",
+          "text": "<p>进餐地点的变量长度为2位</p>",
+          "textPlain": "进餐地点的变量长度为2位",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620d94ec_odKL",
+        "op_900066c6c620d957e_6wpT"
+      ],
+      "correctAnswer": [
+        "op_900066c6c620d94ec_odKL",
+        "op_900066c6c620d957e_6wpT"
+      ],
+      "analysis": "<p>依据调查表建立数据库，数据库应该包括五个变量:(1)调查对象编码，变量名为ID,变量的长度至少为两位。(2)食物编码，变量名为D1,变量长度为6位。《《食物成分表(2002)》中采用的是6位数字编码的方法，前2位数字是食物的类别编码，第3位数字是食物的亚类别编码，最后3位数字是食物在亚类中的排列序号。(3)食物的质量，变量名为D2,变量长度为3位。(4)进餐时间，变量名为D3,变量长度为1位。(4)进餐地点，变量名位D4,变量长度为1位。故选BD，</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620da29c_jsQLq5Ue1A27",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 96,
+      "stem": "<p>人体营养状况的测定和评价，一般是通过()进行综合的评价</p>",
+      "stemText": "人体营养状况的测定和评价，一般是通过()进行综合的评价",
+      "options": [
+        {
+          "id": "op_900066c6c620d96d8_2rgq",
+          "text": "<p>膳食调查</p>",
+          "textPlain": "膳食调查",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d9722_NRT6",
+          "text": "<p>人体体格测量</p>",
+          "textPlain": "人体体格测量",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d976b_3fW7",
+          "text": "<p>生化检验</p>",
+          "textPlain": "生化检验",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d97b2_mIkt",
+          "text": "<p>临床用药</p>",
+          "textPlain": "临床用药",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620d97f9_DRQ1",
+          "text": "<p>临床检查</p>",
+          "textPlain": "临床检查",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620d96d8_2rgq",
+        "op_900066c6c620d9722_NRT6",
+        "op_900066c6c620d976b_3fW7",
+        "op_900066c6c620d97f9_DRQ1"
+      ],
+      "correctAnswer": [
+        "op_900066c6c620d96d8_2rgq",
+        "op_900066c6c620d9722_NRT6",
+        "op_900066c6c620d976b_3fW7",
+        "op_900066c6c620d97f9_DRQ1"
+      ],
+      "analysis": "<p>人体营养状况的测定和评价，一般是通过膳食调查、人体体格测星、营养水平的生化检验以及营养不足或缺乏的临床检查来进行综合的评价。故选ABCE.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620da256_bfnmgrpu1A28",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 97,
+      "stem": "<p>纵向测量指标主要用来反映()的影响</p>",
+      "stemText": "纵向测量指标主要用来反映()的影响",
+      "options": [
+        {
+          "id": "op_900066c6c620d98f7_mRvj",
+          "text": "<p>疾病</p>",
+          "textPlain": "疾病",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d9943_XBWG",
+          "text": "<p>近期营养</p>",
+          "textPlain": "近期营养",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620d998f_0u8z",
+          "text": "<p>长期营养</p>",
+          "textPlain": "长期营养",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d99e5_PWC0",
+          "text": "<p>经济状况</p>",
+          "textPlain": "经济状况",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620d9a3b_kHuL",
+          "text": "<p>不良环境因素</p>",
+          "textPlain": "不良环境因素",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620d98f7_mRvj",
+        "op_900066c6c620d998f_0u8z",
+        "op_900066c6c620d9a3b_kHuL"
+      ],
+      "correctAnswer": [
+        "op_900066c6c620d98f7_mRvj",
+        "op_900066c6c620d998f_0u8z",
+        "op_900066c6c620d9a3b_kHuL"
+      ],
+      "analysis": "<p>纵向测量指标主要与骨骼的生长有关，在全身各个系统中，冒骼是最稳定的系统之一，受遗传因素控制作用较强，后天因素的影响需要有一个长期的过程才能够得到体现。所以，纵向测量指标主要用来反映长期营养、疾病和其他不良环境因素的影响。故选ACE</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620da210_fNpHGesi1A29",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 98,
+      "stem": "<p>下列对婴幼儿头围和胸围叙述正确的是()</p>",
+      "stemText": "下列对婴幼儿头围和胸围叙述正确的是()",
+      "options": [
+        {
+          "id": "op_900066c6c620d9b42_HUyR",
+          "text": "<p>测量时均可取坐位或仰卧位</p>",
+          "textPlain": "测量时均可取坐位或仰卧位",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620d9b8e_bsTx",
+          "text": "<p>出生时头围比胸围小1~2cm</p>",
+          "textPlain": "出生时头围比胸围小1~2cm",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620d9bd6_FpCV",
+          "text": "<p>1岁左右头围与胸围大致相等</p>",
+          "textPlain": "1岁左右头围与胸围大致相等",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d9c1f_XShN",
+          "text": "<p>反映婴幼儿体格横向发育情况的指标</p>",
+          "textPlain": "反映婴幼儿体格横向发育情况的指标",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d9c67_yUov",
+          "text": "<p>胸围赶上头围的时间与小儿营养无关</p>",
+          "textPlain": "胸围赶上头围的时间与小儿营养无关",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620d9bd6_FpCV",
+        "op_900066c6c620d9c1f_XShN"
+      ],
+      "correctAnswer": [
+        "op_900066c6c620d9bd6_FpCV",
+        "op_900066c6c620d9c1f_XShN"
+      ],
+      "analysis": "<p>(1)头围和胸围是婴幼儿体格测量常用的横向测量指标。故D正确。(2)头围是指从双侧眉上缘经后脑勺枕骨粗隆绕头一周的长度，表示头颅的围长，间接反映颅内容量的大小。胸围是指从两乳头线到后面两肩胛骨下角下缘绕胸一周的长度。(3)婴幼得奕围、胸围都是采用软尺测量，头围测量时婴幼儿可取坐位或仰卧位，胸围测量时婴幼儿取仰卧位。故排除A。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620da1c6_XI96DQMa1A30",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 99,
+      "stem": "<p>测量皮褶厚度的意义包括()</p>",
+      "stemText": "测量皮褶厚度的意义包括()",
+      "options": [
+        {
+          "id": "op_900066c6c620d9d5e_VJOJ",
+          "text": "<p>反映机体营养状况，与体重密切相关</p>",
+          "textPlain": "反映机体营养状况，与体重密切相关",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d9dae_JH0R",
+          "text": "<p>是衡量肥胖程度较好的指标</p>",
+          "textPlain": "是衡量肥胖程度较好的指标",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d9e01_2xkt",
+          "text": "<p>反映人体皮下脂肪含量，与全身脂肪含量无关</p>",
+          "textPlain": "反映人体皮下脂肪含量，与全身脂肪含量无关",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620d9e2b_47Jy",
+          "text": "<p>与人体皮下脂肪的分布无关</p>",
+          "textPlain": "与人体皮下脂肪的分布无关",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620d9e77_hb2L",
+          "text": "<p>反映机体皮下脂肪的分布情况</p>",
+          "textPlain": "反映机体皮下脂肪的分布情况",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620d9d5e_VJOJ",
+        "op_900066c6c620d9dae_JH0R"
+      ],
+      "correctAnswer": [
+        "op_900066c6c620d9d5e_VJOJ",
+        "op_900066c6c620d9dae_JH0R"
+      ],
+      "analysis": "<p>(1)皮褶厚度是衡量个体营养状况和肥胖程度的较好指标，主要表示皮下脂肪厚度，可间接评价人体肥胖与否。(2)皮褶厚度反映人体皮下脂肪含量它与全身脂肪含量具有一定的线性关系，可以通过测量人体不同部位皮褶厚度推算全身的脂肪含量。(3)由于皮下脂肪厚度随不同部位、性别、年龄而异，通过测量不同部位的皮褶厚度，可以反映人体皮下脂肪的分布情况。故选AB。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6c620da17a_splQTLh81A31",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 100,
+      "stem": "<p>现在一些中学女生由于盲目节食，造成低体重率和台血率升高，请针对此现象编写一份科普宣传讲稿，这篇讲稿的内容要点包括()</p>",
+      "stemText": "现在一些中学女生由于盲目节食，造成低体重率和台血率升高，请针对此现象编写一份科普宣传讲稿，这篇讲稿的内容要点包括()",
+      "options": [
+        {
+          "id": "op_900066c6c620d9f88_WcLu",
+          "text": "<p>造成节食现象的原因</p>",
+          "textPlain": "造成节食现象的原因",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620d9fd6_hYKb",
+          "text": "<p>节食现象带来的危害</p>",
+          "textPlain": "节食现象带来的危害",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6c620da027_VovR",
+          "text": "<p>骨感美的好处</p>",
+          "textPlain": "骨感美的好处",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6c620da073_m36X",
+          "text": "<p>健康体重的饮食措施</p>",
+          "textPlain": "健康体重的饮食措施",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6c620d9f88_WcLu",
+        "op_900066c6c620d9fd6_hYKb",
+        "op_900066c6c620da073_m36X"
+      ],
+      "correctAnswer": [
+        "op_900066c6c620d9f88_WcLu",
+        "op_900066c6c620d9fd6_hYKb",
+        "op_900066c6c620da073_m36X"
+      ],
+      "analysis": "<p>科普宣传讲稿的提纲:(1)题目。(2)描述目前存在的盲目节食现象。(3)造成节食现象的原因。(4)节食现象带来的危害。(5)培养正确的审美观点。(6)科学饮食的优点及措施:既不会影响体型又能保证均衡的营养，如充足能量、优质蛋白质、适量脂肪、丰富维生素、食物多样化等。故选ABD。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    }
+  ],
+  "scoring": {
+    "exam": {
+      "fullScore": null,
+      "passScore": null
+    },
+    "fromQuestions": {
+      "leafQuestionCount": 100,
+      "totalConfiguredScore": 100
+    }
+  },
+  "_stats": {
+    "questionCount": 100,
+    "leafQuestionCount": 100,
+    "totalConfiguredScore": 100
+  }
+}

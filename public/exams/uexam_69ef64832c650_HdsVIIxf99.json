@@ -1,0 +1,1308 @@
+{
+  "id": "uexam_69ef64832c650_HdsVIIxf99",
+  "title": "（2023年7月）中国营养学会三级真题-技能",
+  "sourceUrl": "https://appa8aiyxhk5189.h5.tcm.xiaoeknow.com/xe.exam.question_list/1.0.0?app_id=appA8AIyXhk5189&content_app_id=&exam_id=ex_67d387ae8af67_xfz1rfWS&uexam_id=uexam_69ef64832c650_HdsVIIxf99&is_analysis_page=1",
+  "sourceConfUrl": "https://appa8aiyxhk5189.h5.tcm.xiaoeknow.com/xe.exam.result.conf/1.0.0?exam_id=ex_67d387ae8af67_xfz1rfWS&app_id=appA8AIyXhk5189",
+  "sourceNote": "import",
+  "importedAt": "2026-04-27T14:10:36.358Z",
+  "questions": [
+    {
+      "id": "qs_67d38794b4192_H2YnoBm20A2",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 1,
+      "stem": "<p>某社区卫生服务中心拟对40岁以上居民进行心血管代谢性疾病高危人群筛查.并建立健康管理档案使用电子血压计测得某男性居民的血压为136/80mmHg.该居民血压水平为（）</p>",
+      "stemText": "某社区卫生服务中心拟对40岁以上居民进行心血管代谢性疾病高危人群筛查.并建立健康管理档案使用电子血压计测得某男性居民的血压为136/80mmHg.该居民血压水平为（）",
+      "options": [
+        {
+          "id": "op_900067d38794b1f23_sThp",
+          "text": "<p>正常</p>",
+          "textPlain": "正常",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d38794b1f70_qDwh",
+          "text": "<p>正常偏低</p>",
+          "textPlain": "正常偏低",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d38794b1fb9_OfV0",
+          "text": "<p>高血压</p>",
+          "textPlain": "高血压",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d38794b2001_uXob",
+          "text": "<p>正常高值</p>",
+          "textPlain": "正常高值",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900067d38794b2001_uXob"
+      ],
+      "correctAnswer": "op_900067d38794b2001_uXob",
+      "analysis": "<p>正常血压＜120和＜80；正常高值120-139和（或）80-89；高血压≥140和（或）≥90；1级高血压：140-159和（或）90-99；2级高血压:160-179和（或）100-109；3级高血压:≥180和（或）≥110；单纯收缩期高血压≥140和 ＜90。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d38794b414e_nh3U0xoL0A3",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 2,
+      "stem": "<p>24小时回顾法是重要的膳食调查方法，作为营养师要求应用24小时回顾法进行调查，请回答问题：24小时回顾调查表设计法主要包括几方面内容（）</p>",
+      "stemText": "24小时回顾法是重要的膳食调查方法，作为营养师要求应用24小时回顾法进行调查，请回答问题：24小时回顾调查表设计法主要包括几方面内容（）",
+      "options": [
+        {
+          "id": "op_900067d38794b20ea_NQsl",
+          "text": "<p>食物名称、原料名称、进餐时间、进餐地点、加工地点</p>",
+          "textPlain": "食物名称、原料名称、进餐时间、进餐地点、加工地点",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d38794b2138_MXMy",
+          "text": "<p>食物名称、原料名称、原料编码、原料重量</p>",
+          "textPlain": "食物名称、原料名称、原料编码、原料重量",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d38794b2183_RJjp",
+          "text": "<p>食物名称、原料名称、原料编码、原料重量、进餐时间、进餐地点、加工地点</p>",
+          "textPlain": "食物名称、原料名称、原料编码、原料重量、进餐时间、进餐地点、加工地点",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b21cf_whYw",
+          "text": "<p>原料名称、原料重量、进餐时间、加工地点</p>",
+          "textPlain": "原料名称、原料重量、进餐时间、加工地点",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900067d38794b2183_RJjp"
+      ],
+      "correctAnswer": "op_900067d38794b2183_RJjp",
+      "analysis": "<p>24h膳食回顾调查表主要包括以下7个方面内容: 食物名称、原料名称、原料编码、原料重量、进餐时间、进餐地点和加工地点。故选 ABCD。<br/>【口诀：两个名称、编码重量、时间地点】</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d38794b410a_jtF33nJY0A4",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 3,
+      "stem": "<p>24小时回顾法是重要的膳食调查方法，作为营养师要求应用24小时回顾法进行调查，请回答问题：应用计算程序计算营养素含量时，必须用回顾调查表中的哪个信息与中国食物成分表相关联（）</p>",
+      "stemText": "24小时回顾法是重要的膳食调查方法，作为营养师要求应用24小时回顾法进行调查，请回答问题：应用计算程序计算营养素含量时，必须用回顾调查表中的哪个信息与中国食物成分表相关联（）",
+      "options": [
+        {
+          "id": "op_900067d38794b22af_O0pg",
+          "text": "<p>食物名称</p>",
+          "textPlain": "食物名称",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d38794b22fa_6pEQ",
+          "text": "<p>进餐时间</p>",
+          "textPlain": "进餐时间",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d38794b2343_wTRP",
+          "text": "<p>原料编码</p>",
+          "textPlain": "原料编码",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b238a_EdUB",
+          "text": "<p>原料重量</p>",
+          "textPlain": "原料重量",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900067d38794b2343_wTRP"
+      ],
+      "correctAnswer": "op_900067d38794b2343_wTRP",
+      "analysis": "<p>原料编码是指《中国食物成分表》中各种原料的编码。每种食物的原料应和唯一的编码一一对应。故选 C.</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d38794b40c6_Jh0mcC2u0A5",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 4,
+      "stem": "<p>某四岁男童，幼儿园体检显示血红蛋白水平为105g/L（参考值为110g/L），身高正常，低体重。校医主动联系家长进行个体化营养健康咨响，经询问读儿童挑食偏食严重，不爱吃肉和绿叶蔬菜.爱喝奶（每日至少500ml)，回答下列问题：改善儿童的低体重，应建议（)</p>",
+      "stemText": "某四岁男童，幼儿园体检显示血红蛋白水平为105g/L（参考值为110g/L），身高正常，低体重。校医主动联系家长进行个体化营养健康咨响，经询问读儿童挑食偏食严重，不爱吃肉和绿叶蔬菜.爱喝奶（每日至少500ml)，回答下列问题：改善儿童的低体重，应建议（)",
+      "options": [
+        {
+          "id": "op_900067d38794b244e_Rx45",
+          "text": "<p>增加高密度营养食物</p>",
+          "textPlain": "增加高密度营养食物",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b24a3_3WRj",
+          "text": "<p>增加奶制品</p>",
+          "textPlain": "增加奶制品",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d38794b2502_1b8J",
+          "text": "<p>增加高脂肪高能量食物</p>",
+          "textPlain": "增加高脂肪高能量食物",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d38794b2554_7xfY",
+          "text": "<p>减少体力活动，降低能量消耗</p>",
+          "textPlain": "减少体力活动，降低能量消耗",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900067d38794b244e_Rx45"
+      ],
+      "correctAnswer": "op_900067d38794b244e_Rx45",
+      "analysis": "<p>对于个体的营养缺乏／生长不良应在鉴别及治疗原发疾病的基础上，给予积极的营养支持，而使营养缺乏／生长不良儿童的生长恢复正常。可以通过改善膳食增加其能量和蛋白质等营养素的摄入，适当增加鱼、禽、蛋、瘦肉、豆制品等富含优质蛋白质食物的摄入,增加高密度营养食物，经常食用奶及奶制品，每天吃新鲜的蔬菜和水果；并保证吃好一日三餐，纠正偏食挑食和过度节食等不健康饮食行为，保持适宜的身体活动。从而纠正营养缺乏。故选 A.</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d38794b4081_GzHAKBcK0A6",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 5,
+      "stem": "<p>某男童11个月，多汗，夜惊，枕秃，环形脱发，光照不足，碱性磷酸酶活性升高为30mmol/l，血清25-（OH）D3&lt;10mmol/l,钙磷比乘积小于30,日照不足该男童可能患有什么营养缺乏症（）</p>",
+      "stemText": "某男童11个月，多汗，夜惊，枕秃，环形脱发，光照不足，碱性磷酸酶活性升高为30mmol/l，血清25-（OH）D3&lt;10mmol/l,钙磷比乘积小于30,日照不足该男童可能患有什么营养缺乏症（）",
+      "options": [
+        {
+          "id": "op_900067d38794b2693_X3NE",
+          "text": "<p>佝偻病</p>",
+          "textPlain": "佝偻病",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b26e5_7ria",
+          "text": "<p>骨折</p>",
+          "textPlain": "骨折",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d38794b2735_RrKm",
+          "text": "<p>骨软化症</p>",
+          "textPlain": "骨软化症",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d38794b2784_v3fE",
+          "text": "<p>骨压痛</p>",
+          "textPlain": "骨压痛",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900067d38794b2693_X3NE"
+      ],
+      "correctAnswer": "op_900067d38794b2693_X3NE",
+      "analysis": "<p>多汗，夜惊，枕秃，环形脱发，光照不足，碱性磷酸酶活性升高、血清25-（OH）D3降低，可以判定是婴儿佝偻病。故选 A.<br/>【相关知识】佝偻病的临床症状--神经精神症状：多汗夜惊、易激怒，枕秃、环型脱发。血清25-（OH）D3正常水平10～80mmol/l。三、佝偻病的判断要点包括：（1）临床表现：主要条件包括多汗、夜惊；乒乓头、方颅、肋串珠、鸡胸、手足镯、“O”形腿、典型肋软沟。次要条件包括烦燥不安；枕秃、方颅、肋软沟。（2）血液钙磷乘积：主要条件＜30；次要条件 30～40。（3）碱性磷酸酶活性（金氏法）：主要条件＞28 单位；次要条件 20～28 单位。（4）胸骨 X 射线（干骺端）：主要条件为毛刷状／杯口状，次要条件为钙化预备线模糊。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d38794b403b_3cmwQPTa0A7",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 6,
+      "stem": "<p>某男童11个月，多汗，夜惊，枕秃，环形脱发，光照不足，碱性磷酸酶活性升高为30mmol/l，血清25-（OH）D3&lt;10mmol/l,钙磷比乘积小于30,日照不足可能缺乏哪种维生素（）</p>",
+      "stemText": "某男童11个月，多汗，夜惊，枕秃，环形脱发，光照不足，碱性磷酸酶活性升高为30mmol/l，血清25-（OH）D3&lt;10mmol/l,钙磷比乘积小于30,日照不足可能缺乏哪种维生素（）",
+      "options": [
+        {
+          "id": "op_900067d38794b28c7_HDr5",
+          "text": "<p>维生素D</p>",
+          "textPlain": "维生素D",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b2931_0h7j",
+          "text": "<p>维生素E</p>",
+          "textPlain": "维生素E",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d38794b2985_FKqa",
+          "text": "<p>维生素A</p>",
+          "textPlain": "维生素A",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d38794b29d4_bWDa",
+          "text": "<p>维生素B</p>",
+          "textPlain": "维生素B",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900067d38794b28c7_HDr5"
+      ],
+      "correctAnswer": "op_900067d38794b28c7_HDr5",
+      "analysis": "<p>维生素 D 缺乏的危害主要是造成钙、磷吸收和利用障碍，从而引发佝偻病或者软骨病。故选 A。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d38794b3ff0_tQmKregX0A8",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 7,
+      "stem": "<p>某男童11个月，多汗，夜惊，枕秃，环形脱发，光照不足，碱性磷酸酶活性升高为30mmol/l，血清25-（OH）D3&lt;10mmol/l,钙磷比乘积小于30,日照不足作为营养师你建议家长优先给孩子补充（）</p>",
+      "stemText": "某男童11个月，多汗，夜惊，枕秃，环形脱发，光照不足，碱性磷酸酶活性升高为30mmol/l，血清25-（OH）D3&lt;10mmol/l,钙磷比乘积小于30,日照不足作为营养师你建议家长优先给孩子补充（）",
+      "options": [
+        {
+          "id": "op_900067d38794b2ade_1Wv0",
+          "text": "<p>蛋黄</p>",
+          "textPlain": "蛋黄",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b2b30_k7om",
+          "text": "<p>酸奶</p>",
+          "textPlain": "酸奶",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d38794b2ba5_yfDs",
+          "text": "<p>水果汁</p>",
+          "textPlain": "水果汁",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d38794b2bfc_WEbG",
+          "text": "<p>蔬菜泥</p>",
+          "textPlain": "蔬菜泥",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900067d38794b2ade_1Wv0"
+      ],
+      "correctAnswer": "op_900067d38794b2ade_1Wv0",
+      "analysis": "<p>天然食物来源的维生素 D 不多，脂肪含量高的海鱼，动物肝脏，蛋黄，奶油，奶酪中相对较多。鱼肝油中的天然浓缩维生素 D 含量很高。_x000b_酸奶主要富含蛋白质、钙、益生菌等营养成分，一般来说维生素D的含量相对较少。蔬菜、水果中维生素D的含量极少。故选 A.</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d38794b1d2c_ivOWFqWk1A2",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 8,
+      "stem": "<p>某社区卫生服务中心拟对40岁以上居民进行心血管代谢性疾病高危人群筛查.并建立健康管理档案为收集居民的相关信息，拟编制“社区居民心血管代谢危险因素调查表\"编制原则包括：（）</p>",
+      "stemText": "某社区卫生服务中心拟对40岁以上居民进行心血管代谢性疾病高危人群筛查.并建立健康管理档案为收集居民的相关信息，拟编制“社区居民心血管代谢危险因素调查表\"编制原则包括：（）",
+      "options": [
+        {
+          "id": "op_900067d38794af914_24nx",
+          "text": "<p>客观性</p>",
+          "textPlain": "客观性",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794af95d_xVr2",
+          "text": "<p>全面性</p>",
+          "textPlain": "全面性",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794af9ab_HwKz",
+          "text": "<p>个体化</p>",
+          "textPlain": "个体化",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d38794af9f5_BBbe",
+          "text": "<p>相关性</p>",
+          "textPlain": "相关性",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900067d38794af914_24nx",
+        "op_900067d38794af95d_xVr2",
+        "op_900067d38794af9f5_BBbe"
+      ],
+      "correctAnswer": [
+        "op_900067d38794af914_24nx",
+        "op_900067d38794af95d_xVr2",
+        "op_900067d38794af9f5_BBbe"
+      ],
+      "analysis": "<p>收集居民相关信息编制调查表是通用性表格，个体化不合适。调查表编制的基本原则有相关性、客观性、适宜性、全面性、合理性和可比性。故选 ABD。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d38794b1ce6_BGfTtYjC1A3",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 9,
+      "stem": "<p>某社区卫生服务中心拟对40岁以上居民进行心血管代谢性疾病高危人群筛查.并建立健康管理档案心血管代谢性疾病的危险因素包括（）</p>",
+      "stemText": "某社区卫生服务中心拟对40岁以上居民进行心血管代谢性疾病高危人群筛查.并建立健康管理档案心血管代谢性疾病的危险因素包括（）",
+      "options": [
+        {
+          "id": "op_900067d38794afb08_97qs",
+          "text": "<p>年龄</p>",
+          "textPlain": "年龄",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794afb54_PTTP",
+          "text": "<p>性别</p>",
+          "textPlain": "性别",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794afb9d_XREd",
+          "text": "<p>高血压</p>",
+          "textPlain": "高血压",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794afbe6_4n4w",
+          "text": "<p>血脂异常</p>",
+          "textPlain": "血脂异常",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900067d38794afb08_97qs",
+        "op_900067d38794afb54_PTTP",
+        "op_900067d38794afb9d_XREd",
+        "op_900067d38794afbe6_4n4w"
+      ],
+      "correctAnswer": [
+        "op_900067d38794afb08_97qs",
+        "op_900067d38794afb54_PTTP",
+        "op_900067d38794afb9d_XREd",
+        "op_900067d38794afbe6_4n4w"
+      ],
+      "analysis": "<p>心血管疾病主要有高血压、冠心病、脑卒中、糖尿病等，这些疾病威胁当代人的健康和生命的慢性病，大多数以肥胖、高血脂、高血压为共同的病因。<br/>除此之外还与年龄、性别、吸烟、缺乏运动、家族史这些因素有关。故选 ABCD。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d38794b1c9a_jHyfSzCk1A4",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 10,
+      "stem": "<p>某社区卫生服务中心拟对40岁以上居民进行心血管代谢性疾病高危人群筛查.并建立健康管理档案为进一步进行健康管理,调查表还应该包括以下哪些信息（）</p>",
+      "stemText": "某社区卫生服务中心拟对40岁以上居民进行心血管代谢性疾病高危人群筛查.并建立健康管理档案为进一步进行健康管理,调查表还应该包括以下哪些信息（）",
+      "options": [
+        {
+          "id": "op_900067d38794afcbd_foNc",
+          "text": "<p>膳食摄入</p>",
+          "textPlain": "膳食摄入",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794afd09_Uvp0",
+          "text": "<p>饮酒行为</p>",
+          "textPlain": "饮酒行为",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794afd3c_xwMO",
+          "text": "<p>吸烟状况</p>",
+          "textPlain": "吸烟状况",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794afd84_a6uM",
+          "text": "<p>身体活动</p>",
+          "textPlain": "身体活动",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900067d38794afcbd_foNc",
+        "op_900067d38794afd09_Uvp0",
+        "op_900067d38794afd3c_xwMO",
+        "op_900067d38794afd84_a6uM"
+      ],
+      "correctAnswer": [
+        "op_900067d38794afcbd_foNc",
+        "op_900067d38794afd09_Uvp0",
+        "op_900067d38794afd3c_xwMO",
+        "op_900067d38794afd84_a6uM"
+      ],
+      "analysis": "<p>调查人群健康为主题的相关信息内容主要包括基本情况、健康状况、疾病史、家族健康史、个人膳食习惯、相关行为和运动量等。故选 ABCD.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d38794b1c42_gFNtLCF21A5",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 11,
+      "stem": "<p>某社区卫生服务中心拟对40岁以上居民进行心血管代谢性疾病高危人群筛查.并建立健康管理档案有利于降低心血管代谢性疾病风险的膳食模式特点是（）</p>",
+      "stemText": "某社区卫生服务中心拟对40岁以上居民进行心血管代谢性疾病高危人群筛查.并建立健康管理档案有利于降低心血管代谢性疾病风险的膳食模式特点是（）",
+      "options": [
+        {
+          "id": "op_900067d38794afe4e_aO7h",
+          "text": "<p>食物多样</p>",
+          "textPlain": "食物多样",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794afe99_2Ie4",
+          "text": "<p>橄榄油作为主要植物油</p>",
+          "textPlain": "橄榄油作为主要植物油",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794afee2_nsGI",
+          "text": "<p>富含蔬菜水果</p>",
+          "textPlain": "富含蔬菜水果",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794aff29_hzGo",
+          "text": "<p>低脂肪奶制品</p>",
+          "textPlain": "低脂肪奶制品",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900067d38794afe4e_aO7h",
+        "op_900067d38794afe99_2Ie4",
+        "op_900067d38794afee2_nsGI",
+        "op_900067d38794aff29_hzGo"
+      ],
+      "correctAnswer": [
+        "op_900067d38794afe4e_aO7h",
+        "op_900067d38794afe99_2Ie4",
+        "op_900067d38794afee2_nsGI",
+        "op_900067d38794aff29_hzGo"
+      ],
+      "analysis": "<p>心血管代谢性疾病的饮食，食物多氧化，达到营养平衡；高脂肪膳食可以升高血脂，而橄榄油富含单不饱和脂肪酸，有降低血清胆固醇的低密度脂蛋白的作用，同时可以升高血清高密度脂蛋白水平，多食蔬菜，维生素 C 可促进胆固醇降解，降低血清TC 水平，增加脂蛋白酯酶活性，加速血清极低密度脂蛋白、甘油三酯降解。故选 ABCD。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d38794b1bff_sScUjbyQ1A6",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 12,
+      "stem": "<p>24小时回顾法是重要的膳食调查方法，作为营养师要求应用24小时回顾法进行调查，请回答问题：常用24小时目顾法进行膳食调查，是由于该法有以下特点（）</p>",
+      "stemText": "24小时回顾法是重要的膳食调查方法，作为营养师要求应用24小时回顾法进行调查，请回答问题：常用24小时目顾法进行膳食调查，是由于该法有以下特点（）",
+      "options": [
+        {
+          "id": "op_900067d38794afff6_3Br4",
+          "text": "<p>可获得个体膳食摄入情况</p>",
+          "textPlain": "可获得个体膳食摄入情况",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b0043_A7F1",
+          "text": "<p>应答者不需要较高文化</p>",
+          "textPlain": "应答者不需要较高文化",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b008c_9gRS",
+          "text": "<p>所用时间短</p>",
+          "textPlain": "所用时间短",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b00d3_vqCf",
+          "text": "<p>需要有账目</p>",
+          "textPlain": "需要有账目",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900067d38794afff6_3Br4",
+        "op_900067d38794b0043_A7F1",
+        "op_900067d38794b008c_9gRS"
+      ],
+      "correctAnswer": [
+        "op_900067d38794afff6_3Br4",
+        "op_900067d38794b0043_A7F1",
+        "op_900067d38794b008c_9gRS"
+      ],
+      "analysis": "<p>24小时回顾法的主要优点就是所需时间短、调查对象不需要具备较高文化水平，就能得到个体的膳食摄入状况，便于与其他相关因素进行分析比较，这种膳食调查结果对于人群营养状况的原因分析也是非常有价值的。故选 ABC.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d38794b1bbd_FJnQlVV91A7",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 13,
+      "stem": "<p>24小时回顾法是重要的膳食调查方法，作为营养师要求应用24小时回顾法进行调查，请回答问题：采用24小时回顾法调查食物摄入量，必须记录哪些食物量（）</p>",
+      "stemText": "24小时回顾法是重要的膳食调查方法，作为营养师要求应用24小时回顾法进行调查，请回答问题：采用24小时回顾法调查食物摄入量，必须记录哪些食物量（）",
+      "options": [
+        {
+          "id": "op_900067d38794b01a9_jEdX",
+          "text": "<p>酒和饮料</p>",
+          "textPlain": "酒和饮料",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b01f5_GmvY",
+          "text": "<p>零食</p>",
+          "textPlain": "零食",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b023d_AjO6",
+          "text": "<p>在外就餐</p>",
+          "textPlain": "在外就餐",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b0284_et8P",
+          "text": "<p>在家就餐</p>",
+          "textPlain": "在家就餐",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900067d38794b01a9_jEdX",
+        "op_900067d38794b01f5_GmvY",
+        "op_900067d38794b023d_AjO6",
+        "op_900067d38794b0284_et8P"
+      ],
+      "correctAnswer": [
+        "op_900067d38794b01a9_jEdX",
+        "op_900067d38794b01f5_GmvY",
+        "op_900067d38794b023d_AjO6",
+        "op_900067d38794b0284_et8P"
+      ],
+      "analysis": "<p>每个调查对象回顾连续3日的每天24小时内所摄入的所有食物（包括饮料但不包括调味品）的种类和数量，包括在家及在外（餐馆、单位食堂）用餐的种类、数量以及零食量，回忆不清楚的孩子及老人则询问其他看护人。故选 ABCD。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d38794b1b7a_UYk20fEU1A8",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 14,
+      "stem": "<p>24小时回顾法是重要的膳食调查方法，作为营养师要求应用24小时回顾法进行调查，请回答问题：关于24小时回顾法人日数换算正确的是（）</p>",
+      "stemText": "24小时回顾法是重要的膳食调查方法，作为营养师要求应用24小时回顾法进行调查，请回答问题：关于24小时回顾法人日数换算正确的是（）",
+      "options": [
+        {
+          "id": "op_900067d38794b034e_O0np",
+          "text": "<p>一个人24小时为一个人日</p>",
+          "textPlain": "一个人24小时为一个人日",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b0399_NVE1",
+          "text": "<p>一个人习惯上每天吃四餐为2个人日</p>",
+          "textPlain": "一个人习惯上每天吃四餐为2个人日",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d38794b03e2_fdna",
+          "text": "<p>一个人可惯上每天吃三餐为1个人日</p>",
+          "textPlain": "一个人可惯上每天吃三餐为1个人日",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b042a_eg4L",
+          "text": "<p>一个人习惯上每天吃两餐为1个人日</p>",
+          "textPlain": "一个人习惯上每天吃两餐为1个人日",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900067d38794b034e_O0np",
+        "op_900067d38794b03e2_fdna",
+        "op_900067d38794b042a_eg4L"
+      ],
+      "correctAnswer": [
+        "op_900067d38794b034e_O0np",
+        "op_900067d38794b03e2_fdna",
+        "op_900067d38794b042a_eg4L"
+      ],
+      "analysis": "<p>一个人24小时为一个人日，习惯上每日只吃两餐，或者由于特殊情况（如重体力劳动、夜班生产等）每日少于或者多余三餐者也为一个人日。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d38794b1b39_hLPsPBMW1A9",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 15,
+      "stem": "<p>某四岁男童，幼儿园体检显示血红蛋白水平为105g/L（参考值为110g/L）、身高正常，低体重。校医主动联系家长进行个体化营养健康咨响，经询问读儿童挑食偏食严重，不爱吃肉和绿叶蔬菜.爱喝奶（每日至少500ml)该儿童可以诊断为营养不良的哪选类型（）</p>",
+      "stemText": "某四岁男童，幼儿园体检显示血红蛋白水平为105g/L（参考值为110g/L）、身高正常，低体重。校医主动联系家长进行个体化营养健康咨响，经询问读儿童挑食偏食严重，不爱吃肉和绿叶蔬菜.爱喝奶（每日至少500ml)该儿童可以诊断为营养不良的哪选类型（）",
+      "options": [
+        {
+          "id": "op_900067d38794b04f0_UBDg",
+          "text": "<p>营养不足</p>",
+          "textPlain": "营养不足",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b050b_AQTO",
+          "text": "<p>铁缺乏</p>",
+          "textPlain": "铁缺乏",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b0554_Vzmz",
+          "text": "<p>贫血</p>",
+          "textPlain": "贫血",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b059b_EqxW",
+          "text": "<p>生长迟缓</p>",
+          "textPlain": "生长迟缓",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900067d38794b04f0_UBDg",
+        "op_900067d38794b050b_AQTO",
+        "op_900067d38794b0554_Vzmz"
+      ],
+      "correctAnswer": [
+        "op_900067d38794b04f0_UBDg",
+        "op_900067d38794b050b_AQTO",
+        "op_900067d38794b0554_Vzmz"
+      ],
+      "analysis": "<p>缺铁性贫血判断要点:①个人史。②临床表现。③食物/营养史：长期食物特别是动物性食物摄入不足。④生化数据，临床检验，5-11岁Hb115g/L。血红蛋白偏低-贫血、同时不爱吃肉-铁缺乏；BC正确。<br/>低体重可以判定营养不足，A正确。生长发育迟缓的儿童主要指身高/体重与同龄人相比偏低，该儿童身高正常，故不属于生长发育迟缓。故选ABC。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d38794b1af6_UHDUMcGm1A10",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 16,
+      "stem": "<p>某四岁男童，幼儿园体检显示血红蛋白水平为105g/L（参考值为110g/L），身高正常，低体重。校医主动联系家长进行个体化营养健康咨响，经询问读儿童挑食偏食严重，不爱吃肉和绿叶蔬菜.爱喝奶（每日至少500ml)，回答下列问题：为改善该儿童营养不良的问题，可以采取的措施包括（）</p>",
+      "stemText": "某四岁男童，幼儿园体检显示血红蛋白水平为105g/L（参考值为110g/L），身高正常，低体重。校医主动联系家长进行个体化营养健康咨响，经询问读儿童挑食偏食严重，不爱吃肉和绿叶蔬菜.爱喝奶（每日至少500ml)，回答下列问题：为改善该儿童营养不良的问题，可以采取的措施包括（）",
+      "options": [
+        {
+          "id": "op_900067d38794b0670_Nu5y",
+          "text": "<p>充足身体活动</p>",
+          "textPlain": "充足身体活动",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b06bc_Cafz",
+          "text": "<p>保证适宜睡眠</p>",
+          "textPlain": "保证适宜睡眠",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b0704_r0zi",
+          "text": "<p>及时就医</p>",
+          "textPlain": "及时就医",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b074b_Ow90",
+          "text": "<p>纠正不健康饮食行为</p>",
+          "textPlain": "纠正不健康饮食行为",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900067d38794b0670_Nu5y",
+        "op_900067d38794b06bc_Cafz",
+        "op_900067d38794b0704_r0zi",
+        "op_900067d38794b074b_Ow90"
+      ],
+      "correctAnswer": [
+        "op_900067d38794b0670_Nu5y",
+        "op_900067d38794b06bc_Cafz",
+        "op_900067d38794b0704_r0zi",
+        "op_900067d38794b074b_Ow90"
+      ],
+      "analysis": "<p>《中国居民膳食指南》2022版，学龄儿童膳食指南。▪食物多样，规律就餐，自主进食，培养健康饮食行为。▪每天饮奶，足量饮水，合理选择零食。▪合理烹调，少调料少油炸。▪参与食物选择与制作，增进对食物的认知和喜爰。▪经常户外活动，定期体格测量，保障健康成长。_x000b_另外：也要定期体格测量，发现问题及时就医，C也正确。故选 ABCD</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d38794b1ab4_NwIvgNs51A11",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 17,
+      "stem": "<p>某四岁男童，幼儿园体检显示血红蛋白水平为105g/L（参考值为110g/L），身高正常，低体重。校医主动联系家长进行个体化营养健康咨响，经询问读儿童挑食偏食严重，不爱吃肉和绿叶蔬菜.爱喝奶（每日至少500ml)，回答下列问题：血红蛋白下降，建议该儿童摄入（）</p>",
+      "stemText": "某四岁男童，幼儿园体检显示血红蛋白水平为105g/L（参考值为110g/L），身高正常，低体重。校医主动联系家长进行个体化营养健康咨响，经询问读儿童挑食偏食严重，不爱吃肉和绿叶蔬菜.爱喝奶（每日至少500ml)，回答下列问题：血红蛋白下降，建议该儿童摄入（）",
+      "options": [
+        {
+          "id": "op_900067d38794b081f_12po",
+          "text": "<p>铁</p>",
+          "textPlain": "铁",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b0869_eBwi",
+          "text": "<p>叶酸</p>",
+          "textPlain": "叶酸",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b08b1_G4i4",
+          "text": "<p>维生素C</p>",
+          "textPlain": "维生素C",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b08f8_GPyO",
+          "text": "<p>核黄素</p>",
+          "textPlain": "核黄素",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900067d38794b081f_12po",
+        "op_900067d38794b0869_eBwi",
+        "op_900067d38794b08b1_G4i4"
+      ],
+      "correctAnswer": [
+        "op_900067d38794b081f_12po",
+        "op_900067d38794b0869_eBwi",
+        "op_900067d38794b08b1_G4i4"
+      ],
+      "analysis": "<p>提高铁的利用率：摄入维生素A，维生素B2、叶酸、维生素B12等以增加铁的生物利用率。但该儿童爱喝奶，奶及其制品含有维生素B2（核黄素），不会缺核黄素,所以不用额外补充。故选 ABC。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d38794b1a72_A1Y3br411A12",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 18,
+      "stem": "<p>某四岁男童，幼儿园体检显示血红蛋白水平为105g/L（参考值为110g/L），身高正常，低体重。校医主动联系家长进行个体化营养健康咨响，经询问读儿童挑食偏食严重，不爱吃肉和绿叶蔬菜.爱喝奶（每日至少500ml)，回答下列问题：纠正挑食偏食的不良饮食行为，家长应采取措施有（)</p>",
+      "stemText": "某四岁男童，幼儿园体检显示血红蛋白水平为105g/L（参考值为110g/L），身高正常，低体重。校医主动联系家长进行个体化营养健康咨响，经询问读儿童挑食偏食严重，不爱吃肉和绿叶蔬菜.爱喝奶（每日至少500ml)，回答下列问题：纠正挑食偏食的不良饮食行为，家长应采取措施有（)",
+      "options": [
+        {
+          "id": "op_900067d38794b09de_c8gC",
+          "text": "<p>强制要求儿童必须多吃健康食物</p>",
+          "textPlain": "强制要求儿童必须多吃健康食物",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d38794b0a2c_B2pn",
+          "text": "<p>限制摄入不健康食物</p>",
+          "textPlain": "限制摄入不健康食物",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b0ad6_4AHQ",
+          "text": "<p>家长以身作则，行为示范促进儿童饮食行为改变</p>",
+          "textPlain": "家长以身作则，行为示范促进儿童饮食行为改变",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b0b20_7wY4",
+          "text": "<p>鼓励儿童自己控制进食</p>",
+          "textPlain": "鼓励儿童自己控制进食",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900067d38794b0a2c_B2pn",
+        "op_900067d38794b0ad6_4AHQ",
+        "op_900067d38794b0b20_7wY4"
+      ],
+      "correctAnswer": [
+        "op_900067d38794b0a2c_B2pn",
+        "op_900067d38794b0ad6_4AHQ",
+        "op_900067d38794b0b20_7wY4"
+      ],
+      "analysis": "<p>避免挑食、偏食及过量进食：_x000b_①容许儿童自主选择食物。通过经常变换食物，通过味觉等感官刺激使儿童熟悉、接受、习惯某些特殊的食物味道，减少儿童对某些熟悉食物产生偏爱，以免形成挑食、偏食。_x000b_②家长以身作则。家里成年人的饮食行为对儿童具有潜移默化的影响，家长应与孩子一起进餐，以身作则、言传身教，培养儿童健康的饮食行为。_x000b_③鼓励儿童选择多种多样的食物，及时纠正儿童挑食、偏食或过量进食的不健康饮食行为。对于儿童不喜欢吃的食物，可通过鼓励儿童反复尝试并及时表扬、变换烹调方式、改变食物形式或质地、食物份量以及更新盛放食物容器等方法加以改善。不应以食物作为奖励或惩罚措施，不强迫或诱导儿童进食。_x000b_④家长和幼儿教师为儿童提供定时定位的进餐制度和整洁温馨的进餐环境。了解儿童每日各类食物的需要量，通过增加儿童身体活动量来增进食欲，同时避免儿童过度进食，让儿童养成专注进餐、自主进食和适量进食的健康饮食行为。<br/>故选BCD。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d38794b1a2f_R5lc6OPi1A13",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 19,
+      "stem": "<p>某男童11个月，多汗，夜惊，枕秃，环形脱发，光照不足，碱性磷酸酶活性升高为30mmol/l，血清25-（OH）D3&lt;10mmol/l,钙磷比乘积小于30,日照不足作为营养师你可以建议男童（）</p>",
+      "stemText": "某男童11个月，多汗，夜惊，枕秃，环形脱发，光照不足，碱性磷酸酶活性升高为30mmol/l，血清25-（OH）D3&lt;10mmol/l,钙磷比乘积小于30,日照不足作为营养师你可以建议男童（）",
+      "options": [
+        {
+          "id": "op_900067d38794b0c12_dDC5",
+          "text": "<p>适当补充鱼肝油</p>",
+          "textPlain": "适当补充鱼肝油",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b0c5e_Fnai",
+          "text": "<p>适量活动</p>",
+          "textPlain": "适量活动",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b0ca7_6sow",
+          "text": "<p>多晒太阳</p>",
+          "textPlain": "多晒太阳",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b0cdb_Vq7J",
+          "text": "<p>适量补钙</p>",
+          "textPlain": "适量补钙",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900067d38794b0c12_dDC5",
+        "op_900067d38794b0c5e_Fnai",
+        "op_900067d38794b0ca7_6sow",
+        "op_900067d38794b0cdb_Vq7J"
+      ],
+      "correctAnswer": [
+        "op_900067d38794b0c12_dDC5",
+        "op_900067d38794b0c5e_Fnai",
+        "op_900067d38794b0ca7_6sow",
+        "op_900067d38794b0cdb_Vq7J"
+      ],
+      "analysis": "<p>（1）对佝偻病的预防要贯彻“系统管理，综合防治，因地制宜，早防早治”的原则，从围产期开始，以 1 岁内小儿为重点对象，并应系统管理到 3 岁。（2）新生儿应提倡母乳喂养，尽早开始晒太阳。尤其对早产儿、双胎、人工喂养儿及冬季出生小儿，可于生后 1~2 周开始给予维生素 D 制剂强化。有钙抽搐史或以淀粉为主食者，补给适量钙。除提倡母乳外，有条件地区，人工喂养者可用维生素 AD 强化牛奶喂哺，鱼肝油中的天然浓缩维生素 D 含量很高,适当补充鱼肝油。（3）预防营养缺乏病除了发展食物供应，优化食物结构和针对实际营养问题采取有效措施外，还应普及营养知识，指导食品消费。营养知识的普及教育对改善人群营养十分重要，重点是让群众了解平衡膳食的原则，营养与健康的关系。选择 ABCD。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d38794b19ed_5tZaynbW1A14",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 20,
+      "stem": "<p>某男童11个月，多汗，夜惊，枕秃，环形脱发，光照不足，碱性磷酸酶活性升高为30mmol/l，血清25-（OH）D3&lt;10mmol/l,钙磷比乘积小于30,日照不足下列说法正确的是（）</p>",
+      "stemText": "某男童11个月，多汗，夜惊，枕秃，环形脱发，光照不足，碱性磷酸酶活性升高为30mmol/l，血清25-（OH）D3&lt;10mmol/l,钙磷比乘积小于30,日照不足下列说法正确的是（）",
+      "options": [
+        {
+          "id": "op_900067d38794b0dc1_jalD",
+          "text": "<p>回应式喂养，鼓励但不强迫进食</p>",
+          "textPlain": "回应式喂养，鼓励但不强迫进食",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b0e17_0PKS",
+          "text": "<p>坚持母乳喂养</p>",
+          "textPlain": "坚持母乳喂养",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b0e52_Ucwm",
+          "text": "<p>为提高营养摄入，不用特意控制油盐</p>",
+          "textPlain": "为提高营养摄入，不用特意控制油盐",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d38794b0eb6_cnwF",
+          "text": "<p>定期监测体格</p>",
+          "textPlain": "定期监测体格",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900067d38794b0dc1_jalD",
+        "op_900067d38794b0e17_0PKS",
+        "op_900067d38794b0eb6_cnwF"
+      ],
+      "correctAnswer": [
+        "op_900067d38794b0dc1_jalD",
+        "op_900067d38794b0e17_0PKS",
+        "op_900067d38794b0eb6_cnwF"
+      ],
+      "analysis": "<p>新版《中国居民膳食指南2022》7~24月龄婴幼儿的喂养指南，6条膳食指导准则如下：<br/>▪继续母乳喂养，满6月龄起必须添加辅食，从富含铁的泥糊状食物开始。<br/>▪及时引人多样化食物，重视动物性食物的添加。<br/>▪尽量少加糖盐，油脂适当，保持食物原味。<br/>▪提倡回应式喂养，鼓励但不强迫进食。<br/>▪注重饮食卫生和进食安全。<br/>▪定期监测体格指标，追求健康生长。<br/>故选 ABD</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d38794b19aa_sA9idHTk1A15",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 21,
+      "stem": "<p>社区开展中年男性的营养调查，男性，160cm,80Kg,在对该男子进行食谱编制前，还需了解（）</p>",
+      "stemText": "社区开展中年男性的营养调查，男性，160cm,80Kg,在对该男子进行食谱编制前，还需了解（）",
+      "options": [
+        {
+          "id": "op_900067d38794b1001_JqdL",
+          "text": "<p>吸烟情况</p>",
+          "textPlain": "吸烟情况",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b1059_RA9Z",
+          "text": "<p>用药情况</p>",
+          "textPlain": "用药情况",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b10a4_GIqv",
+          "text": "<p>活动水平</p>",
+          "textPlain": "活动水平",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b10c4_ju5L",
+          "text": "<p>健康行为</p>",
+          "textPlain": "健康行为",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900067d38794b1001_JqdL",
+        "op_900067d38794b1059_RA9Z",
+        "op_900067d38794b10a4_GIqv",
+        "op_900067d38794b10c4_ju5L"
+      ],
+      "correctAnswer": [
+        "op_900067d38794b1001_JqdL",
+        "op_900067d38794b1059_RA9Z",
+        "op_900067d38794b10a4_GIqv",
+        "op_900067d38794b10c4_ju5L"
+      ],
+      "analysis": "<p>在编制食谱前，我们需要充分了解对方的一些信息：基本信息：包括年龄、性别、身高、体重，日常活动强度、是否经常运动以及家庭经济情况等；健康状况：询问顾客是否有特殊疾病、过敏史或者身体不适症状，如高血压、糖尿病、乳糖不耐受等，以避免在食谱中使用对顾客不适的食物或营养素；另外还需要了解对方的宗教信仰，比如是否是回民等，以免造成不必要的麻烦。对于吸烟者来说，他们的饮食可能需要更多的抗氧化物质和维生素 C，以帮助抵抗吸烟带来的氧化压力和有害物质对身体的损害。此外，吸烟还会影响人们的味觉和嗅觉，导致食欲下降，因此配餐时也需要考虑到这一点，尽量提供色香味俱佳的食物。故选 ABCD.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d38794b1968_fGRzI6A61A16",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 22,
+      "stem": "<p>社区开展中年男性的营养调查，男性，160cm,80Kg,为该男子设计食谱的原则（）</p>",
+      "stemText": "社区开展中年男性的营养调查，男性，160cm,80Kg,为该男子设计食谱的原则（）",
+      "options": [
+        {
+          "id": "op_900067d38794b11bc_kaCK",
+          "text": "<p>每天摄入蔬菜500克</p>",
+          "textPlain": "每天摄入蔬菜500克",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b1209_4WNL",
+          "text": "<p>不可以进食甜度高的水果</p>",
+          "textPlain": "不可以进食甜度高的水果",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d38794b1254_Q6jY",
+          "text": "<p>控制体重（控制总能量的摄入，增肌身体活动）</p>",
+          "textPlain": "控制体重（控制总能量的摄入，增肌身体活动）",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b129e_kn3h",
+          "text": "<p>限制碳水的供能比</p>",
+          "textPlain": "限制碳水的供能比",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900067d38794b11bc_kaCK",
+        "op_900067d38794b1254_Q6jY"
+      ],
+      "correctAnswer": [
+        "op_900067d38794b11bc_kaCK",
+        "op_900067d38794b1254_Q6jY"
+      ],
+      "analysis": "<p>肥胖的饮食管理，（1）控制总能量的摄入，（2）适当的营养素分配比例：1）三大供能营养素蛋白质占总能量的 10-15%，脂肪占 20-30%，碳水占 50-65%，2）保证维生素和矿物质的供给，3）增加膳食纤维，食用富含膳食纤维的食物，最好能保证膳食纤维摄入量为 25-30g，相当于 500-750g 绿叶菜和 100g 粗杂粮中所含的膳食纤维，4）戒烟戒酒，5）改变不良饮食习惯和行为，6）烹调方式的选择，应选拌、炖、蒸、焖方法，忌剑、炸、烧、烤、熏等方法。<br/>【老师点评】甜度高的水果可适当吃，但要注意控制摄入量，最重要的是需要控制总能量。另外根据书本碳水供能比还是50-65%，并没有降低，故选 AC。（在实际应用中，控制体重是可以适当降低碳水化合物的供能比）<br/>【超重肥胖防治知识汇总】<br/>·《中国居民膳食指南(2022)》①饮食原则：控制总能量基础上的平衡膳食，每天能量减少300~500kcal/d；不能低于1200kcal,保持蛋白质、脂肪和碳水化合物的比例平衡。严格控制油和脂肪的摄入，适量控制精白米面和肉类，保证蔬菜水果、奶类的摄入充足。②每天累计达到60~90分钟中等强度有氧运动，每周5~7天；抗阻运动隔天进行，每次10~20分钟。③减肥速度以每月2~4kg为宜。<br/>·宣传饮食防治要点：控制总能量、脂肪摄入量、甜食、甜饮料、烟酒，养成良好的饮食习惯，生活规律、精神情绪稳定、加强体育锻炼等。<br/>·培养健康的饮食行为和运动习惯是控制体重的必要措施。（1）控制总能量和脂肪的摄入；（2）适当的供能营养素分配比例；①供能营养素的能量分配比例。②保证维生素和矿物元素的供给；③增加膳食纤维；④戒烟戒酒；⑤改善不良饮食习惯和行为；⑥烹调方法的选择：应选拌、炖、煮、焖方法，忌煎、炸、烧、烤、熏等方法。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d38794b1924_X20ru1eU1A17",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 23,
+      "stem": "<p>社区开展中年男性的营养调查，男性，160cm,80Kg,下列食物符合食物互换原则的是（)</p>",
+      "stemText": "社区开展中年男性的营养调查，男性，160cm,80Kg,下列食物符合食物互换原则的是（)",
+      "options": [
+        {
+          "id": "op_900067d38794b13a2_1P0N",
+          "text": "<p>每一份食物提供90Kcal</p>",
+          "textPlain": "每一份食物提供90Kcal",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b13ee_M3WE",
+          "text": "<p>同类食物可以互换</p>",
+          "textPlain": "同类食物可以互换",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b1438_NXJR",
+          "text": "<p>个人制订，不适合糖尿病患者</p>",
+          "textPlain": "个人制订，不适合糖尿病患者",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d38794b1481_5GKk",
+          "text": "<p>是一种粗略的综合计算法</p>",
+          "textPlain": "是一种粗略的综合计算法",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900067d38794b13a2_1P0N",
+        "op_900067d38794b13ee_M3WE",
+        "op_900067d38794b1481_5GKk"
+      ],
+      "correctAnswer": [
+        "op_900067d38794b13a2_1P0N",
+        "op_900067d38794b13ee_M3WE",
+        "op_900067d38794b1481_5GKk"
+      ],
+      "analysis": "<p>食物交换份事将食物按照类别、营养特征分类，按照所提供能量或某营养成分相近的原则，进行同类食物之间交换的质量换算表。每份食物相当于提供 90kcal 能量的食物质量。是一种粗略的计算方法，同样适用于糖尿病患者。故选 ABD。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d38794b18df_91zjy1Ch1A18",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 24,
+      "stem": "<p>社区开展中年男性的营养调查，男性，160cm,80Kg,对于该男子膳食指导原则正确的是（)</p>",
+      "stemText": "社区开展中年男性的营养调查，男性，160cm,80Kg,对于该男子膳食指导原则正确的是（)",
+      "options": [
+        {
+          "id": "op_900067d38794b1559_L6GO",
+          "text": "<p>以标准体重为基础设置能量的摄入量</p>",
+          "textPlain": "以标准体重为基础设置能量的摄入量",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b15a5_IVbU",
+          "text": "<p>控制能量</p>",
+          "textPlain": "控制能量",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b15ee_bCHP",
+          "text": "<p>不吃很甜的水果</p>",
+          "textPlain": "不吃很甜的水果",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d38794b1635_VkRd",
+          "text": "<p>不吃甜食和水果</p>",
+          "textPlain": "不吃甜食和水果",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900067d38794b1559_L6GO",
+        "op_900067d38794b15a5_IVbU"
+      ],
+      "correctAnswer": [
+        "op_900067d38794b1559_L6GO",
+        "op_900067d38794b15a5_IVbU"
+      ],
+      "analysis": "<p>计算 BMI＝体重（kg）/身高（m）²=31.3.属于肥胖；肥胖的饮食管理，首先要控制总热量的摄入，每日总能量的设计是以标准体重，而非患者实际体重来计算能量需要量，保证食物多样化，对于含糖量高的水果，可以摄入，但要控制好摄入。故选 AB。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_67d38794b1897_ieQJL4Ox1A19",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 25,
+      "stem": "<p>社区开展中年男性的营养调查，男性，160cm,80Kg,关于食谱设计与膳食指南正确的是（）</p>",
+      "stemText": "社区开展中年男性的营养调查，男性，160cm,80Kg,关于食谱设计与膳食指南正确的是（）",
+      "options": [
+        {
+          "id": "op_900067d38794b1702_0d48",
+          "text": "<p>所提供的食物品种多样化，每天最好能吃12种，每周25种以上食物。</p>",
+          "textPlain": "所提供的食物品种多样化，每天最好能吃12种，每周25种以上食物。",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b1750_jvGh",
+          "text": "<p>会烹会选，会看标签</p>",
+          "textPlain": "会烹会选，会看标签",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900067d38794b179a_bke3",
+          "text": "<p>蔬菜不用出现在食谱中</p>",
+          "textPlain": "蔬菜不用出现在食谱中",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900067d38794b17e2_1bUZ",
+          "text": "<p>摄入优质蛋白，减少加工肉类</p>",
+          "textPlain": "摄入优质蛋白，减少加工肉类",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900067d38794b1702_0d48",
+        "op_900067d38794b1750_jvGh",
+        "op_900067d38794b17e2_1bUZ"
+      ],
+      "correctAnswer": [
+        "op_900067d38794b1702_0d48",
+        "op_900067d38794b1750_jvGh",
+        "op_900067d38794b17e2_1bUZ"
+      ],
+      "analysis": "<p>《中国居民膳食指南2022》建议：准则一食物多样，合理搭配：每天摄入 12 种以上，每周 25 种以上；准则二吃动平衡，健康体重；准则三：多吃蔬果、奶类、全谷、大豆；准则四：适量吃鱼、禽、蛋、瘦肉；准则五：少盐少油，控糖限酒；准则六：规律进餐，足量狀水；准则七：会烹会选，会看标签；准则八：公筷分餐，杜绝浪费。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    }
+  ],
+  "scoring": {
+    "exam": {
+      "fullScore": null,
+      "passScore": null
+    },
+    "fromQuestions": {
+      "leafQuestionCount": 25,
+      "totalConfiguredScore": 25
+    }
+  },
+  "_stats": {
+    "questionCount": 25,
+    "leafQuestionCount": 25,
+    "totalConfiguredScore": 25
+  }
+}

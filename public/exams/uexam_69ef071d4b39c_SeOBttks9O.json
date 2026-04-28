@@ -1,0 +1,1289 @@
+{
+  "id": "uexam_69ef071d4b39c_SeOBttks9O",
+  "title": "跟章-职业道德（中国营养学会）",
+  "sourceUrl": "https://appa8aiyxhk5189.h5.tcm.xiaoeknow.com/xe.exam.question_list/1.0.0?app_id=appA8AIyXhk5189&content_app_id=&exam_id=ex_6904b0f4d1d73_jxOqYRgG&uexam_id=uexam_69ef071d4b39c_SeOBttks9O&is_analysis_page=1",
+  "sourceConfUrl": "https://appa8aiyxhk5189.h5.tcm.xiaoeknow.com/xe.exam.result.conf/1.0.0?exam_id=ex_6904b0f4d1d73_jxOqYRgG&app_id=appA8AIyXhk5189",
+  "sourceNote": "import",
+  "importedAt": "2026-04-27T09:23:03.112Z",
+  "questions": [
+    {
+      "id": "qs_6900b35d58cf6_vmc7yrxQ0A9",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 1,
+      "stem": "<p>[单选题]职业道德的约束性体现在自律性和 ()。</p>",
+      "stemText": "[单选题]职业道德的约束性体现在自律性和 ()。",
+      "options": [
+        {
+          "id": "op_90006900b35d57ba0_HboN",
+          "text": "<p>职业性</p>",
+          "textPlain": "职业性",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b35d57c05_3Y8h",
+          "text": "<p>多样性</p>",
+          "textPlain": "多样性",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b35d57c69_qDZK",
+          "text": "<p>实践性</p>",
+          "textPlain": "实践性",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b35d57cca_p5e4",
+          "text": "<p>他律性</p>",
+          "textPlain": "他律性",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b35d57cca_p5e4"
+      ],
+      "correctAnswer": "op_90006900b35d57cca_p5e4",
+      "analysis": "<p>基础知识 P3.职业道德有 6 个特征:1) 职业性: 没有职业活动就没有职业道德，职业道德的内容和职业活动紧密相连，反映着特定职业活动对从业人员的道德要求。2)普遍性:绝大多数人都要从事职业活动，且人数众多，使得职业道德带有普遍性;另外还体现在所有从业者必须共同遵守基本的行为规范。3)多样性: 各行各业都有和自身职业相适应的职业道德，不同的职业有不同的职业道德标准。4) 继承性。5) 约束性: 职业道德的约束性体现在自律性和他律性。自律性体现在从业者在将职业道德内化后对自己的职业活动进行的自我约束:他律性体现在从业者在职业活动中的行为会受到职业特有的职业道德舆论的监督。6)实践性。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b35d58d96_U0aAYR5w0A7",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 2,
+      "stem": "<p>[单选题]公共营养师职业守则不对从事公共营养师职业的人员的（）进行要求。</p>",
+      "stemText": "[单选题]公共营养师职业守则不对从事公共营养师职业的人员的（）进行要求。",
+      "options": [
+        {
+          "id": "op_90006900b35d577b3_D0BE",
+          "text": "<p>职业目标</p>",
+          "textPlain": "职业目标",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d57800_gdBt",
+          "text": "<p>职业责任</p>",
+          "textPlain": "职业责任",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b35d5784a_me7D",
+          "text": "<p>专业技术胜任能力</p>",
+          "textPlain": "专业技术胜任能力",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b35d578a2_eA0E",
+          "text": "<p>与同行、社会关系</p>",
+          "textPlain": "与同行、社会关系",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b35d577b3_D0BE"
+      ],
+      "correctAnswer": "op_90006900b35d577b3_D0BE",
+      "analysis": "<p>基础知识 P5。公共营养师职业守则是对从事公共营养师职业的人员的职业品德、职业纪律、职业责任、职业义务、专业技术胜任能力以及与同行、社会关系等方面的要求，是每一个从事公共营养师职业的人员必须遵守和履行的。故选 A</p>",
+      "questionScore": 2,
+      "omitScoreRule": [],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b35d58f4f_mtZbxNgr0A2",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 3,
+      "stem": "<p>[单选题]下列哪项属于职业道德的特征( )。</p>",
+      "stemText": "[单选题]下列哪项属于职业道德的特征( )。",
+      "options": [
+        {
+          "id": "op_90006900b35d56c00_LjGy",
+          "text": "<p>多样性</p>",
+          "textPlain": "多样性",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d56c74_x5QS",
+          "text": "<p>行业性</p>",
+          "textPlain": "行业性",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b35d56cde_lIeL",
+          "text": "<p>规范性</p>",
+          "textPlain": "规范性",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b35d56d3b_cfWN",
+          "text": "<p>社会性</p>",
+          "textPlain": "社会性",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b35d56c00_LjGy"
+      ],
+      "correctAnswer": "op_90006900b35d56c00_LjGy",
+      "analysis": "<p>基础知识 P2.职业道德有 6 个特征:1)职业性:没有职业活动就没有职业道德，职业道德的内容和职业活动紧密相连，反映着特定职业活动对从业人员的道德要求。2)普遍性:绝大多数人都要从事职业活动，且人数众多，使得职业道德带有普遍性:另外还体现在所有从业者必须共同遵守基本的行为规范。3)多样性:各行各业都有和自身职业相适应的职业道德，不同的职业有不同的职业道德标准。4)继承性。5)约束性:职业道德的约束性体现在自律性和他律性。自律性体现在从业者在将职业道德内化后对自己的职业活动进行的自我约束:他律性体现在从业者在职业活动中的行为会受到职业特有的职业道德舆论的监督。6)实践性。故选 A。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b35d58d4b_LkDUeree0A8",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 4,
+      "stem": "<p>[单选题]职业是指从业人员为获取( )而从事的社会性工作类别。</p>",
+      "stemText": "[单选题]职业是指从业人员为获取( )而从事的社会性工作类别。",
+      "options": [
+        {
+          "id": "op_90006900b35d5799b_Mley",
+          "text": "<p>主要生活来源</p>",
+          "textPlain": "主要生活来源",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d579e8_ogxd",
+          "text": "<p>主要社会贡献</p>",
+          "textPlain": "主要社会贡献",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b35d57a34_hbns",
+          "text": "<p>工资</p>",
+          "textPlain": "工资",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b35d57a83_om47",
+          "text": "<p>主要工作</p>",
+          "textPlain": "主要工作",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b35d5799b_Mley"
+      ],
+      "correctAnswer": "op_90006900b35d5799b_Mley",
+      "analysis": "<p>职业，根据中国职业规划师协会的定义:是性质相近的工作的总称，通常指个人服务社会并作为主要生活来源的工作。在特定的组织内它表现为职位(即岗位)，我们在谈某一具体的工作(职业)时，其实也就是在谈某一类职位。每一个职位都会对应着一组任务，作为任职者的岗位职责。而要完成这些任务就需要这个岗位上的人。即从事这个工作的人，具备相应的知识、技能、态度等。故选 A。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b35d58e99_XCJZv4tJ0A4",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 5,
+      "stem": "<p>[单选题]下列解释诚实守信的说法哪一种是错误的（）。</p>",
+      "stemText": "[单选题]下列解释诚实守信的说法哪一种是错误的（）。",
+      "options": [
+        {
+          "id": "op_90006900b35d57120_2i3i",
+          "text": "<p>不讲假话，不歪曲事实</p>",
+          "textPlain": "不讲假话，不歪曲事实",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b35d57174_TIWd",
+          "text": "<p>投机取巧，趁机捞点便宜</p>",
+          "textPlain": "投机取巧，趁机捞点便宜",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d571c6_4zIs",
+          "text": "<p>讲信誉、重信用</p>",
+          "textPlain": "讲信誉、重信用",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b35d57236_loKx",
+          "text": "<p>在职业上履行自己承担的义务</p>",
+          "textPlain": "在职业上履行自己承担的义务",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b35d57174_TIWd"
+      ],
+      "correctAnswer": "op_90006900b35d57174_TIWd",
+      "analysis": "<p>基础知识 P3。诚实，就是忠诚老实，不讲假话。诚实的人能忠实于事物的本来面目，不歪曲、不篡改事实，同时也不隐瞒自己的真是思想，光明磊落、言语真切，处事实在。诚实的人反对投机取巧，趋炎附势，弄虚作假，口是心非。守信，就是信守承诺，说话算数，讲信誉，重信用，履行自己应承担的义务。诚实和守信两者意思是相通的，诚实是守信的基础，守信是诚实的具体表现。诚实守信是为人处世的一种美德，也是一种社会公德，是任何一个有自尊心的人进行自我约束的基本要求。故选 B。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b35d58c96_Aqi4NvPc0A10",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 6,
+      "stem": "<p>[单选题]职业道德的基本职能是 ()。</p>",
+      "stemText": "[单选题]职业道德的基本职能是 ()。",
+      "options": [
+        {
+          "id": "op_90006900b35d57df5_Tzem",
+          "text": "<p>规范职能</p>",
+          "textPlain": "规范职能",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b35d57e55_S1gl",
+          "text": "<p>调节职能</p>",
+          "textPlain": "调节职能",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d57eae_lPxD",
+          "text": "<p>指导职能</p>",
+          "textPlain": "指导职能",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b35d57f12_4SyP",
+          "text": "<p>执业职能</p>",
+          "textPlain": "执业职能",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b35d57e55_S1gl"
+      ],
+      "correctAnswer": "op_90006900b35d57e55_S1gl",
+      "analysis": "<p>基础知识 P3 职业道德的作用: ①协调职业关系: 职业道德的基本职能是调节职能，通过规范从业者的行为，协调从业者内部关系，同时也可规范本职业与相关对象之间的关系。②促进行业发展。③提高全社会的道德水平。故选 B。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b35d58b76_6GGIRrTP0A13",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 7,
+      "stem": "<p>[单选题]坚持以集体主义为职业道德的原则，从业者应处理好多种关系，描述错误的是 ()。</p>",
+      "stemText": "[单选题]坚持以集体主义为职业道德的原则，从业者应处理好多种关系，描述错误的是 ()。",
+      "options": [
+        {
+          "id": "op_90006900b35d584b6_6mkG",
+          "text": "<p>人人为我，我为人人</p>",
+          "textPlain": "人人为我，我为人人",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d58503_MPbI",
+          "text": "<p>正确处理义利关系</p>",
+          "textPlain": "正确处理义利关系",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b35d5854c_qZ9m",
+          "text": "<p>正确处理局部与整体的关系</p>",
+          "textPlain": "正确处理局部与整体的关系",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b35d5859b_sFgL",
+          "text": "<p>集体主义观点处理职业关系</p>",
+          "textPlain": "集体主义观点处理职业关系",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b35d584b6_6mkG"
+      ],
+      "correctAnswer": "op_90006900b35d584b6_6mkG",
+      "analysis": "<p>基础知识 P5 坚持集体主义职业道德原则，从业者要做到: ①正确处理义利关系。②正确处理局部与整体的关系。③用集体主义观点处理职业关系。故选 A。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b35d58bcc_W64pTXcc0A12",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 8,
+      "stem": "<p>[单选题]公共营养师在工作中，应该以 ()为工作核心，时刻为服务对象着想。</p>",
+      "stemText": "[单选题]公共营养师在工作中，应该以 ()为工作核心，时刻为服务对象着想。",
+      "options": [
+        {
+          "id": "op_90006900b35d5829c_y7Q0",
+          "text": "<p>集体主义</p>",
+          "textPlain": "集体主义",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b35d582ef_BZw7",
+          "text": "<p>爱国主义</p>",
+          "textPlain": "爱国主义",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b35d58342_SWwU",
+          "text": "<p>为人民服务</p>",
+          "textPlain": "为人民服务",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d583c5_j2Wx",
+          "text": "<p>社会主义</p>",
+          "textPlain": "社会主义",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b35d58342_SWwU"
+      ],
+      "correctAnswer": "op_90006900b35d58342_SWwU",
+      "analysis": "<p>基础知识 P4 公共营养师在工作中，应该以为人民服务为工作核心，时刻为服务对象着想，一切以服务对象利益为重。尊重服务对象平等权利，一视同仁。故选 C。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b35d58ef5_2M45KviW0A3",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 9,
+      "stem": "<p>[单选题]下列哪项属于社会主义道德的基本规范（）。</p>",
+      "stemText": "[单选题]下列哪项属于社会主义道德的基本规范（）。",
+      "options": [
+        {
+          "id": "op_90006900b35d56eaf_NaI2",
+          "text": "<p>爱岗敬业</p>",
+          "textPlain": "爱岗敬业",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d56f09_BWPr",
+          "text": "<p>职业道德</p>",
+          "textPlain": "职业道德",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b35d56f5e_FKr0",
+          "text": "<p>实用主义</p>",
+          "textPlain": "实用主义",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b35d56fb2_npsH",
+          "text": "<p>个人利益为先</p>",
+          "textPlain": "个人利益为先",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b35d56eaf_NaI2"
+      ],
+      "correctAnswer": "op_90006900b35d56eaf_NaI2",
+      "analysis": "<p>基础知识 P3。社会主义职业道德的基本规范（1）爱岗敬业。爱岗敬业是为人民服务和集体主义精神的具体体现，是社会主义职业道德一切基本规范的基础。2）诚实守信。诚实，就是忠诚老实，不讲假话。诚实的人能忠实于事物的本来面目，不歪曲、不篡改事实，同时也不隐瞒自己的真是思想，光明磊落、言语真切，处事实在。诚实的人反对投机取巧，趋炎附势，弄虚作假，口是心非。守信，就是信守承诺，说话算数，讲信誉，重信用，履行自己应承担的义务。（3）办事公道是指从业人员在办事情处理问题时，要站在公正的立场上，按照同一标准和同一原则办事的职业道德规范。（4）服务群众。服务群众是为人民服务精神的集中表现。（5）奉献社会。奉献社会是全心全意为社会作贡献，是为人民服务精神的最高体现。故选 A。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b35d58adb_Yt4Kd7Cd0A15",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 10,
+      "stem": "<p>[单选题]职业()是从业者在自己的职业范围内或职业活动中所拥有的的支配人、财、物的力量。</p>",
+      "stemText": "[单选题]职业()是从业者在自己的职业范围内或职业活动中所拥有的的支配人、财、物的力量。",
+      "options": [
+        {
+          "id": "op_90006900b35d58933_QotX",
+          "text": "<p>纪律</p>",
+          "textPlain": "纪律",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b35d58981_7RAM",
+          "text": "<p>责任</p>",
+          "textPlain": "责任",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b35d589d0_BCSf",
+          "text": "<p>义务</p>",
+          "textPlain": "义务",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b35d58a1d_OaFt",
+          "text": "<p>权力</p>",
+          "textPlain": "权力",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b35d58a1d_OaFt"
+      ],
+      "correctAnswer": "op_90006900b35d58a1d_OaFt",
+      "analysis": "<p>基础知识 P6 职业纪律是在特定职业范围内，从事某种职业的人需要共同遵守的行为准则。职业权力是从业者在自己的职业范围内或职业活动中所拥有的的支配人、财、物的力量。职业责任是指从事某种职业的个体，对他人、集体和社会应承担的责任。职业义务是从业者对社会、对他人所承担的责任和奉献。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b35d58e46_n7Kr8nV80A5",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 11,
+      "stem": "<p>[单选题]公共营养师职业道德中不包括（）。</p>",
+      "stemText": "[单选题]公共营养师职业道德中不包括（）。",
+      "options": [
+        {
+          "id": "op_90006900b35d57382_x3Xc",
+          "text": "<p>遵纪守法</p>",
+          "textPlain": "遵纪守法",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b35d573df_GaOT",
+          "text": "<p>诚实守信</p>",
+          "textPlain": "诚实守信",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b35d57438_GOuR",
+          "text": "<p>团结协作</p>",
+          "textPlain": "团结协作",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b35d5748b_may4",
+          "text": "<p>科学发展</p>",
+          "textPlain": "科学发展",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b35d5748b_may4"
+      ],
+      "correctAnswer": "op_90006900b35d5748b_may4",
+      "analysis": "<p>基础知识 P8。公共营养师职业守则是对从事公共营养师职业的人员的职业品德、职业纪律、职业责任、职业义务、专业技术胜任能力以及与同行、社会关系等方面的要求，是每一个从事公共营养师职业的人员必须遵守和履行的。（1）遵纪守法，诚实守信，团结协作。公共营养师的工作内容经常涉及膳食营养调查和评价，以及对居民或团体食品消费行为的指导。在工作中必须严格遵守国家政府部门的相关法律、法规和制度，如《中华人民共和国食品卫生法》《保健食品注册管理办法》等，并结合工作进行广泛宣传。必须以社会主义职业道德准则规范自己的行为，特别是在涉及食品功能以及食品安全等方面的问题时，应当坚持实事求是的作风，对群众做到信守诺言，履行应承担的责任、义务。在工作中应当尊重同事、同行及有关部门和单位的人员，相互帮助，取长补短，主动协调好各方关系，共同完成工作任务。正确看待和处理有关名利的问题，不得诋毁同事，不得损害同事及协作单位和人员的利益。（2）忠于职守，爱岗敬业，钻研业务。营养工作关系看广大人民的健康水平和国民综合素质的提高。公共营养师应以改善我国居民营养状况及身体素质为已任，在面对我国居民营养缺乏和营养失衡双重挑战的现状时，牢固树立预防为主的观念，不怕困难、不辞劳苦、千方百计为服务对象解决营养问题；为提高国民个体及群体的营养知识及健康水平贡献全部力量。同时，也不得利用职务谋取私利。公共营养师还应勤奋好学、刻苦钻研、不断进取，努力提高有关膳食营养和人群健康的专业知识和技术水平。（3）认真负责，服务于民，平等待人。以为人民服务为工作核心，时刻为服务对象着想，一切以服务对象利益为重。尊重服务对象平等权利，一视同仁。鉴于我国经济发展的不平衡，在一些地区仍然存在较多的营养缺乏问题，因此对经济、文化欠发达的地区、人群和个体应当给予更多的耐心和关注。（4）科学求实，精益求精，开拓创新。在业务上精益求精，对待工作一丝不苟，严格遵照技术指导或规程实施，保证工作质量。尊重科学知识，开展工作有理有据；经常关注国内外营养科学发展的新趋势，及时更新专业知识；主动运用相关学科知识，解决我国居民中已经存在或新发现的膳食营养问题，争取做出创新性的成绩；积极参加国内外营养学专业团体的学术活动，总结和交流从事营养师专业活动的体会、经验和成果。在工作中不得不懂装懂，敷衍了事；不得抄袭、窃取他人的劳动成果；不得浮夸和吹嘘自己。故选 D。。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b35d58de9_vOoR65Mf0A6",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 12,
+      "stem": "<p>[单选题]公共营养师职业道德不包括（）。</p>",
+      "stemText": "[单选题]公共营养师职业道德不包括（）。",
+      "options": [
+        {
+          "id": "op_90006900b35d575c5_3WLt",
+          "text": "<p>忠于职守</p>",
+          "textPlain": "忠于职守",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b35d57612_Am8I",
+          "text": "<p>爱岗敬业</p>",
+          "textPlain": "爱岗敬业",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b35d5765c_AQtS",
+          "text": "<p>钻研业务</p>",
+          "textPlain": "钻研业务",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b35d576a8_ZAIs",
+          "text": "<p>学习文化</p>",
+          "textPlain": "学习文化",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b35d576a8_ZAIs"
+      ],
+      "correctAnswer": "op_90006900b35d576a8_ZAIs",
+      "analysis": "<p>基础知识 P8。公共营养师职业守则是对从事公共营养师职业的人员的职业品德、职业纪律、职业责任、职业义务、专业技术胜任能力以及与同行、社会关系等方面的要求，是每一个从事公共营养师职业的人员必须遵守和履行的。（1）遵纪守法，诚实守信，团结协作。公共营养师的工作内容经常涉及膳食营养调查和评价，以及对居民或团体食品消费行为的指导。在工作中必须严格遵守国家政府部门的相关法律、法规和制度，如《中华人民共和国食品卫生法》《保健食品注册管理办法》等，并结合工作进行广泛宣传。必须以社会主义职业道德准则规范自己的行为，特别是在涉及食品功能以及食品安全等方面的问题时，应当坚持实事求是的作风，对群众做到信守诺言，履行应承担的责任、义务。在工作中应当尊重同事、同行及有关部门和单位的人员，相互帮助，取长补短，主动协调好各方关系，共同完成工作任务。正确看待和处理有关名利的问题，不得诋毁同事，不得损害同事及协作单位和人员的利益。（2）忠于职守，爱岗敬业，钻研业务。营养工作关系看广大人民的健康水平和国民综合素质的提高。公共营养师应以改善我国居民营养状况及身体素质为已任，在面对我国居民营养缺乏和营养失衡双重挑战的现状时，牢固树立预防为主的观念，不怕困难、不辞劳苦、千方百计为服务对象解决营养问题；为提高国民个体及群体的营养知识及健康水平贡献全部力量。同时，也不得利用职务谋取私利。公共营养师还应勤奋好学、刻苦钻研、不断进取，努力提高有关膳食营养和人群健康的专业知识和技术水平。（3）认真负责，服务于民，平等待人。以为人民服务为工作核心，时刻为服务对象着想，一切以服务对象利益为重。尊重服务对象平等权利，一视同仁。鉴于我国经济发展的不平衡，在一些地区仍然存在较多的营养缺乏问题，因此对经济、文化欠发达的地区、人群和个体应当给予更多的耐心和关注。（4）科学求实，精益求精，开拓创新。在业务上精益求精，对待工作一丝不苟，严格遵照技术指导或规程实施，保证工作质量。尊重科学知识，开展工作有理有据；经常关注国内外营养科学发展的新趋势，及时更新专业知识；主动运用相关学科知识，解决我国居民中已经存在或新发现的膳食营养问题，争取做出创新性的成绩；积极参加国内外营养学专业团体的学术活动，总结和交流从事营养师专业活动的体会、经验和成果。在工作中不得不懂装懂，敷衍了事；不得抄袭、窃取他人的劳动成果；不得浮夸和吹嘘自己。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b35d58b26_QIly1X6G0A14",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 13,
+      "stem": "<p>[单选题] ()是人们对职业活动和职业成就的超前反映，是人们对未来职业和所要取得何种成就，对社会做出哪些贡献的向往和追求</p>",
+      "stemText": "[单选题] ()是人们对职业活动和职业成就的超前反映，是人们对未来职业和所要取得何种成就，对社会做出哪些贡献的向往和追求",
+      "options": [
+        {
+          "id": "op_90006900b35d58702_9PPU",
+          "text": "<p>职业荣誉</p>",
+          "textPlain": "职业荣誉",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b35d58762_tJ1k",
+          "text": "<p>职业理想</p>",
+          "textPlain": "职业理想",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d587b2_7au5",
+          "text": "<p>职业幸福</p>",
+          "textPlain": "职业幸福",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b35d587fd_vBPT",
+          "text": "<p>职业权力</p>",
+          "textPlain": "职业权力",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b35d58762_tJ1k"
+      ],
+      "correctAnswer": "op_90006900b35d58762_tJ1k",
+      "analysis": "<p>基础知识 P6 职业理想是人们对职业活动和职业成就的超前反映，是人们对未来职业和所要取得何种成就，对社会做出哪些贡献的向往和追求。职业荣誉是社会和群体对职业行为所做的肯定性评价，是从业者的职业行为受到他人和社会肯定以及从业者对自己执业行为的认可。职业幸福是从业者在职业实践和职业生活中，由于奋斗目标和职业理想的实现而获得的精神上的满足和愉悦。职业权力是从业者在自己的职业范围内或职业活动中所拥有的的支配人、财、物的力量。故选 B。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b35d58c28_PyIndTTM0A11",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 14,
+      "stem": "<p>[单选题]职业道德具有 ()。</p>",
+      "stemText": "[单选题]职业道德具有 ()。",
+      "options": [
+        {
+          "id": "op_90006900b35d58078_Qc1Y",
+          "text": "<p>法律的强制性</p>",
+          "textPlain": "法律的强制性",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b35d580de_3fi2",
+          "text": "<p>从业人员内部和与其服务对象间关系的调节职能</p>",
+          "textPlain": "从业人员内部和与其服务对象间关系的调节职能",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d58146_q30Z",
+          "text": "<p>兼有强烈的纪律性</p>",
+          "textPlain": "兼有强烈的纪律性",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b35d581a6_gXHh",
+          "text": "<p>对从业人员无关紧要</p>",
+          "textPlain": "对从业人员无关紧要",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b35d580de_3fi2"
+      ],
+      "correctAnswer": "op_90006900b35d580de_3fi2",
+      "analysis": "<p>基础知识 P 1(1)职业道德就是同人们的职业活动紧密联系的，符合职业特点所要求的道德准则、道德情操与道德品质的总和，是人们在从事职业活动的过程中形成的一种内在的、非强制性的约束机制。职业道德是社会道德在职业活动中的具体化，是从业人员在职业活动中的行为标准和要求，而且是本行业对社会所承担的道德责任和义务。故 ACD 错误。(2)职业道德具有重要的社会作用。它能调节职业交往中从业人员内部以及从业人员与服务对象之间的关系:从业人员良好的职业道德有助于维护和提高本行业的信誉:员工的责任心、良好的知识和能力素质及优质的服务是促进本行业发展的主要活力，并且对整个社会道德的提高发挥重要作用。故选 B。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b35d56a30_tPwSw8DX1A2",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 15,
+      "stem": "<p>公共营养师的职业守则包括下列哪几项（）。</p>",
+      "stemText": "公共营养师的职业守则包括下列哪几项（）。",
+      "options": [
+        {
+          "id": "op_90006900b35d54a41_vdEH",
+          "text": "<p>遵纪守法、诚实守信、团结协作</p>",
+          "textPlain": "遵纪守法、诚实守信、团结协作",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d54aa1_y4RP",
+          "text": "<p>忠于职守、爱岗敬业、钻研业务</p>",
+          "textPlain": "忠于职守、爱岗敬业、钻研业务",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d54aee_yNJp",
+          "text": "<p>认真负责、服务于民、平等待人</p>",
+          "textPlain": "认真负责、服务于民、平等待人",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d54b38_YQfn",
+          "text": "<p>科学求实、精益求精、开拓创新</p>",
+          "textPlain": "科学求实、精益求精、开拓创新",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b35d54a41_vdEH",
+        "op_90006900b35d54aa1_y4RP",
+        "op_90006900b35d54aee_yNJp",
+        "op_90006900b35d54b38_YQfn"
+      ],
+      "correctAnswer": [
+        "op_90006900b35d54a41_vdEH",
+        "op_90006900b35d54aa1_y4RP",
+        "op_90006900b35d54aee_yNJp",
+        "op_90006900b35d54b38_YQfn"
+      ],
+      "analysis": "<p>基础知识 P8。公共营养师职业守则是对从事公共营养师职业的人员的职业品德、职业纪律、职业责任、职业义务、专业技术胜任能力以及与同行、社会关系等方面的要求，是每一个从事公共营养师职业的人员必须遵守和履行的。（1）遵纪守法，诚实守信，团结协作。公共营养师的工作内容经常涉及膳食营养调查和评价，以及对居民或团体食品消费行为的指导。在工作中必须严格遵守国家政府部门的相关法律、法规和制度，如《中华人民共和国食品卫生法》《保健食品注册管理办法》等，并结合工作进行广泛宣传。必须以社会主义职业道德准则规范自己的行为，特别是在涉及食品功能以及食品安全等方面的问题时，应当坚持实事求是的作风，对群众做到信守诺言，履行应承担的责任、义务。在工作中应当尊重同事、同行及有关部门和单位的人员，相互帮助，取长补短，主动协调好各方关系，共同完成工作任务。正确看待和处理有关名利的问题，不得诋毁同事，不得损害同事及协作单位和人员的利益。（2）忠于职守，爱岗敬业，钻研业务。营养工作关系看广大人民的健康水平和国民综合素质的提高。公共营养师应以改善我国居民营养状况及身体素质为已任，在面对我国居民营养缺乏和营养失衡双重挑战的现状时，牢固树立预防为主的观念，不怕困难、不辞劳苦、千方百计为服务对象解决营养问题；为提高国民个体及群体的营养知识及健康水平贡献全部力量。同时，也不得利用职务谋取私利。公共营养师还应勤奋好学、刻苦钻研、不断进取，努力提高有关膳食营养和人群健康的专业知识和技术水平。（3）认真负责，服务于民，平等待人。以为人民服务为工作核心，时刻为服务对象着想，一切以服务对象利益为重。尊重服务对象平等权利，一视同仁。鉴于我国经济发展的不平衡，在一些地区仍然存在较多的营养缺乏问题，因此对经济、文化欠发达的地区、人群和个体应当给予更多的耐心和关注。（4）科学求实，精益求精，开拓创新。在业务上精益求精，对待工作一丝不苟，严格遵照技术指导或规程实施，保证工作质量。尊重科学知识，开展工作有理有据；经常关注国内外营养科学发展的新趋势，及时更新专业知识；主动运用相关学科知识，解决我国居民中已经存在或新发现的膳食营养问题，争取做出创新性的成绩；积极参加国内外营养学专业团体的学术活动，总结和交流从事营养师专业活动的体会、经验和成果。在工作中不得不懂装懂，敷衍了事；不得抄袭、窃取他人的劳动成果；不得浮夸和吹嘘自己。故选 ABCD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b35d56772_ajdT2vDX1A11",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 16,
+      "stem": "<p>[多选题] 职业荣誉具有 ()的特点。</p>",
+      "stemText": "[多选题] 职业荣誉具有 ()的特点。",
+      "options": [
+        {
+          "id": "op_90006900b35d562d4_KTdd",
+          "text": "<p>阶级性</p>",
+          "textPlain": "阶级性",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d5633b_Wu0V",
+          "text": "<p>强制性</p>",
+          "textPlain": "强制性",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b35d5639d_zghs",
+          "text": "<p>激励性</p>",
+          "textPlain": "激励性",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d563e8_VUXF",
+          "text": "<p>多样性</p>",
+          "textPlain": "多样性",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b35d562d4_KTdd",
+        "op_90006900b35d5639d_zghs",
+        "op_90006900b35d563e8_VUXF"
+      ],
+      "correctAnswer": [
+        "op_90006900b35d562d4_KTdd",
+        "op_90006900b35d5639d_zghs",
+        "op_90006900b35d563e8_VUXF"
+      ],
+      "analysis": "<p>职业荣誉是社会和群体对职业行为所做的肯定性评价，是从业者的职业行为受到他人和社会肯定以及从业者对自己执业行为的认可。职业荣誉具有阶级性、激励性和多样性的特点。故选 ACD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b35d568a7_8pEvrJHz1A7",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 17,
+      "stem": "<p>[多选题]职业道德的要素有( )</p>",
+      "stemText": "[多选题]职业道德的要素有( )",
+      "options": [
+        {
+          "id": "op_90006900b35d55727_h6nF",
+          "text": "<p>职业良心</p>",
+          "textPlain": "职业良心",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d5577e_8qIw",
+          "text": "<p>职业理想</p>",
+          "textPlain": "职业理想",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d557d1_CGRD",
+          "text": "<p>职业纪律</p>",
+          "textPlain": "职业纪律",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d55831_RGjt",
+          "text": "<p>职业幸福</p>",
+          "textPlain": "职业幸福",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d55895_CMIW",
+          "text": "<p>职业荣誉</p>",
+          "textPlain": "职业荣誉",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d55902_MnQc",
+          "text": "<p>职业义务</p>",
+          "textPlain": "职业义务",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b35d55727_h6nF",
+        "op_90006900b35d5577e_8qIw",
+        "op_90006900b35d557d1_CGRD",
+        "op_90006900b35d55831_RGjt",
+        "op_90006900b35d55895_CMIW",
+        "op_90006900b35d55902_MnQc"
+      ],
+      "correctAnswer": [
+        "op_90006900b35d55727_h6nF",
+        "op_90006900b35d5577e_8qIw",
+        "op_90006900b35d557d1_CGRD",
+        "op_90006900b35d55831_RGjt",
+        "op_90006900b35d55895_CMIW",
+        "op_90006900b35d55902_MnQc"
+      ],
+      "analysis": "<p>基础知识 P6.职业道德由多个要素构成，包括职业理想、职业权力、职业义务、职业责任、职业良心、职业纪律、职业荣誉、职业幸福等。(1)职业义务的特点:利他性、无偿性。(2)职业责任的特点:差异性、独立性、强制性。(3)职业良心的特点:时代性、内隐性、自育性。(4)职业纪律的特点:强制性、一致性、特殊性。(5)职业荣誉:①特点:阶级性、激励性、多样性。②社会主义职业道德强调职业荣誉的根本目的:把职业道德的客观评价转化为广大从业者的自我评价。(6)职业幸福的特点:阶级性、层次性、广泛性。故选 ABCDEF</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b35d5699c_Ft5SY0E31A4",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 18,
+      "stem": "<p>[多选题]职业道德的基本规范包括（）。</p>",
+      "stemText": "[多选题]职业道德的基本规范包括（）。",
+      "options": [
+        {
+          "id": "op_90006900b35d54f9f_Sjlg",
+          "text": "<p>爱岗敬业</p>",
+          "textPlain": "爱岗敬业",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d54fed_fjs0",
+          "text": "<p>努力进取</p>",
+          "textPlain": "努力进取",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b35d5503b_T1T0",
+          "text": "<p>诚实守信</p>",
+          "textPlain": "诚实守信",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d550a1_EOAB",
+          "text": "<p>办事公道</p>",
+          "textPlain": "办事公道",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d550f2_Q7OZ",
+          "text": "<p>服务群众</p>",
+          "textPlain": "服务群众",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d55142_2ixO",
+          "text": "<p>奉献社会</p>",
+          "textPlain": "奉献社会",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b35d54f9f_Sjlg",
+        "op_90006900b35d5503b_T1T0",
+        "op_90006900b35d550a1_EOAB",
+        "op_90006900b35d550f2_Q7OZ",
+        "op_90006900b35d55142_2ixO"
+      ],
+      "correctAnswer": [
+        "op_90006900b35d54f9f_Sjlg",
+        "op_90006900b35d5503b_T1T0",
+        "op_90006900b35d550a1_EOAB",
+        "op_90006900b35d550f2_Q7OZ",
+        "op_90006900b35d55142_2ixO"
+      ],
+      "analysis": "<p>社会主义职业道德的基本规范：（1）爱岗敬业。爱岗敬业是为人民服务和集体主义精神的具体体现，是社会主义职业道德一切基本规范的基础。爱岗就是热爱自己的工作岗位，热爱本职工作。爱岗是对人们工作态度的一种普遍要求。敬业就是用一种严肃的态度对待自己的工作，勤勤恳恳、兢兢业业、忠于职守、尽职尽责。爱岗是敬业的基础，敬业是爱岗的具体表现，爱岗敬业是为人民服务精神的具体体现。（2）诚实守信。诚实，就是忠诚老实，不讲假话。诚实的人能忠实于事物的本来面目，不歪曲、不篡改事实，同时也不隐瞒自己的真是思想，光明磊落、言语真切，处事实在。诚实的人反对投机取巧，趋炎附势，弄虚作假，口是心非。守信，就是信守承诺，说话算数，讲信誉，重信用，履行自己应承担的义务。诚实和守信两者意思是相通的，诚实是守信的基础，守信是诚实的具体表现。诚实守信是为人处世的一种美德，也是一种社会公德，是任何一个有自尊心的人进行自我约束的基本要求。（3）办事公道是指从业人员在办事情处理问题时，要站在公正的立场上，按照同一标准和同一原则办事的职业道德规范。不可因为是亲朋好友就给予特别照顾，更不能利用职权挟嫌刁难。办事公道要以一定的个人道德修养为基础。（4）服务群众。服务群众是为人民服务精神的集中表现。服务群众体现了职业与人民群众的关系，说明工作的主要服务对象是人民群众。服务群众的要求是依靠人民群众，时时刻刻为群众着想，急群众所急，忧群众所忧，乐群众所乐。（5）奉献社会。奉献社会是全心全意为社会作贡献，是为人民服务精神的最高体现。有这种精神境界的人把一切都奉献给国家、人民和社会。奉献就是不期望等价的回报和酬劳，而愿意为他人、为社会或为真理、为正义献出自己的力量，包括宝贵的生命。奉献社会的精神主要强调的是一种忘我地全身心投入精神。当一个人专注于某种事业时，他关注的是这一事业对于人类，对于社会的意义，而不是个人的回报。一个人无论从事什么工作，不论在什么岗位，都可以为社会作贡献。故选 ACDEF。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b35d567c2_CfymVFFX1A10",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 19,
+      "stem": "<p>[多选题]职业纪律具有 ()的特点</p>",
+      "stemText": "[多选题]职业纪律具有 ()的特点",
+      "options": [
+        {
+          "id": "op_90006900b35d56058_Z6h8",
+          "text": "<p>强制性</p>",
+          "textPlain": "强制性",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d560ba_A39q",
+          "text": "<p>特殊性</p>",
+          "textPlain": "特殊性",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d5612a_Jdfn",
+          "text": "<p>广泛性</p>",
+          "textPlain": "广泛性",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b35d5618c_stpw",
+          "text": "<p>一致性</p>",
+          "textPlain": "一致性",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b35d56058_Z6h8",
+        "op_90006900b35d560ba_A39q",
+        "op_90006900b35d5618c_stpw"
+      ],
+      "correctAnswer": [
+        "op_90006900b35d56058_Z6h8",
+        "op_90006900b35d560ba_A39q",
+        "op_90006900b35d5618c_stpw"
+      ],
+      "analysis": "<p>职业纪律是在特定职业范围内，从事某种职业的人需要共同遵守的行为准则。职业纪律有强制性、一致性和特殊性的特点。故选 ABD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b35d569e6_MvnAFQrw1A3",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 20,
+      "stem": "<p>职业道德的特征有( )。</p>",
+      "stemText": "职业道德的特征有( )。",
+      "options": [
+        {
+          "id": "op_90006900b35d54ce9_CUrp",
+          "text": "<p>职业性</p>",
+          "textPlain": "职业性",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d54d50_iGby",
+          "text": "<p>普遍性</p>",
+          "textPlain": "普遍性",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d54da1_mjla",
+          "text": "<p>多样性</p>",
+          "textPlain": "多样性",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d54dec_YbP7",
+          "text": "<p>继承性</p>",
+          "textPlain": "继承性",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d54e38_oXrX",
+          "text": "<p>约束性</p>",
+          "textPlain": "约束性",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d54e8c_l4gK",
+          "text": "<p>实践性</p>",
+          "textPlain": "实践性",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b35d54ce9_CUrp",
+        "op_90006900b35d54d50_iGby",
+        "op_90006900b35d54da1_mjla",
+        "op_90006900b35d54dec_YbP7",
+        "op_90006900b35d54e38_oXrX",
+        "op_90006900b35d54e8c_l4gK"
+      ],
+      "correctAnswer": [
+        "op_90006900b35d54ce9_CUrp",
+        "op_90006900b35d54d50_iGby",
+        "op_90006900b35d54da1_mjla",
+        "op_90006900b35d54dec_YbP7",
+        "op_90006900b35d54e38_oXrX",
+        "op_90006900b35d54e8c_l4gK"
+      ],
+      "analysis": "<p>基础知识 P2。职业道德有 6 个特征:1)职业性:没有职业活动就没有职道德，职业道德的内容和职活动紧密相连，反映着特定职业活动对从业人员的道德要求。2)普遍性:绝大多数人都要从事职业活动，且人数众多，使得职业道德带有普遍性;另外还体现在所有从业者必须共同遵守基本的行为规范。3)多样性:各行各业都有和自身职业相适应的职业道德，不同的职业有不同的职业道德标准。4)继承性。5)约束性:职业道德的约束性体现在自律性和他律性。自律性体现在从业者在将职业道德内化后对自己的职业活动进行的自我约束:他律性体现在从业者在职业活动中的行为会受到职业特有的职业道德舆论的监督。6)实践性。故选 ABCDEF。。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b35d56724_nL3seLgS1A12",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 21,
+      "stem": "<p>[多选题]职业幸福具有()的特点。</p>",
+      "stemText": "[多选题]职业幸福具有()的特点。",
+      "options": [
+        {
+          "id": "op_90006900b35d56513_t43s",
+          "text": "<p>阶级性</p>",
+          "textPlain": "阶级性",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d5656b_Q2Jx",
+          "text": "<p>广泛性</p>",
+          "textPlain": "广泛性",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d565cf_q12X",
+          "text": "<p>层次性</p>",
+          "textPlain": "层次性",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d56647_Xx3w",
+          "text": "<p>利他性</p>",
+          "textPlain": "利他性",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b35d56513_t43s",
+        "op_90006900b35d5656b_Q2Jx",
+        "op_90006900b35d565cf_q12X"
+      ],
+      "correctAnswer": [
+        "op_90006900b35d56513_t43s",
+        "op_90006900b35d5656b_Q2Jx",
+        "op_90006900b35d565cf_q12X"
+      ],
+      "analysis": "<p>职业幸福是从业者在职业实践和职业生活中，由于奋斗目标和职业理想的实现而获得的精神上的满足和愉悦。职业幸福具有阶级性、层次性和厂泛性的特点。故选 ABC。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b35d5685c_GOfERKv51A8",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 22,
+      "stem": "<p>[多选题]职业责任具有()的特点</p>",
+      "stemText": "[多选题]职业责任具有()的特点",
+      "options": [
+        {
+          "id": "op_90006900b35d55b09_sSAB",
+          "text": "<p>强制性</p>",
+          "textPlain": "强制性",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d55b73_GlLH",
+          "text": "<p>差异性</p>",
+          "textPlain": "差异性",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d55bd1_ceRG",
+          "text": "<p>独立性</p>",
+          "textPlain": "独立性",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d55c14_Bv5z",
+          "text": "<p>广泛性</p>",
+          "textPlain": "广泛性",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b35d55b09_sSAB",
+        "op_90006900b35d55b73_GlLH",
+        "op_90006900b35d55bd1_ceRG"
+      ],
+      "correctAnswer": [
+        "op_90006900b35d55b09_sSAB",
+        "op_90006900b35d55b73_GlLH",
+        "op_90006900b35d55bd1_ceRG"
+      ],
+      "analysis": "<p>职业责任是指从事某种职业的个体，对他人、体和社会应承担的责任。各行各业的职业责任各有不同，但忠于职守、尽心竭力、保证质量、按时完成任务是所有行业的共性要求。职业责任具有差异性、独立性、强制性的特点。故选 ABC。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b35d568f6_bAIGaIop1A6",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 23,
+      "stem": "<p>[多选题]职业道德的作用有( )</p>",
+      "stemText": "[多选题]职业道德的作用有( )",
+      "options": [
+        {
+          "id": "op_90006900b35d55506_BsbA",
+          "text": "<p>协调职业关系</p>",
+          "textPlain": "协调职业关系",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d55558_imfJ",
+          "text": "<p>提高全社会的道德水平</p>",
+          "textPlain": "提高全社会的道德水平",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d555a7_TcvS",
+          "text": "<p>促进行业发展</p>",
+          "textPlain": "促进行业发展",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d555f8_4Ood",
+          "text": "<p>为人民服务</p>",
+          "textPlain": "为人民服务",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b35d55506_BsbA",
+        "op_90006900b35d55558_imfJ",
+        "op_90006900b35d555a7_TcvS"
+      ],
+      "correctAnswer": [
+        "op_90006900b35d55506_BsbA",
+        "op_90006900b35d55558_imfJ",
+        "op_90006900b35d555a7_TcvS"
+      ],
+      "analysis": "<p>基础知识 P3(1)职业道德的作用:①协调职业关系:职业道德的基本职能是调节职能，通过规范从业者的行为，协调从业者内部关系，同时也可规范本职业与相关对象之间的关系。②促进行业发展。③提高全社会的道德水平。(2)职业道德的核心是为人民服务。故选 ABC。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b35d56948_u2QCYLtJ1A5",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 24,
+      "stem": "<p>[多选题]职业道德是社会道德体系的重要组成部分，它一方面具有社会道德的一般作用，另一方面它又具有自身的特殊作用，职业道德的社会作用具体表现在（）。</p>",
+      "stemText": "[多选题]职业道德是社会道德体系的重要组成部分，它一方面具有社会道德的一般作用，另一方面它又具有自身的特殊作用，职业道德的社会作用具体表现在（）。",
+      "options": [
+        {
+          "id": "op_90006900b35d55270_eKTX",
+          "text": "<p>调节职业交往中从业人员内部以及从业人员与服务对象间的关系</p>",
+          "textPlain": "调节职业交往中从业人员内部以及从业人员与服务对象间的关系",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d552be_2fBY",
+          "text": "<p>是社会精神文明建设的基础性工程</p>",
+          "textPlain": "是社会精神文明建设的基础性工程",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b35d55307_m0mM",
+          "text": "<p>有助于维护和提高本行业的信誉</p>",
+          "textPlain": "有助于维护和提高本行业的信誉",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d55351_91tn",
+          "text": "<p>促进本行业的发展</p>",
+          "textPlain": "促进本行业的发展",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d5539e_lQ0z",
+          "text": "<p>有助于提高全社会的道德水平</p>",
+          "textPlain": "有助于提高全社会的道德水平",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d553e8_DTCN",
+          "text": "<p>影响着公共生活的公共秩序、文明礼貌</p>",
+          "textPlain": "影响着公共生活的公共秩序、文明礼貌",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b35d55270_eKTX",
+        "op_90006900b35d55307_m0mM",
+        "op_90006900b35d55351_91tn",
+        "op_90006900b35d5539e_lQ0z"
+      ],
+      "correctAnswer": [
+        "op_90006900b35d55270_eKTX",
+        "op_90006900b35d55307_m0mM",
+        "op_90006900b35d55351_91tn",
+        "op_90006900b35d5539e_lQ0z"
+      ],
+      "analysis": "<p>基础知识 P3。职业道德具有重要的社会作用。它能调节职业交往中从业人员内部以及从业人员与服务对象间的关系；从业人员良好的职业道德有助于维护和提高本行业的信誉；员工的责任心、良好的知识和能力素质以及优质的服务是促进本行业发展的主要活力，并且对整个社会道德水平的提高发挥重要作用。故选 ACDE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b35d56812_mlcMwCmU1A9",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 25,
+      "stem": "<p>[多选题]职业良心具有()特点。</p>",
+      "stemText": "[多选题]职业良心具有()特点。",
+      "options": [
+        {
+          "id": "op_90006900b35d55d6c_tirr",
+          "text": "<p>阶级性</p>",
+          "textPlain": "阶级性",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b35d55dc3_AN0C",
+          "text": "<p>时代性</p>",
+          "textPlain": "时代性",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d55e18_EU46",
+          "text": "<p>内隐性</p>",
+          "textPlain": "内隐性",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b35d55e90_qH9H",
+          "text": "<p>自育性</p>",
+          "textPlain": "自育性",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b35d55dc3_AN0C",
+        "op_90006900b35d55e18_EU46",
+        "op_90006900b35d55e90_qH9H"
+      ],
+      "correctAnswer": [
+        "op_90006900b35d55dc3_AN0C",
+        "op_90006900b35d55e18_EU46",
+        "op_90006900b35d55e90_qH9H"
+      ],
+      "analysis": "<p>职业良心是从业者在履行职业义务中形成的对职业责任的自我评价和自我调节能力。职业良心贯穿职业行为全过程，体现在职业行为前，职业良心依据履行职业义务的道德要求，对行为的动机进行自我检查，在职业行为进行过程中，职业良心能够起到监督作用，在职业行为后，职业良心对行为后果和影响做出评判。职业良心具有时代性，要求现今社会的从业者要树立与为人民服务相匹配的职业良心。职业良心具有内隐性，只能通过行为进行判断。职业良心具有自育性，是从业者自我培养、自我教育的结果。故选 BCD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    }
+  ],
+  "scoring": {
+    "exam": {
+      "fullScore": null,
+      "passScore": null
+    },
+    "fromQuestions": {
+      "leafQuestionCount": 25,
+      "totalConfiguredScore": 50
+    }
+  },
+  "_stats": {
+    "questionCount": 25,
+    "leafQuestionCount": 25,
+    "totalConfiguredScore": 50
+  }
+}

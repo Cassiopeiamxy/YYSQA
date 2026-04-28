@@ -1,0 +1,4724 @@
+{
+  "id": "uexam_69ef624535910_FT5M1pI87w",
+  "title": "职业技能六",
+  "sourceUrl": "https://appa8aiyxhk5189.h5.tcm.xiaoeknow.com/xe.exam.question_list/1.0.0?app_id=appA8AIyXhk5189&content_app_id=&exam_id=ex_66c6d465c31ab_jpCQ9TgJ&uexam_id=uexam_69ef624535910_FT5M1pI87w&is_analysis_page=1",
+  "sourceConfUrl": "https://appa8aiyxhk5189.h5.tcm.xiaoeknow.com/xe.exam.result.conf/1.0.0?exam_id=ex_66c6d465c31ab_jpCQ9TgJ&app_id=appA8AIyXhk5189",
+  "sourceNote": "import",
+  "importedAt": "2026-04-27T13:49:54.122Z",
+  "questions": [
+    {
+      "id": "qs_66c6d445c5f6a_2zNckf0n0A2",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 1,
+      "stem": "<p>根据《中国居民膳食营养素参考摄入量》表，确定8岁男量能量和蛋白质需要量的方法，正确的是()</p>",
+      "stemText": "根据《中国居民膳食营养素参考摄入量》表，确定8岁男量能量和蛋白质需要量的方法，正确的是()",
+      "options": [
+        {
+          "id": "op_900066c6d445bd233_zxSm",
+          "text": "<p>根据儿童身高、体重，在《中国居民膳食营养素参考摄入量》中查找</p>",
+          "textPlain": "根据儿童身高、体重，在《中国居民膳食营养素参考摄入量》中查找",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445bd298_V4fE",
+          "text": "<p>根据儿童性别、年龄，查找《中国居民膳食营养素参考摄入量》</p>",
+          "textPlain": "根据儿童性别、年龄，查找《中国居民膳食营养素参考摄入量》",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445bd2fc_WOx2",
+          "text": "<p>根据儿童性别、年龄，在《中国居民膳食宝塔》查找</p>",
+          "textPlain": "根据儿童性别、年龄，在《中国居民膳食宝塔》查找",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445bd372_ow6k",
+          "text": "<p>根据儿童性别、年龄，查找NRVS</p>",
+          "textPlain": "根据儿童性别、年龄，查找NRVS",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445bd298_V4fE"
+      ],
+      "correctAnswer": "op_900066c6d445bd298_V4fE",
+      "analysis": "<p>(1)准备工作:计算器、记录笔、表格、食物成分表,(2)按儿童性别、年龄查《中国居民膳食营养素参考摄入量》,8岁男童的能量需要量为1600kcal/天，蛋白质RNI为40g/d。故选B.</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c5f17_4CnUYiY70A3",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 2,
+      "stem": "<p>欲为一名6岁男童设计早餐食谱，根据《中国居民膳食营养素参考摄入量》,6岁男童的能量需要量为1400kcal/天，蛋白质35g/d。假如设定脂肪的供能比为30%,早餐、午餐和晚餐的比例设定为30%,40%,30%。该男童早餐能量、蛋白质、脂肪、碳水化合物的膳食目标量的计算，正确的是()</p>",
+      "stemText": "欲为一名6岁男童设计早餐食谱，根据《中国居民膳食营养素参考摄入量》,6岁男童的能量需要量为1400kcal/天，蛋白质35g/d。假如设定脂肪的供能比为30%,早餐、午餐和晚餐的比例设定为30%,40%,30%。该男童早餐能量、蛋白质、脂肪、碳水化合物的膳食目标量的计算，正确的是()",
+      "options": [
+        {
+          "id": "op_900066c6d445bd51b_uAXq",
+          "text": "<p>全日膳食脂肪需要量105g</p>",
+          "textPlain": "全日膳食脂肪需要量105g",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445bd579_Gvz9",
+          "text": "<p>早餐能量需要量560kcal</p>",
+          "textPlain": "早餐能量需要量560kcal",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445bd5de_Xzbj",
+          "text": "<p>早餐蛋白质需要量149</p>",
+          "textPlain": "早餐蛋白质需要量149",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445bd636_qwaR",
+          "text": "<p>早餐碳水化合物需要量63g</p>",
+          "textPlain": "早餐碳水化合物需要量63g",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445bd636_qwaR"
+      ],
+      "correctAnswer": "op_900066c6d445bd636_qwaR",
+      "analysis": "<p>计算步骤:(1)确定全日能量需要量:按儿童性别、年龄查《中国居民膳食营养素参考摄入量》,6岁男童的能量需要量为1400kcal/天。(2)确定宏量营养素需要:①膳食蛋白质需要:根据儿童性别、年龄查《中国居民膳食营养素参考摄入量》,6岁男童蛋白质的RNI为35g/d,供能比为35x4:1400x100%=10%。②脂肪占总能量的比例为20%~30%,取30%进行计算，则膳食脂肪需要(g)=1400x30%:9=46.6≈47g。③膳食碳水化合物需要(g):1400x(1-10%-30%)÷4=210g。(3)根据餐次比计算早餐宏量营养素目标:学龄前儿童餐次比以早餐、早点占总能量的30%,午餐、午点占总能量的40%晚餐、晚点占总能量的30%计算。则早餐、早点中能量和三大能量营养素需要量为:①能量=全日能量参考摄入量x30%=1400x30%=420kcal。②蛋白质摄入量=全日蛋白质摄入量x30%=35x30%=10.5g。③脂肪摄入量=全日脂肪摄入量x30%=47x30%=14g。④碳水化合物摄入量=全日碳水化合物摄入量x30%=210x30%=63g。故选D。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c5ebf_E8VJ79Zu0A4",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 3,
+      "stem": "<p>青少年期每日钙储备约为()mg</p>",
+      "stemText": "青少年期每日钙储备约为()mg",
+      "options": [
+        {
+          "id": "op_900066c6d445bd7fe_J9hF",
+          "text": "<p>100</p>",
+          "textPlain": "100",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445bd863_mqJi",
+          "text": "<p>200</p>",
+          "textPlain": "200",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445bd8c9_nzAg",
+          "text": "<p>300</p>",
+          "textPlain": "300",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445bd92e_8WcY",
+          "text": "<p>400</p>",
+          "textPlain": "400",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445bd863_mqJi"
+      ],
+      "correctAnswer": "op_900066c6d445bd863_mqJi",
+      "analysis": "<p>青春前期和青春期正值生长突增高峰期为满足骨骼迅速生长发育的需要，青少年期需储备钙约200mg/天，伴随第二性征的发育，女性青少年月经初潮，铁丢失增加，铁的供给量不足可引起青春期缺铁性贫血，饮食中应增加铁的摄入。故B。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c5e62_cVX8wcPu0A5",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 4,
+      "stem": "<p>对学生营养餐的制作和运输过程要有较严格的标准和要求，不得在()C的温度条件下储存和运输</p>",
+      "stemText": "对学生营养餐的制作和运输过程要有较严格的标准和要求，不得在()C的温度条件下储存和运输",
+      "options": [
+        {
+          "id": "op_900066c6d445bda75_i0nZ",
+          "text": "<p>0-3</p>",
+          "textPlain": "0-3",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445bdadb_qDEl",
+          "text": "<p>=-10-0</p>",
+          "textPlain": "=-10-0",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445bdb42_8nY5",
+          "text": "<p>10-60</p>",
+          "textPlain": "10-60",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445bdbaa_AE0J",
+          "text": "<p>-12-23</p>",
+          "textPlain": "-12-23",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445bdb42_8nY5"
+      ],
+      "correctAnswer": "op_900066c6d445bdb42_8nY5",
+      "analysis": "<p>对学生营养餐的制作和运输过程要有较严格的标准和要求，不得在10~60℃的温度条件下储存和运输。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c5e0b_uNqUBk8j0A6",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 5,
+      "stem": "<p>3岁儿童钙的RNI值是()mg</p>",
+      "stemText": "3岁儿童钙的RNI值是()mg",
+      "options": [
+        {
+          "id": "op_900066c6d445bdd01_d4kS",
+          "text": "<p>300</p>",
+          "textPlain": "300",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445bdd70_OVcD",
+          "text": "<p>400</p>",
+          "textPlain": "400",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445bdddb_cdxw",
+          "text": "<p>500</p>",
+          "textPlain": "500",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445bde2a_eoic",
+          "text": "<p>600</p>",
+          "textPlain": "600",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445bdddb_cdxw"
+      ],
+      "correctAnswer": "op_900066c6d445bdddb_cdxw",
+      "analysis": "<p>《中国居民膳食营养素参考摄入量(DRIs2023)》推荐:3岁儿童钙的推荐摄入量(RNI)为500mg/日。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c5dbe_Hxaa6g0k0A7",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 6,
+      "stem": "<p>学龄儿童膳食中推荐的脂肪供能比是()</p>",
+      "stemText": "学龄儿童膳食中推荐的脂肪供能比是()",
+      "options": [
+        {
+          "id": "op_900066c6d445bdf42_fWnZ",
+          "text": "<p>.20%~25%</p>",
+          "textPlain": ".20%~25%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445bdfa8_6fiC",
+          "text": "<p>20%~30%</p>",
+          "textPlain": "20%~30%",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445be016_CGy6",
+          "text": "<p>30%~35%</p>",
+          "textPlain": "30%~35%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445be067_3YoN",
+          "text": "<p>35%~40%</p>",
+          "textPlain": "35%~40%",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445bdfa8_6fiC"
+      ],
+      "correctAnswer": "op_900066c6d445bdfa8_6fiC",
+      "analysis": "<p>《中国居民膳食营养素参考摄入量(DRIS2023)》推荐，从4岁起，脂肪供能比为20%~30%。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c5d65_nlv8H4Re0A8",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 7,
+      "stem": "<p>学龄前儿童膳食安排以( )为主要特点</p>",
+      "stemText": "学龄前儿童膳食安排以( )为主要特点",
+      "options": [
+        {
+          "id": "op_900066c6d445be1bd_uymP",
+          "text": "<p>能量密度低、软、多餐</p>",
+          "textPlain": "能量密度低、软、多餐",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445be235_FpTx",
+          "text": "<p>能量密度低、软、少餐</p>",
+          "textPlain": "能量密度低、软、少餐",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445be27b_M9aq",
+          "text": "<p>能量密度高、软、多餐</p>",
+          "textPlain": "能量密度高、软、多餐",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445be2db_bRJb",
+          "text": "<p>能量密度高、软、少餐</p>",
+          "textPlain": "能量密度高、软、少餐",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445be27b_M9aq"
+      ],
+      "correctAnswer": "op_900066c6d445be27b_M9aq",
+      "analysis": "<p>中国居民膳食指南中，学龄前儿童膳食指南适用于2~6岁的儿童。学龄前儿童体格发育速度比要幼儿期相对减慢，但仍保持稳步增长。身高每年增长约5~7cm。体重增长约2kg,神经细胞的分化已基本完成，但脑细胞体积的增大及神经纤维的髓鞘化仍继续进行。能量的需要除维持新陈代谢外，还需要满足组织生长发育的需要，故单位体重的营养素和能量需要高于成年人。膳食安排以能量密度高、软、多餐为主要特点。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c5d09_qxNhjSKi0A9",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 8,
+      "stem": "<p>不适合学龄前儿童摄取的膳食是()</p>",
+      "stemText": "不适合学龄前儿童摄取的膳食是()",
+      "options": [
+        {
+          "id": "op_900066c6d445be486_BAqF",
+          "text": "<p>成人膳食</p>",
+          "textPlain": "成人膳食",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445be4d5_h6Tl",
+          "text": "<p>调味品少的膳食</p>",
+          "textPlain": "调味品少的膳食",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445be532_UDhk",
+          "text": "<p>块小质软膳食</p>",
+          "textPlain": "块小质软膳食",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445be592_e0KP",
+          "text": "<p>种类丰富的膳食</p>",
+          "textPlain": "种类丰富的膳食",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445be486_BAqF"
+      ],
+      "correctAnswer": "op_900066c6d445be486_BAqF",
+      "analysis": "<p>(1)2~5岁儿童生长发育速率与婴幼儿相比略有下降，但仍处于较高水平，这个阶段的生长发育状况也直接关系到青少年和成人期发生肥胖的风险。经过7~24月龄期间膳食模式的过渡和转变，2~5岁儿童摄入的食物种类和膳食结构已开始接近成人，是饮食行为和生活方式形成的关键时期。与成人相比，2~5岁儿童对各种营养素需要量较高，消化系统尚未完全成熟咀嚼能力仍较差，因此其食物的加工烹调应与成人有一定的差异。与此同时，2~5岁儿童生活自理能力不断提高，自主性、好奇心、学习能力和模仿能力增强，该时期也是培养良好饮食习惯的重要阶段。(2)对于3岁以下幼儿膳食应专门独加工烹制，并用适合的烹调方式和加工方法，应将食物切碎煮烂易于幼儿咀嚼、吞咽和消化，特别注意要完全去除皮、骨、刺、核等;大豆、花生等坚果类食物，应先磨碎，制成泥糊浆等状态进食。在为2~5岁儿量喜调加工食物时，应尽可能保持食物的原汁原味，让孩子首先品尝和接纳各种食物的自然味道。口味以清淡为好，不应过咸、油腻和辛辣，尽可能少用或不用味精或鸡精、色素、糖精等调味品。应控制食盐用量，还应少含盐高的腌制食品或调味品。(3)学龄前儿童的膳食组成应多样化，以满足儿童对各种营养成分的需要。故A。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c5cb0_U7zbqLHo0A10",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 9,
+      "stem": "<p>中国营养学会建议，学龄前4-5岁儿童，蛋白质供能占总能量的8%~20%,其中来源动物性食物的蛋白质应占()</p>",
+      "stemText": "中国营养学会建议，学龄前4-5岁儿童，蛋白质供能占总能量的8%~20%,其中来源动物性食物的蛋白质应占()",
+      "options": [
+        {
+          "id": "op_900066c6d445be723_mYfl",
+          "text": "<p>0.15</p>",
+          "textPlain": "0.15",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445be76c_G1Ie",
+          "text": "<p>0.25</p>",
+          "textPlain": "0.25",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445be7df_chIi",
+          "text": "<p>0.3</p>",
+          "textPlain": "0.3",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445be839_D3p8",
+          "text": "<p>0.5</p>",
+          "textPlain": "0.5",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445be839_D3p8"
+      ],
+      "correctAnswer": "op_900066c6d445be839_D3p8",
+      "analysis": "<p>学龄前儿童摄入蛋白质的主要目的是满足细胞、组织增长的需要。因此，对于蛋白质的质量，尤其是必需氨基酸的种类和数量有一定的要求。中国营养学会建议蛋白质的推荐摄入量为:3-5岁30g/d,6岁35g/d,4-5岁儿童，蛋白质供能占总能量的8%~20%其中来源于动物性食物的蛋白质应占50%,其余蛋白质可由植物性食物如谷类及豆类等提供。故D。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c5c42_fzkokolB0A11",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 10,
+      "stem": "<p>关于学龄前儿童膳食碳水化合物的特点不正确的是()</p>",
+      "stemText": "关于学龄前儿童膳食碳水化合物的特点不正确的是()",
+      "options": [
+        {
+          "id": "op_900066c6d445be988_itXA",
+          "text": "<p>从以奶和奶制品为主到以谷类为主的过渡</p>",
+          "textPlain": "从以奶和奶制品为主到以谷类为主的过渡",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445be9d6_EJjE",
+          "text": "<p>不宜用过多的糖和甜食</p>",
+          "textPlain": "不宜用过多的糖和甜食",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445bea26_i7mP",
+          "text": "<p>不应以含有复杂碳水化合物的谷物为主</p>",
+          "textPlain": "不应以含有复杂碳水化合物的谷物为主",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445beaa4_c6eG",
+          "text": "<p>适量的膳食纤维</p>",
+          "textPlain": "适量的膳食纤维",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445bea26_i7mP"
+      ],
+      "correctAnswer": "op_900066c6d445bea26_i7mP",
+      "analysis": "<p>学龄前儿童的膳食基本完成了从以奶和奶制品为主到以谷类为主的过渡，谷类所含有的丰富碳水化合物是其能量的主要来源。但不宜食用过多的糖和甜食，而应以含有复杂碳水化合物的谷类为主，如大米、面粉及红豆、绿豆等各种豆类。适量的膳食纤维是学龄前儿童肠道所必需的。全麦面包、麦片粥、蔬菜、水果是膳食纤维的主要来源。但过量的膳食纤维在肠道易膨胀，引起肠胃胀气、不适或腹泻，影响食欲和营养素的吸收。膳食纤维的来源包括谷类、豆类、水果和蔬菜。故C。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c5be6_Qbs9UB4x0A12",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 11,
+      "stem": "<p>儿童是对碘缺乏敏感的人群，除必需使用含碘强化盐外，还建议经常安排()</p>",
+      "stemText": "儿童是对碘缺乏敏感的人群，除必需使用含碘强化盐外，还建议经常安排()",
+      "options": [
+        {
+          "id": "op_900066c6d445bec2b_YwN5",
+          "text": "<p>海产品</p>",
+          "textPlain": "海产品",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445bec8b_o5nE",
+          "text": "<p>淡水鱼</p>",
+          "textPlain": "淡水鱼",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445bece2_Hkrm",
+          "text": "<p>奶类</p>",
+          "textPlain": "奶类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445bed38_Hkti",
+          "text": "<p>豆类</p>",
+          "textPlain": "豆类",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445bec2b_YwN5"
+      ],
+      "correctAnswer": "op_900066c6d445bec2b_YwN5",
+      "analysis": "<p>儿童是对缺碘敏感的人群。为减少因碘缺乏导致的儿童生长发育障碍，《中国居民膳食营养素参考摄入量》提出学龄前儿童碘的RNI为90ug/天。含碘较高的食物主要是海产品，如海带、紫菜、海鱼、虾、贝类。为保证这一摄入水平，除必须使用碘强化食盐哀调食物外，还建议每周膳食至少安排1次海产品。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c5b91_YHxPB0X00A13",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 12,
+      "stem": "<p>儿童生长发育迟缓，食欲减退或有异食癖，最可能缺乏的营养素是()</p>",
+      "stemText": "儿童生长发育迟缓，食欲减退或有异食癖，最可能缺乏的营养素是()",
+      "options": [
+        {
+          "id": "op_900066c6d445bee6a_2McI",
+          "text": "<p>蛋白质和热能两种</p>",
+          "textPlain": "蛋白质和热能两种",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445beec5_4xH0",
+          "text": "<p>钙和维生素D</p>",
+          "textPlain": "钙和维生素D",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445bef21_7dmz",
+          "text": "<p>锌</p>",
+          "textPlain": "锌",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445befc7_eFfY",
+          "text": "<p>维生素A</p>",
+          "textPlain": "维生素A",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445bef21_7dmz"
+      ],
+      "correctAnswer": "op_900066c6d445bef21_7dmz",
+      "analysis": "<p>(1)蛋白质和热能营养不良主要危害婴幼儿的生长发育。(2)钙缺乏主要影响骨骼的发育和结构，临床表现为婴儿的手足抽搐症和成年人的骨质疏松症。维生素D缺乏主要造成钙、磷吸收和利用障碍，从而引发向偻病或软骨病。(3)人类锌缺乏的常见体征是生长缓慢、皮肤伤口愈合不良、味觉障碍、胃肠道疾患、免疫功能减退等。其中异食癖和食物缺乏是目前公认的缺锌症状。(4)维生素A缺乏病变可累及视网膜、上皮、骨骼等组织以及免疫、生殖功能。故选C。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c5b41_89D4nKML0A14",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 13,
+      "stem": "<p>学龄前儿童以一日“三餐两点”制为宜，最主要原因是()</p>",
+      "stemText": "学龄前儿童以一日“三餐两点”制为宜，最主要原因是()",
+      "options": [
+        {
+          "id": "op_900066c6d445bf104_33OC",
+          "text": "<p>胃的容量小</p>",
+          "textPlain": "胃的容量小",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445bf158_Ms3E",
+          "text": "<p>肝脏中糖原储存量小</p>",
+          "textPlain": "肝脏中糖原储存量小",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445bf1a9_ph91",
+          "text": "<p>增加胃张力</p>",
+          "textPlain": "增加胃张力",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445bf1f5_UfyK",
+          "text": "<p>活泼好动，容易饥饿</p>",
+          "textPlain": "活泼好动，容易饥饿",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445bf104_33OC"
+      ],
+      "correctAnswer": "op_900066c6d445bf104_33OC",
+      "analysis": "<p>学龄前儿童营养需要特点:(1)儿童时期生长发育快，活泼好动，但胃的容量小，容易饥饿。所以能量需要量比成人高，并应适当增加餐次以适应学龄前儿童的消化能力。因此，学龄前儿童以一日三餐两点制为宜。各餐营养素和能量适宜分配，早、中、晚正餐之间加适量点心。既保证营养需要，又不增加胃肠道过多的负担。(2)儿童需要的蛋白质较多，不但需要蛋白质来补充消耗，还需要用来增长和构成组织，并且应注慧择优质蛋白质和摄入足够的能量以保证蛋日质能在体内被有效利用。(3)生长发育期的儿童需要充足的矿物质及维生素，尤其是钙、锌和维生素A。这三种营养素对儿童的生长发育尤其重要，多食用奶制品、海产品和肝脏，可以提高这些营养素的摄入量。故A。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c5af6_hmAM0krT0A15",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 14,
+      "stem": "<p>影响儿童少年第二性征发育的可能营养素是()</p>",
+      "stemText": "影响儿童少年第二性征发育的可能营养素是()",
+      "options": [
+        {
+          "id": "op_900066c6d445bf34a_0kUr",
+          "text": "<p>钙</p>",
+          "textPlain": "钙",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445bf3a7_JBBv",
+          "text": "<p>铁</p>",
+          "textPlain": "铁",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445bf407_Pv7a",
+          "text": "<p>锌</p>",
+          "textPlain": "锌",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445bf46b_7n2y",
+          "text": "<p>硒</p>",
+          "textPlain": "硒",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445bf407_Pv7a"
+      ],
+      "correctAnswer": "op_900066c6d445bf407_Pv7a",
+      "analysis": "<p>儿童缺锌的临床表现是食欲差，味觉迟钝甚至丧失，严重时可引起生长迟缓、性发育不良及免疫功能受损。贝壳类海产品、红色肉类、动物内脏等都是锌的良好来源，干果类、谷类胚芽、麦麸、花生和花生酱也富含锌。故C。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c5ab0_D1QzjLGo0A16",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 15,
+      "stem": "<p>学龄前儿童可以摄取( )食品</p>",
+      "stemText": "学龄前儿童可以摄取( )食品",
+      "options": [
+        {
+          "id": "op_900066c6d445bf5f8_F3nw",
+          "text": "<p>辛辣</p>",
+          "textPlain": "辛辣",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445bf655_mBTh",
+          "text": "<p>细软品</p>",
+          "textPlain": "细软品",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445bf6aa_Xj7h",
+          "text": "<p>油腻</p>",
+          "textPlain": "油腻",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445bf6f6_h8iD",
+          "text": "<p>大块</p>",
+          "textPlain": "大块",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445bf655_mBTh"
+      ],
+      "correctAnswer": "op_900066c6d445bf655_mBTh",
+      "analysis": "<p>对于3岁以下幼儿膳食应专门独加工烹制，并用适合的烹调方式和加工方法，应将食物切碎煮易于幼儿咀嚼、吞咽和消化，特别注意要完全去除传、骨、刺、根罐:天盟、花生。接型法量物，金卖国碎，制成泥糊浆等状态进食。在为2~5岁儿童烹调加工食物时，应尽可能保持食物的原汁原味，让孩子首先品尝和接纳各种食物的自然味道。口味以清淡为好，不应过咸、油腻和辛辣，尽可能少用或不用味精或鸡精、色素、糖精等调味品。应控制食盐用量，还应少含盐高的腌制食品或调味品。学龄前儿童的膳食组成应多样化，以满足儿童对各种营养成分的需要。故B。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c5a68_1fbX5NtY0A17",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 16,
+      "stem": "<p>儿童少年应()脂肪的摄取</p>",
+      "stemText": "儿童少年应()脂肪的摄取",
+      "options": [
+        {
+          "id": "op_900066c6d445bf879_OYCK",
+          "text": "<p>限制</p>",
+          "textPlain": "限制",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445bf8fe_OVIB",
+          "text": "<p>增加</p>",
+          "textPlain": "增加",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445bf964_dt0T",
+          "text": "<p>不强调限制</p>",
+          "textPlain": "不强调限制",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445bf9cf_nzuh",
+          "text": "<p>不主张供给</p>",
+          "textPlain": "不主张供给",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445bf964_dt0T"
+      ],
+      "correctAnswer": "op_900066c6d445bf964_dt0T",
+      "analysis": "<p>青少年时期是生长发育的高峰期，能量的需要也达到了高峰，因此一般不过度限制儿童青少年膳食脂肪的摄入。但脂肪摄入量过多将增加肥胖及成年后心血管疾病、高血压和某些痛症发生的危险。脂肪适宜摄入量为占总能量的20%~30%,其中饱和脂肪酸、不饱和脂肪酸和多不饱和脂肪酸的比例为1:1:1,n-6和n-3多不饱和脂肪酸的比例为(4~6):1。在脂肪种类的择上要注意择富含必需脂肪酸的植物油。故C。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c5a14_zIrB8dy30A18",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 17,
+      "stem": "<p>膳食营养目标是为了选择食物配置平衡设计的，在实际操作中，在一定的变化范围常是被允许的，结合就餐人员的()变化，可修订变化范围</p>",
+      "stemText": "膳食营养目标是为了选择食物配置平衡设计的，在实际操作中，在一定的变化范围常是被允许的，结合就餐人员的()变化，可修订变化范围",
+      "options": [
+        {
+          "id": "op_900066c6d445bfb05_tjqT",
+          "text": "<p>摄入量</p>",
+          "textPlain": "摄入量",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445bfb50_vzi8",
+          "text": "<p>体重</p>",
+          "textPlain": "体重",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445bfba1_3gty",
+          "text": "<p>身高</p>",
+          "textPlain": "身高",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445bfc09_0BwG",
+          "text": "<p>胸围</p>",
+          "textPlain": "胸围",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445bfb50_vzi8"
+      ],
+      "correctAnswer": "op_900066c6d445bfb50_vzi8",
+      "analysis": "<p>膳食营养目标是为了择食物配制平衡膳食而设计的。一般来说，每餐严格做到各个营养素都符台标准在实际中是难以执行的，所以常常设置一定的变化范围。结合就餐人员体重变化，可修订变化范围。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c59c6_AeWK2eVp0A19",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 18,
+      "stem": "<p>青少年期每日钙储备量为()mg</p>",
+      "stemText": "青少年期每日钙储备量为()mg",
+      "options": [
+        {
+          "id": "op_900066c6d445bfd9c_Yvrh",
+          "text": "<p>100</p>",
+          "textPlain": "100",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445bfe07_NnHb",
+          "text": "<p>200</p>",
+          "textPlain": "200",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445bfe73_DnpD",
+          "text": "<p>300</p>",
+          "textPlain": "300",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445bfed7_oInX",
+          "text": "<p>400</p>",
+          "textPlain": "400",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445bfe07_NnHb"
+      ],
+      "correctAnswer": "op_900066c6d445bfe07_NnHb",
+      "analysis": "<p>青春前期和青春期正值生长突增高峰期为满足骨骼迅速生长发育的需要，青少年期需储备量200mg/天，伴随第二性征的发育，女性青少年月经初潮，铁丢失增加，铁的供给量不足可引起青春期缺铁性岔血，饮食中应增加铁的摄入。故B。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c597d_SpD5SOeA0A20",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 19,
+      "stem": "<p>青少年生长发育所需能量为总能量的()</p>",
+      "stemText": "青少年生长发育所需能量为总能量的()",
+      "options": [
+        {
+          "id": "op_900066c6d445c0090_TXQt",
+          "text": "<p>10%~20%</p>",
+          "textPlain": "10%~20%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c00e0_97XU",
+          "text": "<p>20%~30%</p>",
+          "textPlain": "20%~30%",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445c0131_WDHU",
+          "text": "<p>30%~40%</p>",
+          "textPlain": "30%~40%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c018c_DqOs",
+          "text": "<p>40%~50%</p>",
+          "textPlain": "40%~50%",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445c00e0_97XU"
+      ],
+      "correctAnswer": "op_900066c6d445c00e0_97XU",
+      "analysis": "<p>青少年对能量的需要与生长速度成正比，生长发育需要能量为总能量的20%~30%,青少年能量需要超过从事轻体力劳动的成人。与此同时，青少年对蛋白质的需要量也大大增加，以满足迅速生长发育的需要，来源于动物性食物和大豆的蛋白质应占50%。故B。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c592d_U4jSbb770A21",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 20,
+      "stem": "<p>在青少年时期，摄入脂肪时应注意脂肪中饱和脂肪酸单不饱和脂肪酸和多不饱和脂肪酸的比例为()</p>",
+      "stemText": "在青少年时期，摄入脂肪时应注意脂肪中饱和脂肪酸单不饱和脂肪酸和多不饱和脂肪酸的比例为()",
+      "options": [
+        {
+          "id": "op_900066c6d445c0315_rBiO",
+          "text": "<p>1;1:1</p>",
+          "textPlain": "1;1:1",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445c037e_guO2",
+          "text": "<p>1:2; 1</p>",
+          "textPlain": "1:2; 1",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c03d8_JY6k",
+          "text": "<p>0.043761574074074</p>",
+          "textPlain": "0.043761574074074",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c042e_Nb6A",
+          "text": "<p>1;2:3</p>",
+          "textPlain": "1;2:3",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445c0315_rBiO"
+      ],
+      "correctAnswer": "op_900066c6d445c0315_rBiO",
+      "analysis": "<p>青少年时期是生长发育的高峰期，能量的需要也达到了高峰，因此一般不过度限制儿童青少年膳食脂肪的摄入。但脂肪摄入量过多将增加肥胖及成年后心血管疾病、高血压和某些癌症发生的危险。脂肪适宜摄入量为占总能量的20%~30%,其中饱和脂肪酸、不饱和脂肪酸和多不饱和脂肪酸的比例为1:1:1,n-6和n-3多不饱和脂肪酸的比例为(4~6):1.。在脂肪种类的择上要注意择富含必需脂肪酸的植物油。故A。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c58d1_K7i1c6g60A22",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 21,
+      "stem": "<p>7~8岁儿童钙推荐摄入量为()mg/日</p>",
+      "stemText": "7~8岁儿童钙推荐摄入量为()mg/日",
+      "options": [
+        {
+          "id": "op_900066c6d445c0599_1dGw",
+          "text": "<p>400</p>",
+          "textPlain": "400",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c05f7_rTci",
+          "text": "<p>600</p>",
+          "textPlain": "600",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c064d_gqk2",
+          "text": "<p>800</p>",
+          "textPlain": "800",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445c06a3_9BcY",
+          "text": "<p>1000</p>",
+          "textPlain": "1000",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445c064d_gqk2"
+      ],
+      "correctAnswer": "op_900066c6d445c064d_gqk2",
+      "analysis": "<p>青春前期及青春期正值生长突增高峰期，为了满足突增高峰的需要，7~8岁钙的推荐摄入量为800mg/天，9~17岁钙的推荐摄入量为1000mg/天，奶和奶制品是钙的最好食物来源，其含钙量高，并且吸收率也高。发酵的酸奶更有利于钙的吸收。可以连骨壳吃的小鱼、小虾及一些坚果类，含钙量也较高。绿色蔬菜、豆类也是钙的重要食物来源。故C。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c5888_YKRm2cW90A23",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 22,
+      "stem": "<p>9~17岁的青少年钙的适宜摄入量是()mg/日</p>",
+      "stemText": "9~17岁的青少年钙的适宜摄入量是()mg/日",
+      "options": [
+        {
+          "id": "op_900066c6d445c0839_eIPD",
+          "text": "<p>400</p>",
+          "textPlain": "400",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c0891_nVCv",
+          "text": "<p>600</p>",
+          "textPlain": "600",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c0909_xyHh",
+          "text": "<p>800</p>",
+          "textPlain": "800",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c0977_3cIw",
+          "text": "<p>1000</p>",
+          "textPlain": "1000",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445c0977_3cIw"
+      ],
+      "correctAnswer": "op_900066c6d445c0977_3cIw",
+      "analysis": "<p>青春前期及青春期正值生长突增高峰期，为了满足突增高峰的需要，7~8岁钙的推荐摄入量为800mg/天。9~17岁钙的推荐摄入量为1000mg/天，奶和奶制品是钙的最好食物来源，其含钙量高，并且吸收率也高。发酵的酸奶更有利于钙的吸收。可以连骨壳吃的小鱼、小虾及一些坚果类，含钙量也较高。绿色蔬菜、豆类也是钙的重要食物来源。故D。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c583d_bWouhyuL0A24",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 23,
+      "stem": "<p>碘摄入过多会对身体有害，12-14岁儿童青少年每日最大摄入量UL是()0ug/d</p>",
+      "stemText": "碘摄入过多会对身体有害，12-14岁儿童青少年每日最大摄入量UL是()0ug/d",
+      "options": [
+        {
+          "id": "op_900066c6d445c0aa7_pcfL",
+          "text": "<p>1300</p>",
+          "textPlain": "1300",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c0b2d_h6Dz",
+          "text": "<p>1200</p>",
+          "textPlain": "1200",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c0b87_iiDU",
+          "text": "<p>1000</p>",
+          "textPlain": "1000",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c0bd9_D4bC",
+          "text": "<p>300</p>",
+          "textPlain": "300",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445c0bd9_D4bC"
+      ],
+      "correctAnswer": "op_900066c6d445c0bd9_D4bC",
+      "analysis": "<p>碘缺乏在儿童期和青春期的主要表现为甲状腺肿，尤其是青春期甲状腺肿发病率较高，需特别预防。含碘最高的食物是海产品，包括海带、紫菜、海鱼等。应坚持食用碘盐，并注意碘盐的保存和烹调方法。碘摄入过多会对身体有害，引起高碘性甲状腺肿，对健康带来危害。儿童青少年每日摄入碘量T值为7~11岁为250ug/d,12~14岁为300ug/d,15~17岁500ug/d。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c57eb_iozZMyon0A25",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 24,
+      "stem": "<p>青少年膳食摄入的脂肪中，n-6和n-3多不饱和脂肪酸的比例较适合的是()</p>",
+      "stemText": "青少年膳食摄入的脂肪中，n-6和n-3多不饱和脂肪酸的比例较适合的是()",
+      "options": [
+        {
+          "id": "op_900066c6d445c0d3a_FJwp",
+          "text": "<p>(1~3):1</p>",
+          "textPlain": "(1~3):1",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c0d8d_JwtG",
+          "text": "<p>(2~5):1</p>",
+          "textPlain": "(2~5):1",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c0de0_zNVf",
+          "text": "<p>(3~6):1</p>",
+          "textPlain": "(3~6):1",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c0e4b_EQfD",
+          "text": "<p>(4~6):1</p>",
+          "textPlain": "(4~6):1",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445c0e4b_EQfD"
+      ],
+      "correctAnswer": "op_900066c6d445c0e4b_EQfD",
+      "analysis": "<p>青少年时期是生长发育的高峰期，能量的需要也达到了高峰，因此一般不过度限制儿童青少年膳食脂肪的摄入。但脂肪摄入量过多将增加肥胖及成年后心血管疾病、高血压和某些癌症发生的危险。脂肪的推荐摄入量为占总能量的20%~30%,其中饱和脂肪酸、不饱和脂肪酸和多不饱和脂肪酸的比例为1:1:1,n-6和n-3多不饱和脂肪酸的比例为(4~6):1.在脂肪种类的择上要注意择富含必需脂肪酸的植物油。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c5799_E751e4f90A26",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 25,
+      "stem": "<p>大豆中含有的亚油酸可以在体内合成()</p>",
+      "stemText": "大豆中含有的亚油酸可以在体内合成()",
+      "options": [
+        {
+          "id": "op_900066c6d445c0fa4_SpKX",
+          "text": "<p>卵磷脂</p>",
+          "textPlain": "卵磷脂",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c0fec_cXwh",
+          "text": "<p>EPA</p>",
+          "textPlain": "EPA",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c1043_G6e1",
+          "text": "<p>花生四烯酸</p>",
+          "textPlain": "花生四烯酸",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445c108f_bgPb",
+          "text": "<p>DHA</p>",
+          "textPlain": "DHA",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445c1043_G6e1"
+      ],
+      "correctAnswer": "op_900066c6d445c1043_G6e1",
+      "analysis": "<p>(1)大豆蛋白质富含赖氨酸，属优质蛋白质。大豆脂肪含有必需脂肪酸亚油酸和a-亚麻酸，能在体内分别合成花生四烯酸和DHA。因此，3~6岁儿童每日至少供给相当于15~20g大豆的制品，以提供6~10g的优质蛋白质。应充分利用大豆资源来解决儿童的蛋白质营养问，尤其在较贫困的农村。故C正确。(2)EPA和DHA由a-亚麻酸在体内合成。卵磷脂属于类脂。故排除ABD。故C。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c574b_KkQ5Nz7n0A27",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 26,
+      "stem": "<p>在贫困农村地区，可以充分利用()来解决儿童的蛋白质营养问题</p>",
+      "stemText": "在贫困农村地区，可以充分利用()来解决儿童的蛋白质营养问题",
+      "options": [
+        {
+          "id": "op_900066c6d445c11e1_DBrM",
+          "text": "<p>大豆</p>",
+          "textPlain": "大豆",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445c122f_lDjc",
+          "text": "<p>牛奶</p>",
+          "textPlain": "牛奶",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c12a5_eqog",
+          "text": "<p>小麦</p>",
+          "textPlain": "小麦",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c130c_VZTx",
+          "text": "<p>酸奶</p>",
+          "textPlain": "酸奶",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445c11e1_DBrM"
+      ],
+      "correctAnswer": "op_900066c6d445c11e1_DBrM",
+      "analysis": "<p>大豆蛋白质富含赖氨酸，属优质蛋白质。大豆脂肪含有必需脂肪酸亚油酸和a-亚麻酸，能在体内分别合成花生四烯酸和DHA。因此，3~6岁儿童每日至少供给相当于15~20g大豆的制品，以提供6~10g的优质蛋白质。应充分利用大豆资源来解决儿童的蛋白质营养问，尤其在较贫困的农村。故A。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c56f7_WPR28g4N0A28",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 27,
+      "stem": "<p>对3~6岁儿童每日应至少供给相当于()g大豆制品，以提供约0g的优质蛋白质</p>",
+      "stemText": "对3~6岁儿童每日应至少供给相当于()g大豆制品，以提供约0g的优质蛋白质",
+      "options": [
+        {
+          "id": "op_900066c6d445c146f_6SU8",
+          "text": "<p>5~10,2~5</p>",
+          "textPlain": "5~10,2~5",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c14d0_U7mG",
+          "text": "<p>10~20,5~10</p>",
+          "textPlain": "10~20,5~10",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c1520_3LpN",
+          "text": "<p>15~20,6~10</p>",
+          "textPlain": "15~20,6~10",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445c1572_iMDD",
+          "text": "<p>20~30,10~15</p>",
+          "textPlain": "20~30,10~15",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445c1520_3LpN"
+      ],
+      "correctAnswer": "op_900066c6d445c1520_3LpN",
+      "analysis": "<p>大豆蛋白质富含赖氨酸，属优质蛋白质。大豆脂肪含有必需脂肪酸亚油酸和a-亚麻酸，能在体内分别合成花生四烯酸和DHA。因此，3~6岁儿童每日至少供给相当于15~20g大豆的制品，以提供6~10g的优质蛋白质。应充分利用大豆资源来解决儿童的蛋白质营养问，尤其在较贫困的农村。故C。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c569f_V1WzQecV0A29",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 28,
+      "stem": "<p>一个轻体力成年男人所食用的脂肪每日应在()左右</p>",
+      "stemText": "一个轻体力成年男人所食用的脂肪每日应在()左右",
+      "options": [
+        {
+          "id": "op_900066c6d445c16fb_QSzg",
+          "text": "<p>25~45</p>",
+          "textPlain": "25~45",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c173c_k90d",
+          "text": "<p>35~55</p>",
+          "textPlain": "35~55",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c1795_VYXH",
+          "text": "<p>.60~70</p>",
+          "textPlain": ".60~70",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c17fd_4UbU",
+          "text": "<p>48~72</p>",
+          "textPlain": "48~72",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445c17fd_4UbU"
+      ],
+      "correctAnswer": "op_900066c6d445c17fd_4UbU",
+      "analysis": "<p>轻体力成年男子每日能量推荐摄入量为2150kcal,脂肪推荐供能比为20%~30%,则每日脂肪摄入量为:2150x(20%~30%):9=48~72g。故D</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c5649_ITO1pKSs0A30",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 29,
+      "stem": "<p>在制定中小学生食谱时，应充分考虑优质蛋白质的供应，使优质蛋白质的摄入占膳食总蛋白质的()以上</p>",
+      "stemText": "在制定中小学生食谱时，应充分考虑优质蛋白质的供应，使优质蛋白质的摄入占膳食总蛋白质的()以上",
+      "options": [
+        {
+          "id": "op_900066c6d445c197e_XZiz",
+          "text": "<p>0.2</p>",
+          "textPlain": "0.2",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c19df_7DxL",
+          "text": "<p>0.3</p>",
+          "textPlain": "0.3",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c1a2c_xkVX",
+          "text": "<p>0.4</p>",
+          "textPlain": "0.4",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c1a96_SHVt",
+          "text": "<p>0.5</p>",
+          "textPlain": "0.5",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445c1a96_SHVt"
+      ],
+      "correctAnswer": "op_900066c6d445c1a96_SHVt",
+      "analysis": "<p>中小学生食谱应确保蛋白质的供应，以满足迅速生长发育的需要，来源于动物性食物和大豆的优质蛋自质摄入应占膳食蛋白质的一半以上。做到动物性食物与豆制品、根茎菜、绿叶菜、瓜类、豆类、薯类及菌藻类合理搭配。故D。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c5602_7tW22UiQ0A31",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 30,
+      "stem": "<p>一般来说，一日三餐餐次能量分配上平均应为()</p>",
+      "stemText": "一般来说，一日三餐餐次能量分配上平均应为()",
+      "options": [
+        {
+          "id": "op_900066c6d445c1be7_xFy2",
+          "text": "<p>10%~20%,60%30%~35%</p>",
+          "textPlain": "10%~20%,60%30%~35%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c1c56_HxHt",
+          "text": "<p>20%~25%30%~35%30%~35%</p>",
+          "textPlain": "20%~25%30%~35%30%~35%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c1cb3_7iHb",
+          "text": "<p>20%~30%,40%~50%,20%~30%</p>",
+          "textPlain": "20%~30%,40%~50%,20%~30%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c1d01_u76X",
+          "text": "<p>25%~30%30%~40%30%~35%</p>",
+          "textPlain": "25%~30%30%~40%30%~35%",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445c1d01_u76X"
+      ],
+      "correctAnswer": "op_900066c6d445c1d01_u76X",
+      "analysis": "<p>饮食要有合理的膳食能量分布，保证一天的能量和营养素均衡，将一天的食物总量根据用餐次数、时间，按一定数量和质量进行分配。一般两餐时间间隔为4~5h,不超过6h,这与胃排空时间相近;我国多数地区居民习惯于一天吃三餐，三餐食物量的分配及时间间隔时间应与作息时间和劳动状况相匹配，一般早餐30%,午餐占30%~40%.晚餐占30%~35%为宜，特殊情况可适当调整，可一日四餐或五餐。故D。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c55b7_k6pjIibm0A32",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 31,
+      "stem": "<p>编制学校食谱时，膳食脂肪中饱和脂肪量不应超过总腊肪的()</p>",
+      "stemText": "编制学校食谱时，膳食脂肪中饱和脂肪量不应超过总腊肪的()",
+      "options": [
+        {
+          "id": "op_900066c6d445c1e66_0bHt",
+          "text": "<p>45295</p>",
+          "textPlain": "45295",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c1ecf_KQth",
+          "text": "<p>0.16666666666667</p>",
+          "textPlain": "0.16666666666667",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c1f33_9xP9",
+          "text": "<p>0.33333333333333</p>",
+          "textPlain": "0.33333333333333",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445c1f95_CHoB",
+          "text": "<p>0.2</p>",
+          "textPlain": "0.2",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445c1f33_9xP9"
+      ],
+      "correctAnswer": "op_900066c6d445c1f33_9xP9",
+      "analysis": "<p>学校食谱的制定也应遵循平衡膳食的原则。(1)所用食物原料应符合有关食品卫生标准的要求，不得采用有毒、有害、变质的食物。(2)三餐食物要丰富，可供学生择的食物要足够多。各类食物应经常调换品种，尽可能地做到食物多样化，做到粗细搭配干稀搭配，这样不仅有利于营养素摄入全面，还可增加学生食欲。(3)确保每份副食中都含有充足的优质蛋白质，做到荤素搭配。保证一定量蔬菜和水果的供应，深色蔬菜中含有丰富的维生素和矿物质，因此，蔬菜中应-半为绿色或其他有色的叶菜类。(4)控制食盐、油的用量，特别是饱和脂肪量不超过1/3。(5)考虑当地的饮食状况和学生的经济负担能力，同样营养价值的食谱的价格应分为不同的层次，以方便学生择。故C。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c5568_IcxVSW8U0A33",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 32,
+      "stem": "<p>在中小学生的食谱中，每份午餐提供的钙应保持在()mg水平以上</p>",
+      "stemText": "在中小学生的食谱中，每份午餐提供的钙应保持在()mg水平以上",
+      "options": [
+        {
+          "id": "op_900066c6d445c20ff_WWJj",
+          "text": "<p>300</p>",
+          "textPlain": "300",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c214e_mNnU",
+          "text": "<p>200</p>",
+          "textPlain": "200",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c2199_ZM0B",
+          "text": "<p>400</p>",
+          "textPlain": "400",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445c21e8_A6T8",
+          "text": "<p>500</p>",
+          "textPlain": "500",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445c2199_ZM0B"
+      ],
+      "correctAnswer": "op_900066c6d445c2199_ZM0B",
+      "analysis": "<p>中小学生的食谱中，应尽量多提供富含钙的食物，以增加钙的摄入量，每份午餐提供的钙不应低于400mg。故C。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c5518_YPC6HLhw0A34",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 33,
+      "stem": "<p>大学食堂食谱编制时，应考虑到脂肪提供的能量占总能量的()</p>",
+      "stemText": "大学食堂食谱编制时，应考虑到脂肪提供的能量占总能量的()",
+      "options": [
+        {
+          "id": "op_900066c6d445c236a_REgi",
+          "text": "<p>0.75</p>",
+          "textPlain": "0.75",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c23c4_sFGT",
+          "text": "<p>50%~75%</p>",
+          "textPlain": "50%~75%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c2420_ApPU",
+          "text": "<p>25%~50%</p>",
+          "textPlain": "25%~50%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c2479_IpXC",
+          "text": "<p>20%~30%</p>",
+          "textPlain": "20%~30%",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445c2479_IpXC"
+      ],
+      "correctAnswer": "op_900066c6d445c2479_IpXC",
+      "analysis": "<p>大学生正处于由青春期向成熟期转变的阶段，饮食已成人化。膳食脂肪提供的能量应占总能量的20%~30%。故D。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c54c8_1jvOTZsu0A35",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 34,
+      "stem": "<p>对食谱进行调整，是指根据()调整</p>",
+      "stemText": "对食谱进行调整，是指根据()调整",
+      "options": [
+        {
+          "id": "op_900066c6d445c258b_O7kc",
+          "text": "<p>食谱的设计目标</p>",
+          "textPlain": "食谱的设计目标",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c25e8_BWEk",
+          "text": "<p>食谱的价格问题</p>",
+          "textPlain": "食谱的价格问题",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c2640_Wxep",
+          "text": "<p>食谱的口味</p>",
+          "textPlain": "食谱的口味",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c268e_5RuK",
+          "text": "<p>食谱评价中发现的营养问</p>",
+          "textPlain": "食谱评价中发现的营养问",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445c268e_5RuK"
+      ],
+      "correctAnswer": "op_900066c6d445c268e_5RuK",
+      "analysis": "<p>对食谱进行营养评价是一个分析、调整和更合理化的过程。评价该食谱能否满足其营养需求，并发现某些营养素的缺乏，以便及时进行调整和纠正是其主要目的。故D。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c5478_074xFV180A36",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 35,
+      "stem": "<p>老人一般一日进餐为()</p>",
+      "stemText": "老人一般一日进餐为()",
+      "options": [
+        {
+          "id": "op_900066c6d445c27a0_Zgva",
+          "text": "<p>三餐</p>",
+          "textPlain": "三餐",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c27f1_t90X",
+          "text": "<p>三餐两点</p>",
+          "textPlain": "三餐两点",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445c284c_LGuw",
+          "text": "<p>四餐</p>",
+          "textPlain": "四餐",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c289f_QrWX",
+          "text": "<p>三餐一点</p>",
+          "textPlain": "三餐一点",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445c27f1_t90X"
+      ],
+      "correctAnswer": "op_900066c6d445c27f1_t90X",
+      "analysis": "<p>老年人每天应至少摄入12种及其以上的食物。采用多种方法增加食欲和进食量，吃好三餐。早餐宜有1~2种以上主食、1个鸡蛋、1杯奶、另有蔬菜或水果。中餐和晚餐宜有2种以上主食，1~2个荤菜、1~2种蔬菜、1个豆制品。饭菜应色香味美、温度适宜。对于高龄老年人和身体虚弱以及体重出现明显下降的老年人，正餐摄入量可能有限，应特别要注意增加餐次，常换花样，保证充足的食物摄入。进餐次数可采用三餐两点制或三餐三点制。每次正餐占全天总能量20%~25%,每次加餐的能量占5%~10%。用餐时间应相对固定。睡前一小时内不建议用餐喝水，以免影响睡眠。一些食量小的老年人，应注意在餐前和餐时少喝汤水，少吃汤泡饭。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c542f_jNmbQ3bp0A37",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 36,
+      "stem": "<p>中小学生对维生素A的摄入普遍不足，故每周应摄入()g动物肝脏</p>",
+      "stemText": "中小学生对维生素A的摄入普遍不足，故每周应摄入()g动物肝脏",
+      "options": [
+        {
+          "id": "op_900066c6d445c29f9_AgsU",
+          "text": "<p>25</p>",
+          "textPlain": "25",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445c2a5e_GJzV",
+          "text": "<p>50</p>",
+          "textPlain": "50",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c2aad_MXoV",
+          "text": "<p>75</p>",
+          "textPlain": "75",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c2b01_gDtV",
+          "text": "<p>100</p>",
+          "textPlain": "100",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445c29f9_AgsU"
+      ],
+      "correctAnswer": "op_900066c6d445c29f9_AgsU",
+      "analysis": "<p>制定学生食谱应掌握以下几点:每周食谱不重样;目前中小学生普遍缺乏维生素A、维生素B2.铁和钙，食谱应尽量用这些营养素含量高的食物，如豆腐、肝、海带、胡萝卜等。每周吃一次含铁丰富的动物内脏，如鸡肝、鸭肝、猪肝等;为补充钙、碘，除经常提供含钙丰富的食物外，每周至少吃一次海带或其他海藻类食物。中小学生对维生素A的摄入普遍不足，而动物肝脏是维生素A含量最多的食物，故每周应摄入259动物肝脏。故A.</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c53e2_w5OoZtqw0A38",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 37,
+      "stem": "<p>生长发育期的儿童应注意优质蛋白质的摄入和足够的()来保证蛋白质能在体内被有效利用</p>",
+      "stemText": "生长发育期的儿童应注意优质蛋白质的摄入和足够的()来保证蛋白质能在体内被有效利用",
+      "options": [
+        {
+          "id": "op_900066c6d445c2c33_nSH4",
+          "text": "<p>膳食纤维</p>",
+          "textPlain": "膳食纤维",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c2c85_xZ8z",
+          "text": "<p>矿物质</p>",
+          "textPlain": "矿物质",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c2cd6_wJ0f",
+          "text": "<p>水</p>",
+          "textPlain": "水",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c2d2d_Nat8",
+          "text": "<p>能量</p>",
+          "textPlain": "能量",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445c2d2d_Nat8"
+      ],
+      "correctAnswer": "op_900066c6d445c2d2d_Nat8",
+      "analysis": "<p>学龄前儿童营养需要特点:(1)儿童时期生长发育快，活泼好动，但胃的容量小，容易饥饿。所以能量需要量比成人高，并应适当增加餐次以适应学龄前儿童的消化能力。因此，学龄前儿童以一日三餐两点制为宜。各餐营养素和能量适宜分配，早、中、晚正餐之间加适量点心。既保证营养需要，又不增加胃肠道过多的负担。(2)儿童需要的蛋白质较多，不但需要蛋白质来补充消耗，还需要用来增长和构成组织，并且应注意择优质蛋白质和摄入足够的能量以保证蛋白质能在体内被有效利用。(3)生长发育期的儿童需要充足的矿物质及维生素，尤其是钙、锌和维生素A。这三种营养素对儿童的生长发育尤其重要，多食用奶制品、海产品和肝脏，可以提高这些营养素的摄入量。故D。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c5390_n0aPHTcm0A39",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 38,
+      "stem": "<p>在中小学生的食谱中，每份午餐提供的食盐含量应限制在()g内</p>",
+      "stemText": "在中小学生的食谱中，每份午餐提供的食盐含量应限制在()g内",
+      "options": [
+        {
+          "id": "op_900066c6d445c2e91_uPdD",
+          "text": "<p>10</p>",
+          "textPlain": "10",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c2ee0_6Ovj",
+          "text": "<p>3</p>",
+          "textPlain": "3",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445c2f31_O7wA",
+          "text": "<p>5</p>",
+          "textPlain": "5",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c2f8a_mZy0",
+          "text": "<p>6</p>",
+          "textPlain": "6",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445c2ee0_6Ovj"
+      ],
+      "correctAnswer": "op_900066c6d445c2ee0_6Ovj",
+      "analysis": "<p>中小学生食谱应控制食盐摄入量。食盐摄入过多是高血压的危险因素，每份午餐食盐含量应限制在3g以下(钠含量平均不超过1000mg)。故B。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c533f_tKYFUoRF0A40",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 39,
+      "stem": "<p>学龄前儿童的三餐分配要合理，以()为宜</p>",
+      "stemText": "学龄前儿童的三餐分配要合理，以()为宜",
+      "options": [
+        {
+          "id": "op_900066c6d445c30b7_f6PC",
+          "text": "<p>三餐一点制</p>",
+          "textPlain": "三餐一点制",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c3114_nLuT",
+          "text": "<p>四餐一点制</p>",
+          "textPlain": "四餐一点制",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c3170_41sg",
+          "text": "<p>三餐二点制</p>",
+          "textPlain": "三餐二点制",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445c31cf_eQyC",
+          "text": "<p>四餐二点制</p>",
+          "textPlain": "四餐二点制",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445c3170_41sg"
+      ],
+      "correctAnswer": "op_900066c6d445c3170_41sg",
+      "analysis": "<p>学龄前儿童生长发育快，活泼好动，但胃的容量小，容易饥饿。所以能量需要量比成人高，并应适当增加餐次以适应学龄前儿童的消化能力。因此，学龄前儿童以一日三餐两点制为宜。食物及营养素分配原则为:早上活动多，早餐、早点共30%:午餐宜丰盛，午点低能量，以避免影响晚餐，午餐加午点40%;晚餐要清淡，以避免影响睡眠，晚餐30%。故C</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c52d6_7SzspYS30A41",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 40,
+      "stem": "<p>4~5岁儿童每日食用的蔬菜的参考摄入量为()g</p>",
+      "stemText": "4~5岁儿童每日食用的蔬菜的参考摄入量为()g",
+      "options": [
+        {
+          "id": "op_900066c6d445c3353_F08L",
+          "text": "<p>100~150</p>",
+          "textPlain": "100~150",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c33b0_gcO1",
+          "text": "<p>150~300</p>",
+          "textPlain": "150~300",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445c3400_9DLD",
+          "text": "<p>200~250</p>",
+          "textPlain": "200~250",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c344a_N2cW",
+          "text": "<p>250~300</p>",
+          "textPlain": "250~300",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445c33b0_gcO1"
+      ],
+      "correctAnswer": "op_900066c6d445c33b0_gcO1",
+      "analysis": "<p>蔬菜和水果是维生素、矿物质膳食纤维的主要来源。3-6岁儿童每天蔬菜、菌藻类和水果类食物平均每天4种以上，每周10种以上。2-3岁儿童蔬菜类每日摄入量为100-200g,水果为100-200g,4-5岁儿童每日蔬菜摄入量位150-300g,水果为150-250g.</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c5275_RFeJ9wL00A42",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 41,
+      "stem": "<p>在儿童的食谱制定中,()常常是最容易产生的问题</p>",
+      "stemText": "在儿童的食谱制定中,()常常是最容易产生的问题",
+      "options": [
+        {
+          "id": "op_900066c6d445c3551_PuVk",
+          "text": "<p>能量和糖过高</p>",
+          "textPlain": "能量和糖过高",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c35a7_6Y2E",
+          "text": "<p>能量和脂肪过高</p>",
+          "textPlain": "能量和脂肪过高",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c3628_mncd",
+          "text": "<p>蛋白质和脂肪过高</p>",
+          "textPlain": "蛋白质和脂肪过高",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445c3686_dgOK",
+          "text": "<p>蛋白质和能量过高</p>",
+          "textPlain": "蛋白质和能量过高",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445c3628_mncd"
+      ],
+      "correctAnswer": "op_900066c6d445c3628_mncd",
+      "analysis": "<p>在儿童的食谱中，蛋自质和脂肪过高常常是最容易产生的问。因此，在制定食谱时应该掌握其尺度和调整方法。故C。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c5227_Bx8wBsie0A43",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 42,
+      "stem": "<p>水果和瓜果类蔬菜的蛋白质含量一般在( )g/100g</p>",
+      "stemText": "水果和瓜果类蔬菜的蛋白质含量一般在( )g/100g",
+      "options": [
+        {
+          "id": "op_900066c6d445c3803_WUAO",
+          "text": "<p>0.2~0.5</p>",
+          "textPlain": "0.2~0.5",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c385e_imm2",
+          "text": "<p>0.2~1.3</p>",
+          "textPlain": "0.2~1.3",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445c38b2_zaBV",
+          "text": "<p>1.5~2.5</p>",
+          "textPlain": "1.5~2.5",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c38fe_BkLr",
+          "text": "<p>1.5~3.0</p>",
+          "textPlain": "1.5~3.0",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445c385e_imm2"
+      ],
+      "correctAnswer": "op_900066c6d445c385e_imm2",
+      "analysis": "<p>高蛋白质食物分为动物性和植物性来源两种，动物性来源如各种海产、畜离肉类等，植物性来源如大豆及其制品，常称为优质蛋白。其他食物也含有较高蛋白质，如坚果类食物的蛋白质含量为15%~30%,谷类蛋白质含量为6%~10%。蛋白质含量低的食物一般是能量较低，水分、膳食纤维含量较高的食物，如蔬菜、海带，纯淀粉类、水果类食物等。前500个低蛋白质的食物几乎都是水果、蔬菜及其制品类，含量在0.1~3.7g/100g。水果和瓜果类蔬菜含量一般在0.2~1.3g/100g,叶菜和根类蔬菜多在1.3~2g/100g,鲜蘑菇、液态奶在2.5~3.0g/100g。故B。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c51d9_NsZfFZH10A44",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 43,
+      "stem": "<p>赖氨酸在( )中含量较高</p>",
+      "stemText": "赖氨酸在( )中含量较高",
+      "options": [
+        {
+          "id": "op_900066c6d445c3a50_ElWr",
+          "text": "<p>面粉</p>",
+          "textPlain": "面粉",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c3aa6_tjFl",
+          "text": "<p>大米</p>",
+          "textPlain": "大米",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c3b00_CXuq",
+          "text": "<p>鸡蛋</p>",
+          "textPlain": "鸡蛋",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c3b6d_7qQ0",
+          "text": "<p>牛肉</p>",
+          "textPlain": "牛肉",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445c3b6d_7qQ0"
+      ],
+      "correctAnswer": "op_900066c6d445c3b6d_7qQ0",
+      "analysis": "<p>面粉中赖氨酸含量为1.8,大米中赖氨酸含量为2.3,鸡蛋中赖氨酸含量为4.1,牛肉中赖氨酸含量为7.2.故D,</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c518f_WfsFAekt0A45",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 44,
+      "stem": "<p>()蛋白质与人体蛋白质氨基酸模式较接近</p>",
+      "stemText": "()蛋白质与人体蛋白质氨基酸模式较接近",
+      "options": [
+        {
+          "id": "op_900066c6d445c3cff_adwM",
+          "text": "<p>植物</p>",
+          "textPlain": "植物",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c3d5b_Dazu",
+          "text": "<p>动物</p>",
+          "textPlain": "动物",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445c3da9_f9xQ",
+          "text": "<p>藻类</p>",
+          "textPlain": "藻类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c3dff_ej6k",
+          "text": "<p>虫草</p>",
+          "textPlain": "虫草",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445c3d5b_Dazu"
+      ],
+      "correctAnswer": "op_900066c6d445c3d5b_Dazu",
+      "analysis": "<p>蛋白质的营养价值取决于所含氨基酸的种类和数量。凡,蛋白质氨基酸模式与人体蛋白质氨基酸模式接近的食物，其必需氨基酸在体内的利用率就高，反之则低。动物蛋白质中的蛋、奶、肉、鱼等及大豆蛋白质的氨基酸模式与人体蛋白质氨基酸模式较接近，从而所含的必需氨基酸在体内的利用率就较高，因此被称为优质蛋白质。植物蛋白质中，赖氨酸、蛋氨酸、苏氨酸和色氨酸含量相对较低，所以营养价值也相对较低。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c514a_tZmoWDSN0A46",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 45,
+      "stem": "<p>某食物蛋白质的第一限制氨基酸与参考蛋白质中同种必需氨基酸的比值乘以()即为该种蛋白质的氢基酸分</p>",
+      "stemText": "某食物蛋白质的第一限制氨基酸与参考蛋白质中同种必需氨基酸的比值乘以()即为该种蛋白质的氢基酸分",
+      "options": [
+        {
+          "id": "op_900066c6d445c3f7a_lcMj",
+          "text": "<p>50</p>",
+          "textPlain": "50",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c3fdb_tRLB",
+          "text": "<p>100</p>",
+          "textPlain": "100",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445c4032_cSBs",
+          "text": "<p>150</p>",
+          "textPlain": "150",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c407f_9gXe",
+          "text": "<p>200</p>",
+          "textPlain": "200",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445c3fdb_tRLB"
+      ],
+      "correctAnswer": "op_900066c6d445c3fdb_tRLB",
+      "analysis": "<p>在实际计算某种氨基酸分时，首先将被测食物中必需氨基酸与参考蛋白质中的必需氨基酸进行比较，比值较低者，为限制氨基酸。由于限制氨基酸的存在，使食物蛋白质的利用受到限制，被测食物蛋白质的第一限制氨基酸与参考蛋白质中同种必需氨基酸的比值乘以100,即为该种蛋白质的氨基酸分。AAS=被测食物蛋白质每克氨(或蛋白质)氨基酸含量(mg)/参考蛋白质每克氨(或蛋白质)氨基酸含量(mg)x100。故B。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c5105_en2Laclw0A47",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 46,
+      "stem": "<p>反映烹调过程中，食物总质量的变化的是()</p>",
+      "stemText": "反映烹调过程中，食物总质量的变化的是()",
+      "options": [
+        {
+          "id": "op_900066c6d445c41c5_cELD",
+          "text": "<p>重量保留常数(WRC)</p>",
+          "textPlain": "重量保留常数(WRC)",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c4217_H0qx",
+          "text": "<p>重量保留因子(WRF)</p>",
+          "textPlain": "重量保留因子(WRF)",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445c426e_khFt",
+          "text": "<p>重量损失系数(WLI)</p>",
+          "textPlain": "重量损失系数(WLI)",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c42c0_zec2",
+          "text": "<p>重量损失因子(WLF)</p>",
+          "textPlain": "重量损失因子(WLF)",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445c4217_H0qx"
+      ],
+      "correctAnswer": "op_900066c6d445c4217_H0qx",
+      "analysis": "<p>食物在烹调加工过程中，重量会发生一定的变化。这一因素与加工烹调的方式共同影响食物中营养素含量的变化。重量保留因子(WRF)反映了京调过程中食物总重量的变化(水分、蛋白质、碳水化合物、脂肪等)。计算公式:WRF%=烹调后食物的重量(g)/烹调前食物的重量(g)x100%。故B。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c50c0_E9pauU4W0A48",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 47,
+      "stem": "<p>反映烹调过程中食物中维生素、矿物质等营养素含量变化情况的是()</p>",
+      "stemText": "反映烹调过程中食物中维生素、矿物质等营养素含量变化情况的是()",
+      "options": [
+        {
+          "id": "op_900066c6d445c43f8_watZ",
+          "text": "<p>营养素损失系数(VRI)</p>",
+          "textPlain": "营养素损失系数(VRI)",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c444c_AFd4",
+          "text": "<p>营养素损失常数(VFC)</p>",
+          "textPlain": "营养素损失常数(VFC)",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c44ac_JxmZ",
+          "text": "<p>营养素损失率(VRF)</p>",
+          "textPlain": "营养素损失率(VRF)",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445c4506_lihP",
+          "text": "<p>营养素损失比(VRR)</p>",
+          "textPlain": "营养素损失比(VRR)",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445c44ac_JxmZ"
+      ],
+      "correctAnswer": "op_900066c6d445c44ac_JxmZ",
+      "analysis": "<p>营养素保留因子(VRF)直接反映享调过程中食物中维生素、矿物质等营养素含量的变化情况。它有两种计算方法:AR(表观保留率)和TR(真实保留率)。AR%=烹调后食物中某种维生素含量(干重)/食物原料中该维生素的含量(干重)x100%。TR%=[烹调后食物中某种维生素含量x烹调后食物重量(g)/食物原料中该种维生素含量x烹调前食物重量(g)]x100%。故C。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c507a_e7hq5vOg0A49",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 48,
+      "stem": "<p>高脂肪食物和胆固醇含量的关系是()</p>",
+      "stemText": "高脂肪食物和胆固醇含量的关系是()",
+      "options": [
+        {
+          "id": "op_900066c6d445c4649_6nZP",
+          "text": "<p>脂肪和胆固醇同在</p>",
+          "textPlain": "脂肪和胆固醇同在",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c46b0_nxIu",
+          "text": "<p>高脂肪的食物是动物性的</p>",
+          "textPlain": "高脂肪的食物是动物性的",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c471d_lbha",
+          "text": "<p>含脂肪高可能胆固醇也高</p>",
+          "textPlain": "含脂肪高可能胆固醇也高",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445c4787_k8VQ",
+          "text": "<p>胆固醇是脂肪的一种</p>",
+          "textPlain": "胆固醇是脂肪的一种",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445c471d_lbha"
+      ],
+      "correctAnswer": "op_900066c6d445c471d_lbha",
+      "analysis": "<p>(1)胆固醇、脂肪都属于脂类，故排除D。(2)高脂肪的食物与高能量食物相仿，“油”排在首位，约含100%的脂肪;除此之外，含脂肪丰富的食物为动物性食物和坚果类。动物性食物以畜肉类的脂肪含量最丰富，且多为饱和脂肪酸。植物性食物以坚果类食物的脂肪含量最高，可达50%,但以必需氨基酸亚油酸为主，是多不饱和脂肪酸的重要来源。故排除B。(3)胆固醇只存在于动物性食物中。油脂类坚果脂肪含量高但不含胆固醇。故排除A。(4)动物性食物脂肪含量高胆固醇含量可能也高。故C。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c502d_f9fhSMmp0A50",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 49,
+      "stem": "<p>下列食物脂肪高的食物是()</p>",
+      "stemText": "下列食物脂肪高的食物是()",
+      "options": [
+        {
+          "id": "op_900066c6d445c48e6_UyDq",
+          "text": "<p>核桃仁</p>",
+          "textPlain": "核桃仁",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445c4947_4LBI",
+          "text": "<p>薯片</p>",
+          "textPlain": "薯片",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c49a1_YeSG",
+          "text": "<p>广东香肠</p>",
+          "textPlain": "广东香肠",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c49fc_L3Tx",
+          "text": "<p>麻花</p>",
+          "textPlain": "麻花",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445c48e6_UyDq"
+      ],
+      "correctAnswer": "op_900066c6d445c48e6_UyDq",
+      "analysis": "<p>100g核桃仁的脂肪含量为58.8q;100g薯片(马铃薯片)的脂肪含量为48.4q;100q广东香肠的脂肪含量为37.3g;100g麻花的脂肪含量为31.59。故A。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c4fdb_wfH9vjCX0A51",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 50,
+      "stem": "<p>如果当地的食物供应以大米、面粉为主，为了提高食物的蛋白质生物价，应在配餐中注意补充()</p>",
+      "stemText": "如果当地的食物供应以大米、面粉为主，为了提高食物的蛋白质生物价，应在配餐中注意补充()",
+      "options": [
+        {
+          "id": "op_900066c6d445c4b2b_YAMv",
+          "text": "<p>赤小豆</p>",
+          "textPlain": "赤小豆",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c4b87_G51U",
+          "text": "<p>大豆</p>",
+          "textPlain": "大豆",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445c4be5_RPPa",
+          "text": "<p>芝麻</p>",
+          "textPlain": "芝麻",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c4c3d_gGFK",
+          "text": "<p>玉米</p>",
+          "textPlain": "玉米",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445c4b87_G51U"
+      ],
+      "correctAnswer": "op_900066c6d445c4b87_G51U",
+      "analysis": "<p>不同食物来源得蛋白质的营养价值不同，取决于该蛋白质中必需氨基酸的含量与比值。玉米、面粉、小米、大米的蛋白质中赖氨酸含量较低，蛋氨酸相对较高:而大豆中的蛋自质恰恰相反，混合食用时赖氨酸和蛋氨酸两者可相互补充;若在植物性食物的基础上再添加少量动物性食物，蛋白质的生物价还会提高。故B。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445c4f83_a7veBmSM0A52",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 51,
+      "stem": "<p>老年人的配餐中，应尽量避免高胆固醇的食物，下列食物胆固醇含量较低的是()</p>",
+      "stemText": "老年人的配餐中，应尽量避免高胆固醇的食物，下列食物胆固醇含量较低的是()",
+      "options": [
+        {
+          "id": "op_900066c6d445c4d50_xSJW",
+          "text": "<p>猪脑、猪皮</p>",
+          "textPlain": "猪脑、猪皮",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c4d9f_efPe",
+          "text": "<p>鸡蛋黄粉、虾米</p>",
+          "textPlain": "鸡蛋黄粉、虾米",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445c4df2_0aI4",
+          "text": "<p>鲍鱼、奶油</p>",
+          "textPlain": "鲍鱼、奶油",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445c4e4e_v1hD",
+          "text": "<p>鸭肝、鱼片干</p>",
+          "textPlain": "鸭肝、鱼片干",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445c4df2_0aI4"
+      ],
+      "correctAnswer": "op_900066c6d445c4df2_0aI4",
+      "analysis": "<p>胆固醇只存在于动物性食物中，畜肉中胆固醇含量大致相近，肥肉比瘦肉高，内脏又比肥肉高，脑中含量最高，一般鱼类的胆固醇和瘦肉相近。鸡蛋的胆固醇主要存在于蛋黄中。故C。</p>",
+      "questionScore": 1,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bcfd0_HESEyqNX1A2",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 52,
+      "stem": "<p>烹饪方法最关键要注意的营养问题是()</p>",
+      "stemText": "烹饪方法最关键要注意的营养问题是()",
+      "options": [
+        {
+          "id": "op_900066c6d445b4817_ogcA",
+          "text": "<p>盐的用量</p>",
+          "textPlain": "盐的用量",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b4879_Ypij",
+          "text": "<p>糖的用量</p>",
+          "textPlain": "糖的用量",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b48c5_l6qW",
+          "text": "<p>油的用量</p>",
+          "textPlain": "油的用量",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b4917_H0SE",
+          "text": "<p>料酒的用量</p>",
+          "textPlain": "料酒的用量",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445b497a_AfGc",
+          "text": "<p>熏制</p>",
+          "textPlain": "熏制",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445b4817_ogcA",
+        "op_900066c6d445b4879_Ypij",
+        "op_900066c6d445b48c5_l6qW",
+        "op_900066c6d445b497a_AfGc"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445b4817_ogcA",
+        "op_900066c6d445b4879_Ypij",
+        "op_900066c6d445b48c5_l6qW",
+        "op_900066c6d445b497a_AfGc"
+      ],
+      "analysis": "<p>(1)纯热能食物包括植物油、动物油、食用糖、淀粉和酒类，摄入过多会增加肥胖、心脑血管疾病的风险，故BC正确。(2)食盐摄入过多会增加高血压、心脑血管疾病的风险，故A正确。(3)熏烤食品污染:熏烤食品时所使用的熏烟中含有多环芳烃。烤制时，滴于火上的食物脂肪焦化产物发生热聚合反应，形成苯并芘，附着于食物表面。食物炭化时，脂肪热聚合生成苯并芘。故E正确。故ABCE.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bcf7d_VjW9Luy01A3",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 53,
+      "stem": "<p>儿童膳食钙的良好来源有()</p>",
+      "stemText": "儿童膳食钙的良好来源有()",
+      "options": [
+        {
+          "id": "op_900066c6d445b4bd7_Lf1d",
+          "text": "<p>牛奶</p>",
+          "textPlain": "牛奶",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b4c39_EGhL",
+          "text": "<p>奶豆腐</p>",
+          "textPlain": "奶豆腐",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b4c91_LY1o",
+          "text": "<p>芝麻</p>",
+          "textPlain": "芝麻",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b4cdf_TXjJ",
+          "text": "<p>虾米</p>",
+          "textPlain": "虾米",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b4d2a_ucCy",
+          "text": "<p>海带</p>",
+          "textPlain": "海带",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445b4bd7_Lf1d",
+        "op_900066c6d445b4c39_EGhL",
+        "op_900066c6d445b4c91_LY1o",
+        "op_900066c6d445b4cdf_TXjJ",
+        "op_900066c6d445b4d2a_ucCy"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445b4bd7_Lf1d",
+        "op_900066c6d445b4c39_EGhL",
+        "op_900066c6d445b4c91_LY1o",
+        "op_900066c6d445b4cdf_TXjJ",
+        "op_900066c6d445b4d2a_ucCy"
+      ],
+      "analysis": "<p>奶和奶制品是钙的最好食物来源，其含钙量高，并且吸收率也高。发酵的酸奶更有利于钙的吸收。可以连骨壳吃的小鱼、小虾及一些坚果类，含钙量也较高。绿色蔬菜、豆类也是钙的重要食物来源。芝麻酱含钙量也比较高。故选ABCDE.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bcf17_4pcaM1Yp1A4",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 54,
+      "stem": "<p>学龄前儿童补充膳食铁，应该多食用高铁含量的食物如()</p>",
+      "stemText": "学龄前儿童补充膳食铁，应该多食用高铁含量的食物如()",
+      "options": [
+        {
+          "id": "op_900066c6d445b4e5b_ANiv",
+          "text": "<p>牛奶</p>",
+          "textPlain": "牛奶",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445b4ec3_g0PF",
+          "text": "<p>大豆</p>",
+          "textPlain": "大豆",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445b4f37_JFhc",
+          "text": "<p>动物肝脏</p>",
+          "textPlain": "动物肝脏",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b4fa5_JMSK",
+          "text": "<p>血制品</p>",
+          "textPlain": "血制品",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b5003_POy3",
+          "text": "<p>瘦肉</p>",
+          "textPlain": "瘦肉",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445b4f37_JFhc",
+        "op_900066c6d445b4fa5_JMSK",
+        "op_900066c6d445b5003_POy3"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445b4f37_JFhc",
+        "op_900066c6d445b4fa5_JMSK",
+        "op_900066c6d445b5003_POy3"
+      ],
+      "analysis": "<p>铁缺乏引起的缺铁性贫血时儿童期最常见的疾病。动物性食品中的血红素铁吸收率一般在10%或以上。动物肝脏、动物血、瘦肉是铁的良好来源，膳食中丰富的维生素C可促进非血红素铁的吸收。故选CDE.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bced9_gp6BsjgD1A5",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 55,
+      "stem": "<p>以下食谱脂肪高，维生素A过低。请调整食谱，降低膳食脂肪和提高维生素A的摄入量。要求食物选择正确用量合理。早餐:油条509、稀饭(米50g)、咸菜29。加餐牛奶2009、饼干159。午餐:西红柿鸡蛋面条(西红柿50g、鸡蛋30g、面条100g)植物油10mL。加餐:蛋糕40g。晚餐:馒头(特一粉80g)、红烧猪肉士豆759、醋熘土豆丝50g、植物油10mL()</p>",
+      "stemText": "以下食谱脂肪高，维生素A过低。请调整食谱，降低膳食脂肪和提高维生素A的摄入量。要求食物选择正确用量合理。早餐:油条509、稀饭(米50g)、咸菜29。加餐牛奶2009、饼干159。午餐:西红柿鸡蛋面条(西红柿50g、鸡蛋30g、面条100g)植物油10mL。加餐:蛋糕40g。晚餐:馒头(特一粉80g)、红烧猪肉士豆759、醋熘土豆丝50g、植物油10mL()",
+      "options": [
+        {
+          "id": "op_900066c6d445b514d_xBIu",
+          "text": "<p>午餐:米饭759,排骨炖土豆(排骨50g,土豆50g)、炒油菜75g,植物油5ml</p>",
+          "textPlain": "午餐:米饭759,排骨炖土豆(排骨50g,土豆50g)、炒油菜75g,植物油5ml",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b51b5_GZe3",
+          "text": "<p>加餐:牛奶200g、面包3片(45g).猕猴桃80g</p>",
+          "textPlain": "加餐:牛奶200g、面包3片(45g).猕猴桃80g",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b520f_BKqR",
+          "text": "<p>.早餐:花卷50g、拌芥蓝片(芥蓝50g,香油3mL)</p>",
+          "textPlain": ".早餐:花卷50g、拌芥蓝片(芥蓝50g,香油3mL)",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b5271_MNRp",
+          "text": "<p>晚餐:馒头(特一粉75g)红烧猪肝509、番茄西蓝花(番茄50g,西蓝花100g)、植物油10mL</p>",
+          "textPlain": "晚餐:馒头(特一粉75g)红烧猪肝509、番茄西蓝花(番茄50g,西蓝花100g)、植物油10mL",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445b514d_xBIu",
+        "op_900066c6d445b51b5_GZe3",
+        "op_900066c6d445b520f_BKqR",
+        "op_900066c6d445b5271_MNRp"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445b514d_xBIu",
+        "op_900066c6d445b51b5_GZe3",
+        "op_900066c6d445b520f_BKqR",
+        "op_900066c6d445b5271_MNRp"
+      ],
+      "analysis": "<p>食谱调整原则以调换油条、饼干、蛋糕、土豆增加富含胡萝卜素的绿色蔬菜、动物性含维生素A为主。早餐:花卷509、拌芥蓝片(芥蓝50g,香油3mL)。加餐:牛奶200g、面包1片(15g)。午餐:米饭759,排骨炖土豆(排骨50g,土豆50g)、炒油菜759,植物油5mL。加餐:猕猴桃80g,面包2片(30g)。晚餐馒头(特一粉75g)、红烧猪肝50g、番茄西蓝花(番茄50g,西蓝花100g)、植物油10mL。故选ABCD.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bce86_ABmXtdH61A6",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 56,
+      "stem": "<p>儿童食谱编制原则和方法，描述正确的是()</p>",
+      "stemText": "儿童食谱编制原则和方法，描述正确的是()",
+      "options": [
+        {
+          "id": "op_900066c6d445b5439_nI7s",
+          "text": "<p>食物的搭配要合理，品种丰富多样化，注意主副食搭配、粗细搭配、荤素搭配</p>",
+          "textPlain": "食物的搭配要合理，品种丰富多样化，注意主副食搭配、粗细搭配、荤素搭配",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b5496_1ZAT",
+          "text": "<p>膳食制度要合理，学龄前儿童吃好三餐即可</p>",
+          "textPlain": "膳食制度要合理，学龄前儿童吃好三餐即可",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445b54f0_gLHz",
+          "text": "<p>满足儿童膳食营养需要，各营养素之间的比例要适宜</p>",
+          "textPlain": "满足儿童膳食营养需要，各营养素之间的比例要适宜",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b556f_iSbl",
+          "text": "<p>注意制作和烹调方法，适合学龄前儿童特点，少油少盐少糖</p>",
+          "textPlain": "注意制作和烹调方法，适合学龄前儿童特点，少油少盐少糖",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445b5439_nI7s",
+        "op_900066c6d445b54f0_gLHz",
+        "op_900066c6d445b556f_iSbl"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445b5439_nI7s",
+        "op_900066c6d445b54f0_gLHz",
+        "op_900066c6d445b556f_iSbl"
+      ],
+      "analysis": "<p>(1)满足儿童膳食营养需要。之间的比例要适宜。(3)食物的搭配要合理。注意主食与副食、杂粮与精粮、荤与素等食物的平衡搭配。食物的品种宜丰富多样化。主食做到粗细搭配、粗粮细作副食荤素搭配、色彩搭配，食物尽可能自然、清淡少盐。制作面制品可适当加入奶粉，以提高蛋白质的供给和营养价值，提高膳食钙的水平，满足幼儿生长发育对钙的需要。每周安排一次海产食物，以补充碘;安排次动物的肝脏(约259/人)以补充维生素A和铁。(4)膳食制度要合理。学龄前儿童以三餐两点制为宜。(5)注意制作和烹调方法。学岭前儿童咀嚼和消化能力仍低天成人，他们不能进食一般家庭膳食和成人膳食。此外，家庭膳食中的过多调味品，也不宜儿童食用。故选ACD.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bce28_KJagQyFG1A7",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 57,
+      "stem": "<p>下面表述正确的有()</p>",
+      "stemText": "下面表述正确的有()",
+      "options": [
+        {
+          "id": "op_900066c6d445b56a3_Q6Ck",
+          "text": "<p>.维生素A对学龄前儿童生长、视觉、免疫力等有重要作用</p>",
+          "textPlain": ".维生素A对学龄前儿童生长、视觉、免疫力等有重要作用",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b56fd_IEaN",
+          "text": "<p>维生素B1、B2和烟酸在保证儿童体内的能量代谢以促进生长发育有重要作用</p>",
+          "textPlain": "维生素B1、B2和烟酸在保证儿童体内的能量代谢以促进生长发育有重要作用",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b5766_42B3",
+          "text": "<p>维生素B1、B2和烟酸3种维生素常协同发挥作用，缺乏症可能混合出现</p>",
+          "textPlain": "维生素B1、B2和烟酸3种维生素常协同发挥作用，缺乏症可能混合出现",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b57c9_Gl0X",
+          "text": "<p>维生素B1主要来源于非精制的粮谷类、坚果、鲜豆、瘦肉和内脏</p>",
+          "textPlain": "维生素B1主要来源于非精制的粮谷类、坚果、鲜豆、瘦肉和内脏",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b5824_TOkr",
+          "text": "<p>维生素C典型缺乏症和亚临床缺乏目前都很少见</p>",
+          "textPlain": "维生素C典型缺乏症和亚临床缺乏目前都很少见",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445b56a3_Q6Ck",
+        "op_900066c6d445b56fd_IEaN",
+        "op_900066c6d445b5766_42B3",
+        "op_900066c6d445b57c9_Gl0X"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445b56a3_Q6Ck",
+        "op_900066c6d445b56fd_IEaN",
+        "op_900066c6d445b5766_42B3",
+        "op_900066c6d445b57c9_Gl0X"
+      ],
+      "analysis": "<p>(1)维生素A:对学龄前儿童的生长、视觉、免疫力等有重要的作用。故A正确。(2)B族维生素:维生素B1、维生素B2和烟酸在保证儿童体内的能量代谢以促进其生长发育方面有重要作用。这3种B族维生素常协同发挥作用，缺乏症可能混合出现。故BCD正确。(3)维生素C:典型的维生素C缺乏症目前已不常见。故ABCD。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bcdf0_8F5yB8AY1A8",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 58,
+      "stem": "<p>描述学龄前儿童饮食特点正确的是()</p>",
+      "stemText": "描述学龄前儿童饮食特点正确的是()",
+      "options": [
+        {
+          "id": "op_900066c6d445b59c2_FnGC",
+          "text": "<p>咀嚼和消化能力逐渐加强，他们的饮食逐渐由软到硬、由半流质到接近成人食物</p>",
+          "textPlain": "咀嚼和消化能力逐渐加强，他们的饮食逐渐由软到硬、由半流质到接近成人食物",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b5a1a_wRba",
+          "text": "<p>不能和成人同样饮食，以免导致消化功能素乱，造成营养不良</p>",
+          "textPlain": "不能和成人同样饮食，以免导致消化功能素乱，造成营养不良",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b5a7c_YMb6",
+          "text": "<p>胃容量较小，需要择营养丰富、容量小、能量高的食物</p>",
+          "textPlain": "胃容量较小，需要择营养丰富、容量小、能量高的食物",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b5ad5_UCCx",
+          "text": "<p>少吃零食，饮用清淡饮料</p>",
+          "textPlain": "少吃零食，饮用清淡饮料",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b5b6d_4SeZ",
+          "text": "<p>培养良好的饮食习惯</p>",
+          "textPlain": "培养良好的饮食习惯",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445b59c2_FnGC",
+        "op_900066c6d445b5a1a_wRba",
+        "op_900066c6d445b5a7c_YMb6",
+        "op_900066c6d445b5ad5_UCCx",
+        "op_900066c6d445b5b6d_4SeZ"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445b59c2_FnGC",
+        "op_900066c6d445b5a1a_wRba",
+        "op_900066c6d445b5a7c_YMb6",
+        "op_900066c6d445b5ad5_UCCx",
+        "op_900066c6d445b5b6d_4SeZ"
+      ],
+      "analysis": "<p>.(1)学龄前儿童随着年龄增长，咀能力和消化功能逐渐增强，他们的饮食逐渐由软到硬、由半流质到接近成人食物，完成从奶类食物为主到谷类食物为主的过渡，而且食物的种类也逐渐增多。但无论如何，不能和成人的饮食同样对待，以免导致消化功能素乱，造成营养不良。故AB正确。(2)3~6岁的孩子胃容量尚小，大约为600~700mL。需择营养丰富、容量小、密度高的食物，正餐时少用汤类代替炒菜、稀饭代替米饭;尽量避免纯能量食物，如白糖、粉丝、凉粉、藕粉等。故C正确。(3)少吃零食，饮用清淡饮料，尽量给孩子蛋白质/能量比值和微量营养素/能量比值高的食物，多进食动物肝脏、鱼、离、肉、奶和大豆制品等以满足孩子的需要。有些食物不适合学龄前儿童，如油煎、油炸食物，刺激性的酸辣食物，刺多的小鱼，腌制、熏制食物等。儿童应尽量食用新鲜食品。故D正确。(4)另外，还应注意培养儿童良好的饮食习惯,如不挑食、不偏食、不暴饮暴食，定时定量进食，细慢咽，不乱吃零食。故E正确。故ABCDE.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bcda6_6seKwI6W1A9",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 59,
+      "stem": "<p>学龄前儿童要避免进食()</p>",
+      "stemText": "学龄前儿童要避免进食()",
+      "options": [
+        {
+          "id": "op_900066c6d445b5d03_RqSj",
+          "text": "<p>油多食品</p>",
+          "textPlain": "油多食品",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b5d6b_CwwZ",
+          "text": "<p>刺激性食品</p>",
+          "textPlain": "刺激性食品",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b5dc8_oXne",
+          "text": "<p>高糖食品和饮料</p>",
+          "textPlain": "高糖食品和饮料",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b5e1d_qKqk",
+          "text": "<p>水果</p>",
+          "textPlain": "水果",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445b5e6d_ZBit",
+          "text": "<p>膨化食品</p>",
+          "textPlain": "膨化食品",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445b5d03_RqSj",
+        "op_900066c6d445b5d6b_CwwZ",
+        "op_900066c6d445b5dc8_oXne",
+        "op_900066c6d445b5e6d_ZBit"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445b5d03_RqSj",
+        "op_900066c6d445b5d6b_CwwZ",
+        "op_900066c6d445b5dc8_oXne",
+        "op_900066c6d445b5e6d_ZBit"
+      ],
+      "analysis": "<p>学龄前儿童随着年龄增长，咀嚼能力和消化功能逐渐增强，他们的饮食逐渐由软到硬、由半流质到接近成人食物，完成从奶类食物为主到谷类食物为主的过渡，而且食物的种类也逐渐增多。但无论如何，不能和成人的饮食同样对待，以免导致消化功能素乱，造成营养不良。3~6岁的孩子胃容量尚小，大约为600~700mL。需择营养丰富、容量小、密度高的食物，正餐时少用汤类代替炒菜、稀饭代替米饭;尽量避免纯能量食物，如白糖、粉丝、凉粉、藕粉等。少吃罗食，饮用清淡饮料，尽量给孩子蛋白届/能量比值和微量营养素/能量比值高的食物，多进食动物肝脏、鱼.离、肉、奶和大豆制品等，以满足孩子的需要。有些食物不适合学龄前儿童，如油煎、油炸食物，刺激性的酸腌制、熏制食物等。儿童应尽量辣食物，刺多的小鱼，食用新鲜食品。另外，还应注意培养儿童良好的饮会习惯，如不挑食、不偏食、不暴饮暴食，定时定量进食细嚼慢咽，不乱吃零食。故ABCE。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bcd5e_NpLwk3DW1A10",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 60,
+      "stem": "<p>对于制定儿童膳食营养目标说法正确的有()</p>",
+      "stemText": "对于制定儿童膳食营养目标说法正确的有()",
+      "options": [
+        {
+          "id": "op_900066c6d445b5fe8_grVe",
+          "text": "<p>询问父母了解儿童生理的状况</p>",
+          "textPlain": "询问父母了解儿童生理的状况",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b6045_9VEO",
+          "text": "<p>根据儿童的性别、年龄查《中国居民膳食营养素参考摄入量表》,作为营养目标依据</p>",
+          "textPlain": "根据儿童的性别、年龄查《中国居民膳食营养素参考摄入量表》,作为营养目标依据",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b60a3_V6pi",
+          "text": "<p>营养目标数值是一天的配餐计划和目标，要严格执行</p>",
+          "textPlain": "营养目标数值是一天的配餐计划和目标，要严格执行",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445b60fd_B9Vc",
+          "text": "<p>能量可低于目标的10%</p>",
+          "textPlain": "能量可低于目标的10%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445b617b_SRXy",
+          "text": "<p>不必严格执行各个营养素目标，可在一段时间平衡</p>",
+          "textPlain": "不必严格执行各个营养素目标，可在一段时间平衡",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445b5fe8_grVe",
+        "op_900066c6d445b6045_9VEO",
+        "op_900066c6d445b617b_SRXy"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445b5fe8_grVe",
+        "op_900066c6d445b6045_9VEO",
+        "op_900066c6d445b617b_SRXy"
+      ],
+      "analysis": "<p>(1)儿童膳食营养目标设计的工作程序包括:①了解儿童的性别、年龄。②根据儿童的性别、年龄查《中国居民膳食营养素参考摄入量》表，作为膳食设计依据。③查表得出的营养素数值可作为一段时间内个人配餐计划的依据。但在实际工作中，需要调查一段时间内的膳食营养素摄入，估计摄入量是否合适，修改为个体膳食营养目标。(2)膳食营养目标时为了择食物配制平衡膳食而设计的。一般来说，每餐严格做到各个营养素都符合标准在实际中是难以执行的，所以常常设置一定的变化范围。结合就餐人员体重变化，可修订变化范围。(3)一般来说，能量、蛋白质、脂肪、碳水化合物供给达到推荐摄入量的90%~110%以上即为台格。以每日在推荐摄入量的90%为合格，一周内平均日摄入量以不超出每日推荐摄入量的+5%最为理想，其他营养素每日达到推荐摄入量的90%为合格，故ABE</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bcd12_mWlrfW011A11",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 61,
+      "stem": "<p>农村儿童最常出现的营养问题有()</p>",
+      "stemText": "农村儿童最常出现的营养问题有()",
+      "options": [
+        {
+          "id": "op_900066c6d445b6355_bj4j",
+          "text": "<p>缺铁性贫血</p>",
+          "textPlain": "缺铁性贫血",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b63b0_UjtG",
+          "text": "<p>维生素缺乏</p>",
+          "textPlain": "维生素缺乏",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b640b_6INZ",
+          "text": "<p>维生素缺乏</p>",
+          "textPlain": "维生素缺乏",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445b645c_4qH4",
+          "text": "<p>肥胖</p>",
+          "textPlain": "肥胖",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445b64e0_nozC",
+          "text": "<p>锌缺乏</p>",
+          "textPlain": "锌缺乏",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445b6355_bj4j",
+        "op_900066c6d445b63b0_UjtG",
+        "op_900066c6d445b64e0_nozC"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445b6355_bj4j",
+        "op_900066c6d445b63b0_UjtG",
+        "op_900066c6d445b64e0_nozC"
+      ],
+      "analysis": "<p>农村儿童饮食中植物性食物较多，动物性食物缺乏发生缺铁性盘血、维生素A缺乏以及锌缺乏。故ABE.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bccc3_yONpce1O1A12",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 62,
+      "stem": "<p>青少年的饮食特点是()</p>",
+      "stemText": "青少年的饮食特点是()",
+      "options": [
+        {
+          "id": "op_900066c6d445b664d_Prud",
+          "text": "<p>生长发育速度快，能量需要高</p>",
+          "textPlain": "生长发育速度快，能量需要高",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b66c5_WO9T",
+          "text": "<p>生长发育速度快，对蛋白质的需要量大大增加</p>",
+          "textPlain": "生长发育速度快，对蛋白质的需要量大大增加",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b6729_zhfe",
+          "text": "<p>钙铁的供给不容忽视</p>",
+          "textPlain": "钙铁的供给不容忽视",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b6787_oiPZ",
+          "text": "<p>需摄入充足的钙</p>",
+          "textPlain": "需摄入充足的钙",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b67ee_Zvw6",
+          "text": "<p>生长发育所需能量为总能量的20%~30%</p>",
+          "textPlain": "生长发育所需能量为总能量的20%~30%",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445b664d_Prud",
+        "op_900066c6d445b66c5_WO9T",
+        "op_900066c6d445b6729_zhfe",
+        "op_900066c6d445b6787_oiPZ",
+        "op_900066c6d445b67ee_Zvw6"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445b664d_Prud",
+        "op_900066c6d445b66c5_WO9T",
+        "op_900066c6d445b6729_zhfe",
+        "op_900066c6d445b6787_oiPZ",
+        "op_900066c6d445b67ee_Zvw6"
+      ],
+      "analysis": "<p>青少年饮食特点:青少年对能量的需要与生长速度成正比，生长发育需要能量为总能量的20%~30%,青少年能量需要超过从事轻体力劳动的成人。与此同时，青少年对蛋白质的需要量也大大增加以满足迅速生长发育的需要。来源于动物性食物和大豆的蛋白质应占50%,以提供较丰富的必需氨基酸。为满足骨骼迅速生长发育的需要，青少年期需储备钙约200mg/天，伴随第二性征的发育，女性青少年月经初潮，铁丢失增加，铁的供给不足可引起青春期缺铁性I饮食中应增加铁的摄入。青少年体格迅速发育，同时，处于该时期的青少年学习紧张，来自各种考试的负荷重，维生素及其他矿物质的供给就更不容忽视。故ABCDE.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bcc6d_hmWgBgGm1A13",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 63,
+      "stem": "<p>青少年选择食物的要点是()</p>",
+      "stemText": "青少年选择食物的要点是()",
+      "options": [
+        {
+          "id": "op_900066c6d445b6927_gwXd",
+          "text": "<p>多吃谷类，供给充足的能量</p>",
+          "textPlain": "多吃谷类，供给充足的能量",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b6986_hRsy",
+          "text": "<p>保证优质蛋白质的摄取</p>",
+          "textPlain": "保证优质蛋白质的摄取",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b69e0_WnoK",
+          "text": "<p>保证蔬菜尤其是绿叶蔬菜的摄取</p>",
+          "textPlain": "保证蔬菜尤其是绿叶蔬菜的摄取",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b6a34_rr7F",
+          "text": "<p>锌的补充</p>",
+          "textPlain": "锌的补充",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b6a9f_9KAS",
+          "text": "<p>每天注意摄入一定量的奶类和豆类，以保证钙的充足</p>",
+          "textPlain": "每天注意摄入一定量的奶类和豆类，以保证钙的充足",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445b6927_gwXd",
+        "op_900066c6d445b6986_hRsy",
+        "op_900066c6d445b69e0_WnoK",
+        "op_900066c6d445b6a34_rr7F",
+        "op_900066c6d445b6a9f_9KAS"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445b6927_gwXd",
+        "op_900066c6d445b6986_hRsy",
+        "op_900066c6d445b69e0_WnoK",
+        "op_900066c6d445b6a34_rr7F",
+        "op_900066c6d445b6a9f_9KAS"
+      ],
+      "analysis": "<p>青少年择食品的要点:(1)多吃谷类，供给充足的能量。(2)保证优质蛋白质的供给。(3)保证蔬菜水果供给。蔬菜水果是获得胡萝卜素、维生素C、矿物质及膳食纤维的主要来源。其中有色蔬菜，尤其是绿叶蔬菜富含胡萝卜素、维生素C,宜尽量用。(4)钙是建造骨骼的重要成分，青少年正值生长旺盛时期，骨骼发育迅速，需要摄入充足的钙。铁、锌、碘等对儿，青少年体格发育尤其重要。青少年每天应摄入一定量的奶类和豆类食品、瘦肉、肝脏、海产品。故ABCDE。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bcc21_Pj5gh8JM1A14",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 64,
+      "stem": "<p>学校营养配餐原则是()</p>",
+      "stemText": "学校营养配餐原则是()",
+      "options": [
+        {
+          "id": "op_900066c6d445b6c4f_Cwr1",
+          "text": "<p>保证营养平衡，膳食既能满足就餐者的需要又要防止过量</p>",
+          "textPlain": "保证营养平衡，膳食既能满足就餐者的需要又要防止过量",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b6cc0_6hsq",
+          "text": "<p>各营养素的比例要适宜</p>",
+          "textPlain": "各营养素的比例要适宜",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b6d25_zSs1",
+          "text": "<p>食物搭配要合理</p>",
+          "textPlain": "食物搭配要合理",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b6d75_uGIg",
+          "text": "<p>如果仅提供午餐，则供给的营养素和能量应达到一天推荐摄入量的0%</p>",
+          "textPlain": "如果仅提供午餐，则供给的营养素和能量应达到一天推荐摄入量的0%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445b6dc6_3Z8L",
+          "text": "<p>饮食习惯、经济条件和季节市场供应情况也要考虑</p>",
+          "textPlain": "饮食习惯、经济条件和季节市场供应情况也要考虑",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445b6c4f_Cwr1",
+        "op_900066c6d445b6cc0_6hsq",
+        "op_900066c6d445b6d25_zSs1",
+        "op_900066c6d445b6dc6_3Z8L"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445b6c4f_Cwr1",
+        "op_900066c6d445b6cc0_6hsq",
+        "op_900066c6d445b6d25_zSs1",
+        "op_900066c6d445b6dc6_3Z8L"
+      ],
+      "analysis": "<p>.中小学生一般不住校，只在学校进食中餐，早餐、晚餐在家中吃，营养午餐的制定应遵守以下原则:(1)遵循“营养、卫生、科学、合理”的原则，体现平衡膳食，做到一周各类营养素配比合理，以满足学生生长发育的需要。(2)结合中小学生的饮食习惯，并考虑季节、地区特点和学生的经济负担能力，因地制宜，充分利用当地食物资源，制定营养食谱。(3)主食做到粗细搭配，搭配五谷杂粮、豆类、著类，提倡粗粮细做。(4)确保优质蛋白质的供应，优质蛋白质的摄入应占膳食总蛋白质的一半以上。做到动物性食物与豆制品、根兰菜、绿叶菜、瓜类、豆类、著类及菌藻类合理搭配。蔬菜中应有一半为绿色或其他有色的叶菜。(5)尽量多提供富含钙的食物，以增加钙的摄入量，每份午餐提供的钙不应低于400mg。控制食盐摄入量。食盐摄入过多是高血压的危险因素，每份午餐食盐含量应限制在3g以下(钠含量平均不超过1000m g)。(6)制定学生食谱应掌握以下几点:每周食谱不重样:目前中小学生普遍缺乏维生素A、维生素B、铁和钙，1食谱应尽量用这些营养素含量高的食物，如豆腐、肝、海带、胡萝卜等。每周吃一次含铁丰富的动物内脏，如鸡肝、鸭肝、猪肝等;为补充钙、碘，除经常提供含钙丰富的食物外，每周至少吃一次海带或其他海藻类食物。(7)考虑操作间的加工能力，保证食谱的切实可行。如安排集中供餐，应考虑运餐的卫生、保温等。(8)合理烹调，减少食物中营养成分的损失。(9)注意学生的营养状况和身体生长发育状况，掌握学生的健康状态，消除营养不良。(10)集体用餐场所应卫生，环境整洁。另外，在上学日，营养午餐标准以一周五天为位的日平均食摄入量，午餐各类营养素的摄入量应占“膳食营养素推荐摄入量”标准的40%。故ABCE。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bcbda_mbd2ZSqo1A15",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 65,
+      "stem": "<p>在营养配餐过程中，食物的搭配、营养平衡是非常重要的原则，除此之外，还应特别注意的是()</p>",
+      "stemText": "在营养配餐过程中，食物的搭配、营养平衡是非常重要的原则，除此之外，还应特别注意的是()",
+      "options": [
+        {
+          "id": "op_900066c6d445b70a7_W8Ox",
+          "text": "<p>饭菜的适口性</p>",
+          "textPlain": "饭菜的适口性",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b7102_bwv5",
+          "text": "<p>就餐者的经济状况</p>",
+          "textPlain": "就餐者的经济状况",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b7161_884E",
+          "text": "<p>饭菜的温度</p>",
+          "textPlain": "饭菜的温度",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445b71b8_885g",
+          "text": "<p>当地的天气情况</p>",
+          "textPlain": "当地的天气情况",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445b70a7_W8Ox",
+        "op_900066c6d445b7102_bwv5"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445b70a7_W8Ox",
+        "op_900066c6d445b7102_bwv5"
+      ],
+      "analysis": "<p>.膳食配餐的基本原则应遵循营养平衡，饭菜适口，食物多样，定量适宜和经济合理的原则。(1)保证营养平衡。不仅满足人体能量和营养素的需要，而且膳食中产能食物比例适当。(2)食物多样，新鲜卫生。食物多样化是营养配餐的重要原则，也是实现合理营养的前提和饭菜适口的基础。提倡使用新鲜卫生食物，少食用腌制、腊制食物。(3)三餐分配合理。(4)注意饭菜适口性。饭菜的适口性是营养配餐和食谱编到的重要原则，重要性并不低于营养供给。(5)兼顾经济条件，权衡食物营养价值与价格。故选AB.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bcb89_i8fjwsmt1A16",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 66,
+      "stem": "<p>青少年膳食能量适宜比例来源是()</p>",
+      "stemText": "青少年膳食能量适宜比例来源是()",
+      "options": [
+        {
+          "id": "op_900066c6d445b7306_LnX3",
+          "text": "<p>碳水化合物50%~65%</p>",
+          "textPlain": "碳水化合物50%~65%",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b735c_Vi3g",
+          "text": "<p>碳水化合物12%~14%</p>",
+          "textPlain": "碳水化合物12%~14%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445b73bc_xPUn",
+          "text": "<p>蛋白质12%~14%</p>",
+          "textPlain": "蛋白质12%~14%",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b741b_nOpB",
+          "text": "<p>脂肪20%~30%</p>",
+          "textPlain": "脂肪20%~30%",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b7477_H8n4",
+          "text": "<p>脂肪55%~65%</p>",
+          "textPlain": "脂肪55%~65%",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445b7306_LnX3",
+        "op_900066c6d445b73bc_xPUn",
+        "op_900066c6d445b741b_nOpB"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445b7306_LnX3",
+        "op_900066c6d445b73bc_xPUn",
+        "op_900066c6d445b741b_nOpB"
+      ],
+      "analysis": "<p>生长发育中儿童青少年的能量处于正平衡状态。能量来源比例分别为碳水化合物50%~65%,脂肪20%~30%,蛋白质12%~14%。故ACD.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bcb4d_3CUku0dA1A17",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 67,
+      "stem": "<p>钙的良好来源是()</p>",
+      "stemText": "钙的良好来源是()",
+      "options": [
+        {
+          "id": "op_900066c6d445b75c8_OBsY",
+          "text": "<p>酸奶</p>",
+          "textPlain": "酸奶",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b762b_WNeO",
+          "text": "<p>小虾</p>",
+          "textPlain": "小虾",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b7682_OWPS",
+          "text": "<p>豆类</p>",
+          "textPlain": "豆类",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b76f8_UIMH",
+          "text": "<p>绿色蔬菜</p>",
+          "textPlain": "绿色蔬菜",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b776c_m8JE",
+          "text": "<p>苹果</p>",
+          "textPlain": "苹果",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445b75c8_OBsY",
+        "op_900066c6d445b762b_WNeO",
+        "op_900066c6d445b7682_OWPS",
+        "op_900066c6d445b76f8_UIMH"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445b75c8_OBsY",
+        "op_900066c6d445b762b_WNeO",
+        "op_900066c6d445b7682_OWPS",
+        "op_900066c6d445b76f8_UIMH"
+      ],
+      "analysis": "<p>奶和奶制品是钙的最好食物来源，其含钙量高，并且吸收率也高。发酵的酸奶更有利于钙的吸收。可以连骨壳吃的小鱼、小虾及一些坚果类，含钙量也较高。绿色蔬菜、豆类也是钙的重要食物来源，故ABCD.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bcaef_JFXxtcBG1A18",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 68,
+      "stem": "<p>对儿童来说，良好的铁来源是()</p>",
+      "stemText": "对儿童来说，良好的铁来源是()",
+      "options": [
+        {
+          "id": "op_900066c6d445b78b9_k63F",
+          "text": "<p>动物血</p>",
+          "textPlain": "动物血",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b790e_a9NS",
+          "text": "<p>肝脏</p>",
+          "textPlain": "肝脏",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b7968_ed8Y",
+          "text": "<p>红肉</p>",
+          "textPlain": "红肉",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b79c0_zLcU",
+          "text": "<p>豆类</p>",
+          "textPlain": "豆类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445b7a0a_iwe1",
+          "text": "<p>黑木耳</p>",
+          "textPlain": "黑木耳",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445b78b9_k63F",
+        "op_900066c6d445b790e_a9NS",
+        "op_900066c6d445b7968_ed8Y"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445b78b9_k63F",
+        "op_900066c6d445b790e_a9NS",
+        "op_900066c6d445b7968_ed8Y"
+      ],
+      "analysis": "<p>铁缺乏除引起贫血外，还可降低学习能力、免疫喝抗感染能力。青春期盆血是女童常见的疾病，值得特别关注。动物血、肝脏及红肉是铁的良好来源，它们含铁高，吸收好。豆类、黑木耳、芝麻酱中含铁也较丰富，但不是良好来源。故ABC。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bca8f_CbsehPhp1A19",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 69,
+      "stem": "<p>下列()是儿童缺锌的表现</p>",
+      "stemText": "下列()是儿童缺锌的表现",
+      "options": [
+        {
+          "id": "op_900066c6d445b7b8b_rLmj",
+          "text": "<p>食欲差</p>",
+          "textPlain": "食欲差",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b7be6_EMsE",
+          "text": "<p>味觉迟钝</p>",
+          "textPlain": "味觉迟钝",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b7c4f_Hyjm",
+          "text": "<p>生长迟缓</p>",
+          "textPlain": "生长迟缓",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b7cb0_Ag2m",
+          "text": "<p>性发育不良</p>",
+          "textPlain": "性发育不良",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b7d07_V1Yf",
+          "text": "<p>免疫功能受损</p>",
+          "textPlain": "免疫功能受损",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445b7b8b_rLmj",
+        "op_900066c6d445b7be6_EMsE",
+        "op_900066c6d445b7c4f_Hyjm",
+        "op_900066c6d445b7cb0_Ag2m",
+        "op_900066c6d445b7d07_V1Yf"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445b7b8b_rLmj",
+        "op_900066c6d445b7be6_EMsE",
+        "op_900066c6d445b7c4f_Hyjm",
+        "op_900066c6d445b7cb0_Ag2m",
+        "op_900066c6d445b7d07_V1Yf"
+      ],
+      "analysis": "<p>儿童缺锌的临床表现是食欲差，味觉迟钝甚至丧失，严重时可引起生长迟缓、性发育不良及免功能受损。贝壳类海产品、红肉类、动物内脏等都是锌的良好来源，干果类、:谷类胚芽、麦麸、花生和花生酱也富含锌。故ABCDE</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bca39_IqYA3VsP1A20",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 70,
+      "stem": "<p>锌的良好来源是()</p>",
+      "stemText": "锌的良好来源是()",
+      "options": [
+        {
+          "id": "op_900066c6d445b7e80_opVk",
+          "text": "<p>花生</p>",
+          "textPlain": "花生",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445b7ec0_ua8M",
+          "text": "<p>动物内脏</p>",
+          "textPlain": "动物内脏",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b7f2a_FiIC",
+          "text": "<p>红色肉</p>",
+          "textPlain": "红色肉",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b7f87_uGsK",
+          "text": "<p>海产品</p>",
+          "textPlain": "海产品",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b7fed_UEwJ",
+          "text": "<p>谷类</p>",
+          "textPlain": "谷类",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445b7ec0_ua8M",
+        "op_900066c6d445b7f2a_FiIC",
+        "op_900066c6d445b7f87_uGsK"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445b7ec0_ua8M",
+        "op_900066c6d445b7f2a_FiIC",
+        "op_900066c6d445b7f87_uGsK"
+      ],
+      "analysis": "<p>儿童缺锌的临床表现是食欲差，味觉迟钟甚至丧失，严重时可引起生长迟缓、性发育不良及免疫功能受损。贝壳类海产品、红肉类、动物内脏等都易锌的良好来源，干果类、谷类胚芽、麦麸、花生和花生酱也富含锌。故BCD。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bc9ee_Vl9CeGcD1A21",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 71,
+      "stem": "<p>下列有关儿童膳食中碘元素的RN正确的是()</p>",
+      "stemText": "下列有关儿童膳食中碘元素的RN正确的是()",
+      "options": [
+        {
+          "id": "op_900066c6d445b8187_CnVj",
+          "text": "<p>7~10岁儿童的碘元素的RNI为60μg/日</p>",
+          "textPlain": "7~10岁儿童的碘元素的RNI为60μg/日",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445b81e3_4D3Y",
+          "text": "<p>7~10岁儿童的碘元素的RNI为90ug/日</p>",
+          "textPlain": "7~10岁儿童的碘元素的RNI为90ug/日",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b821b_Zbuu",
+          "text": "<p>11~13岁儿童的碘元素的RNI为110μg/日</p>",
+          "textPlain": "11~13岁儿童的碘元素的RNI为110μg/日",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b826f_j3ha",
+          "text": "<p>11~13岁儿童的碘元素的RNI为150μg/日</p>",
+          "textPlain": "11~13岁儿童的碘元素的RNI为150μg/日",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445b82ce_TqlA",
+          "text": "<p>14~17岁儿童的碘元素的RNI为120μg/日</p>",
+          "textPlain": "14~17岁儿童的碘元素的RNI为120μg/日",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445b81e3_4D3Y",
+        "op_900066c6d445b821b_Zbuu",
+        "op_900066c6d445b82ce_TqlA"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445b81e3_4D3Y",
+        "op_900066c6d445b821b_Zbuu",
+        "op_900066c6d445b82ce_TqlA"
+      ],
+      "analysis": "<p>碘缺乏在儿童期和青春期的主要表现为甲状腺肿，尤其是青春期甲状腺肿发病率较高需特别预防。儿童青少年膳食碘RN1,7~11岁为90ug/日，11~14岁为110ug/日，14~17岁为120ug/日。含碘最高的食物是海产品，包括海带、紫菜、海鱼等，应坚持食用碘盐，并注意碘盐的保存和烹调方法。碘摄入过多会对身体有害，引起高碘性甲状腺肿。故BCE.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bc997_8JiqPlMv1A22",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 72,
+      "stem": "<p>维生素B1主要存在于()食物中</p>",
+      "stemText": "维生素B1主要存在于()食物中",
+      "options": [
+        {
+          "id": "op_900066c6d445b8414_mpG7",
+          "text": "<p>动物的肝脏</p>",
+          "textPlain": "动物的肝脏",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b8471_wwqO",
+          "text": "<p>肉类</p>",
+          "textPlain": "肉类",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b84d4_z3eS",
+          "text": "<p>豆类</p>",
+          "textPlain": "豆类",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b8545_cRle",
+          "text": "<p>挂面</p>",
+          "textPlain": "挂面",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445b8599_GEkw",
+          "text": "<p>全麦面包</p>",
+          "textPlain": "全麦面包",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445b8414_mpG7",
+        "op_900066c6d445b8471_wwqO",
+        "op_900066c6d445b84d4_z3eS",
+        "op_900066c6d445b8599_GEkw"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445b8414_mpG7",
+        "op_900066c6d445b8471_wwqO",
+        "op_900066c6d445b84d4_z3eS",
+        "op_900066c6d445b8599_GEkw"
+      ],
+      "analysis": "<p>维生素B1广泛存在于天然食物中,姐动物内脏的肝、心、肾，肉类、豆类和粗加工的粮谷类故ABCE.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bc93b_ORTXoB4T1A23",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 73,
+      "stem": "<p>维生素B2主要存在于()食物中</p>",
+      "stemText": "维生素B2主要存在于()食物中",
+      "options": [
+        {
+          "id": "op_900066c6d445b8704_1PPX",
+          "text": "<p>奶类</p>",
+          "textPlain": "奶类",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b8762_KKNY",
+          "text": "<p>谷类</p>",
+          "textPlain": "谷类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445b87ce_Sy07",
+          "text": "<p>肝脏</p>",
+          "textPlain": "肝脏",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b881d_RSls",
+          "text": "<p>蛋类</p>",
+          "textPlain": "蛋类",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b8866_SBCT",
+          "text": "<p>蔬菜</p>",
+          "textPlain": "蔬菜",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445b8704_1PPX",
+        "op_900066c6d445b87ce_Sy07",
+        "op_900066c6d445b881d_RSls"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445b8704_1PPX",
+        "op_900066c6d445b87ce_Sy07",
+        "op_900066c6d445b881d_RSls"
+      ],
+      "analysis": "<p>维生素B2广泛存在于天然食物中，但因其来源不同，含量差异很大。动物性食品，尤以动物内脏如肝、肾、心肌含量最高;其次是蛋类、奶类:大豆和各种绿叶蔬菜也含有一定数量。其他植物性食物含量较低。故选ACD</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bc8ed_j3sO5p4V1A24",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 74,
+      "stem": "<p>下列有关儿童膳食中维生素C的参考摄入量，正确的是()</p>",
+      "stemText": "下列有关儿童膳食中维生素C的参考摄入量，正确的是()",
+      "options": [
+        {
+          "id": "op_900066c6d445b89ba_DYJs",
+          "text": "<p>7岁儿童的维生素C的参考摄入量为60mg/日</p>",
+          "textPlain": "7岁儿童的维生素C的参考摄入量为60mg/日",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b8a40_DRHE",
+          "text": "<p>7岁儿童的维生素C的参考摄入量为65mg日</p>",
+          "textPlain": "7岁儿童的维生素C的参考摄入量为65mg日",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445b8aa7_H9EB",
+          "text": "<p>11岁儿童的维生素C的参考摄人量为75mg/日</p>",
+          "textPlain": "11岁儿童的维生素C的参考摄人量为75mg/日",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b8afd_g3x2",
+          "text": "<p>11岁儿童的维生素C的参考摄入量为100mg/日</p>",
+          "textPlain": "11岁儿童的维生素C的参考摄入量为100mg/日",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445b8b4a_F39Z",
+          "text": "<p>14岁儿童的维生素C的参考摄入量为95mg/日</p>",
+          "textPlain": "14岁儿童的维生素C的参考摄入量为95mg/日",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445b89ba_DYJs",
+        "op_900066c6d445b8aa7_H9EB",
+        "op_900066c6d445b8b4a_F39Z"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445b89ba_DYJs",
+        "op_900066c6d445b8aa7_H9EB",
+        "op_900066c6d445b8b4a_F39Z"
+      ],
+      "analysis": "<p>我国儿童青少年膳食维生素C参考摄入量，7~8岁为60mg/天，9~11岁为75mg/天，12~14岁为951天，&gt;15岁为100mg/天。新鲜的蔬菜、水果是维生素C丰富的食物来源。故ACE.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bc8a8_tsNiGBnN1A25",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 75,
+      "stem": "<p>膳食营养参考摄入量包括()数值</p>",
+      "stemText": "膳食营养参考摄入量包括()数值",
+      "options": [
+        {
+          "id": "op_900066c6d445b8c7a_Qb5A",
+          "text": "<p>EAR</p>",
+          "textPlain": "EAR",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b8cd8_FeXw",
+          "text": "<p>RNI</p>",
+          "textPlain": "RNI",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b8d41_0YgN",
+          "text": "<p>PI-NCD</p>",
+          "textPlain": "PI-NCD",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b8da6_XfNX",
+          "text": "<p>AI</p>",
+          "textPlain": "AI",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b8e0c_NhAq",
+          "text": "<p>UL</p>",
+          "textPlain": "UL",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445b8c7a_Qb5A",
+        "op_900066c6d445b8cd8_FeXw",
+        "op_900066c6d445b8d41_0YgN",
+        "op_900066c6d445b8da6_XfNX",
+        "op_900066c6d445b8e0c_NhAq"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445b8c7a_Qb5A",
+        "op_900066c6d445b8cd8_FeXw",
+        "op_900066c6d445b8d41_0YgN",
+        "op_900066c6d445b8da6_XfNX",
+        "op_900066c6d445b8e0c_NhAq"
+      ],
+      "analysis": "<p>膳食营养参考摄入量(DRIS)是一组每日平均膳食营养素摄入量的参考值，它是在“推荐的每日膳食营养素参考摄入量(RDAS)“基础上发展起来的，但在表达方式和应用范围都已发生了根本变化。DRIS包括7项内容:平均需要量(EAR)、推荐摄入量(RNI)、适宜摄入量(AI)和可耐受最高摄入量(UL)、宏量营养素可接受范围提交(ANDR),降低膳食相关非传染性疾病风险的建议摄入量(PI-NCD)和特定建议值(SPL)。故选ABCDE。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bc863_ogzcsm5P1A26",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 76,
+      "stem": "<p>以下食物含维生素B2较多的食物有()</p>",
+      "stemText": "以下食物含维生素B2较多的食物有()",
+      "options": [
+        {
+          "id": "op_900066c6d445b8fe3_wiuP",
+          "text": "<p>奶酪类</p>",
+          "textPlain": "奶酪类",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b9021_DoMa",
+          "text": "<p>蛋类</p>",
+          "textPlain": "蛋类",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b9075_JJ6E",
+          "text": "<p>鸡肝</p>",
+          "textPlain": "鸡肝",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b90d1_bPCR",
+          "text": "<p>野生蔬菜</p>",
+          "textPlain": "野生蔬菜",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445b912b_TKiN",
+          "text": "<p>水果</p>",
+          "textPlain": "水果",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445b8fe3_wiuP",
+        "op_900066c6d445b9021_DoMa",
+        "op_900066c6d445b9075_JJ6E"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445b8fe3_wiuP",
+        "op_900066c6d445b9021_DoMa",
+        "op_900066c6d445b9075_JJ6E"
+      ],
+      "analysis": "<p>富含维生素B2的食物主要是奶类类、肝脏，谷类、蔬菜、水果含量较少。故ABC。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bc81c_4qggCV851A27",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 77,
+      "stem": "<p>青少年的膳食配餐原则是()</p>",
+      "stemText": "青少年的膳食配餐原则是()",
+      "options": [
+        {
+          "id": "op_900066c6d445b92cb_ga5G",
+          "text": "<p>多吃谷类，供给充足的能量</p>",
+          "textPlain": "多吃谷类，供给充足的能量",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b9335_qpVp",
+          "text": "<p>保证足量的鱼、离、肉、蛋、奶</p>",
+          "textPlain": "保证足量的鱼、离、肉、蛋、奶",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b939c_mA98",
+          "text": "<p>保障新鲜蔬菜水果的摄入</p>",
+          "textPlain": "保障新鲜蔬菜水果的摄入",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b93f2_rbp4",
+          "text": "<p>平衡膳食，多吃豆和肉类</p>",
+          "textPlain": "平衡膳食，多吃豆和肉类",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b944b_CEJX",
+          "text": "<p>少吃零食，多参加体力活动</p>",
+          "textPlain": "少吃零食，多参加体力活动",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445b92cb_ga5G",
+        "op_900066c6d445b9335_qpVp",
+        "op_900066c6d445b939c_mA98",
+        "op_900066c6d445b93f2_rbp4",
+        "op_900066c6d445b944b_CEJX"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445b92cb_ga5G",
+        "op_900066c6d445b9335_qpVp",
+        "op_900066c6d445b939c_mA98",
+        "op_900066c6d445b93f2_rbp4",
+        "op_900066c6d445b944b_CEJX"
+      ],
+      "analysis": "<p>青少年择食品的要点:(1)多吃谷类，供给充足的能量。(2)保证优质蛋白质的供给。鱼、离、肉、蛋、奶及豆类是饮食蛋白质的主要来源，每天供给200~250g,奶类不低于300mL。(3)保证蔬菜水果供给。蔬菜水果是获得胡萝卜素、维生素C、矿物质及膳食纤维的主要来源。其中有色蔬菜，尤其是绿叶蔬菜富含胡萝卜素、维生素C,宜尽量用。每天蔬菜500g,其中绿叶菜不低于300g。(4)钙是建造骨骼的重要成分，青少年正值生长旺盛时期，骨骼发育迅速，需要摄入充足的钙。铁、锌、碘等对儿童、青少年体格发育尤其卖,要。青少年每天应摄入一定量的奶类和豆类食品、瘦肉、肝脏、海产品。故ABCDE.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bc7cd_COPLy1QC1A28",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 78,
+      "stem": "<p>建议3~6岁儿童每日食用奶的量为()</p>",
+      "stemText": "建议3~6岁儿童每日食用奶的量为()",
+      "options": [
+        {
+          "id": "op_900066c6d445b9581_kmyd",
+          "text": "<p>150~350mL</p>",
+          "textPlain": "150~350mL",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445b9609_mp2V",
+          "text": "<p>300~500ml</p>",
+          "textPlain": "300~500ml",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b9668_9Gl5",
+          "text": "<p>200~600mL</p>",
+          "textPlain": "200~600mL",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445b96c9_CE6Y",
+          "text": "<p>不可超过600mL,也不少于300ml</p>",
+          "textPlain": "不可超过600mL,也不少于300ml",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b9730_goKF",
+          "text": "<p>不可超过800ml</p>",
+          "textPlain": "不可超过800ml",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445b9609_mp2V",
+        "op_900066c6d445b96c9_CE6Y"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445b9609_mp2V",
+        "op_900066c6d445b96c9_CE6Y"
+      ],
+      "analysis": "<p>(1)奶和奶制品中含钙量丰富且吸收率高，是钙的最佳食物来源。《中国居民膳食指南(2022)》建议学龄前儿童每天饮奶300~500ml或者相当量的奶制品，以满足钙的需求。(2)三级教材中.要保证学龄前儿童钙的适宜摄入水平，奶的摄入量应不低于300m//d,但也不宜超过600ml。故BD。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bc782_BTjfX93c1A29",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 79,
+      "stem": "<p>下列()食用油的不饱和脂肪酸较高</p>",
+      "stemText": "下列()食用油的不饱和脂肪酸较高",
+      "options": [
+        {
+          "id": "op_900066c6d445b985b_j3W9",
+          "text": "<p>低芥酸菜子油</p>",
+          "textPlain": "低芥酸菜子油",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b98b5_hKi3",
+          "text": "<p>油茶籽油</p>",
+          "textPlain": "油茶籽油",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b9901_wTzN",
+          "text": "<p>猪油</p>",
+          "textPlain": "猪油",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445b994d_aztH",
+          "text": "<p>核桃油</p>",
+          "textPlain": "核桃油",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b9991_eP1h",
+          "text": "<p>大豆油</p>",
+          "textPlain": "大豆油",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445b985b_j3W9",
+        "op_900066c6d445b98b5_hKi3",
+        "op_900066c6d445b994d_aztH",
+        "op_900066c6d445b9991_eP1h"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445b985b_j3W9",
+        "op_900066c6d445b98b5_hKi3",
+        "op_900066c6d445b994d_aztH",
+        "op_900066c6d445b9991_eP1h"
+      ],
+      "analysis": "<p>动物油脂饱和脂肪酸含量高，植物会不饱和脂肪酸较高，大豆油和低芥酸菜籽油还含有必需脂肪酸亚油酸和亚麻酸。故ABDE。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bc73a_5kjkF2jU1A30",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 80,
+      "stem": "<p>下列()营养素是11~14岁男学生比成人轻体力需要更多的摄入量</p>",
+      "stemText": "下列()营养素是11~14岁男学生比成人轻体力需要更多的摄入量",
+      "options": [
+        {
+          "id": "op_900066c6d445b9adf_tzLk",
+          "text": "<p>钙</p>",
+          "textPlain": "钙",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b9b49_av6H",
+          "text": "<p>锌</p>",
+          "textPlain": "锌",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445b9ba0_CFvm",
+          "text": "<p>铁</p>",
+          "textPlain": "铁",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b9bf3_6acu",
+          "text": "<p>蛋白质</p>",
+          "textPlain": "蛋白质",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b9c4d_cqpc",
+          "text": "<p>能量</p>",
+          "textPlain": "能量",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445b9adf_tzLk",
+        "op_900066c6d445b9ba0_CFvm",
+        "op_900066c6d445b9bf3_6acu",
+        "op_900066c6d445b9c4d_cqpc"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445b9adf_tzLk",
+        "op_900066c6d445b9ba0_CFvm",
+        "op_900066c6d445b9bf3_6acu",
+        "op_900066c6d445b9c4d_cqpc"
+      ],
+      "analysis": "<p>(1)11~14岁学生体格、生殖等系统处于迅速发育阶段。①能量:处于正平衡状态，11~14岁男性PALI为1900~2300kcal/d,女性1750~1950kcal/d;PALII为2200~2600kcal/d,女性2000~2200kcal/d。②蛋质:11岁时55g/d;12~14岁男性70g/d,女性60g/d。③钙:青春前期和青春期正值生长突增高峰期，为了满足突增高峰的需要，11~14岁钙的推荐摄入量为1000mg/d。④铁:铁缺乏除引起贫血外，还可降低学习能力、免疫喝抗感染能力。青春期盆血是女童常见的疾病，值得特别关注。RNI,11~14岁男性16mg/d,女性9~11岁16mg/d,≥12岁18mg/d。⑤锌:RNI,11岁7.0mg/d,12~14岁，男性8.5mg/d,女性7.5mg/d。(2)成人轻体力所需要的能量和营养素RN①能量:男性为2150kcal/d,女性1700kcal/d。②蛋白质:男性65g/d女性55g/d。③钙:推荐摄入量为800mg/d。④女RNI,男性12mg/d,女性18mg/d。⑤锌:RNI,男性12.0mg/d,女性8.5mg/d。故选ACDE。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bc6e4_Ch2NGfEV1A31",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 81,
+      "stem": "<p>下列有关学龄前儿童营养特点的陈述正确的是()</p>",
+      "stemText": "下列有关学龄前儿童营养特点的陈述正确的是()",
+      "options": [
+        {
+          "id": "op_900066c6d445b9e11_jWoC",
+          "text": "<p>儿童时期生长发育快，但胃的容量小，所以(单位体重)能量需要比成人低</p>",
+          "textPlain": "儿童时期生长发育快，但胃的容量小，所以(单位体重)能量需要比成人低",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445b9e6f_Dk5f",
+          "text": "<p>儿童需要较多的蛋白质</p>",
+          "textPlain": "儿童需要较多的蛋白质",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b9ec1_ucIW",
+          "text": "<p>生长发育期的儿童需要充足的矿物质及维生素</p>",
+          "textPlain": "生长发育期的儿童需要充足的矿物质及维生素",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b9f25_xLhi",
+          "text": "<p>各餐营养素和能量要适宜分配，早、中、晚三个正餐之间要加适量点心</p>",
+          "textPlain": "各餐营养素和能量要适宜分配，早、中、晚三个正餐之间要加适量点心",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445b9f87_q9D6",
+          "text": "<p>儿童应该多食用奶制品、海产品和肝脏</p>",
+          "textPlain": "儿童应该多食用奶制品、海产品和肝脏",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445b9e6f_Dk5f",
+        "op_900066c6d445b9ec1_ucIW",
+        "op_900066c6d445b9f25_xLhi",
+        "op_900066c6d445b9f87_q9D6"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445b9e6f_Dk5f",
+        "op_900066c6d445b9ec1_ucIW",
+        "op_900066c6d445b9f25_xLhi",
+        "op_900066c6d445b9f87_q9D6"
+      ],
+      "analysis": "<p>学龄前儿童营养特点:(1)儿童时期生长发育快，活泼好动，但胃的容量小，容易饥饿。所以能量需要量比成人高，并应适当增加餐次以适应学龄前儿童的消化能力。因此，学龄前儿童以一日三餐两点制为宜。各餐营养素和能量适宜分配，早、中、晚正餐之间加适量点心。既保证营养需要，又不增加胃肠道过多的负担。(2)儿童需要的蛋白质较多，不但需要蛋白质来补充消耗，还需要能量以用来增长和构成组织，并且应注意择优质蛋白质和摄入足够的保证蛋白质能在体内被有效利用。(3)生长发育期的儿童需要充足的矿物质及维生素，尤其是钙、锌和维生素A。这三种营养素对儿童的生长发育尤其重要，多食用奶制品、海产品和肝脏，可以提高这些营养素的摄入量。故BCDE.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bc691_A1CYhClr1A32",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 82,
+      "stem": "<p>幼儿园食谱的编制应该()</p>",
+      "stemText": "幼儿园食谱的编制应该()",
+      "options": [
+        {
+          "id": "op_900066c6d445ba143_cWkw",
+          "text": "<p>根据《中国居民膳食营养素参考摄入量》确定其营养需要目标</p>",
+          "textPlain": "根据《中国居民膳食营养素参考摄入量》确定其营养需要目标",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445ba1b1_dAVf",
+          "text": "<p>按周编制食谱，一周食谱应不重复!</p>",
+          "textPlain": "按周编制食谱，一周食谱应不重复!",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445ba216_1rJD",
+          "text": "<p>每周的食谱应在上一周周末向儿童家长公布</p>",
+          "textPlain": "每周的食谱应在上一周周末向儿童家长公布",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445ba27b_5OJh",
+          "text": "<p>确定膳食制度，以三餐二点制为宜</p>",
+          "textPlain": "确定膳食制度，以三餐二点制为宜",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445ba2ea_ZMlT",
+          "text": "<p>肉类每餐要达到50%</p>",
+          "textPlain": "肉类每餐要达到50%",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445ba143_cWkw",
+        "op_900066c6d445ba1b1_dAVf",
+        "op_900066c6d445ba216_1rJD",
+        "op_900066c6d445ba27b_5OJh"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445ba143_cWkw",
+        "op_900066c6d445ba1b1_dAVf",
+        "op_900066c6d445ba216_1rJD",
+        "op_900066c6d445ba27b_5OJh"
+      ],
+      "analysis": "<p>幼儿园食谱的编制原则:(1)按照儿童年龄均值，根据《中国居民膳食营养素参考摄入量》确定其营养需要目标，制订膳食计划。(2)按周编制食谱。《中国居民膳食营养素参考摄入量》是编制食谱时儿童营养素摄入的目标值。食谱由营养师制定，司务长或食品采购员负责购买，炊事班长按营养要求和儿童的特点进行烹煮。一周食谱应做到不重复。每周的食谱应在上一周周末公布，以使家长了解。家长可根据幼儿园内的食谱进行食物安排，做到幼儿园膳食和家庭膳食互补，使幼儿获得最好的营养。交换份方法仍然适宜集体供餐。(3)确定膳食制度。以三餐两点制为宜。(4)合理搭配各种食物。品种宜丰富多样化，一周内菜式、点心尽可能不重复。故ABCD.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bc643_ZnSgMpYf1A33",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 83,
+      "stem": "<p>下列()方法可以避免食物中营养素的流失</p>",
+      "stemText": "下列()方法可以避免食物中营养素的流失",
+      "options": [
+        {
+          "id": "op_900066c6d445ba4d6_51yu",
+          "text": "<p>淘米的次数不要多</p>",
+          "textPlain": "淘米的次数不要多",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445ba50a_FxvO",
+          "text": "<p>煮米粥加碱</p>",
+          "textPlain": "煮米粥加碱",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445ba56c_f4it",
+          "text": "<p>发酵面食使用鲜酵母</p>",
+          "textPlain": "发酵面食使用鲜酵母",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445ba5d1_cFCt",
+          "text": "<p>蔬菜先洗后切</p>",
+          "textPlain": "蔬菜先洗后切",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445ba635_3QBP",
+          "text": "<p>蔬菜先热烫再炒</p>",
+          "textPlain": "蔬菜先热烫再炒",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445ba4d6_51yu",
+        "op_900066c6d445ba56c_f4it",
+        "op_900066c6d445ba5d1_cFCt"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445ba4d6_51yu",
+        "op_900066c6d445ba56c_f4it",
+        "op_900066c6d445ba5d1_cFCt"
+      ],
+      "analysis": "<p>对食物进行烹调加工可以使之具有令人愉快的色、香、味性状，提高食物的消化率并对食物进行消毒杀菌。但人们在烹调加工时要注意方式、方法，尽量减少营养素的损失，以达到合理营养、增进健康的目的。(1)米类在烹任前，一般是需要淘洗的，淘洗时也可使营养素损失。根据试验，大米经过一般淘洗，维生素B1损失率达40%~60%,维生素B2和尼克酸损失为23%~25%,碳水化合物损失为2%。洗的次数越多，洗的水温越高，以及在水中浸泡的时间越长，营养素的损失越严重。因此，洗米时应根据米的清洁程度适当清洗，尽量减少淘米次数，不可用力搓洗，不要用热水烫洗。(2)面食常用的加工方法有蒸、煮、炸、烤等。因制作的方法不同，营养素的损失程度也不同。一般蒸馒头、包子、烙饼时，营养素的损失较少;捞面条的损失较多，大量的营养素会随面汤丢弃而损失;炸制的面食，如油条、油饼，由于温度高，可使些维生素几乎全部被破坏，应尽量少用。(3)蔬菜是膳食中维生素C、胡萝卜素和矿物质的主要来源。烹调对蔬菜维生素的影响与烹调过程中的洗涤方式、切碎程度、pH值、加热温度及时间有关。蔬菜清洗方法不当，如先切后洗或泡在水中，维生素C会严重丢失。蔬菜煮5min,维生素C损失达70%~90%。因此，蔬菜的合理烹调加工原则是:最好用流水冲洗，先洗后切，炒前不用水泡，煮菜时要使汤浓缩与菜一起进食。做汤时要等水开后再把菜下锅。焯菜时要在水沸腾时放入，尽量减少菜在水中的时间。蔬菜应现做现吃，切忌反复加热。尽可能用急火快炒。(4)油炸食品可严重破坏维朱素，但若在所炸食品的表面挂糊，避免食物直接与油接触，可起到保护作用，减少营养素的损失。(5)蛋类的烹调方法很多，煮和炒的营养素损失较少，炸鸡蛋维生素损失较多。(6)烧鸡、烧鹅、烧鸭、烤鱼、烤羊肉等烧烤类食物，色鲜、味浓、肉嫩、油而不腻，为许多人所喜爱。但是从营养与卫生学的角度来讲，食品在煎、炸等烹饪过程中，会产生油脂和蛋白质劣变，引起机体肝脏和生殖毒性，并且可降低营养素的吸收和食物的营养价值，所以吃烧烤食物应适可而止，尤其是儿童更不宣多吃。故ACD。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bc5df_pL0NlYwz1A34",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 84,
+      "stem": "<p>大学生膳食特点是()</p>",
+      "stemText": "大学生膳食特点是()",
+      "options": [
+        {
+          "id": "op_900066c6d445ba88b_PAxR",
+          "text": "<p>饮食成人化</p>",
+          "textPlain": "饮食成人化",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445ba8fb_cQMX",
+          "text": "<p>多在学校就餐</p>",
+          "textPlain": "多在学校就餐",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445ba97c_s0rd",
+          "text": "<p>食物择的自主性较强</p>",
+          "textPlain": "食物择的自主性较强",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445ba9f9_5siT",
+          "text": "<p>晚上能量消耗较大</p>",
+          "textPlain": "晚上能量消耗较大",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445baa62_yeHc",
+          "text": "<p>地区差异明显</p>",
+          "textPlain": "地区差异明显",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445ba88b_PAxR",
+        "op_900066c6d445ba8fb_cQMX",
+        "op_900066c6d445ba97c_s0rd",
+        "op_900066c6d445ba9f9_5siT",
+        "op_900066c6d445baa62_yeHc"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445ba88b_PAxR",
+        "op_900066c6d445ba8fb_cQMX",
+        "op_900066c6d445ba97c_s0rd",
+        "op_900066c6d445ba9f9_5siT",
+        "op_900066c6d445baa62_yeHc"
+      ],
+      "analysis": "<p>(1)大学生的年龄多在18~25周岁，大学生正处于由青春期向成熟期转变的阶段，饮食已成人化。(2)大学生在大学学习阶段基本是寄宿制在学校就餐者居多，多采用餐制。因大学生晚上学习时间较长，能量消耗较大，应有一定的加餐。其能量及各种营养素的需要量相当于中等体力活动的成年人。由于大学生的学习任务较重，在餐次能量分配上应为早餐30%、中餐和晚餐30%~40%。(3)考虑当地的饮食状况和学生的经济负担能力，同样营养价值的食谱的价格应分为不同的层次，以方便学生择。故ABCDE.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bc58d_Nwqyw2Hn1A35",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 85,
+      "stem": "<p>食谱营养评价的目的是()</p>",
+      "stemText": "食谱营养评价的目的是()",
+      "options": [
+        {
+          "id": "op_900066c6d445babfb_Utw0",
+          "text": "<p>检查该食谱能否满足营养需要</p>",
+          "textPlain": "检查该食谱能否满足营养需要",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445bac55_jorg",
+          "text": "<p>发现是否有某些营养素缺乏</p>",
+          "textPlain": "发现是否有某些营养素缺乏",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445baca1_orWz",
+          "text": "<p>对食谱进行调整和纠正</p>",
+          "textPlain": "对食谱进行调整和纠正",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445bacfd_8LVc",
+          "text": "<p>分析食谱中的食物来源</p>",
+          "textPlain": "分析食谱中的食物来源",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445bad8b_76N2",
+          "text": "<p>同其他食谱进行比较</p>",
+          "textPlain": "同其他食谱进行比较",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445babfb_Utw0",
+        "op_900066c6d445bac55_jorg",
+        "op_900066c6d445baca1_orWz"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445babfb_Utw0",
+        "op_900066c6d445bac55_jorg",
+        "op_900066c6d445baca1_orWz"
+      ],
+      "analysis": "<p>对食谱进行营养评价是一个分析、调整和更合理化的过程。评价该食谱能否满足其营养需求，并发现某些营养素的缺乏，以便及时进行调整和纠正是其主要目的。进行食谱的营养评价时，应参照食物成分表初步核算食谱提供能量和各种营养素的含量，并进餐次比例分析、能量来源分析、食物来源分析等内容。故ABC</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bc53c_G8OZQACw1A36",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 86,
+      "stem": "<p>儿童食谱营养评价内容包括()</p>",
+      "stemText": "儿童食谱营养评价内容包括()",
+      "options": [
+        {
+          "id": "op_900066c6d445baede_lLxm",
+          "text": "<p>膳食应满足儿童需要的能量、蛋白质、脂肪和各种矿物质、维生素</p>",
+          "textPlain": "膳食应满足儿童需要的能量、蛋白质、脂肪和各种矿物质、维生素",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445baf3e_warC",
+          "text": "<p>各营养素之间的比例要适宜</p>",
+          "textPlain": "各营养素之间的比例要适宜",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445baf8c_Cgvv",
+          "text": "<p>食物的结构</p>",
+          "textPlain": "食物的结构",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445bafd6_totx",
+          "text": "<p>三餐分配</p>",
+          "textPlain": "三餐分配",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445bb02a_ehDN",
+          "text": "<p>是否专门制作，不宜使用过多调味品</p>",
+          "textPlain": "是否专门制作，不宜使用过多调味品",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445baede_lLxm",
+        "op_900066c6d445baf3e_warC",
+        "op_900066c6d445baf8c_Cgvv",
+        "op_900066c6d445bafd6_totx",
+        "op_900066c6d445bb02a_ehDN"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445baede_lLxm",
+        "op_900066c6d445baf3e_warC",
+        "op_900066c6d445baf8c_Cgvv",
+        "op_900066c6d445bafd6_totx",
+        "op_900066c6d445bb02a_ehDN"
+      ],
+      "analysis": "<p>食谱的综合评价内容包括:(1)食谱的能量和营养素含量评价:食谱能量和营养素计算完成后应与参考摄入量或营养目标比较，检查是否达到要求。首先是能量是否达到目标要求。(2)食物种类和比例:另外最常用的评价是食物品种和数量是否足够，食谱中所含五大类食物是否产全，是否做到了食物种类多样化各类食物的量是否充足。(3)三种产能营养素(蛋白质:脂肪、碳水化合物)的供能比例是否适宣，动物脂肪是否过量。(4)蛋白质来源分布或优质蛋白质占总蛋白质的比例是否恰当，其他主要微量营养素来源如何。(5)三餐能量摄入分配是否合理，早餐是否保证了能量积蛋白质的供应。(6)烹饪方法是否合适，营养损失和数量损失率较少甚至最少为好。故ABCDE。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bc4c9_nzM9UJsW1A37",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 87,
+      "stem": "<p>下列()是大学生典型的饮食问题</p>",
+      "stemText": "下列()是大学生典型的饮食问题",
+      "options": [
+        {
+          "id": "op_900066c6d445bb19a_m4re",
+          "text": "<p>不吃早餐</p>",
+          "textPlain": "不吃早餐",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445bb1f6_oHa2",
+          "text": "<p>过多饮用碳酸型饮料</p>",
+          "textPlain": "过多饮用碳酸型饮料",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445bb25a_mSOq",
+          "text": "<p>盲目减肥</p>",
+          "textPlain": "盲目减肥",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445bb2c4_eLkt",
+          "text": "<p>经常食用风味小吃</p>",
+          "textPlain": "经常食用风味小吃",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445bb31e_l7bU",
+          "text": "<p>很少食用粗粮或薯类</p>",
+          "textPlain": "很少食用粗粮或薯类",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445bb19a_m4re",
+        "op_900066c6d445bb1f6_oHa2",
+        "op_900066c6d445bb25a_mSOq",
+        "op_900066c6d445bb2c4_eLkt",
+        "op_900066c6d445bb31e_l7bU"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445bb19a_m4re",
+        "op_900066c6d445bb1f6_oHa2",
+        "op_900066c6d445bb25a_mSOq",
+        "op_900066c6d445bb2c4_eLkt",
+        "op_900066c6d445bb31e_l7bU"
+      ],
+      "analysis": "<p>目前，有较多的大学生饮食结构不合理存在不良的饮食习惯，例如，不吃早餐，或者早餐吃得马虎;个别女大学生盲目减肥，实际上，女性在发育成熟后，生理上要求有一定的皮下脂肪积存，如果用控制进食来减少皮下脂肪的积存，很容易造成营养缺乏一另外，过多饮用碳酸型饮料，经常食用风味小吃，很少食用粗粮或薯类也是大学生存在的饮食问。故ABCDE。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bc46e_mwL6WXej1A38",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 88,
+      "stem": "<p>制定食谱()是最需要注意的方面</p>",
+      "stemText": "制定食谱()是最需要注意的方面",
+      "options": [
+        {
+          "id": "op_900066c6d445bb46c_ziFn",
+          "text": "<p>膳食能量分布要合理</p>",
+          "textPlain": "膳食能量分布要合理",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445bb4cc_v7N3",
+          "text": "<p>维生素要高些</p>",
+          "textPlain": "维生素要高些",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445bb524_xSKF",
+          "text": "<p>一天的食物总量只需要计算，不需要分配</p>",
+          "textPlain": "一天的食物总量只需要计算，不需要分配",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445bb57e_D36b",
+          "text": "<p>感冒或腹泻病人的食谱需要根据实际情况进行调警</p>",
+          "textPlain": "感冒或腹泻病人的食谱需要根据实际情况进行调警",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445bb5dc_KT3r",
+          "text": "<p>优先保证一天的能量摄入</p>",
+          "textPlain": "优先保证一天的能量摄入",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445bb46c_ziFn",
+        "op_900066c6d445bb57e_D36b",
+        "op_900066c6d445bb5dc_KT3r"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445bb46c_ziFn",
+        "op_900066c6d445bb57e_D36b",
+        "op_900066c6d445bb5dc_KT3r"
+      ],
+      "analysis": "<p>(1)饮食要有合理的膳食能量分布，保证一天的能量和营养素均衡。故AE正确，排除C。(2)对于3~6岁儿童来说，餐次和能量比例可能不是绝对的，而对于青少年应该培养合理合适的饮食习惯和方式。对于感冒、腹泻和康复期病人等，还需要根据实际情况进行调整。故D正确。(3)在计划膳食时，以《中国居民膳食营养素叁素摄入量》作为能量和营养素膳食计划的依据。故排除B。故ADE.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bc420_WRXf1N4H1A39",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 89,
+      "stem": "<p>下列有关学龄前儿童三餐二点制的陈述正确的是()</p>",
+      "stemText": "下列有关学龄前儿童三餐二点制的陈述正确的是()",
+      "options": [
+        {
+          "id": "op_900066c6d445bb72b_uZZt",
+          "text": "<p>早餐、早点应该占一日能量和营养素的30%</p>",
+          "textPlain": "早餐、早点应该占一日能量和营养素的30%",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445bb78e_oBAJ",
+          "text": "<p>午餐加午后点心占一日能量和营养素的40%</p>",
+          "textPlain": "午餐加午后点心占一日能量和营养素的40%",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445bb7ed_niQV",
+          "text": "<p>晚餐占一日能量和营养素的30%</p>",
+          "textPlain": "晚餐占一日能量和营养素的30%",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445bb84d_OaPS",
+          "text": "<p>午后点心应该高能量，以应对下午的活动</p>",
+          "textPlain": "午后点心应该高能量，以应对下午的活动",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445bb8b5_io5Z",
+          "text": "<p>晚餐应清淡，以避免影响睡眠</p>",
+          "textPlain": "晚餐应清淡，以避免影响睡眠",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445bb72b_uZZt",
+        "op_900066c6d445bb78e_oBAJ",
+        "op_900066c6d445bb7ed_niQV",
+        "op_900066c6d445bb8b5_io5Z"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445bb72b_uZZt",
+        "op_900066c6d445bb78e_oBAJ",
+        "op_900066c6d445bb7ed_niQV",
+        "op_900066c6d445bb8b5_io5Z"
+      ],
+      "analysis": "<p>学龄前儿童以三餐两点制为宜。食物及营养素分配原则如下:早上活动多，早餐、早点共30%;午餐宜丰盛，午点低能量，以避免影响晚餐，午餐午点40%左右;晚餐较清淡，以避免影响睡眠，晚餐30%左右。故ABCE。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bc3d3_eIzUkyk31A40",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 90,
+      "stem": "<p>下列()的脂肪含量较低</p>",
+      "stemText": "下列()的脂肪含量较低",
+      "options": [
+        {
+          "id": "op_900066c6d445bba40_7xh1",
+          "text": "<p>水果</p>",
+          "textPlain": "水果",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445bba97_zfpi",
+          "text": "<p>菌藻类</p>",
+          "textPlain": "菌藻类",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445bbaf4_PUDa",
+          "text": "<p>淀粉</p>",
+          "textPlain": "淀粉",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445bbb56_dVGs",
+          "text": "<p>坚果</p>",
+          "textPlain": "坚果",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445bbbb6_luaC",
+          "text": "<p>谷类</p>",
+          "textPlain": "谷类",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445bba40_7xh1",
+        "op_900066c6d445bba97_zfpi",
+        "op_900066c6d445bbaf4_PUDa",
+        "op_900066c6d445bbbb6_luaC"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445bba40_7xh1",
+        "op_900066c6d445bba97_zfpi",
+        "op_900066c6d445bbaf4_PUDa",
+        "op_900066c6d445bbbb6_luaC"
+      ],
+      "analysis": "<p>低脂肪的食物有很多，如淀粉、谷类、水果、蔬菜、菌藻类食物中脂肪的含量几乎没有或比较低。但是烹调中往往加入油才造成低脂肪食物成为高脂肪食物。高脂肪的食物与高能量食物相仿，“油”排在首位，约含100%的脂肪;除此之外，含脂肪丰富的食物为动物性食物和坚果类。动物性食物以畜肉类的脂肪含量最丰富，且多为饱和脂肪酸。植物性食物以坚果类食物的脂肪含量最高，可达50%,但以必需脂肪酸亚油酸为主，是多不饱和脂肪酸的重要来源。故ABCE.</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bc37f_2iDpGQ1m1A41",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 91,
+      "stem": "<p>评价蛋白质的营养价值主要取决于()</p>",
+      "stemText": "评价蛋白质的营养价值主要取决于()",
+      "options": [
+        {
+          "id": "op_900066c6d445bbd43_ssEp",
+          "text": "<p>所含蛋白质的种类</p>",
+          "textPlain": "所含蛋白质的种类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445bbd9f_dGBP",
+          "text": "<p>所含氢基酸的种类</p>",
+          "textPlain": "所含氢基酸的种类",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445bbe36_2Twf",
+          "text": "<p>所含蛋白质的数量</p>",
+          "textPlain": "所含蛋白质的数量",
+          "isCorrect": false
+        },
+        {
+          "id": "op_900066c6d445bbe9d_t24F",
+          "text": "<p>所含氨基酸的数量</p>",
+          "textPlain": "所含氨基酸的数量",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445bbefb_veWG",
+          "text": "<p>其所在的食物种类</p>",
+          "textPlain": "其所在的食物种类",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445bbd9f_dGBP",
+        "op_900066c6d445bbe9d_t24F"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445bbd9f_dGBP",
+        "op_900066c6d445bbe9d_t24F"
+      ],
+      "analysis": "<p>蛋白质的营养价值主要取决于所含氨基酸的种类和数量。凡蛋白质氨基酸模式与人体蛋白质氨基酸模式接近的食物，其必需氨基酸在体内的利用率就高，反之则低。动物蛋白质中的蛋、奶、肉、鱼等以及大豆蛋白质的氨基酸模式与人体蛋白质氨基酸模式较接近，从而所含的必需氨基酸在体内的利用率就较高，因此被称为优质蛋白质。植物蛋白质中，赖氨酸、蛋酸、苏气酸和色氢酸含量相对较低，所以营养价值也相对较低。故BD。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_66c6d445bc311_VKz0ZhSs1A42",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 92,
+      "stem": "<p>食谱的综合评价内容包括()</p>",
+      "stemText": "食谱的综合评价内容包括()",
+      "options": [
+        {
+          "id": "op_900066c6d445bc046_FlZC",
+          "text": "<p>食谱的能量和营养素计算</p>",
+          "textPlain": "食谱的能量和营养素计算",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445bc0a5_9RcH",
+          "text": "<p>食物的种类和比例</p>",
+          "textPlain": "食物的种类和比例",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445bc110_PjvP",
+          "text": "<p>产能营养素的供能比例和优质蛋白质的比例</p>",
+          "textPlain": "产能营养素的供能比例和优质蛋白质的比例",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445bc16f_HW8X",
+          "text": "<p>三餐能量摄入的分配</p>",
+          "textPlain": "三餐能量摄入的分配",
+          "isCorrect": true
+        },
+        {
+          "id": "op_900066c6d445bc1c8_IXWH",
+          "text": "<p>烹饪方法是否合适</p>",
+          "textPlain": "烹饪方法是否合适",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_900066c6d445bc046_FlZC",
+        "op_900066c6d445bc0a5_9RcH",
+        "op_900066c6d445bc110_PjvP",
+        "op_900066c6d445bc16f_HW8X",
+        "op_900066c6d445bc1c8_IXWH"
+      ],
+      "correctAnswer": [
+        "op_900066c6d445bc046_FlZC",
+        "op_900066c6d445bc0a5_9RcH",
+        "op_900066c6d445bc110_PjvP",
+        "op_900066c6d445bc16f_HW8X",
+        "op_900066c6d445bc1c8_IXWH"
+      ],
+      "analysis": "<p>食谱的综合评价内容:(1)食谱的能量和营养素含量评价。(2)食物种类和比例。(3)三种产能营养素(蛋白质、脂肪、碳水化合物)的供能比例是否适宜，动物脂肪是否过量。(4)蛋白质来源分布或优质蛋白质占总蛋白质的比例是否恰当，其他主要微量营养素来源如何。(5)三餐能量摄入分配是否合理，早餐是否保证了能量和蛋白质的供应。(6)烹饪方法是否合适，营养素损失和数量损失率较少甚至最少为好。故ABCDE。</p>",
+      "questionScore": 1,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    }
+  ],
+  "scoring": {
+    "exam": {
+      "fullScore": null,
+      "passScore": null
+    },
+    "fromQuestions": {
+      "leafQuestionCount": 92,
+      "totalConfiguredScore": 92
+    }
+  },
+  "_stats": {
+    "questionCount": 92,
+    "leafQuestionCount": 92,
+    "totalConfiguredScore": 92
+  }
+}

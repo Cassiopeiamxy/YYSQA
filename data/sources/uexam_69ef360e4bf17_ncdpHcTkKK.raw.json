@@ -1,0 +1,1619 @@
+{
+  "code": 0,
+  "msg": "success",
+  "data": {
+    "question_list": [
+      {
+        "id": "qs_67d287ce42d7e_ia4EbjxU0A2",
+        "type": 0,
+        "sort": 1,
+        "content": "<p>请给一位临近退休餐厅服务员设计一日食谱，具体情况如下：男，身高175cm，体重72kg据此人职业特点及下表提供信息，他身体活动水平等级及食谱中每日能量摄入量应选择（）</p><p><img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/7khb7qmn473lw1.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\"/></p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d287ce40f44_S4al"
+          ]
+        ],
+        "analysis": "<p>服务员是轻体力劳动，退休年龄一般为 60 岁。根据题目表格对应选就可以。本题的表格是《中国居民膳食营养素参考摄入量》（2013 版）旧版的数据，而新版数据参考 2023 版居民膳食营养素参考摄入量，已更新为 1950</p>",
+        "option": [
+          {
+            "question_id": "qs_67d287ce42d7e_ia4EbjxU0A2",
+            "id": "op_900067d287ce40ef4_DiGl",
+            "content": "<p>中体力2450</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce42d7e_ia4EbjxU0A2",
+            "id": "op_900067d287ce40f44_S4al",
+            "content": "<p>轻体力2100</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce42d7e_ia4EbjxU0A2",
+            "id": "op_900067d287ce40f8f_KUUS",
+            "content": "<p>轻体力2050</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce42d7e_ia4EbjxU0A2",
+            "id": "op_900067d287ce40fd9_20hs",
+            "content": "<p>中体力2600</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "请给一位临近退休餐厅服务员设计一日食谱，具体情况如下：男，身高175cm，体重72kg据此人职业特点及下表提供信息，他身体活动水平等级及食谱中每日能量摄入量应选择（）\n<img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/7khb7qmn473lw1.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\"/>\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d287ce42d3b_TLveCZaC0A3",
+        "type": 0,
+        "sort": 2,
+        "content": "<p>请给一位临近退休餐厅服务员设计一日食谱，具体情况如下：男，身高175cm，体重72kg营养师为该服务员只做了一日食谱，如下表；并做了计算了能量和营养素的结果以便查核，在不增加热量的情况下，请回答：能量是否超标？如果让你调整食谱，你首需要调整的为（）</p><p><img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/bv9tzymn48jbif.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\"/></p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d287ce4111b_MtJd"
+          ]
+        ],
+        "analysis": "<p>第一个问题：能量2382.2kcal，大于2100kcal，超标了。_x000b_第二个问题：鸡蛋55g相当于一个鸡蛋，不需要去掉，油25g也比较适量，不要减少或增加，畜禽肉需要120~200g，而题目只有动物性食物只有猪肉40g，不够，可以增加瘦肉和禽肉鱼肉等。【膳食宝塔2022版数据：谷类200~300克（全谷物和杂豆50~150克）、薯类50~100克、蔬菜类300~500克、水果类200~350克、动物性食物120~200克（每周至少2次水产品、每天一个鸡蛋）；奶及奶制品300~500克；大豆及坚果类25~35克；盐&lt;5克、油25~30克；】</p>",
+        "option": [
+          {
+            "question_id": "qs_67d287ce42d3b_TLveCZaC0A3",
+            "id": "op_900067d287ce410c1_5p41",
+            "content": "<p>否，增加食用油</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce42d3b_TLveCZaC0A3",
+            "id": "op_900067d287ce4111b_MtJd",
+            "content": "<p>是，增加瘦肉</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce42d3b_TLveCZaC0A3",
+            "id": "op_900067d287ce41178_H21K",
+            "content": "<p>是，去掉鸡蛋</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce42d3b_TLveCZaC0A3",
+            "id": "op_900067d287ce411a2_78AM",
+            "content": "<p>是，减少食用油</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "请给一位临近退休餐厅服务员设计一日食谱，具体情况如下：男，身高175cm，体重72kg营养师为该服务员只做了一日食谱，如下表；并做了计算了能量和营养素的结果以便查核，在不增加热量的情况下，请回答：能量是否超标？如果让你调整食谱，你首需要调整的为（）\n<img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/bv9tzymn48jbif.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\"/>\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d287ce42cea_ZDjNGPUg0A4",
+        "type": 0,
+        "sort": 3,
+        "content": "<p>请给一位临近退休餐厅服务员设计一日食谱，具体情况如下：男，身高175cm，体重72kg,按照膳食指南食物多样建议摄入的主要食物品类数，这份食谱涉及食物的总类是（）种，是否满足多样性的原则</p><p><img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/9hjzmumn46zieh.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\"/></p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d287ce412f5_Xcbl"
+          ]
+        ],
+        "analysis": "<p>本题除了调味料有9种食物，种类不足12种。《中国居民膳食指南》推荐平均每天摄入 12 种以上食物每周 25 种以上，合理搭配。其中谷类、薯类、杂豆类每天 3 种以上，每周 5 种以上: 蔬菜、水果类每天 4 种以上，每周10 种以上:畜、禽、鱼、蛋类每天 3 种以上，每周 5 种以上: 奶、大豆、坚果类每天 2 种以上，每周 5 种以上: 烹调油和调味品不计算在内。故选 D。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d287ce42cea_ZDjNGPUg0A4",
+            "id": "op_900067d287ce412a3_MriM",
+            "content": "<p>9种,满足</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce42cea_ZDjNGPUg0A4",
+            "id": "op_900067d287ce412f5_Xcbl",
+            "content": "<p>9种,不满足</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce42cea_ZDjNGPUg0A4",
+            "id": "op_900067d287ce4133f_2deo",
+            "content": "<p>12种,满足</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce42cea_ZDjNGPUg0A4",
+            "id": "op_900067d287ce41399_3NLd",
+            "content": "<p>12种,不满足</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "请给一位临近退休餐厅服务员设计一日食谱，具体情况如下：男，身高175cm，体重72kg,按照膳食指南食物多样建议摄入的主要食物品类数，这份食谱涉及食物的总类是（）种，是否满足多样性的原则\n<img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/9hjzmumn46zieh.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\"/>\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d287ce42ca5_Vl7jy7c10A5",
+        "type": 0,
+        "sort": 4,
+        "content": "<p>营养师对某学校关于缺铁性贫血的营养教育干预,对此学校的学生进行干预方案的远期目标是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d287ce41484_PTVC"
+          ]
+        ],
+        "analysis": "<p>通过近期、中期和远期的效果评价总结营养教育的效果。近期效果即目标人群的知识、态度、信息、服务的变化。中期效果主要指行为和相关危险因素的变化。远期效果指人们营养健康状况和生活质量的变化。<br/>B选项是近期目标，CD是中期目标，故选A</p>",
+        "option": [
+          {
+            "question_id": "qs_67d287ce42ca5_Vl7jy7c10A5",
+            "id": "op_900067d287ce41484_PTVC",
+            "content": "<p>降低学生缺铁性贫血患病率</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce42ca5_Vl7jy7c10A5",
+            "id": "op_900067d287ce414d7_69Mn",
+            "content": "<p>提高学生和家长营养知识的知晓率</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce42ca5_Vl7jy7c10A5",
+            "id": "op_900067d287ce4154a_Ooyv",
+            "content": "<p>提高学生含铁丰富的动物性食物的摄入量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce42ca5_Vl7jy7c10A5",
+            "id": "op_900067d287ce41587_GPfX",
+            "content": "<p>提高缺铁性贫血学生的就诊率</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "营养师对某学校关于缺铁性贫血的营养教育干预,对此学校的学生进行干预方案的远期目标是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d287ce42c61_L3lxIXwa0A6",
+        "type": 0,
+        "sort": 5,
+        "content": "<p>关于儿童膳食设计,学龄儿童的能量需要量为1200-1500kcal，产能营养素适宜的供能比为（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d287ce416f1_L4zq"
+          ]
+        ],
+        "analysis": "<p>我们先明确<span style=\"font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; font-weight: 700; line-height: 24px; flex: 0 1 auto; flex-direction: row; justify-content: normal; align-items: normal; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0);\">学龄儿童（7-12 岁）</span> 产能营养素供能比的权威标准：</p><ul style=\"list-style-type: disc;;padding-left:30px;\" class=\" list-paddingleft-2\"><li><p>蛋白质：<span style=\"font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; font-weight: 700; line-height: 24px; flex: 0 1 auto; flex-direction: row; justify-content: normal; align-items: normal; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0);\">10%~15%</span></p></li><li><p>脂肪：<span style=\"font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; font-weight: 700; line-height: 24px; flex: 0 1 auto; flex-direction: row; justify-content: normal; align-items: normal; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0);\">20%~30%</span>（部分教材 / 指南表述为 20%~35%）</p></li><li><p>碳水化合物：<span style=\"font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; font-weight: 700; line-height: 24px; flex: 0 1 auto; flex-direction: row; justify-content: normal; align-items: normal; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0);\">50%~65%</span></p></li></ul><p></p>",
+        "option": [
+          {
+            "question_id": "qs_67d287ce42c61_L3lxIXwa0A6",
+            "id": "op_900067d287ce4165e_dcn6",
+            "content": "<p>脂肪30-35%蛋白质10-20%</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce42c61_L3lxIXwa0A6",
+            "id": "op_900067d287ce416a9_W2zy",
+            "content": "<p>脂肪20-35%蛋白质10-15%</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce42c61_L3lxIXwa0A6",
+            "id": "op_900067d287ce416f1_L4zq",
+            "content": "<p>脂肪 20-30%蛋白质 10-15%</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce42c61_L3lxIXwa0A6",
+            "id": "op_900067d287ce41739_pf4m",
+            "content": "<p>脂肪20-30%蛋白质10-20%</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "关于儿童膳食设计,学龄儿童的能量需要量为1200-1500kcal，产能营养素适宜的供能比为（）\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d287ce42c18_DP0r67qV0A7",
+        "type": 0,
+        "sort": 6,
+        "content": "<p>关于膳食调查,个人的人日数的计算在24小时膳食调查数据分析中非常重要，人日数代表调查对象一日三餐为标准折合后的用餐天数，李某某为我们的24小时调查对象其长期每天食用三餐，且早中晚的餐次比20%，40%，40%，该调查对象完成了早餐，中餐的回顾，有急事外出未吃晚餐，请问他当日的人日数（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d287ce418e5_Xpzm"
+          ]
+        ],
+        "analysis": "<p>《公共营养师(三级技能)》P6：个人人日数=早餐餐次总数×早餐餐次比+中餐餐次总数x中餐餐次比+晚餐餐次总数×晚餐餐次比=1×20%+1×40%+1×0（晚餐没吃）=0.6</p>",
+        "option": [
+          {
+            "question_id": "qs_67d287ce42c18_DP0r67qV0A7",
+            "id": "op_900067d287ce41806_vdKp",
+            "content": "<p>0.8</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce42c18_DP0r67qV0A7",
+            "id": "op_900067d287ce41853_N5V2",
+            "content": "<p>1.0</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce42c18_DP0r67qV0A7",
+            "id": "op_900067d287ce4189c_OzQH",
+            "content": "<p>1.2</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce42c18_DP0r67qV0A7",
+            "id": "op_900067d287ce418e5_Xpzm",
+            "content": "<p>0.6</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "关于膳食调查,个人的人日数的计算在24小时膳食调查数据分析中非常重要，人日数代表调查对象一日三餐为标准折合后的用餐天数，李某某为我们的24小时调查对象其长期每天食用三餐，且早中晚的餐次比20%，40%，40%，该调查对象完成了早餐，中餐的回顾，有急事外出未吃晚餐，请问他当日的人日数（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d287ce40cfc_psZmyyXQ1A2",
+        "type": 1,
+        "sort": 7,
+        "content": "<p>请给一位临近退休餐厅服务员设计一日食谱，具体情况如下：男，身高175cm，体重72kg，编制食谱前，除了上述信息，还需提供哪些信息（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d287ce3e548_6NdW"
+          ],
+          [
+            "op_900067d287ce3e5a4_yyML"
+          ],
+          [
+            "op_900067d287ce3e5ff_iqBZ"
+          ],
+          [
+            "op_900067d287ce3e657_mtZR"
+          ]
+        ],
+        "analysis": "<p>在编制食谱前，我们需要充分了解对方的一些信息：1）基本信息：包括年龄、性别、身高、体重，日常活动强度、是否经常运动以及家庭经济情况等；2）健康状况：询问顾客是否有特殊疾病、过敏史或者身体不适症状，如高血压、糖尿病、乳糖不耐受等，以避免在食谱中使用对顾客不适的食物或营养素；3）另外还需要了解对方的宗教信仰，比如是否是回民等，以免造成不必要的麻烦。故选 ABCD.</p>",
+        "option": [
+          {
+            "question_id": "qs_67d287ce40cfc_psZmyyXQ1A2",
+            "id": "op_900067d287ce3e548_6NdW",
+            "content": "<p>家庭经济情况</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40cfc_psZmyyXQ1A2",
+            "id": "op_900067d287ce3e5a4_yyML",
+            "content": "<p>民族或信仰</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40cfc_psZmyyXQ1A2",
+            "id": "op_900067d287ce3e5ff_iqBZ",
+            "content": "<p>健康状况</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40cfc_psZmyyXQ1A2",
+            "id": "op_900067d287ce3e657_mtZR",
+            "content": "<p>身体活动水平</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "请给一位临近退休餐厅服务员设计一日食谱，具体情况如下：男，身高175cm，体重72kg，编制食谱前，除了上述信息，还需提供哪些信息（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d287ce40cb6_3KSWdfh21A3",
+        "type": 1,
+        "sort": 8,
+        "content": "<p>请给一位临近退休餐厅服务员设计一日食谱，具体情况如下：男，身高175cm，体重72kg，优化此食谱下列说法正确的是（）</p><p><img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/v4uhrgmn48lvru.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\"/></p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d287ce3e7bb_0LKk"
+          ],
+          [
+            "op_900067d287ce3e80c_S6wh"
+          ],
+          [
+            "op_900067d287ce3e856_Xnlw"
+          ],
+          [
+            "op_900067d287ce3e89e_FeNw"
+          ]
+        ],
+        "analysis": "<p>本题碳水化合物缺少全谷物和薯类、二米饭是荞麦米和小米或稷子米混煮而成，增加了杂粮是合适的，水果200-350g符合膳食宝塔数据，而畜禽肉偏少缺少优质蛋白，需要增加，所以选择ABCD。【膳食宝塔2022版数据：谷类200~300克（全谷物和杂豆50~150克）、薯类50~100克、蔬菜类300~500克、水果类200~350克、动物性食物120~200克（每周至少2次水产品、每天一个鸡蛋）；奶及奶制品300~500克；大豆及坚果类25~35克；盐&lt;5克、油25~30克；】；</p>",
+        "option": [
+          {
+            "question_id": "qs_67d287ce40cb6_3KSWdfh21A3",
+            "id": "op_900067d287ce3e7bb_0LKk",
+            "content": "<p>增加全谷和薯类</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40cb6_3KSWdfh21A3",
+            "id": "op_900067d287ce3e80c_S6wh",
+            "content": "<p>主食采用二米饭</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40cb6_3KSWdfh21A3",
+            "id": "op_900067d287ce3e856_Xnlw",
+            "content": "<p>水果每天200-350克</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40cb6_3KSWdfh21A3",
+            "id": "op_900067d287ce3e89e_FeNw",
+            "content": "<p>适量增加优质蛋白质摄入</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "请给一位临近退休餐厅服务员设计一日食谱，具体情况如下：男，身高175cm，体重72kg，优化此食谱下列说法正确的是（）\n<img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/v4uhrgmn48lvru.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\"/>\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d287ce40c70_To0a9fin1A4",
+        "type": 1,
+        "sort": 9,
+        "content": "<p>营养师针对某公司职工肥胖问题进行营养干预，营养师对小吴进行减重管理，其能量摄入每天减少300-500kcal，其中一半需要通过运动消耗掉，下列哪些观点是正确的（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d287ce3e9a9_ZoEq"
+          ],
+          [
+            "op_900067d287ce3ea53_6CGs"
+          ],
+          [
+            "op_900067d287ce3eaab_UfVd"
+          ]
+        ],
+        "analysis": "<p>运动可以帮助保持瘦体重、减少身体脂肪，建议超重或肥胖的人每天累计达到60〜90分钟中等强度有氧运动，每周5~7天，累计运动能量消耗2000kcal以上；抗阻肌肉力量锻炼隔天进行，每次10~20分钟。ACD正确，B选项错的很明显，运动对减肥和身体有积极的作用。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d287ce40c70_To0a9fin1A4",
+            "id": "op_900067d287ce3e9a9_ZoEq",
+            "content": "<p>抗阻力肌肉力量锻炼每周2-3次，每次10-20分钟</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40c70_To0a9fin1A4",
+            "id": "op_900067d287ce3e9f8_07BN",
+            "content": "<p>减重主要靠少吃，不运动对身体没有不好影响</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40c70_To0a9fin1A4",
+            "id": "op_900067d287ce3ea53_6CGs",
+            "content": "<p>每天快走6000步，也可以骑自行车，休闲游泳，做家务等替换</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40c70_To0a9fin1A4",
+            "id": "op_900067d287ce3eaab_UfVd",
+            "content": "<p>每天累计达到60-90分钟的中等强度有氧运动</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "营养师针对某公司职工肥胖问题进行营养干预，营养师对小吴进行减重管理，其能量摄入每天减少300-500kcal，其中一半需要通过运动消耗掉，下列哪些观点是正确的（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d287ce40c2a_fl93SiyX1A5",
+        "type": 1,
+        "sort": 10,
+        "content": "<p>营养师针对某公司职工肥胖问题进行营养干预，&gt;以小吴为例，营养师对其进行减重管理，其能量摄入每天减少300-500kcal，其中饮食调整的措施，下列哪项做法是不正确的（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d287ce3ebe5_o82K"
+          ],
+          [
+            "op_900067d287ce3ec2e_vJUY"
+          ],
+          [
+            "op_900067d287ce3ec7b_T85u"
+          ]
+        ],
+        "analysis": "<p>在减重过程中，保证蔬菜水果和牛奶的充足摄入，既能提供身体所需的多种营养，、又有助于增加饱腹感，减少其他高热量食物的摄入，对减重管理是有益的。A正确<br/>B选项，严格控制太绝对了，C选项，表述有问题，能量摄入减少量就是膳食能量的减少量，可能回忆不准确，D选项不吃谷物的低碳饮食也是不合理，应该适当减少就可以。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d287ce40c2a_fl93SiyX1A5",
+            "id": "op_900067d287ce3eb9a_OXTp",
+            "content": "<p>保证蔬菜水果和牛奶的摄入充足</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40c2a_fl93SiyX1A5",
+            "id": "op_900067d287ce3ebe5_o82K",
+            "content": "<p>控制总能量，同时严格限制油、脂肪和碳水化合物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40c2a_fl93SiyX1A5",
+            "id": "op_900067d287ce3ec2e_vJUY",
+            "content": "<p>能量摄入每天减少量的一半来自膳食能量的减少</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40c2a_fl93SiyX1A5",
+            "id": "op_900067d287ce3ec7b_T85u",
+            "content": "<p>不吃谷物的低碳水化合物饮食</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "营养师针对某公司职工肥胖问题进行营养干预，&gt;以小吴为例，营养师对其进行减重管理，其能量摄入每天减少300-500kcal，其中饮食调整的措施，下列哪项做法是不正确的（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d287ce40be5_PbQt5Hig1A6",
+        "type": 1,
+        "sort": 11,
+        "content": "<p>营养师针对某公司职工肥胖问题进行营养干预，对已经肥胖的职工开展维持体重和能量的平衡教育时，除了要知道年龄，身高，体重，腰围之外，还需要获得哪些指标的水平（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d287ce3ed71_X0ck"
+          ],
+          [
+            "op_900067d287ce3edc3_L0LT"
+          ],
+          [
+            "op_900067d287ce3ee15_I5O7"
+          ],
+          [
+            "op_900067d287ce3ee78_fmrx"
+          ]
+        ],
+        "analysis": "<p>肥胖往往与高血压、高血糖、高血脂、高尿酸等多种代谢紊乱相关联，肥胖还会引起脂肪肝，可以检查肝脏B超，周全一点生化功能也考虑检查，选ABCD（血肌酐值主要是用于判定肾功能状况，虽然肥胖可能在一定程度上会对肾脏功能产生影响，但相对而言，在开展针对肥胖职工维持体重和能量平衡的教育活动时，血肌酐值并非是首要获取的、与体重管理和能量平衡直接相关的关键指标。所以A也可以不选）</p>",
+        "option": [
+          {
+            "question_id": "qs_67d287ce40be5_PbQt5Hig1A6",
+            "id": "op_900067d287ce3ed71_X0ck",
+            "content": "<p>血肌酐值</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40be5_PbQt5Hig1A6",
+            "id": "op_900067d287ce3edc3_L0LT",
+            "content": "<p>血糖值</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40be5_PbQt5Hig1A6",
+            "id": "op_900067d287ce3ee15_I5O7",
+            "content": "<p>血压值</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40be5_PbQt5Hig1A6",
+            "id": "op_900067d287ce3ee78_fmrx",
+            "content": "<p>血脂值</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "营养师针对某公司职工肥胖问题进行营养干预，对已经肥胖的职工开展维持体重和能量的平衡教育时，除了要知道年龄，身高，体重，腰围之外，还需要获得哪些指标的水平（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d287ce40ba0_SJqEDk0M1A7",
+        "type": 1,
+        "sort": 12,
+        "content": "<p>营养师针对某公司职工肥胖问题进行营养干预，现在营养师对公司肥胖的员工进行健康干预，下列哪些做法是科学的（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d287ce3efac_Mk9N"
+          ],
+          [
+            "op_900067d287ce3f016_z4ey"
+          ],
+          [
+            "op_900067d287ce3f0be_unRP"
+          ]
+        ],
+        "analysis": "<p>辟谷、轻断食不是科学的做法。ABD是合理的，A属于是营养教育合理的，B膳食和运动干预就是肥胖的主要干预方法，非常合理。《中国居民膳食指南2022》推荐，减重速度每月2-4Kg为宜。<br/>【超重肥胖防治知识汇总】<br/>·《中国居民膳食指南(2022)》①饮食原则：控制总能量基础上的平衡膳食，每天能量减少300~500kcal/d；不能低于1200kcal,保持蛋白质、脂肪和碳水化合物的比例平衡。严格控制油和脂肪的摄入，适量控制精白米面和肉类，保证蔬菜水果、奶类的摄入充足。②每天累计达到60~90分钟中等强度有氧运动，每周5~7天；抗阻运动隔天进行，每次10~20分钟。③减肥速度以每月2~4kg为宜。<br/>宣传饮食防治要点：控制总能量、脂肪摄入量、甜食、甜饮料、烟酒，养成良好的饮食习惯，生活规律、精神情绪稳定、加强体育锻炼等。<br/>培养健康的饮食行为和运动习惯是控制体重的必要措施。（1）控制总能量和脂肪的摄入；（2）适当的供能营养素分配比例；①供能营养素的能量分配比例。②保证维生素和矿物元素的供给；③增加膳食纤维；④戒烟戒酒；⑤改善不良饮食习惯和行为；⑥烹调方法的选择：应选拌、炖、煮、焖方法，忌煎、炸、烧、烤、熏等方法。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d287ce40ba0_SJqEDk0M1A7",
+            "id": "op_900067d287ce3efac_Mk9N",
+            "content": "<p>教育和培养员工健康生活方式和运动习惯</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40ba0_SJqEDk0M1A7",
+            "id": "op_900067d287ce3f016_z4ey",
+            "content": "<p>进行膳食+运动的综合干预措施</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40ba0_SJqEDk0M1A7",
+            "id": "op_900067d287ce3f06e_Ig9t",
+            "content": "<p>组织辟谷、轻断食</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40ba0_SJqEDk0M1A7",
+            "id": "op_900067d287ce3f0be_unRP",
+            "content": "<p>减重速度以每月2-4公斤为宜</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "营养师针对某公司职工肥胖问题进行营养干预，现在营养师对公司肥胖的员工进行健康干预，下列哪些做法是科学的（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d287ce40b5b_ATfOWnsH1A8",
+        "type": 1,
+        "sort": 13,
+        "content": "<p>营养师针对某公司职工肥胖问题进行营养干预，程序员小吴，男30岁，身高172cm，体重为85公斤，腰围97cm，下列哪项说法是正确的（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d287ce3f1f1_hJTl"
+          ],
+          [
+            "op_900067d287ce3f295_r6o7"
+          ],
+          [
+            "op_900067d287ce3f2e3_OWY2"
+          ]
+        ],
+        "analysis": "<p>“腹型肥胖”（中心性肥胖）判定：腰围：男性＞85cm，女性＞80cm。或者腰臀比：男性＞0.9，女性＞0.8；<br/>BMI＝体重（kg）/身高（m）²=85/1.72²=28.7，属于肥胖，排除B。<br/>【《营养与食品卫生学》中心性肥胖判定：腰围：男性＞90cm，女性＞85cm】</p>",
+        "option": [
+          {
+            "question_id": "qs_67d287ce40b5b_ATfOWnsH1A8",
+            "id": "op_900067d287ce3f1f1_hJTl",
+            "content": "<p>属于中心性肥胖</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40b5b_ATfOWnsH1A8",
+            "id": "op_900067d287ce3f248_8g9N",
+            "content": "<p>BMI达超重标准</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40b5b_ATfOWnsH1A8",
+            "id": "op_900067d287ce3f295_r6o7",
+            "content": "<p>具有潜在的心脑血管风险</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40b5b_ATfOWnsH1A8",
+            "id": "op_900067d287ce3f2e3_OWY2",
+            "content": "<p>BMI达肥胖标准</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "营养师针对某公司职工肥胖问题进行营养干预，程序员小吴，男30岁，身高172cm，体重为85公斤，腰围97cm，下列哪项说法是正确的（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d287ce40b16_cbrrwPgM1A9",
+        "type": 1,
+        "sort": 14,
+        "content": "<p>营养师对某学校关于缺铁性贫血的营养教育干预，干预方案的目标有哪些（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d287ce3f3e3_92eX"
+          ],
+          [
+            "op_900067d287ce3f434_MpgB"
+          ],
+          [
+            "op_900067d287ce3f486_N7nm"
+          ],
+          [
+            "op_900067d287ce3f4de_K6IW"
+          ]
+        ],
+        "analysis": "<p>四个选项都与改善缺铁性贫血目标相关</p>",
+        "option": [
+          {
+            "question_id": "qs_67d287ce40b16_cbrrwPgM1A9",
+            "id": "op_900067d287ce3f3e3_92eX",
+            "content": "<p>提高学校师生及学生家长营养知识的知晓率</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40b16_cbrrwPgM1A9",
+            "id": "op_900067d287ce3f434_MpgB",
+            "content": "<p>提高学生含铁丰富的动物性食物的摄入量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40b16_cbrrwPgM1A9",
+            "id": "op_900067d287ce3f486_N7nm",
+            "content": "<p>提高缺铁性贫血学生的就诊率</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40b16_cbrrwPgM1A9",
+            "id": "op_900067d287ce3f4de_K6IW",
+            "content": "<p>建立学生缺铁性贫血的检测系统</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "营养师对某学校关于缺铁性贫血的营养教育干预，干预方案的目标有哪些（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d287ce40ad2_DRvf1Lln1A10",
+        "type": 1,
+        "sort": 15,
+        "content": "<p>营养师对某学校关于缺铁性贫血的营养教育干预，对已发现缺铁性贫血的学生，可采取的最有效的干预措施包括（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d287ce3f5ce_xGNf"
+          ],
+          [
+            "op_900067d287ce3f621_0s0R"
+          ],
+          [
+            "op_900067d287ce3f68b_9MOg"
+          ],
+          [
+            "op_900067d287ce3f6d9_O9Ii"
+          ]
+        ],
+        "analysis": "<p>预防铁缺乏：<br/>（1）健康教育（2）铁强化食品（3）铁补充（4）提高食物铁的利用率（维生素A、维生素B2、叶酸、维生素B12等以增加铁的生物利用率）。（5）合理搭配食物（摄入富含铁的食物，主要有动物血、肝脏、鸡胗、牛肾、大豆、黑木耳、芝麻酱、瘦肉、红糖、蛋黄、猪肾、羊肾、干果等。同时注意避免同时摄人能干扰铁吸收的食物（如菠菜）。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d287ce40ad2_DRvf1Lln1A10",
+            "id": "op_900067d287ce3f5ce_xGNf",
+            "content": "<p>补充铁剂和维生素C</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40ad2_DRvf1Lln1A10",
+            "id": "op_900067d287ce3f621_0s0R",
+            "content": "<p>营养教育</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40ad2_DRvf1Lln1A10",
+            "id": "op_900067d287ce3f68b_9MOg",
+            "content": "<p>富含铁的膳食：动物肝脏、血豆腐</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40ad2_DRvf1Lln1A10",
+            "id": "op_900067d287ce3f6d9_O9Ii",
+            "content": "<p>均衡膳食</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "营养师对某学校关于缺铁性贫血的营养教育干预，对已发现缺铁性贫血的学生，可采取的最有效的干预措施包括（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d287ce40a8e_OeQ2Ve2g1A11",
+        "type": 1,
+        "sort": 16,
+        "content": "<p>营养师对某学校关于缺铁性贫血的营养教育干预，学校针对全体学生可以开展的干预措施有哪些（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d287ce3f7bc_WBNj"
+          ],
+          [
+            "op_900067d287ce3f80a_tUWR"
+          ],
+          [
+            "op_900067d287ce3f85f_LFDL"
+          ]
+        ],
+        "analysis": "<p>D选项与缺铁性贫血无关</p>",
+        "option": [
+          {
+            "question_id": "qs_67d287ce40a8e_OeQ2Ve2g1A11",
+            "id": "op_900067d287ce3f7bc_WBNj",
+            "content": "<p>把血红蛋白测定纳入到学生的常规体检中</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40a8e_OeQ2Ve2g1A11",
+            "id": "op_900067d287ce3f80a_tUWR",
+            "content": "<p>安排营养师对学生食堂或膳食配餐进行指导</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40a8e_OeQ2Ve2g1A11",
+            "id": "op_900067d287ce3f85f_LFDL",
+            "content": "<p>向家长多宣传购买烹饪贴铁含量高的食物或科学使用铁强化食品</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40a8e_OeQ2Ve2g1A11",
+            "id": "op_900067d287ce3f8b0_fvKe",
+            "content": "<p>开展合理膳食、节约粮食教育</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "营养师对某学校关于缺铁性贫血的营养教育干预，学校针对全体学生可以开展的干预措施有哪些（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d287ce40a48_EqWA39uA1A12",
+        "type": 1,
+        "sort": 17,
+        "content": "<p>营养师对某学校关于缺铁性贫血的营养教育干预，你作为营养师需要给这个学校学生进行一次讲座，下列哪些可以作为本次讲座的重点（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d287ce3f98a_nsNg"
+          ],
+          [
+            "op_900067d287ce3f9d9_hmSZ"
+          ],
+          [
+            "op_900067d287ce3fa24_Kwbp"
+          ]
+        ],
+        "analysis": "<p>A规律进餐有助于维持身体正常的消化吸收节律，使身体能更好地从食物中获取各种营养物质，包括铁元素。B告知这些危害可以使学生从内心深处认识到铁缺乏问题的严重性，从而提高他们重视程度，更积极主动地配合改善铁缺乏的相关措施。C讲解如何做到合理膳食，例如介绍哪些食物含铁丰富怎样搭配食物能提高铁的吸收率非常有好处，选ABC，D选项针对铁缺乏学生的讲座中，这并非是最关键、最核心的内容</p>",
+        "option": [
+          {
+            "question_id": "qs_67d287ce40a48_EqWA39uA1A12",
+            "id": "op_900067d287ce3f98a_nsNg",
+            "content": "<p>规律进餐，不挑食偏食</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40a48_EqWA39uA1A12",
+            "id": "op_900067d287ce3f9d9_hmSZ",
+            "content": "<p>铁缺乏对健康的危害</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40a48_EqWA39uA1A12",
+            "id": "op_900067d287ce3fa24_Kwbp",
+            "content": "<p>合理膳食的重要性，如何做到合理膳食</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40a48_EqWA39uA1A12",
+            "id": "op_900067d287ce3fa6f_Mf1P",
+            "content": "<p>合理选择零食，足量饮水</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "营养师对某学校关于缺铁性贫血的营养教育干预，你作为营养师需要给这个学校学生进行一次讲座，下列哪些可以作为本次讲座的重点（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d287ce40a03_FON7jynX1A13",
+        "type": 1,
+        "sort": 18,
+        "content": "<p>关于儿童膳食设计，选择合适的食物是制定学龄儿童食谱的关键，以下食物优先(选二种)出现食谱中的是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d287ce3fbf1_AP3l"
+          ],
+          [
+            "op_900067d287ce3fc3c_VSoc"
+          ]
+        ],
+        "analysis": "<p>A火腿肠通常含有较多的添加剂（如防腐剂、增色剂等），并且其盐分含量往往较高。B干炸这种烹饪方式会使小黄鱼吸收大量油脂，导致食物的脂肪含量大幅增加，热量变高。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d287ce40a03_FON7jynX1A13",
+            "id": "op_900067d287ce3fb47_ZnxN",
+            "content": "<p>火腿肠</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40a03_FON7jynX1A13",
+            "id": "op_900067d287ce3fb94_TVtF",
+            "content": "<p>干炸小黄鱼</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40a03_FON7jynX1A13",
+            "id": "op_900067d287ce3fbf1_AP3l",
+            "content": "<p>京酱肉丝</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40a03_FON7jynX1A13",
+            "id": "op_900067d287ce3fc3c_VSoc",
+            "content": "<p>白灼芥蓝</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "关于儿童膳食设计，选择合适的食物是制定学龄儿童食谱的关键，以下食物优先(选二种)出现食谱中的是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d287ce409be_42X2WjHK1A14",
+        "type": 1,
+        "sort": 19,
+        "content": "<p>关于儿童膳食设计，以下关于学龄儿童膳食营养目标设计，描述正确的是（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d287ce3fe78_tDiF"
+          ],
+          [
+            "op_900067d287ce3fec5_3e7s"
+          ]
+        ],
+        "analysis": "<p>以下以学龄前儿童为例，一般来说，健康个体根据对应年龄和劳动强度等，直接选用《中国居民膳食营养素参考摄入量》中的RNI或AI来确定营养目标。理论上，EAR不应用于个体配餐，RNI和Al为个体配餐营养目标，日常摄入量达到或超过此水平则摄入不足的概率很低。UL用于配餐计划实施控制指标，日常摄入量应低于此水平，以避免摄入过量可能造成的危害。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d287ce409be_42X2WjHK1A14",
+            "id": "op_900067d287ce3fdd5_M7kL",
+            "content": "<p>健康个体可根据年龄和身体活动状况直接选用中国居民膳食营养素参考摄入量的EAR来确定营养目标</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce409be_42X2WjHK1A14",
+            "id": "op_900067d287ce3fe28_gRCx",
+            "content": "<p>健康个体可根据年龄和身体活动状况直接选用中国居民膳食营养素参考摄入量的UL来确定营养目标</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce409be_42X2WjHK1A14",
+            "id": "op_900067d287ce3fe78_tDiF",
+            "content": "<p>健康个体可根据年龄和身体活动状况直接选用中国居民膳食营养素参考摄入量的RNI来确定营养目标</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce409be_42X2WjHK1A14",
+            "id": "op_900067d287ce3fec5_3e7s",
+            "content": "<p>健康个体可根据年龄和身体活动状况直接选用中国居民膳食营养素参考摄入量的AI来确定营养目标</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "关于儿童膳食设计，以下关于学龄儿童膳食营养目标设计，描述正确的是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d287ce4099b_tmd74KnF1A15",
+        "type": 1,
+        "sort": 20,
+        "content": "<p>关于儿童膳食设计，学龄前儿童食谱设计的原则（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d287ce3ffd9_ehou"
+          ],
+          [
+            "op_900067d287ce40028_Fa3J"
+          ],
+          [
+            "op_900067d287ce40076_x1n3"
+          ],
+          [
+            "op_900067d287ce400c2_bI1s"
+          ]
+        ],
+        "analysis": "<p>儿童食谱编制原则和方法（1）满足儿童膳食营养需要膳食应满足儿童需要的能量、蛋白质、脂肪以及各种矿物质和维生素。够达到各自的RNI或AI，而又不超过它们的UL。（2）各营养素之间的比例要适宜。(3)食物的搭配要合理（4）三餐分配要合理。(5)注意制作和烹调方法_x000b_幼儿园一周食谱应做到不重复。每周的食谱应在上一周周末公布，以使家长了解，这对日托制幼儿极为重要。家长可根据幼儿园内的食谱做到幼儿园膳食和家庭膳食互补，使幼儿获得最好的营养。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d287ce4099b_tmd74KnF1A15",
+            "id": "op_900067d287ce3ffd9_ehou",
+            "content": "<p>按周编制食谱</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce4099b_tmd74KnF1A15",
+            "id": "op_900067d287ce40028_Fa3J",
+            "content": "<p>根据儿童年龄和膳食营养素的参考摄入量，确定儿童能量和营养目标，制定膳食计划</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce4099b_tmd74KnF1A15",
+            "id": "op_900067d287ce40076_x1n3",
+            "content": "<p>合理搭配各种食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce4099b_tmd74KnF1A15",
+            "id": "op_900067d287ce400c2_bI1s",
+            "content": "<p>膳食制度为三餐两点制</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "关于儿童膳食设计，学龄前儿童食谱设计的原则（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d287ce40958_qS5fRTRd1A16",
+        "type": 1,
+        "sort": 21,
+        "content": "<p>关于膳食调查，在膳食调查中，正确的估计食物重量是计算各种食物摄入量的基础，食物重量估计错误直接导致营养素摄入的计算错误，进而使对个体或者群体的膳食评价得出错误的结论，现在的调查中，为了准确估计食物的重量，可能需要考虑一下哪些因素（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d287ce401a2_cJEa"
+          ],
+          [
+            "op_900067d287ce401fe_mVvA"
+          ],
+          [
+            "op_900067d287ce40296_RMcj"
+          ]
+        ],
+        "analysis": "<p>C就餐时间是不会影响食物的估计，其他选项均会有影响<br/>回顾法调查存在的误差只要包括：（1）膳食摄入量的漏报或低估；（2）对食物大小或摄入量进行错误估计；（3）调查对象的主观因素。另外，24h回顾法多用于家庭中个体的食物消耗状况调查，对调查者的要求比较高，需要掌握一定的调查技巧，并加上诚恳的态度，才能获得准确的食物消费信息。</p>",
+        "option": [
+          {
+            "question_id": "qs_67d287ce40958_qS5fRTRd1A16",
+            "id": "op_900067d287ce401a2_cJEa",
+            "content": "<p>餐具大小</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40958_qS5fRTRd1A16",
+            "id": "op_900067d287ce401fe_mVvA",
+            "content": "<p>食物的密度和体积</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40958_qS5fRTRd1A16",
+            "id": "op_900067d287ce4024b_nwlg",
+            "content": "<p>就餐时间</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40958_qS5fRTRd1A16",
+            "id": "op_900067d287ce40296_RMcj",
+            "content": "<p>烹调时食物的常规用量</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "关于膳食调查，在膳食调查中，正确的估计食物重量是计算各种食物摄入量的基础，食物重量估计错误直接导致营养素摄入的计算错误，进而使对个体或者群体的膳食评价得出错误的结论，现在的调查中，为了准确估计食物的重量，可能需要考虑一下哪些因素（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d287ce40913_nQbgw3X31A17",
+        "type": 1,
+        "sort": 22,
+        "content": "<p>关于膳食调查，在实际调查时，有的食物只能得到熟重，需要通过食物的生熟重量比值换算成生重，在做出进一步分析，下列哪些食物换算是正确的（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d287ce4039a_usrL"
+          ],
+          [
+            "op_900067d287ce40435_xWoZ"
+          ]
+        ],
+        "analysis": "<p>面粉50g=70～80g馒头、大米50g=100~120g米饭；<br/>黄豆20g=北豆腐60g=南豆腐110g=内酯豆腐120g=豆干45g=豆浆360～380ml；<br/>200m液态奶=20〜25g奶酪=20〜30g奶粉_x000b_鲜牛奶100g=酸奶100g=奶粉12.5g=干奶酪10g（按蛋白质互换）<br/>【黄豆：北豆腐：南豆腐/内酯豆腐：豆浆=1：3：6：18】<br/>【鲜奶/酸奶：奶粉=8：1；鲜奶/酸奶：奶酪=8：1；鲜奶/酸奶：干奶酪=10：1；】</p>",
+        "option": [
+          {
+            "question_id": "qs_67d287ce40913_nQbgw3X31A17",
+            "id": "op_900067d287ce4039a_usrL",
+            "content": "<p>110g米饭=50g大米</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40913_nQbgw3X31A17",
+            "id": "op_900067d287ce403eb_9dvx",
+            "content": "<p>110g北豆腐=20g黄豆</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40913_nQbgw3X31A17",
+            "id": "op_900067d287ce40435_xWoZ",
+            "content": "<p>50g奶粉=400ml牛奶</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40913_nQbgw3X31A17",
+            "id": "op_900067d287ce40482_lAvC",
+            "content": "<p>200g酸奶=250g牛奶</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "关于膳食调查，在实际调查时，有的食物只能得到熟重，需要通过食物的生熟重量比值换算成生重，在做出进一步分析，下列哪些食物换算是正确的（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d287ce408ce_Fz7A2frr1A18",
+        "type": 1,
+        "sort": 23,
+        "content": "<p>关于膳食调查，24小时回顾法主要包括以下哪几方面的内容（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d287ce4055b_zbNA"
+          ],
+          [
+            "op_900067d287ce405a9_VlRf"
+          ],
+          [
+            "op_900067d287ce405d6_fImg"
+          ],
+          [
+            "op_900067d287ce40620_ZpOq"
+          ]
+        ],
+        "analysis": "<p>24h 膳食回顾调查表主要包括以下7个方面内容: 食物名称、原料名称、原料编码、原料重量、进餐时间、进餐地点和加工地点<br/>【口诀：两个名称、编码重量、时间地点】</p>",
+        "option": [
+          {
+            "question_id": "qs_67d287ce408ce_Fz7A2frr1A18",
+            "id": "op_900067d287ce4055b_zbNA",
+            "content": "<p>原料重量</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce408ce_Fz7A2frr1A18",
+            "id": "op_900067d287ce405a9_VlRf",
+            "content": "<p>食物名称</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce408ce_Fz7A2frr1A18",
+            "id": "op_900067d287ce405d6_fImg",
+            "content": "<p>进餐时间和地点</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce408ce_Fz7A2frr1A18",
+            "id": "op_900067d287ce40620_ZpOq",
+            "content": "<p>原料名称和编码</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "关于膳食调查，24小时回顾法主要包括以下哪几方面的内容（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_67d287ce40885_Ojn7XYOa1A19",
+        "type": 1,
+        "sort": 24,
+        "content": "<p>关于膳食调查，开展膳食调查最常见的方法（）</p>",
+        "question_score": 1,
+        "correct_answer": [
+          [
+            "op_900067d287ce406ee_5mp8"
+          ],
+          [
+            "op_900067d287ce4073a_NDiR"
+          ],
+          [
+            "op_900067d287ce4078d_pVlH"
+          ],
+          [
+            "op_900067d287ce407d8_FjTN"
+          ]
+        ],
+        "analysis": "<p>膳食调查通常采用的方法有称重法、记账法、化学分析法、询问法和食物频率法等。询问法包括24小时回顾法和膳食史法。<br/>【口诀：乘机寻化石，称、记、化、询、食】</p>",
+        "option": [
+          {
+            "question_id": "qs_67d287ce40885_Ojn7XYOa1A19",
+            "id": "op_900067d287ce406ee_5mp8",
+            "content": "<p>24小时回顾法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40885_Ojn7XYOa1A19",
+            "id": "op_900067d287ce4073a_NDiR",
+            "content": "<p>食物频率法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40885_Ojn7XYOa1A19",
+            "id": "op_900067d287ce4078d_pVlH",
+            "content": "<p>记账法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_67d287ce40885_Ojn7XYOa1A19",
+            "id": "op_900067d287ce407d8_FjTN",
+            "content": "<p>称重法</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "关于膳食调查，开展膳食调查最常见的方法（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      }
+    ]
+  }
+}

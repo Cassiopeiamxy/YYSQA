@@ -1,0 +1,1607 @@
+{
+  "code": 0,
+  "msg": "success",
+  "data": {
+    "question_list": [
+      {
+        "id": "qs_685c09d83662d_buCzRin10A7",
+        "type": 0,
+        "sort": 1,
+        "content": "<p>某小组将开展膳食调查，采用食物频率法。其结果如下图。请问平均每日牛羊肉的摄入量为（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_9000685c09d83611c_Aja4"
+          ]
+        ],
+        "analysis": "<p>查表牛羊肉每周吃3次，选C</p>",
+        "option": [
+          {
+            "question_id": "qs_685c09d83662d_buCzRin10A7",
+            "id": "op_9000685c09d836052_VtvV",
+            "content": "<p>不摄入</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d83662d_buCzRin10A7",
+            "id": "op_9000685c09d8360ba_CUW1",
+            "content": "<p>每天2次</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d83662d_buCzRin10A7",
+            "id": "op_9000685c09d83611c_Aja4",
+            "content": "<p>每周3次</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d83662d_buCzRin10A7",
+            "id": "op_9000685c09d83616c_eDb1",
+            "content": "<p>每月2次</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[]",
+        "describ": "某小组将开展膳食调查，采用食物频率法。其结果如下图。请问平均每日牛羊肉的摄入量为（）\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_685c09d83676a_P4iHEwLg0A3",
+        "type": 0,
+        "sort": 2,
+        "content": "<p>全托幼儿园有200名3～5岁学龄前儿童，超重肥胖20人，消瘦15人，贫血18人，生长迟缓6人，营养师设计的一周食谱计算得出平均每日蛋白质、脂肪分别摄入40克、40克，碳水化合物170克。&lt;br&gt;该校学龄前儿童一天的总能量摄入是（）Kcal。【重复考题】【25.03/24.06】                                                                [技能模块1]</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_9000685c09d835893_yrQK"
+          ]
+        ],
+        "analysis": "<p>《公共营养师(三级技能)》P43能量摄入量计算。根据题干平均每日蛋白质、脂肪分别摄入40克、40克，碳水化合物170克，总能量=40×4+40×9+170×4=1200kcal【 点评】如果题目没有给出数据，就要根据根据《中国居民膳食营养素参考摄入量(2023)》来选择，学龄前儿童的能量摄入量：3岁～男1250女1150；4岁～男1300女1250；5岁～男1400女1300，范围是1150～1400kcal。</p>",
+        "option": [
+          {
+            "question_id": "qs_685c09d83676a_P4iHEwLg0A3",
+            "id": "op_9000685c09d83584a_unLx",
+            "content": "<p>1000Kcal</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d83676a_P4iHEwLg0A3",
+            "id": "op_9000685c09d835893_yrQK",
+            "content": "<p>1200 Kcal</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d83676a_P4iHEwLg0A3",
+            "id": "op_9000685c09d8358da_dIje",
+            "content": "<p>1600 Kcal</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d83676a_P4iHEwLg0A3",
+            "id": "op_9000685c09d835920_ZnIL",
+            "content": "<p>1400 Kcal</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[]",
+        "describ": "全托幼儿园有200名3～5岁学龄前儿童，超重肥胖20人，消瘦15人，贫血18人，生长迟缓6人，营养师设计的一周食谱计算得出平均每日蛋白质、脂肪分别摄入40克、40克，碳水化合物170克。&lt;br&gt;该校学龄前儿童一天的总能量摄入是（）Kcal。【重复考题】【25.03/24.06】                                                                [技能模块1]",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_685c09d8365a0_LIeZFzoE0A9",
+        "type": 0,
+        "sort": 3,
+        "content": "<p>李女士32岁，眼睛干涩，夜间看不清，皮肤弹性差，免疫力差，老感冒生病，平时工作忙，进食不规律，新鲜水果蔬菜摄入少，动物内脏摄入的也少，检查血浆视黄醇数值有所下降。&lt;br&gt;该女性可能存在缺乏哪种维生素？                                                                [技能模块2][基础模块3]</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_9000685c09d8363fc_hHsm"
+          ]
+        ],
+        "analysis": "<p>《公共营养师(基础知识)》P300或者《公共营养师(三级技能)》P110.（1）维生素A缺乏病以儿童及青年较多见，男性多于女性，其病变可累及视网膜、上皮、骨骼等组织以及免疫、生殖功能。（2）眼部症状（眼部症状出现最早）：①眼干燥症。患者常感眼部不适、发干、有烧灼感并伴畏光、流泪；球结膜干燥时，失去正常光泽和弹性，透亮度减低，并可见毕脱斑Bitot's spot），当眼球向左右转动时可出现球结膜的皱褶。②夜盲症。由于维生素A缺乏，视网膜上维持暗视觉的视紫红质生成障碍，影响视网膜对暗光的敏感度，导致暗适应能力降低以致夜盲。病人多在黎明及黄昏时看物不清，病情较重者则为夜盲。③角膜软化。维生素A缺乏严重时，可引起角膜出现软化、溃疡、穿孔，导致失明。（3）皮肤症状：轻者仅较正常干燥，严重时出现毛囊上皮角化，毛囊性丘疹，因其外表与蟾蜍的皮肤相似，又称“蟾皮症”。（4）骨骼系统：维生素A缺乏时，在儿童可表现为骨组织停止生长，发育迟缓。出现齿龈增生角化，牙齿生长延缓，其表面可出现裂纹并容易发生龋齿。（5）生殖功能：维生素A缺乏，可影响女性受孕和怀胎，或导致胎儿畸形和死亡；男性精子减少，性激素合成障碍，从而影响生殖功能。（6）免疫功能：维生素A缺乏可使机体细胞免疫功能低下，患儿易发生反复呼吸道感染及腹泻等。</p>",
+        "option": [
+          {
+            "question_id": "qs_685c09d8365a0_LIeZFzoE0A9",
+            "id": "op_9000685c09d8363fc_hHsm",
+            "content": "<p>维生素A</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d8365a0_LIeZFzoE0A9",
+            "id": "op_9000685c09d83644a_uwTm",
+            "content": "<p>维生素B</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d8365a0_LIeZFzoE0A9",
+            "id": "op_9000685c09d836492_Kyso",
+            "content": "<p>维生素C</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d8365a0_LIeZFzoE0A9",
+            "id": "op_9000685c09d8364d9_D3XU",
+            "content": "<p>维生素D</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[]",
+        "describ": "李女士32岁，眼睛干涩，夜间看不清，皮肤弹性差，免疫力差，老感冒生病，平时工作忙，进食不规律，新鲜水果蔬菜摄入少，动物内脏摄入的也少，检查血浆视黄醇数值有所下降。&lt;br&gt;该女性可能存在缺乏哪种维生素？                                                                [技能模块2][基础模块3]",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_685c09d8365e6_L5QkxvA50A8",
+        "type": 0,
+        "sort": 4,
+        "content": "<p>李女士32岁，眼睛干涩，夜间看不清，皮肤弹性差，免疫力差，老感冒生病，平时工作忙，进食不规律，新鲜水果蔬菜摄入少，动物内脏摄入的也少，检查血浆视黄醇数值有所下降。&lt;br&gt;请问该女性可能患有什么缺乏病?                                                                [技能模块2][基础模块3]</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_9000685c09d836294_uVCn"
+          ]
+        ],
+        "analysis": "<p>眼睛干涩、夜间看不清（夜盲），这题就是不懂营养应该也能选。</p>",
+        "option": [
+          {
+            "question_id": "qs_685c09d8365e6_L5QkxvA50A8",
+            "id": "op_9000685c09d836248_oegq",
+            "content": "<p>佝偻病</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d8365e6_L5QkxvA50A8",
+            "id": "op_9000685c09d836294_uVCn",
+            "content": "<p>夜盲和眼部干燥</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d8365e6_L5QkxvA50A8",
+            "id": "op_9000685c09d8362dc_hoQY",
+            "content": "<p>坏血病</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d8365e6_L5QkxvA50A8",
+            "id": "op_9000685c09d836322_Ls9g",
+            "content": "<p>癞皮病</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[]",
+        "describ": "李女士32岁，眼睛干涩，夜间看不清，皮肤弹性差，免疫力差，老感冒生病，平时工作忙，进食不规律，新鲜水果蔬菜摄入少，动物内脏摄入的也少，检查血浆视黄醇数值有所下降。&lt;br&gt;请问该女性可能患有什么缺乏病?                                                                [技能模块2][基础模块3]",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_685c09d836676_Mdp7l6tH0A6",
+        "type": 0,
+        "sort": 5,
+        "content": "<p>某小组将开展膳食调查，采用食物频率法。其结果如下图。请问平均每日猪肉摄入量为（）&nbsp;</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_9000685c09d835ea9_QxNq"
+          ]
+        ],
+        "analysis": "<p>猪肉每周吃2次每次1两，一周猪肉摄入量=2×50g=100g，平均每天猪肉摄入量=100g÷7=14.28g，故选B</p>",
+        "option": [
+          {
+            "question_id": "qs_685c09d836676_Mdp7l6tH0A6",
+            "id": "op_9000685c09d835e50_ozty",
+            "content": "<p>20</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d836676_Mdp7l6tH0A6",
+            "id": "op_9000685c09d835ea9_QxNq",
+            "content": "<p>14</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d836676_Mdp7l6tH0A6",
+            "id": "op_9000685c09d835f02_VU2R",
+            "content": "<p>30</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d836676_Mdp7l6tH0A6",
+            "id": "op_9000685c09d835f40_dRM0",
+            "content": "<p>18</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[]",
+        "describ": "某小组将开展膳食调查，采用食物频率法。其结果如下图。请问平均每日猪肉摄入量为（） \n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_685c09d8367c0_Syqqy2QQ0A2",
+        "type": 0,
+        "sort": 6,
+        "content": "<p>全托幼儿园有200名3～5岁学龄前儿童，超重肥胖20人，消瘦15人，贫血18人，生长迟缓6人，营养师设计的一周食谱计算得出平均每日蛋白质、脂肪分别摄入40克、40克，碳水化合物170克。&lt;br&gt;适合幼儿园小朋友的进食次数是（）【重复考题】【25.03/24.06】                                                                [基础模块6]</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_9000685c09d835752_xRms"
+          ]
+        ],
+        "analysis": "<p>《公共营养师(基础知识)》P260：学龄前儿童进餐模式：保证每日不少于三次正餐和两次加餐（三餐两点制）。故选C。</p>",
+        "option": [
+          {
+            "question_id": "qs_685c09d8367c0_Syqqy2QQ0A2",
+            "id": "op_9000685c09d8356b4_OKAW",
+            "content": "<p>三餐</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d8367c0_Syqqy2QQ0A2",
+            "id": "op_9000685c09d835708_5m2U",
+            "content": "<p>四餐</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d8367c0_Syqqy2QQ0A2",
+            "id": "op_9000685c09d835752_xRms",
+            "content": "<p>三餐两点</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d8367c0_Syqqy2QQ0A2",
+            "id": "op_9000685c09d835771_FALz",
+            "content": "<p>六餐</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[]",
+        "describ": "全托幼儿园有200名3～5岁学龄前儿童，超重肥胖20人，消瘦15人，贫血18人，生长迟缓6人，营养师设计的一周食谱计算得出平均每日蛋白质、脂肪分别摄入40克、40克，碳水化合物170克。&lt;br&gt;适合幼儿园小朋友的进食次数是（）【重复考题】【25.03/24.06】                                                                [基础模块6]",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_685c09d836711_6oeqIyHw0A4",
+        "type": 0,
+        "sort": 7,
+        "content": "<p>全托幼儿园有200名3～5岁学龄前儿童，超重肥胖20人，消瘦15人，贫血18人，生长迟缓6人，营养师设计的一周食谱计算得出平均每日蛋白质、脂肪分别摄入40克、40克，碳水化合物170克。&lt;br&gt;膳食中脂肪供能比为（）。                                                                [技能模块1]</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_9000685c09d835abf_qjov"
+          ]
+        ],
+        "analysis": "<p>该幼儿园平均的脂肪供能比：40*9=360/1200=30%</p>",
+        "option": [
+          {
+            "question_id": "qs_685c09d836711_6oeqIyHw0A4",
+            "id": "op_9000685c09d835a75_45BL",
+            "content": "<p>20%</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d836711_6oeqIyHw0A4",
+            "id": "op_9000685c09d835abf_qjov",
+            "content": "<p>30%</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d836711_6oeqIyHw0A4",
+            "id": "op_9000685c09d835b07_kuxm",
+            "content": "<p>40%</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d836711_6oeqIyHw0A4",
+            "id": "op_9000685c09d835b54_10bs",
+            "content": "<p>50%</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[]",
+        "describ": "全托幼儿园有200名3～5岁学龄前儿童，超重肥胖20人，消瘦15人，贫血18人，生长迟缓6人，营养师设计的一周食谱计算得出平均每日蛋白质、脂肪分别摄入40克、40克，碳水化合物170克。&lt;br&gt;膳食中脂肪供能比为（）。                                                                [技能模块1]",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_685c09d8366bb_4WaWWD100A5",
+        "type": 0,
+        "sort": 8,
+        "content": "<p>全托幼儿园有200名3～5岁学龄前儿童，超重肥胖20人，消瘦15人，贫血18人，生长迟缓6人，营养师设计的一周食谱计算得出平均每日蛋白质、脂肪分别摄入40克、40克，碳水化合物170克。&lt;br&gt;为学龄前儿童选用的奶粉为每百克蛋白质含量为22g，那么500g奶粉折合成鲜奶的量为（）（注：每100g鲜奶蛋白质含量为3g）【技能题库】                                                                [技能模块1]</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_9000685c09d835c5b_uZwK"
+          ]
+        ],
+        "analysis": "<p>《公共营养师(三级技能)》P38。已知每百克鲜奶中蛋白质含量为3g，每百克某品牌奶粉的蛋白质含量为22g，500g奶粉相当于鲜奶的量=摄入量×蛋白质含量÷3=500×22%÷3%=3667g。故选A。</p>",
+        "option": [
+          {
+            "question_id": "qs_685c09d8366bb_4WaWWD100A5",
+            "id": "op_9000685c09d835c5b_uZwK",
+            "content": "<p>3667g</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d8366bb_4WaWWD100A5",
+            "id": "op_9000685c09d835ca7_mmGs",
+            "content": "<p>4210g</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d8366bb_4WaWWD100A5",
+            "id": "op_9000685c09d835cf1_5Foy",
+            "content": "<p>5120g</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d8366bb_4WaWWD100A5",
+            "id": "op_9000685c09d835d38_1e1d",
+            "content": "<p>6550g</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[]",
+        "describ": "全托幼儿园有200名3～5岁学龄前儿童，超重肥胖20人，消瘦15人，贫血18人，生长迟缓6人，营养师设计的一周食谱计算得出平均每日蛋白质、脂肪分别摄入40克、40克，碳水化合物170克。&lt;br&gt;为学龄前儿童选用的奶粉为每百克蛋白质含量为22g，那么500g奶粉折合成鲜奶的量为（）（注：每100g鲜奶蛋白质含量为3g）【技能题库】                                                                [技能模块1]",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_685c09d83533b_Como96b11A12",
+        "type": 1,
+        "sort": 9,
+        "content": "<p>李女士32岁，眼睛干涩，夜间看不清，皮肤弹性差，免疫力差，老感冒生病，平时工作忙，进食不规律，新鲜水果蔬菜摄入少，动物内脏摄入的也少，检查血浆视黄醇数值有所下降。&lt;br&gt;针对李女士的该种情况，提出合理建议？[基础模块3]</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_9000685c09d83460c_0mOm"
+          ],
+          [
+            "op_9000685c09d834659_HHj6"
+          ],
+          [
+            "op_9000685c09d8346a2_Jmtt"
+          ],
+          [
+            "op_9000685c09d8346ea_XIc4"
+          ]
+        ],
+        "analysis": "<p>ABC正确，根据上次解析，动物肝脏富含活性维生素A，深色蔬菜和红橙黄色蔬菜是维生素A原的主要来源，多补充含维生素A或维生素A原的食物有必要。D正确，既然缺乏维生素A，定期检测也有必要。</p>",
+        "option": [
+          {
+            "question_id": "qs_685c09d83533b_Como96b11A12",
+            "id": "op_9000685c09d83460c_0mOm",
+            "content": "<p>增加胡萝卜、红薯（红心）等富含维生素A食物的摄入</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d83533b_Como96b11A12",
+            "id": "op_9000685c09d834659_HHj6",
+            "content": "<p>增加动物肝脏</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d83533b_Como96b11A12",
+            "id": "op_9000685c09d8346a2_Jmtt",
+            "content": "<p>增加菠菜、苜蓿、空心菜、莴笋等新鲜绿叶蔬菜</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d83533b_Como96b11A12",
+            "id": "op_9000685c09d8346ea_XIc4",
+            "content": "<p>定期监测血液视黄醇水平</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "李女士32岁，眼睛干涩，夜间看不清，皮肤弹性差，免疫力差，老感冒生病，平时工作忙，进食不规律，新鲜水果蔬菜摄入少，动物内脏摄入的也少，检查血浆视黄醇数值有所下降。&lt;br&gt;针对李女士的该种情况，提出合理建议？[基础模块3]",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_685c09d835404_kOcUALdq1A9",
+        "type": 1,
+        "sort": 10,
+        "content": "<p>某小组将开展膳食调查，采用食物频率法。其结果如下图。根据《中国居民膳食指南(2022)》，请问每次需要增加摄入量的食物有（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_9000685c09d834107_v5Ox"
+          ],
+          [
+            "op_9000685c09d834197_VEH6"
+          ]
+        ],
+        "analysis": "<p>根据《中国居民膳食指南(2022)》：①餐餐有蔬菜，保证每天摄入不少于300g的新鲜蔬菜，深色蔬菜应占1/2。平均每餐至少100g，题中每次摄入有2两即100g，基本上达标。②每天摄入谷类食物200～300g，其中包含全谷物和杂豆类50～150g。薯类50～100g。相当于每一顿需要摄入70～100g，此题每次摄入50g大米，且没有粗粮，所以粮谷类需要增加。③大豆平均每日25g。题中豆腐每次有2量差不多相当于25g大豆。④吃各种各样的奶制品，摄入量相当于每天300ml以上液态奶。题中每次鲜奶摄入只有1两，远少于300ml。故选BD。</p>",
+        "option": [
+          {
+            "question_id": "qs_685c09d835404_kOcUALdq1A9",
+            "id": "op_9000685c09d8340ba_xrbb",
+            "content": "<p>蔬菜</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d835404_kOcUALdq1A9",
+            "id": "op_9000685c09d834107_v5Ox",
+            "content": "<p>粮谷类</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d835404_kOcUALdq1A9",
+            "id": "op_9000685c09d83414f_RZEO",
+            "content": "<p>豆，豆制品</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d835404_kOcUALdq1A9",
+            "id": "op_9000685c09d834197_VEH6",
+            "content": "<p>奶及奶制品</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "某小组将开展膳食调查，采用食物频率法。其结果如下图。根据《中国居民膳食指南(2022)》，请问每次需要增加摄入量的食物有（）\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_685c09d835445_Tgm1lCZ71A8",
+        "type": 1,
+        "sort": 11,
+        "content": "<p>某小组将开展膳食调查，采用食物频率法。其结果如下图。根据《中国居民膳食指南(2022)》，请问需要增加摄入频率的食物有（）&nbsp;</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_9000685c09d833ecf_RYVL"
+          ],
+          [
+            "op_9000685c09d833f1a_jgXm"
+          ],
+          [
+            "op_9000685c09d833f63_0exv"
+          ],
+          [
+            "op_9000685c09d833fab_QMNP"
+          ]
+        ],
+        "analysis": "<p>根据《中国居民膳食指南(2022)》：餐餐有谷类（1/4～1/2全谷物或杂豆）；餐餐有蔬菜，天天有水果；蔬菜应该餐餐有。每周最好吃鱼2次或300～500g；大豆平均每日25g。<br/>A水产品表格显示没有摄入，肯定需要增加摄入频次，B豆制品一个月两次，粮谷类一天2次而且没有粗粮，蔬菜每天2次，摄入的频次均不够</p>",
+        "option": [
+          {
+            "question_id": "qs_685c09d835445_Tgm1lCZ71A8",
+            "id": "op_9000685c09d833ecf_RYVL",
+            "content": "<p>水产品</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d835445_Tgm1lCZ71A8",
+            "id": "op_9000685c09d833f1a_jgXm",
+            "content": "<p>豆，豆制品</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d835445_Tgm1lCZ71A8",
+            "id": "op_9000685c09d833f63_0exv",
+            "content": "<p>粮谷类</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d835445_Tgm1lCZ71A8",
+            "id": "op_9000685c09d833fab_QMNP",
+            "content": "<p>新鲜蔬菜</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "某小组将开展膳食调查，采用食物频率法。其结果如下图。根据《中国居民膳食指南(2022)》，请问需要增加摄入频率的食物有（） \n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_685c09d8352b5_z3p2dVzP1A14",
+        "type": 1,
+        "sort": 12,
+        "content": "<p>某幼儿园开展营养与健康调查显示，36%学龄前儿童存在不同程度的饮食行为问题。为此，幼儿园拟组织一次针对家长的营养讲座，主题围绕幼儿健康饮食行为的养成与发展。&lt;br&gt;该园某位幼儿平常不喝白开水，只喝含糖饮料，如何对该家长进行帮助教育？                                                                [基础模块7]</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_9000685c09d834a53_m1gC"
+          ],
+          [
+            "op_9000685c09d834aa4_YMnF"
+          ],
+          [
+            "op_9000685c09d834aef_v8ZH"
+          ]
+        ],
+        "analysis": "<p>ABC均有助于改善只喝含糖饮料的的行为，D强迫行为不合适。</p>",
+        "option": [
+          {
+            "question_id": "qs_685c09d8352b5_z3p2dVzP1A14",
+            "id": "op_9000685c09d834a53_m1gC",
+            "content": "<p>更换为无糖饮料</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d8352b5_z3p2dVzP1A14",
+            "id": "op_9000685c09d834aa4_YMnF",
+            "content": "<p>制定逐渐减少含糖饮料行为目标并进行监督</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d8352b5_z3p2dVzP1A14",
+            "id": "op_9000685c09d834aef_v8ZH",
+            "content": "<p>家里不购买含糖饮料</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d8352b5_z3p2dVzP1A14",
+            "id": "op_9000685c09d834b3c_4H0B",
+            "content": "<p>强制孩子只喝白开水</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "某幼儿园开展营养与健康调查显示，36%学龄前儿童存在不同程度的饮食行为问题。为此，幼儿园拟组织一次针对家长的营养讲座，主题围绕幼儿健康饮食行为的养成与发展。&lt;br&gt;该园某位幼儿平常不喝白开水，只喝含糖饮料，如何对该家长进行帮助教育？                                                                [基础模块7]",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_685c09d83554c_cjgv5r881A4",
+        "type": 1,
+        "sort": 13,
+        "content": "<p>2024年第十届全民营养周的主题是“奶豆添营养，少油更健康”，建议成年人每天每天摄入300-500g奶制品以及15-25g大豆。某社区未提出有针对性的预防措施，调查了解了成年居民奶制品和大豆制品的摄入情况及相关因素。结果显示奶及大豆制品的平均摄入量分别为50ml/d，15g/d，当前我们居民摄取不足率高达95%和70%。&lt;br&gt;对乳糖不耐受人群，作为营养师应如何建议（）【重复考题】【24.06/25.03】                                                                [基础模块4]</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_9000685c09d8337fb_gUug"
+          ],
+          [
+            "op_9000685c09d833878_bneJ"
+          ],
+          [
+            "op_9000685c09d8338c5_v04z"
+          ]
+        ],
+        "analysis": "<p>《公共营养师(基础知识)》P177，P247；用固定化乳糖酶将乳糖水解为半乳糖和葡萄糖可以解决乳糖不耐受问题，同时可提高产品的甜度。对于乳糖不耐受的婴儿可选择无乳糖配方或低乳糖配方。<br/>【补充】体内乳糖酶活性过低，大量使用乳及其制品可能因其乳糖不耐受的发生，出现腹痛、腹泻等症状。用固定化乳糖酶将乳糖分解为半乳糖和葡萄糖可以解决乳糖不耐受的问题。酸奶是在消毒鲜奶中接种乳酸杆菌并使其在控制条件下发酵而制成的。牛奶经发酵后，游离的氨基酸和肽增加，因此更易消化吸收。乳糖减少，使乳糖酶活性低的人易于接受；少量多次或者豆奶替代可缓解饮用乳类后不适。故选ACD。<br/>【 点评】D选项如果直接写成“用豆奶代替牛奶”就不正确了，豆奶不能完全代替牛奶，因为营养不完全一样。</p>",
+        "option": [
+          {
+            "question_id": "qs_685c09d83554c_cjgv5r881A4",
+            "id": "op_9000685c09d8337fb_gUug",
+            "content": "<p>酸奶或者发酵乳</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d83554c_cjgv5r881A4",
+            "id": "op_9000685c09d83382f_BL8Q",
+            "content": "<p>不喝奶</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d83554c_cjgv5r881A4",
+            "id": "op_9000685c09d833878_bneJ",
+            "content": "<p>建议选择无乳糖或低乳糖牛奶</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d83554c_cjgv5r881A4",
+            "id": "op_9000685c09d8338c5_v04z",
+            "content": "<p>可少量多次喝奶，或饮用部分豆奶替代</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "2024年第十届全民营养周的主题是“奶豆添营养，少油更健康”，建议成年人每天每天摄入300-500g奶制品以及15-25g大豆。某社区未提出有针对性的预防措施，调查了解了成年居民奶制品和大豆制品的摄入情况及相关因素。结果显示奶及大豆制品的平均摄入量分别为50ml/d，15g/d，当前我们居民摄取不足率高达95%和70%。&lt;br&gt;对乳糖不耐受人群，作为营养师应如何建议（）【重复考题】【24.06/25.03】                                                                [基础模块4]",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_685c09d83558e_kmYJyJR71A3",
+        "type": 1,
+        "sort": 14,
+        "content": "<p>2024年第十届全民营养周的主题是“奶豆添营养，少油更健康”，建议成年人每天每天摄入300-500g奶制品以及15-25g大豆。某社区未提出有针对性的预防措施，调查了解了成年居民奶制品和大豆制品的摄入情况及相关因素。结果显示奶及大豆制品的平均摄入量分别为50ml/d，15g/d，当前我们居民摄取不足率高达95%和70%。&lt;br&gt;正式调查前需进行预调查，下列做法正确的有（）【重复考点】                                                                [技能模块6] </p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_9000685c09d83361b_cKYc"
+          ],
+          [
+            "op_9000685c09d83366d_4NSO"
+          ]
+        ],
+        "analysis": "<p>《公共营养师(三级技能)》P403.营养与健康信息收集包括专项调查或单一目标调查、综合信息调查表等，调查形式根据目标而设定，而调查设计表时保证信息收集的关键步骤。根据研究目的，收集并列出该项调查中需要的主体或所需要测量的变量；<br/>P408：在正式调查前进行预调查，对问卷初稿进行试用和修改，以使任何缺陷和遗漏都可以随时得到纠正和弥补；P415将设计好的问卷初稿复印若干份分别送给专家，请专家阅读和分析问卷初稿，并根据他们的经验和对问卷的评论进行修改。另外任何调查都要获得被调查者的同意后方可进行。故选AB.</p>",
+        "option": [
+          {
+            "question_id": "qs_685c09d83558e_kmYJyJR71A3",
+            "id": "op_9000685c09d83361b_cKYc",
+            "content": "<p>根据预调查的反馈，优化问卷中歧义或模糊的问题</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d83558e_kmYJyJR71A3",
+            "id": "op_9000685c09d83366d_4NSO",
+            "content": "<p>对预调查的调查员进行教育培训，规范问卷填写</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d83558e_kmYJyJR71A3",
+            "id": "op_9000685c09d8336b9_01Fn",
+            "content": "<p>仅分析与调查数据的平均值和标准差，不进行效度和信度的检验</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d83558e_kmYJyJR71A3",
+            "id": "op_9000685c09d833705_gdtO",
+            "content": "<p>请专家进行审核，无需进行实际调查</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "2024年第十届全民营养周的主题是“奶豆添营养，少油更健康”，建议成年人每天每天摄入300-500g奶制品以及15-25g大豆。某社区未提出有针对性的预防措施，调查了解了成年居民奶制品和大豆制品的摄入情况及相关因素。结果显示奶及大豆制品的平均摄入量分别为50ml/d，15g/d，当前我们居民摄取不足率高达95%和70%。&lt;br&gt;正式调查前需进行预调查，下列做法正确的有（）【重复考点】                                                                [技能模块6] ",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_685c09d83537f_IELgbQw31A11",
+        "type": 1,
+        "sort": 15,
+        "content": "<p>李女士32岁，眼睛干涩，夜间看不清，皮肤弹性差，免疫力差，老感冒生病，平时工作忙，进食不规律，新鲜水果蔬菜摄入少，动物内脏摄入的也少，检查血浆视黄醇数值有所下降。&lt;br&gt;下列那些食物可以用来补充该维生素A和维生素A原？ [基础模块3]</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_9000685c09d834451_4UJ8"
+          ],
+          [
+            "op_9000685c09d83449d_Ynp5"
+          ],
+          [
+            "op_9000685c09d8344e5_EVTZ"
+          ],
+          [
+            "op_9000685c09d834532_Cycr"
+          ]
+        ],
+        "analysis": "<p>《公共营养师(基础知识)》P127.维生素A在动物性食物中含量丰富，最好的来源是各种动物的肝脏、鱼肝油、全奶、蛋黄等。植物性食物只含β-胡萝卜素，最好的来源为有色蔬菜，如菠菜、胡萝卜、韭菜、雪里，水果中的杏、香蕉、柿子等。</p>",
+        "option": [
+          {
+            "question_id": "qs_685c09d83537f_IELgbQw31A11",
+            "id": "op_9000685c09d834451_4UJ8",
+            "content": "<p>鱼肝油</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d83537f_IELgbQw31A11",
+            "id": "op_9000685c09d83449d_Ynp5",
+            "content": "<p>胡萝卜</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d83537f_IELgbQw31A11",
+            "id": "op_9000685c09d8344e5_EVTZ",
+            "content": "<p>菠菜</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d83537f_IELgbQw31A11",
+            "id": "op_9000685c09d834532_Cycr",
+            "content": "<p>内脏</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "李女士32岁，眼睛干涩，夜间看不清，皮肤弹性差，免疫力差，老感冒生病，平时工作忙，进食不规律，新鲜水果蔬菜摄入少，动物内脏摄入的也少，检查血浆视黄醇数值有所下降。&lt;br&gt;下列那些食物可以用来补充该维生素A和维生素A原？ [基础模块3]",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_685c09d8355cf_nPQ9Pcvc1A2",
+        "type": 1,
+        "sort": 16,
+        "content": "<p>2024年第十届全民营养周的主题是“奶豆添营养，少油更健康”，建议成年人每天每天摄入300-500g奶制品以及15-25g大豆。某社区未提出有针对性的预防措施，调查了解了成年居民奶制品和大豆制品的摄入情况及相关因素。结果显示奶及大豆制品的平均摄入量分别为50ml/d，15g/d，当前我们居民摄取不足率高达95%和70%。&lt;br&gt;为了了解奶豆类制品摄入的相关因素，调查表中还应包括（）【重复考题】【25.03/24.06】                                                                [技能模块6]</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_9000685c09d8333c3_vnRR"
+          ],
+          [
+            "op_9000685c09d833431_KfMa"
+          ],
+          [
+            "op_9000685c09d833493_WUpY"
+          ],
+          [
+            "op_9000685c09d8334de_TT59"
+          ]
+        ],
+        "analysis": "<p>ABCD均是相关因素，知识水平，教育水平等影响了健康素养；经济水平例如山区等地区并无条件按膳食指南饮奶；健康程度例如尿酸高、胆固醇高会影响豆类或乳制品摄入。<br/>《公共营养师(三级技能)》P402.“2.营养与疾病调查和信息收集”。通过营养流行病学调查，收集和分析各种因素与疾病发生的关系，如年龄、职业、文化程度、食物可及性、家庭收入、饮食行为、生活习惯、社会心理等。</p>",
+        "option": [
+          {
+            "question_id": "qs_685c09d8355cf_nPQ9Pcvc1A2",
+            "id": "op_9000685c09d8333c3_vnRR",
+            "content": "<p>营养知识水平</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d8355cf_nPQ9Pcvc1A2",
+            "id": "op_9000685c09d833431_KfMa",
+            "content": "<p>健康程度</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d8355cf_nPQ9Pcvc1A2",
+            "id": "op_9000685c09d833493_WUpY",
+            "content": "<p>受教育水平</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d8355cf_nPQ9Pcvc1A2",
+            "id": "op_9000685c09d8334de_TT59",
+            "content": "<p>经济水平</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "2024年第十届全民营养周的主题是“奶豆添营养，少油更健康”，建议成年人每天每天摄入300-500g奶制品以及15-25g大豆。某社区未提出有针对性的预防措施，调查了解了成年居民奶制品和大豆制品的摄入情况及相关因素。结果显示奶及大豆制品的平均摄入量分别为50ml/d，15g/d，当前我们居民摄取不足率高达95%和70%。&lt;br&gt;为了了解奶豆类制品摄入的相关因素，调查表中还应包括（）【重复考题】【25.03/24.06】                                                                [技能模块6]",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_685c09d8351bf_pb6ibKD51A17",
+        "type": 1,
+        "sort": 17,
+        "content": "<p>某幼儿园开展营养与健康调查显示，36%学龄前儿童存在不同程度的饮食行为问题。为此，幼儿园拟组织一次针对家长的营养讲座，主题围绕幼儿健康饮食行为的养成与发展。&lt;br&gt;为提高家长对孩子的行为改变的信心，可采取的有效措施有（）                                                                [基础模块7]</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_9000685c09d834ff0_Q0bV"
+          ],
+          [
+            "op_9000685c09d83503e_QMBJ"
+          ],
+          [
+            "op_9000685c09d835088_oVj4"
+          ],
+          [
+            "op_9000685c09d8350d1_xcVz"
+          ]
+        ],
+        "analysis": "<p>ABCD都有助于帮助提高家长对孩子改变的信心。这中题目很容易理解和选对。<br/>具体理论依据， 老师给大家查阅资料，分析如下：A介绍他人成功的经验。依据：行为阶段改变理论。通过分享他人成功经验，可增强家长的自我效能感；B消除不良情绪，激发积极情感。依据：健康信念模式。增强正面情感，促使家长更愿意采取行动；C语言说服。依据：知信行理论。专业人员的语言说服可转化为家长的信念进而提升信心；D分析原因并提出解决办法。依据：行为阶段改变理论。提供实际策略，增强家长解决问题的能力和信心。</p>",
+        "option": [
+          {
+            "question_id": "qs_685c09d8351bf_pb6ibKD51A17",
+            "id": "op_9000685c09d834ff0_Q0bV",
+            "content": "<p>介绍他人成功的经验</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d8351bf_pb6ibKD51A17",
+            "id": "op_9000685c09d83503e_QMBJ",
+            "content": "<p>消除不良情绪，激发积极情感</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d8351bf_pb6ibKD51A17",
+            "id": "op_9000685c09d835088_oVj4",
+            "content": "<p>语言说服</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d8351bf_pb6ibKD51A17",
+            "id": "op_9000685c09d8350d1_xcVz",
+            "content": "<p>分析导致不良行为的原因，提出解决办法</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "某幼儿园开展营养与健康调查显示，36%学龄前儿童存在不同程度的饮食行为问题。为此，幼儿园拟组织一次针对家长的营养讲座，主题围绕幼儿健康饮食行为的养成与发展。&lt;br&gt;为提高家长对孩子的行为改变的信心，可采取的有效措施有（）                                                                [基础模块7]",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_685c09d83550a_j8IWwbyr1A5",
+        "type": 1,
+        "sort": 18,
+        "content": "<p>2024年第十届全民营养周的主题是“奶豆添营养，少油更健康”，建议成年人每天每天摄入300-500g奶制品以及15-25g大豆。某社区未提出有针对性的预防措施，调查了解了成年居民奶制品和大豆制品的摄入情况及相关因素。结果显示奶及大豆制品的平均摄入量分别为50ml/d，15g/d，当前我们居民摄取不足率高达95%和70%。&lt;br&gt;为调查居民奶豆制品的平均每日摄入量，可以采取以下哪些调查方法（）【重复考题】【25.03/24.06】                                                                [技能模块1]</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_9000685c09d8339ca_VVkj"
+          ],
+          [
+            "op_9000685c09d833a15_d6EL"
+          ],
+          [
+            "op_9000685c09d833a5e_1dnv"
+          ]
+        ],
+        "analysis": "<p>《公共营养师(三级技能)》P2～3.为了解不同个体和人群的膳食结构，包括摄入的食物品种及每日从食物中所摄取各种营养素的量，营养工作者需要选择适当的膳食调查方法对有关人群进行膳食调查。膳食调查通常采用的方法有称重法、记账法、化学分析法、询问法和食物频率法等。询问法包括24h回顾法和膳食史法。【口诀：乘机寻化石，称、记、化、询、食】<br/>A选项，食物频率法（FFQ）通过问卷形式收集过去较长时间内食物消费频率及消费量，能够反映长期膳食模式（如乳类、豆制品的常规摄入）。<br/>B选项，24小时回顾法通过调查对象回忆过去24小时内的食物摄入情况，结合连续3天的数据计算平均摄入量。<br/>C选项，称重法通过称重记录食物实际消耗量，准确性高。适用于家庭或个体的详细膳食调查，是标准化的膳食营养摄入调查方法之一，可用于奶豆制品的定量分析。<br/>D选项，化学分析法由于费用高，仅适用于较小规模调查，如营养代谢试验，了解某种或者某几种营养素的体内吸收及代谢状况等，操作复杂，目前已很少单独使用，常与其他收集食物消费量的方法（如称重法）结合使用。故选ABC。</p>",
+        "option": [
+          {
+            "question_id": "qs_685c09d83550a_j8IWwbyr1A5",
+            "id": "op_9000685c09d8339ca_VVkj",
+            "content": "<p>食物频率法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d83550a_j8IWwbyr1A5",
+            "id": "op_9000685c09d833a15_d6EL",
+            "content": "<p>24小时回顾法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d83550a_j8IWwbyr1A5",
+            "id": "op_9000685c09d833a5e_1dnv",
+            "content": "<p>称重法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d83550a_j8IWwbyr1A5",
+            "id": "op_9000685c09d833aa6_nElb",
+            "content": "<p>化学分析法</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "2024年第十届全民营养周的主题是“奶豆添营养，少油更健康”，建议成年人每天每天摄入300-500g奶制品以及15-25g大豆。某社区未提出有针对性的预防措施，调查了解了成年居民奶制品和大豆制品的摄入情况及相关因素。结果显示奶及大豆制品的平均摄入量分别为50ml/d，15g/d，当前我们居民摄取不足率高达95%和70%。&lt;br&gt;为调查居民奶豆制品的平均每日摄入量，可以采取以下哪些调查方法（）【重复考题】【25.03/24.06】                                                                [技能模块1]",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_685c09d83521f_LP6Kz0kh1A16",
+        "type": 1,
+        "sort": 19,
+        "content": "<p>某幼儿园开展营养与健康调查显示，36%学龄前儿童存在不同程度的饮食行为问题。为此，幼儿园拟组织一次针对家长的营养讲座，主题围绕幼儿健康饮食行为的养成与发展。&lt;br&gt;此次讲座活动结束后，需评价的内容包括（）                                                                [基础模块7]</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_9000685c09d834e28_80eC"
+          ],
+          [
+            "op_9000685c09d834e73_eNNs"
+          ],
+          [
+            "op_9000685c09d834ebc_YAqR"
+          ],
+          [
+            "op_9000685c09d834f04_GHuN"
+          ]
+        ],
+        "analysis": "<p>《公共营养师(基础知识)》P281.营养教育评价内容。通过近期、中期和远期的效果评价总结营养教育的效果。近期效果即目标人群的知识、态度、信息、服务的变化；中期效果主要指行为和相关危险因素的变化；远期效果指人们营养健康状况和生活质量的变化。例如，反映营养健康状况的指标有身高、体重；影响生活质量的指标有劳动生产力、智力、寿命、精神面貌以及保健、医疗费用等。</p>",
+        "option": [
+          {
+            "question_id": "qs_685c09d83521f_LP6Kz0kh1A16",
+            "id": "op_9000685c09d834e28_80eC",
+            "content": "<p>活动组织情况</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d83521f_LP6Kz0kh1A16",
+            "id": "op_9000685c09d834e73_eNNs",
+            "content": "<p>家长知识掌握情况</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d83521f_LP6Kz0kh1A16",
+            "id": "op_9000685c09d834ebc_YAqR",
+            "content": "<p>儿童行为改变情况</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d83521f_LP6Kz0kh1A16",
+            "id": "op_9000685c09d834f04_GHuN",
+            "content": "<p>活动满意度评价</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "某幼儿园开展营养与健康调查显示，36%学龄前儿童存在不同程度的饮食行为问题。为此，幼儿园拟组织一次针对家长的营养讲座，主题围绕幼儿健康饮食行为的养成与发展。&lt;br&gt;此次讲座活动结束后，需评价的内容包括（）                                                                [基础模块7]",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_685c09d8354c8_cLx3fz5k1A6",
+        "type": 1,
+        "sort": 20,
+        "content": "<p>全托幼儿园有200名3～5岁学龄前儿童，超重肥胖20人，消瘦15人，贫血18人，生长迟缓6人，营养师设计的一周食谱计算得出平均每日蛋白质、脂肪分别摄入40克、40克，碳水化合物170克。&lt;br&gt;对于肥胖的学龄前儿童应限制摄入哪种食物（）【重复考题】【25.03/24.06】                                                                [技能模块4]</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_9000685c09d833bfa_MuxY"
+          ],
+          [
+            "op_9000685c09d833c13_Mxa9"
+          ]
+        ],
+        "analysis": "<p>油炸食品，甜点都属于高能量食物，肥胖儿童应该限制摄入。故选BC。</p>",
+        "option": [
+          {
+            "question_id": "qs_685c09d8354c8_cLx3fz5k1A6",
+            "id": "op_9000685c09d833ba5_3tEH",
+            "content": "<p>蛋黄</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d8354c8_cLx3fz5k1A6",
+            "id": "op_9000685c09d833bfa_MuxY",
+            "content": "<p>油炸食品</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d8354c8_cLx3fz5k1A6",
+            "id": "op_9000685c09d833c13_Mxa9",
+            "content": "<p>甜点</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d8354c8_cLx3fz5k1A6",
+            "id": "op_9000685c09d833c5c_f16S",
+            "content": "<p>奶制品</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "全托幼儿园有200名3～5岁学龄前儿童，超重肥胖20人，消瘦15人，贫血18人，生长迟缓6人，营养师设计的一周食谱计算得出平均每日蛋白质、脂肪分别摄入40克、40克，碳水化合物170克。&lt;br&gt;对于肥胖的学龄前儿童应限制摄入哪种食物（）【重复考题】【25.03/24.06】                                                                [技能模块4]",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_685c09d835271_Fws6cU7A1A15",
+        "type": 1,
+        "sort": 21,
+        "content": "<p>某幼儿园开展营养与健康调查显示，36%学龄前儿童存在不同程度的饮食行为问题。为此，幼儿园拟组织一次针对家长的营养讲座，主题围绕幼儿健康饮食行为的养成与发展。&lt;br&gt;开展营养讲座，要达成的目标（）                                                                [基础模块7]</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_9000685c09d834c5c_TZsj"
+          ],
+          [
+            "op_9000685c09d834ca9_xQSM"
+          ],
+          [
+            "op_9000685c09d834cf3_2rET"
+          ],
+          [
+            "op_9000685c09d834d3b_6zrd"
+          ]
+        ],
+        "analysis": "<p>《公共营养师(基础知识)》P278.营养教育的目的在于提高各类人群对营养与健康的认识，消除或减少不利于健康的膳食因素，改善营养状况，预防营养性疾病的发生，提高人们的健康水平和生活质量。</p>",
+        "option": [
+          {
+            "question_id": "qs_685c09d835271_Fws6cU7A1A15",
+            "id": "op_9000685c09d834c5c_TZsj",
+            "content": "<p>建设幼儿园健康环境</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d835271_Fws6cU7A1A15",
+            "id": "op_9000685c09d834ca9_xQSM",
+            "content": "<p>纠正儿童不健康饮食行为</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d835271_Fws6cU7A1A15",
+            "id": "op_9000685c09d834cf3_2rET",
+            "content": "<p>改善幼儿营养状况</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d835271_Fws6cU7A1A15",
+            "id": "op_9000685c09d834d3b_6zrd",
+            "content": "<p>提高家长营养素养</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "某幼儿园开展营养与健康调查显示，36%学龄前儿童存在不同程度的饮食行为问题。为此，幼儿园拟组织一次针对家长的营养讲座，主题围绕幼儿健康饮食行为的养成与发展。&lt;br&gt;开展营养讲座，要达成的目标（）                                                                [基础模块7]",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_685c09d835487_EpJ9reaK1A7",
+        "type": 1,
+        "sort": 22,
+        "content": "<p>某小组将开展膳食调查，采用食物频率法。其结果如下图。调查对象每日均摄入的食物有（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_9000685c09d833d75_HX5i"
+          ],
+          [
+            "op_9000685c09d833e04_5SRq"
+          ]
+        ],
+        "analysis": "<p>从表格第三列，每日都吃的食物有大米和蔬菜，每日都吃了2次。故选BD</p>",
+        "option": [
+          {
+            "question_id": "qs_685c09d835487_EpJ9reaK1A7",
+            "id": "op_9000685c09d833d2a_8RyH",
+            "content": "<p>猪肉</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d835487_EpJ9reaK1A7",
+            "id": "op_9000685c09d833d75_HX5i",
+            "content": "<p>大米</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d835487_EpJ9reaK1A7",
+            "id": "op_9000685c09d833dbd_LP6h",
+            "content": "<p>牛奶</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d835487_EpJ9reaK1A7",
+            "id": "op_9000685c09d833e04_5SRq",
+            "content": "<p>蔬菜</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "某小组将开展膳食调查，采用食物频率法。其结果如下图。调查对象每日均摄入的食物有（）\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_685c09d8353c2_17euN9V11A10",
+        "type": 1,
+        "sort": 23,
+        "content": "<p>李女士32岁，眼睛干涩，夜间看不清，皮肤弹性差，免疫力差，老感冒生病，平时工作忙，进食不规律，新鲜水果蔬菜摄入少，动物内脏摄入的也少，检查血浆视黄醇数值有所下降。&lt;br&gt;缺乏该维生素还会对身体那些系统造成影响？                                                                [技能模块2][基础模块3]</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_9000685c09d834273_1cgv"
+          ],
+          [
+            "op_9000685c09d8342bf_ufpd"
+          ],
+          [
+            "op_9000685c09d834307_Mjey"
+          ],
+          [
+            "op_9000685c09d83434e_MJxt"
+          ]
+        ],
+        "analysis": "<p>《公共营养师(基础知识)》P300或者《公共营养师(三级技能)》P110.（1）维生素A缺乏病以儿童及青年较多见，男性多于女性，其病变可累及视网膜、上皮、骨骼等组织以及免疫、生殖功能。（2）眼部症状（眼部症状出现最早）：①眼干燥症。患者常感眼部不适、发干、有烧灼感并伴畏光、流泪；球结膜干燥时，失去正常光泽和弹性，透亮度减低，并可见毕脱斑Bitot's spot），当眼球向左右转动时可出现球结膜的皱褶。②夜盲症。由于维生素A缺乏，视网膜上维持暗视觉的视紫红质生成障碍，影响视网膜对暗光的敏感度，导致暗适应能力降低以致夜盲。病人多在黎明及黄昏时看物不清，病情较重者则为夜盲。③角膜软化。维生素A缺乏严重时，可引起角膜出现软化、溃疡、穿孔，导致失明。（3）皮肤症状：轻者仅较正常干燥，严重时出现毛囊上皮角化，毛囊性丘疹，因其外表与蟾蜍的皮肤相似，又称“蟾皮症”。（4）骨骼系统：维生素A缺乏时，在儿童可表现为骨组织停止生长，发育迟缓。出现齿龈增生角化，牙齿生长延缓，其表面可出现裂纹并容易发生龋齿。（5）生殖功能：维生素A缺乏，可影响女性受孕和怀胎，或导致胎儿畸形和死亡；男性精子减少，性激素合成障碍，从而影响生殖功能。（6）免疫功能：维生素A缺乏可使机体细胞免疫功能低下，患儿易发生反复呼吸道感染及腹泻等。</p>",
+        "option": [
+          {
+            "question_id": "qs_685c09d8353c2_17euN9V11A10",
+            "id": "op_9000685c09d834273_1cgv",
+            "content": "<p>生育系统</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d8353c2_17euN9V11A10",
+            "id": "op_9000685c09d8342bf_ufpd",
+            "content": "<p>免疫系统</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d8353c2_17euN9V11A10",
+            "id": "op_9000685c09d834307_Mjey",
+            "content": "<p>皮肤</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d8353c2_17euN9V11A10",
+            "id": "op_9000685c09d83434e_MJxt",
+            "content": "<p>骨酪</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "李女士32岁，眼睛干涩，夜间看不清，皮肤弹性差，免疫力差，老感冒生病，平时工作忙，进食不规律，新鲜水果蔬菜摄入少，动物内脏摄入的也少，检查血浆视黄醇数值有所下降。&lt;br&gt;缺乏该维生素还会对身体那些系统造成影响？                                                                [技能模块2][基础模块3]",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_685c09d8352f8_inro44MR1A13",
+        "type": 1,
+        "sort": 24,
+        "content": "<p>某幼儿园开展营养与健康调查显示，36%学龄前儿童存在不同程度的饮食行为问题。为此，幼儿园拟组织一次针对家长的营养讲座，主题围绕幼儿健康饮食行为的养成与发展。&lt;br&gt;针对该健康教育内容，应该包括（）                                                                [基础模块7]</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_9000685c09d8347d9_wNch"
+          ],
+          [
+            "op_9000685c09d834837_uLqj"
+          ],
+          [
+            "op_9000685c09d834899_LZvs"
+          ],
+          [
+            "op_9000685c09d8348fb_3pg2"
+          ]
+        ],
+        "analysis": "<p>ABCD对儿童的饮食健康都有帮助。《公共营养师(基础知识)》P278.营养教育的目的在于提高各类人群对营养与健康的认识，消除或减少不利于健康的膳食因素，改善营养状况，预防营养性疾病的发生，提高人们的健康水平和生活质量。按照现代健康教育的观点，营养教育并非仅仅传播营养知识，还应为个体、群体和社会改变膳食行为提供必需的营养知识、操作和服务。</p>",
+        "option": [
+          {
+            "question_id": "qs_685c09d8352f8_inro44MR1A13",
+            "id": "op_9000685c09d8347d9_wNch",
+            "content": "<p>饮食对幼儿健康的影响</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d8352f8_inro44MR1A13",
+            "id": "op_9000685c09d834837_uLqj",
+            "content": "<p>饮食行为不健康的患病率</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d8352f8_inro44MR1A13",
+            "id": "op_9000685c09d834899_LZvs",
+            "content": "<p>家庭对幼儿饮食行为的影响</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_685c09d8352f8_inro44MR1A13",
+            "id": "op_9000685c09d8348fb_3pg2",
+            "content": "<p>饮食行为的发展和可干预性</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "某幼儿园开展营养与健康调查显示，36%学龄前儿童存在不同程度的饮食行为问题。为此，幼儿园拟组织一次针对家长的营养讲座，主题围绕幼儿健康饮食行为的养成与发展。&lt;br&gt;针对该健康教育内容，应该包括（）                                                                [基础模块7]",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      }
+    ]
+  }
+}

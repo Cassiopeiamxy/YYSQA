@@ -1,0 +1,3735 @@
+{
+  "code": 0,
+  "msg": "success",
+  "data": {
+    "question_list": [
+      {
+        "id": "qs_6900b939ce541_cz1DsO1z0A46",
+        "type": 0,
+        "sort": 1,
+        "content": "<p>[单选题]对于体重过轻或近期体重下降的老年人，应进行医学营养评估，可以采用营养风险筛查 2002(NRS2002)，其内容不包括 ()。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939cd87b_zunk"
+          ]
+        ],
+        "analysis": "<p>NRS-2002 适用于 18 岁以上且住院时间超过 24 小时的患者，不推荐用于未成年人。NRS-2002 内容包括: (1) 营养状况受损评分 (0~3 分，取最高分) : 1) 1 分(任一项)，近 3 个月体重下降&gt;5%，2 近 1 周内进食量减少 &gt;25%:2) 2 分 (任一项)，①近 2 个月体重下降&gt;5%，②近 1 周内进食量减少 &gt;50%: 3) 3 分 (任一项)①近 1 个月体重下降&gt;5%或近 3 个月下降&gt;15%，②近 1 周内进食量减少 &gt;75%，③体重指数&lt;18.5 及一般情况差。 (2) 疾病严重程度评分(0~3分) :①1 分(任一项):一般恶性肿瘤、部骨折、长期血液透析、糖尿病、慢性疾病 (如肝硬化、慢性阻塞性肺病) : ②2 分 (任一项): 血液恶性肿瘤、重症肺炎、腹部大型手术、脑卒中:33<br/>分 (任一项) : 颅脑损伤、骨髓移植、重症监护。(3) 年龄评分:≥70 岁者，加 1 分。总分为0~7 分。评分≥3 分为具有营养风险，需进行营养评定。而入院时筛查 NRS&lt;3 分者虽暂时没有营养风险，但应每周重复筛查一次，一旦出现 NRS≥3 分情况，即进入营养支持治疗程序。故选 D。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939ce541_cz1DsO1z0A46",
+            "id": "op_90006900b939cd778_RlCD",
+            "content": "<p>营养状况受损评分</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce541_cz1DsO1z0A46",
+            "id": "op_90006900b939cd7d1_WOip",
+            "content": "<p>疾病严重程度评分</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce541_cz1DsO1z0A46",
+            "id": "op_90006900b939cd826_BjBb",
+            "content": "<p>年龄评分</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce541_cz1DsO1z0A46",
+            "id": "op_90006900b939cd87b_zunk",
+            "content": "<p>精神状况</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]对于体重过轻或近期体重下降的老年人，应进行医学营养评估，可以采用营养风险筛查 2002(NRS2002)，其内容不包括 ()。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939ce6c5_R4CH6cJr0A40",
+        "type": 0,
+        "sort": 2,
+        "content": "<p>老年人要摄入足够量的动物性食物和大豆类食品，描述不正确的是 ()。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939cccca_jh4L"
+          ]
+        ],
+        "analysis": "<p>①动物性食物富含优质蛋白质，微量营养素的吸收、利用率高，有利于减少老年人贫血、延缓肌肉衰减的发生。摄入总量应争取达到平均每日 120~150g，并应选择不同种类的动物性食物，其中鱼、畜禽肉、蛋类各 40~50g。各餐都应有定量的动物性食物，食用畜肉时尽量选择瘦肉，少吃肥肉。②奶类: 推荐的食用量是每日 300~400m 牛奶或蛋白质含量相当的奶制品，长期使用。③大豆制品:口感细软、品种多样，平均每天相当于 15g 大豆的推荐水平。④研究表明，摄入足量的蛋白质 1.0~1.5g/kg.d，有利于延缓老年人肌肉衰减，蛋白质应每日摄入，其中来自动物性食物和大豆类食物的蛋白质占一半以上。故选 A。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939ce6c5_R4CH6cJr0A40",
+            "id": "op_90006900b939cccca_jh4L",
+            "content": "<p>动物性食物富含饱和脂肪酸和胆固醇为防止心血管疾病发生建议不吃为佳</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce6c5_R4CH6cJr0A40",
+            "id": "op_90006900b939ccd1b_6AmL",
+            "content": "<p>动物性食物平均每日 120~150g，各餐都应有一定量的动物性食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce6c5_R4CH6cJr0A40",
+            "id": "op_90006900b939ccd5a_bBOS",
+            "content": "<p>推荐每日的牛奶食用量是 300~400ml 牛奶或蛋白质含量相当的奶制品</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce6c5_R4CH6cJr0A40",
+            "id": "op_90006900b939ccda3_1vPW",
+            "content": "<p>大豆制品平均每天相当于 15g 大豆的推荐水平</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "老年人要摄入足够量的动物性食物和大豆类食品，描述不正确的是 ()。\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939ce4c2_AovUEvDp0A48",
+        "type": 0,
+        "sort": 3,
+        "content": "<p>[单选题]高龄和衰弱老年人进食量不足目标量（）时，可以在医生和临床营养师指导下，合理使用特医食品。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939cdb8f_zXGa"
+          ]
+        ],
+        "analysis": "<p>关注老年人的进食情况，鼓励摄入营养密度高的食物。高龄和衰弱老年人进食量不足目标量 80%时，可以在医生和临床营养师指导下，合理使用特医食品。故选 A。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939ce4c2_AovUEvDp0A48",
+            "id": "op_90006900b939cdb8f_zXGa",
+            "content": "<p>80%</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce4c2_AovUEvDp0A48",
+            "id": "op_90006900b939cdbd6_yhXi",
+            "content": "<p>70%</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce4c2_AovUEvDp0A48",
+            "id": "op_90006900b939cdc1a_vJUB",
+            "content": "<p>60%</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce4c2_AovUEvDp0A48",
+            "id": "op_90006900b939cdc5d_vJUU",
+            "content": "<p>50%</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]高龄和衰弱老年人进食量不足目标量（）时，可以在医生和临床营养师指导下，合理使用特医食品。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939cef30_WNGtAWcf0A6",
+        "type": 0,
+        "sort": 4,
+        "content": "<p>若无医学禁忌，孕期进行身体活动是安全的。建议孕中晚期 ()。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939c9393_aRzF"
+          ]
+        ],
+        "analysis": "<p>若无医学禁忌，孕期进行身体活动是安全的。建议孕中晚期每天进行30 分钟中等强度的身体活动。中等强度身体活动心率明显加快，运动中可以说话但不能唱歌，运动后心率达到最大心率(220-年龄)的 50%~70%，主观感觉稍疲劳但 10 分钟内可得以恢复。常见的中等强度运动包括:快走、游泳、打球、孕妇瑜伽、各种家务劳动等。孕妇根据自己的身体状况和孕前的运动习惯，结合主观感觉选择熟悉的活动类型，量力而行。故选D.</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939cef30_WNGtAWcf0A6",
+            "id": "op_90006900b939c92c2_fjQC",
+            "content": "<p>每天进行 60 分钟中等强度的身体活动</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cef30_WNGtAWcf0A6",
+            "id": "op_90006900b939c930b_Iwfw",
+            "content": "<p>运动后心率达到最大心率的 60%~70%</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cef30_WNGtAWcf0A6",
+            "id": "op_90006900b939c9350_fIvB",
+            "content": "<p>主观感觉很累，量力而行</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cef30_WNGtAWcf0A6",
+            "id": "op_90006900b939c9393_aRzF",
+            "content": "<p>可以进行快走、游泳、孕妇瑜伽等身体活动</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "若无医学禁忌，孕期进行身体活动是安全的。建议孕中晚期 ()。\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939ce782_K57Yck660A37",
+        "type": 0,
+        "sort": 5,
+        "content": "<p>增加身体活动可以促进学龄儿童身体和心理健康，描述错误的是 ()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939cc6b5_ClV7"
+          ]
+        ],
+        "analysis": "<p>(1) 增加身体活动可以促进学龄儿童身体和心理健康，有助于促进学龄儿童智力发展、提高学习效率、预防近视。身体活动包括交通、家务休闲活动、体育活动以及以健身为目的的运动锻炼。(2) 保证安全的前提下，步行或骑车上下学。上好体育课，课间多活动，避免久坐;积极参加足球、篮球等体育活动，每天进行累计至少 60 分钟以有氧运动为主的中高强度活动 (呼吸急促、心率加快、可进行语言交流:主观感觉稍力)其中每周3 天高强度运动(呼吸加深加快、心率大幅度增加、语言交流困难:主观感觉费力)，如游泳、快跑、健美操等;每周 3 天(隔天进行)增强肌肉力量和/或骨健康运动如仰卧卷腹、俯卧撑、平板撑、引体向上、跳绳、跳远、爬山等。(3)注意事项:1)运动前热身，运动后拉伸，注意身体活动姿势正确避免损伤发生。2) 空气污染严重时，可在室内进行协调性和平衡性练习，适当延长身体活动间隔，降低身体活动强度。故选 A。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939ce782_K57Yck660A37",
+            "id": "op_90006900b939cc6b5_ClV7",
+            "content": "<p>每天进行累计至少 90 分钟以有氧运动为主的中高强度活动</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce782_K57Yck660A37",
+            "id": "op_90006900b939cc709_8bxp",
+            "content": "<p>每周 3 天高强度运动，如游泳、快跑健美操等</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce782_K57Yck660A37",
+            "id": "op_90006900b939cc769_GhCi",
+            "content": "<p>天气不好时，可在室内进行协调性和平衡性活动，适当延长身体活动间隔。</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce782_K57Yck660A37",
+            "id": "op_90006900b939cc7b9_THW6",
+            "content": "<p>每周 3 天(隔天进行) 增强肌肉力量运动，如仰卧卷腹、俯卧撑、平板撑等</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "增加身体活动可以促进学龄儿童身体和心理健康，描述错误的是 ()\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939ceedb_X6M6DBuG0A7",
+        "type": 0,
+        "sort": 6,
+        "content": "<p>产后 1 年内是体重恢复的关键期，描述不合理的是()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939c94e8_51Z7"
+          ]
+        ],
+        "analysis": "<p>①产后超重一方面源于孕前超重或孕期增重过多:另一方面与产后体重滞留有关。②产后 1 年内是体重恢复的关键期，产后 6 个月左右恢复到孕前体重的女性，其后续 10 年超重的风险会较低。因此产后 6~8 周(42 天左右) 作为首次评估时间，在产后 6 个月至 1 年内逐渐恢复到孕前水 KO 企女王月义里年快会影响产后恢复和母乳分泌。③产后体重管理:1)孕期体重增长的 3~4kg 为储备的脂肪，0~6 月龄纯母乳喂养有助于储存脂肪的消耗和体重恢复。2)合理膳食和适宜身体活动联合干预被认为是产后体重管理最安全有效的措施。3)产后应循序渐进增加适度身体活动，即使剖宫产的产妇术后 24h 也应下床活动。产褥期以低强度活动为主。故选 C。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939ceedb_X6M6DBuG0A7",
+            "id": "op_90006900b939c9459_ezJn",
+            "content": "<p>产后 6 个月左右恢复到孕前体重，其后续 10 年超重的风险会较低</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ceedb_X6M6DBuG0A7",
+            "id": "op_90006900b939c94a0_gkZP",
+            "content": "<p>0~6 月龄纯母乳喂养有助于储存脂肪的消耗和体重恢复</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ceedb_X6M6DBuG0A7",
+            "id": "op_90006900b939c94e8_51Z7",
+            "content": "<p>研究证明产后每周下降 2~4kg 是安全有效的</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ceedb_X6M6DBuG0A7",
+            "id": "op_90006900b939c953e_2M31",
+            "content": "<p>合理膳食和适宜身体活动联合干预被认为是产后体重管理最安全有效的措施</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "产后 1 年内是体重恢复的关键期，描述不合理的是()\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939ce501_j05A1XLV0A47",
+        "type": 0,
+        "sort": 7,
+        "content": "<p>[单选题]微型营养评估简表(MNA-SF) 是专用于老年人的营养筛查工具，不包括 () 。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939cdab8_9R0o"
+          ]
+        ],
+        "analysis": "<p>微型营养评估简表(MNA-SF) 是专用于老年人的营养筛查工具，由 6 个条目构成，分值≥12 分，无营养不良风险: 分值 11 分，可能存在营养不良，需要进一步进行营养状况评定。内容包括: (1) 既往 3 个月内，是否因食欲下降、咀嚼或吞咽等消化问题导致食物摄入减少?0分=严重的食欲减退，1 分=中等程度食欲减退，2 分=无食欲减退。(2) 最近 3 个月内体重是否减轻 0 分=体重减轻超 3kg，1 分=不知道，2=体重减轻 1~3kg，3 分=无体重下降。 (3) 活动情况如何?0 分=卧床或长期坐着，1 分=能离床或椅子但不能出门，2 分=能独立外出。 (4)近 3 个月内是否受过心理创伤或罹患急性疾病: 0 分=是，2 分=否。 (5) 精神状况: 0 分=严重痴呆或抑郁，1 分=轻度痴呆，2 分=无心理问题。 (6)BM (kg/m2) 是多少: 0 分=小于 19，1分=19~21，2 分=21~23，3 分=大于或等于 23。 (7) 小腿围 (cm) 是多少? 0 分=&lt;31cm，3分≥31cm。不能获得 BMI 时，用小腿围替代。故选D.</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939ce501_j05A1XLV0A47",
+            "id": "op_90006900b939cd9e3_oX17",
+            "content": "<p>食欲及食物摄入减少，体重减少</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce501_j05A1XLV0A47",
+            "id": "op_90006900b939cda2c_4n81",
+            "content": "<p>活动情况如何?精神状况如何?B</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce501_j05A1XLV0A47",
+            "id": "op_90006900b939cda72_nB0K",
+            "content": "<p>近 3 个月内是否受过心理创伤或罹患急性疾病</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce501_j05A1XLV0A47",
+            "id": "op_90006900b939cdab8_9R0o",
+            "content": "<p>年龄评分</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]微型营养评估简表(MNA-SF) 是专用于老年人的营养筛查工具，不包括 () 。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939cf03c_Hump6jX70A2",
+        "type": 0,
+        "sort": 8,
+        "content": "<p>备孕期妇女应在孕前特别关注某些营养素的储备，不包括()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939c8d1b_wcLd"
+          ]
+        ],
+        "analysis": "<p>备孕期妇女在孕前应将体重调整到正常范围，特别关注叶酸、碘和铁等重要营养素储备。备孕期妇女至少应从计划怀孕前 3 个月开始补充叶酸 400pg/ d ，坚持食用碘盐，每天吃鱼、畜禽瘦肉和蛋类共 150g，每周至少摄入 1 次动物血和肝脏.故选 D。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939cf03c_Hump6jX70A2",
+            "id": "op_90006900b939c8c4d_MLkG",
+            "content": "<p>叶酸</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cf03c_Hump6jX70A2",
+            "id": "op_90006900b939c8c94_sPvp",
+            "content": "<p>碘</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cf03c_Hump6jX70A2",
+            "id": "op_90006900b939c8cd7_F2i7",
+            "content": "<p>铁</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cf03c_Hump6jX70A2",
+            "id": "op_90006900b939c8d1b_wcLd",
+            "content": "<p>维生素K</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "备孕期妇女应在孕前特别关注某些营养素的储备，不包括()\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939cebe3_jXt8jSvV0A19",
+        "type": 0,
+        "sort": 9,
+        "content": "<p>《中国居民膳食宝塔》7~12 月龄婴儿推荐的食物量，不正确的是 ()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939ca90d_TtxW"
+          ]
+        ],
+        "analysis": "<p>《中国居民膳食宝塔》7~12 月龄婴儿推荐的食物量为: (1)继续母乳喂养，逐渐过渡到谷类为主食，母乳 700~500ml;谷类 20~75g;蔬菜水果各 25~100g;蛋类 15~50g，至少一个鸡蛋黄:畜禽肉鱼类 25~75g;油 0~10g，首选 n-3 系列植物油:不建议额外添加食盐。故选 C。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939cebe3_jXt8jSvV0A19",
+            "id": "op_90006900b939ca86b_bit8",
+            "content": "<p>每天至少一个鸡蛋黄</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cebe3_jXt8jSvV0A19",
+            "id": "op_90006900b939ca8c0_WHfF",
+            "content": "<p>蔬菜 25~100g</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cebe3_jXt8jSvV0A19",
+            "id": "op_90006900b939ca90d_TtxW",
+            "content": "<p>高调油 25~30g</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cebe3_jXt8jSvV0A19",
+            "id": "op_90006900b939ca956_QCcx",
+            "content": "<p>不加食用盐</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "《中国居民膳食宝塔》7~12 月龄婴儿推荐的食物量，不正确的是 ()\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939cee58_EXJ0yWaD0A9",
+        "type": 0,
+        "sort": 10,
+        "content": "<p>产后每天应比孕前增加 1100ml 水的摄入多吃流质食物，对于喝汤、水和茶描述<br/>合理的是()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939c97b7_64cy"
+          ]
+        ],
+        "analysis": "<p>乳母每天分泌乳汁，加上自身代谢的增加，水需要量也相应增加。产后每天应比孕前增加 1100ml 水的摄入，多吃流质食物如鸡汤、鲜鱼汤、猪蹄汤、排骨汤、菜汤等，每餐都保证有带汤的食物，但汤的密度不高，过量喝汤影响其他食物摄入，造成贫血和营养不良，因此喝汤有讲究建议: (1) 汤:餐前不宜喝太多汤。2 喝汤的同时要吃肉。3 不宜喝多油浓汤: 太浓、脂肪太多的汤影响产妇食欲，引起婴儿脂肪消化不良性腹泻。 (2) 饮品: ①婴儿 3 个月内，乳母避免饮用含咖啡因的饮品。3 个月后，乳母每日咖啡因摄入量&lt;200mg。②浓茶中的咖啡因含量也较高，乳母可饮用淡茶水。故选 A。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939cee58_EXJ0yWaD0A9",
+            "id": "op_90006900b939c97b7_64cy",
+            "content": "<p>餐前不宜喝太多汤</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cee58_EXJ0yWaD0A9",
+            "id": "op_90006900b939c97fd_YTr9",
+            "content": "<p>可以喝咖啡和浓茶</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cee58_EXJ0yWaD0A9",
+            "id": "op_90006900b939c9840_2P0N",
+            "content": "<p>汤越白越浓，飘着厚厚的一层油越好</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cee58_EXJ0yWaD0A9",
+            "id": "op_90006900b939c9884_B3aP",
+            "content": "<p>只喝汤不吃肉</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "产后每天应比孕前增加 1100ml 水的摄入多吃流质食物，对于喝汤、水和茶描述\n合理的是()\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939cec63_N0hrJ4uF0A17",
+        "type": 0,
+        "sort": 11,
+        "content": "<p>婴幼儿过早或过晚添加辅食的影响，描述错误的是 ()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939ca5e7_Rjhs"
+          ]
+        ],
+        "analysis": "<p>(1) 过早添加辅食的影响: ①满 4 月龄前添加辅食，纯母乳喂养时间严重缩短:并明显增加儿童期和成人期肥胖风险。②容易因婴儿消化系统不成熟引发胃肠道不适，进而导致喂养困难或增加感染、过敏风险。③可能因进食时的不愉快影响婴幼儿长期的进食行为。(2) 过晚添加辅食的影响: ①增加能量、蛋白质、铁、锌、碘、维生素A 等缺乏的风险，导致营养不良和缺铁性贫血等各种营养缺乏性疾病，造成长期不可逆的影响。②可能造成喂养困难、进食行为异常。③导致食物过敏、增加过敏性疾病的风险。故选D.</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939cec63_N0hrJ4uF0A17",
+            "id": "op_90006900b939ca50c_XS9D",
+            "content": "<p>过早添加辅食增加儿童期和成人期肥胖风险</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cec63_N0hrJ4uF0A17",
+            "id": "op_90006900b939ca554_xq09",
+            "content": "<p>过早或过晚添加辅食都会增加过敏的风</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cec63_N0hrJ4uF0A17",
+            "id": "op_90006900b939ca599_L6Pw",
+            "content": "<p>过晚添加辅食，婴儿贫血、铁和维生素A 等营养缺乏风险增加</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cec63_N0hrJ4uF0A17",
+            "id": "op_90006900b939ca5e7_Rjhs",
+            "content": "<p>过早或过晚添加辅食不会影响进食行为异常</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "婴幼儿过早或过晚添加辅食的影响，描述错误的是 ()\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939ce8a9_j90tFPCt0A32",
+        "type": 0,
+        "sort": 12,
+        "content": "<p>学龄儿童膳食指南，不包括 ()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939cbed9_Dw40"
+          ]
+        ],
+        "analysis": "<p>学龄儿童膳食指南包括: ①主动参与食物选择和制作，提高营养素养。②吃好早餐，合理选择零食，培养健康饮食行为。③天天喝奶，足量饮水，不喝含糖饮料，禁止饮酒。④多户外活动少视屏时间，每天 60 分钟以上的中高强度身体活动。⑤定期检测体格发育，保持适宜体重增长。故选 D。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939ce8a9_j90tFPCt0A32",
+            "id": "op_90006900b939cbe08_iW54",
+            "content": "<p>主动参与食物选择和制作，提高营养素养</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce8a9_j90tFPCt0A32",
+            "id": "op_90006900b939cbe50_DiBK",
+            "content": "<p>天天喝奶，足量饮水，不喝含糖饮料禁止饮酒</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce8a9_j90tFPCt0A32",
+            "id": "op_90006900b939cbe95_aG6G",
+            "content": "<p>吃好早餐，合理选择零食，培养健康饮食行为</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce8a9_j90tFPCt0A32",
+            "id": "op_90006900b939cbed9_Dw40",
+            "content": "<p>多户外活动，少视屏时间，每天 120 分钟以上的中高强度身体活动</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "学龄儿童膳食指南，不包括 ()\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939cee98_lNcB8iH60A8",
+        "type": 0,
+        "sort": 13,
+        "content": "<p>产后应循序渐进增加适度身体活动，描述不合理的是()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939c965b_16JK"
+          ]
+        ],
+        "analysis": "<p>①产后应循序渐进增加适度身体活动，即使剖宫产的产妇术后 24h 下床活动。②产褥期以低强度活动为主，包括日常生活活动、步行、盆地运动和伸展运动等，减少静坐时间和视屏时间，但分娩后不宜很快恢复高强度运动以及过早负重劳动。③自然分娩一般在产后第2 天开始做产褥期保健操。④产后 6~8 周咨询专业人员，根据身体恢复状况和体重状况，逐渐增加身体活动量和强度，开始进行有氧运动: 并逐渐增加骨骼和肌肉的抗阻运动。⑤WHO建议产后女性逐渐恢复至每周至少 150 分钟中等强度有氧运动，并认为对于产后体重恢复以及降低产后抑郁风险是非常有利的;如果孕前有进行剧烈有氧运动的习惯 (能耐受)，产后可以继续保持: 减少静坐时间，任何形式、任何强度的身体活动都可以获得更多的健康效益。故选 B。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939cee98_lNcB8iH60A8",
+            "id": "op_90006900b939c9613_BbBr",
+            "content": "<p>产褥期以低强度活动为主，不宜很快恢复高强度运动以及过早负重劳动</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cee98_lNcB8iH60A8",
+            "id": "op_90006900b939c965b_16JK",
+            "content": "<p>剖宫产的产妇术后第 2 天开始做产褥期保健操</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cee98_lNcB8iH60A8",
+            "id": "op_90006900b939c96a1_P9gf",
+            "content": "<p>WHO 建议产后女性逐渐恢复至每周至少 150 分钟中等强度有氧运动</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cee98_lNcB8iH60A8",
+            "id": "op_90006900b939c96e6_ySSv",
+            "content": "<p>任何形式、任何强度的身体活动都可以获得更多的健康效益</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "产后应循序渐进增加适度身体活动，描述不合理的是()\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939ce7c2_NQuscQS10A36",
+        "type": 0,
+        "sort": 14,
+        "content": "<p>家庭、学校和社会对学龄儿童不喝含糖饮料应采取的措施，不包括 ()。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939cc5d3_MUAZ"
+          ]
+        ],
+        "analysis": "<p>(1)多数饮料都含有添加糖，过量饮用含糖饮料会增加患龋齿、肥胖等疾病的风险，建议不喝含糖饮料，更不能用含糖饮料代替水。(2) 选购注意事项:①看包装上的营养成分表，选择碳水化合物和糖含量低的饮料。②喝完含糖饮料后注意口腔卫生，用清水漱口。③通过增加身体活动来消耗含糖饮料提供的能量，避免其在体内转化成脂肪蓄积。 (3) 家庭: 家长充分认识含糖饮料对健康的危害，准备白水，以身作则不买喝含糖饮料。 (4) 学校: 加强宣传教育，提供安全饮用水，学校食堂和小商店等不销售含糖饮料。(5) 社会: 政府应限制针对儿童的含糖饮料营销活动，增加预包装食品标签的警示标识。企业主动减少产品中添加糖的含量，主动标识含糖量和警示标识。故选 D。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939ce7c2_NQuscQS10A36",
+            "id": "op_90006900b939cc50b_H8am",
+            "content": "<p>家长充分认识含糖饮料对健康的危害以身作则不喝含糖饮料</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce7c2_NQuscQS10A36",
+            "id": "op_90006900b939cc55a_X0ev",
+            "content": "<p>加强宣传教育，提供安全饮用水，学校食堂和小商店等不销售含糖饮料</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce7c2_NQuscQS10A36",
+            "id": "op_90006900b939cc58a_52tj",
+            "content": "<p>政府应限制针对儿童的含糖饮料营销活动</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce7c2_NQuscQS10A36",
+            "id": "op_90006900b939cc5d3_MUAZ",
+            "content": "<p>企业无需减少产品中添加糖的含量，但应主动标识含糖量和警示标识</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "家庭、学校和社会对学龄儿童不喝含糖饮料应采取的措施，不包括 ()。\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939cef75_Ra2CEkC30A5",
+        "type": 0,
+        "sort": 15,
+        "content": "<p>深海鱼类富含 DHA，最好每周食用 2~3 次海产鱼类，孕期 DHA 的 AI 是( )g。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939c9141_CP9s"
+          ]
+        ],
+        "analysis": "<p>《中国居民膳食营养素参考摄入量 (2013 版)》建议，EPA+DHA 的适宜摄入量为 250mg/d，其中 DHA200mg/d。故选 A。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939cef75_Ra2CEkC30A5",
+            "id": "op_90006900b939c9141_CP9s",
+            "content": "<p>0.2</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cef75_Ra2CEkC30A5",
+            "id": "op_90006900b939c9187_JGrv",
+            "content": "<p>0.25</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cef75_Ra2CEkC30A5",
+            "id": "op_90006900b939c91cb_JFbl",
+            "content": "<p>20</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cef75_Ra2CEkC30A5",
+            "id": "op_90006900b939c920d_ro3y",
+            "content": "<p>200</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "深海鱼类富含 DHA，最好每周食用 2~3 次海产鱼类，孕期 DHA 的 AI 是( )g。\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939ce580_nzDVyH140A45",
+        "type": 0,
+        "sort": 16,
+        "content": "<p>高龄、衰弱老年人的咀嚼吞咽能力、消化功能明显减退，所以要选择适当的加工方法使食物细软易消化，描述错误的是 ()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939cd687_0DrH"
+          ]
+        ],
+        "analysis": "<p>(1)高龄、衰弱老年人的咀嚼吞咽能力、消化功能明显减退，在食物选择上受到一定的限制因此食物不宜太粗糙、生硬、块大、油腻，应尽量选择质地松软易消化的食品。此外，高龄老年人的口腔分辨能力减弱，应选择少带刺、带骨的食物。 (2)采用合理的烹调方法，使食物细软易于消化，具体措施: ①煮软烧烂。②食物切小切碎，烹调时间长一些，保证柔软。③肉类食物制成肉丝、肉片、肉糜、肉丸，鱼虾类做成鱼片、鱼丸、鱼羹、虾仁等，使食物容易咀嚼和消化。④整粒黄豆不容易消化吸收，可加工成各类豆类制品:杂豆类煮软可以做成豆沙馅，通过发芽，比干豆类容易消化，且维生素含量增加用豆类煲汤，有助于软化豆内膳食纤维。⑤坚果、杂粮等坚硬食物磨碎成粉末或细小颗粒食用。⑥质地较硬的水果蔬菜可粉碎榨汁，但要现榨现吃，果肉和果汁一同食用: 也可切成小块煮软食用。⑦多采用炖、煮、蒸、烩、焖、烧等方法，少煎炸，熏烤和生硬的食物。故选 D。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939ce580_nzDVyH140A45",
+            "id": "op_90006900b939cd5b3_56FX",
+            "content": "<p>食物煮软烧烂切小切碎</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce580_nzDVyH140A45",
+            "id": "op_90006900b939cd5fb_Cjkn",
+            "content": "<p>肉类和鱼虾类食物制成丝、片、糜、丸等</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce580_nzDVyH140A45",
+            "id": "op_90006900b939cd642_j7nH",
+            "content": "<p>整粒豆类、杂粮等坚硬食物可以磨碎成粉末、做成豆馅，发芽等</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce580_nzDVyH140A45",
+            "id": "op_90006900b939cd687_0DrH",
+            "content": "<p>水果蔬菜不宜榨汁，但可切成小块煮软食用</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "高龄、衰弱老年人的咀嚼吞咽能力、消化功能明显减退，所以要选择适当的加工方法使食物细软易消化，描述错误的是 ()\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939ce928_jxF5Kgf70A30",
+        "type": 0,
+        "sort": 17,
+        "content": "<p>2~5 岁是儿童健康饮食行为培养和基本营养健康意识建立的关键时期，可以通过多种方式让儿童参与食物选择与制作，可以增进对食物的认知与喜爱，描述错误的是 ()。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939cbb60_x7y4"
+          ]
+        ],
+        "analysis": "<p>2~5 岁是儿童健康饮食行为培养和基本营养健康意识建立的关键时期，培养认知食物和喜爱食物:①应尽可能为儿童创造更多认识和感受食物的机会，使幼儿能接触到食物，了解食物的形状、质地、颜色、气味和味道等，帮助其接受新食物。②儿童多参与食物的选择和制作，可增加其对食物的接受度，提高儿童就餐的积极性，促进食欲。③建议家长和儿童一起选购食物，帮助儿童辨识蔬果，尝试让儿童自主挑选蔬菜水果让儿童参与家庭食物的制作，参与力所能及的食物加工活动，让儿童体会其中乐趣，获得自信和成就感，增进亲子关系。故选 D。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939ce928_jxF5Kgf70A30",
+            "id": "op_90006900b939cba94_pHa7",
+            "content": "<p>组织各种参观体验活动</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce928_jxF5Kgf70A30",
+            "id": "op_90006900b939cbada_DUtM",
+            "content": "<p>家长与儿童一起选购食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce928_jxF5Kgf70A30",
+            "id": "op_90006900b939cbb1e_G45b",
+            "content": "<p>家庭种植蔬菜水果</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce928_jxF5Kgf70A30",
+            "id": "op_90006900b939cbb60_x7y4",
+            "content": "<p>孩子不喜欢可以不参与任何活动</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "2~5 岁是儿童健康饮食行为培养和基本营养健康意识建立的关键时期，可以通过多种方式让儿童参与食物选择与制作，可以增进对食物的认知与喜爱，描述错误的是 ()。\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939ce968_Ny01phfd0A29",
+        "type": 0,
+        "sort": 18,
+        "content": "<p>零食作为学龄前儿童正餐之外的合理补充，可以合理选用，零食的选择，不合理的是()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939cb9a6_oyYr"
+          ]
+        ],
+        "analysis": "<p>零食是指一日三餐时间之外吃的所有食物和饮料，不包括水。 (1) 建议尽可能与加餐结合安排在两餐之间，量不宜多，不影响正餐为宜进食前洗手，吃完漱口，睡前 30 分钟不吃零食。(2) 零食选择注意事项: ①优选奶制品水果、蔬菜和坚果等营养素密度高的食物。②少吃高盐高糖高脂及可能含反式脂肪酸的食品。③不喝或少喝含糖饮料。④零食应新鲜卫生、易消化。⑤注意进食安全，避免食用整粒豆类坚果呛入气管发生意外，建议磨成粉或打成糊食用。故选 C。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939ce968_Ny01phfd0A29",
+            "id": "op_90006900b939cb912_JVwd",
+            "content": "<p>优选营养素密度高的食物，如奶制品水果、蔬菜和坚果等</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce968_Ny01phfd0A29",
+            "id": "op_90006900b939cb95a_H3UC",
+            "content": "<p>不喝或少喝含糖饮料</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce968_Ny01phfd0A29",
+            "id": "op_90006900b939cb9a6_oyYr",
+            "content": "<p>可以整粒使用坚果，吃饱为止</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce968_Ny01phfd0A29",
+            "id": "op_90006900b939cb9cb_zHOB",
+            "content": "<p>少吃高盐高糖高脂及可能含反式脂肪酸的食品</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "零食作为学龄前儿童正餐之外的合理补充，可以合理选用，零食的选择，不合理的是()\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939ce8e9_PQy2sasx0A31",
+        "type": 0,
+        "sort": 19,
+        "content": "<p>鼓励学龄前儿童进行身体活动，限制久坐和视屏时间，保证充足的睡眠，描述正确的是（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939cbc8b_lAgr"
+          ]
+        ],
+        "analysis": "<p>(1) 充分户外活动、减少久坐时间及视屏时间，有助于提高儿童新陈代谢，促进维生素D 合成和骨骼增长，促进儿童身体、动作、认知、社会性、情绪情感的发展，提高睡眠质量，预防超重肥胖和近视，促进身心健康。 (2) 建议学龄前儿童每天身体活动总时间应达到 180分钟，每天户外活动至少 120 分钟，其中中等及以上强度的身体活动时间累计不少于 60 分钟。运动包括日常活动、游戏及体育运动。 (3) 建议学龄前儿童每天应尽量减少久坐时间，每次久坐持续时间不超过 1h，每天累计视屏时间最好不超过 1h，且越少越好。 (4) 保证儿童充足睡眠，推荐每天总睡眠时间 10~13h，其中包括 1~2h 午睡时间。故选 B。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939ce8e9_PQy2sasx0A31",
+            "id": "op_90006900b939cbc40_fvtf",
+            "content": "<p>每次久坐持续时间不超过 2h</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce8e9_PQy2sasx0A31",
+            "id": "op_90006900b939cbc8b_lAgr",
+            "content": "<p>经常参加户外活动，每天至少 120 分钟</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce8e9_PQy2sasx0A31",
+            "id": "op_90006900b939cbcd1_OApx",
+            "content": "<p>每天总睡眠时间 8~10h</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce8e9_PQy2sasx0A31",
+            "id": "op_90006900b939cbd16_RWvT",
+            "content": "<p>每天累计视屏时间最好不超过 3h</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "鼓励学龄前儿童进行身体活动，限制久坐和视屏时间，保证充足的睡眠，描述正确的是（）\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939ce880_rb8kUhd10A33",
+        "type": 0,
+        "sort": 20,
+        "content": "<p>家庭创造健康的食物环境对孩子营养素养的形成与发展至关重要，不合理的做法是 ()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939cc04f_7jyD"
+          ]
+        ],
+        "analysis": "<p>(1)家庭是与儿童成长关系最密切的环境，家庭提供的食物、家庭饮食规则、父母营养素养和言传身教、喂养方式、餐饮行为模式等，对孩子营养素养的形成与发展有至关重要影响。 (2)家庭成员应尽量在家就餐，家庭要提供多样食物以满足亚衡膳食的要求，制定家庭健康饮食规则并加以实践。(3) 不强迫或放纵孩子进食，不用食物作为奖励或惩罚的手段: 制造轻松愉悦的就餐氛围，不在就餐时指责批评孩子，并引导孩子遵循文明的进餐行为、传承优秀的饮食礼仪。(4)父母应创造机会和孩子一起去农场、超市、市场、厨房等，通过实践让孩子认识食物了解食物营养的基本知识，学会选择和搭配食物:了解相关安全常识和常用的烹调方法，承担力所能及的家务劳动。故选 C。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939ce880_rb8kUhd10A33",
+            "id": "op_90006900b939cbf9e_RXK1",
+            "content": "<p>家庭成员应尽量在家就餐，制定家庭健康饮食规则并加以实践</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce880_rb8kUhd10A33",
+            "id": "op_90006900b939cc003_s0WB",
+            "content": "<p>父母以身作则和言传身教，鼓励孩子养成健康饮食行为</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce880_rb8kUhd10A33",
+            "id": "op_90006900b939cc04f_7jyD",
+            "content": "<p>在餐桌上谈论学习成绩，指责批评孩子</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce880_rb8kUhd10A33",
+            "id": "op_90006900b939cc098_oEgF",
+            "content": "<p>通过实践让孩子认识食物，了解食物营养的基本知识</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "家庭创造健康的食物环境对孩子营养素养的形成与发展至关重要，不合理的做法是 ()\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939ceae4_KKsdV4sR0A23",
+        "type": 0,
+        "sort": 21,
+        "content": "<p>学龄前儿童的膳食要丰富多样，以满足生长发育，描述错误的是 ()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939cb047_iiwE"
+          ]
+        ],
+        "analysis": "<p>膳食丰富多样的建议: 小份量选择: 与家人共餐:同类食物互换:荤素搭配:根据季节更换和搭配食物:变换烹调方式。故选 D。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939ceae4_KKsdV4sR0A23",
+            "id": "op_90006900b939caf76_yZLV",
+            "content": "<p>小份量选择，做到同类食物互换</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ceae4_KKsdV4sR0A23",
+            "id": "op_90006900b939cafbf_5BWM",
+            "content": "<p>与家人一起进餐</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ceae4_KKsdV4sR0A23",
+            "id": "op_90006900b939cb003_c4UA",
+            "content": "<p>根据季节变化搭配食物，经常变换烹调方法</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ceae4_KKsdV4sR0A23",
+            "id": "op_90006900b939cb047_iiwE",
+            "content": "<p>挑选孩子喜欢的食物和烹饪方法制作饮</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "学龄前儿童的膳食要丰富多样，以满足生长发育，描述错误的是 ()\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939ceb63_GIyWaP030A21",
+        "type": 0,
+        "sort": 22,
+        "content": "<p>7~24 月龄婴幼儿处于生命早期 1000 天健康机遇窗口期的第三阶段，描述错误的是()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939cacbe_7bix"
+          ]
+        ],
+        "analysis": "<p>(1)婴幼儿是运动发育(大运动和精细运动)的重要时期。①7~12 月龄: 每天俯卧位自由活动或爬行时间应不少于 30 分钟，多则更好。②2~24 月龄: 每天的活动不少于 3h，多则更好③鼓励婴幼儿学习自己吃饭，学习生活自理，并增加日常活动。④尽量减少久坐不动时间。⑤束缚时间、背着、抱着时间不宜过长，每次不应超过 1h。⑥除与家人视频对话外，应禁止看屏幕时间。(2) 7~24 月龄是生长迟缓的高发期。由于涉及喂养模式、方法和食物的快速变化，很容易由于喂养不良而影响生长发育。 (3) 导致进食意外的食物: 最常见的是鱼刺:大块食物哽噎:整粒花生、坚果等无法嚼碎易呛入气管，果冻等胶状食物吸入气管不易取出。(4) 我国 7~12 月龄婴儿铁的 RNI 为 10mg/d，其中 97%来自辅食，辅食添加不当容易出现铁缺乏等疾病，同时我国 7~24 月龄婴幼儿贫血高发，铁缺乏和缺铁性贫血可损害婴幼儿认知发育和免疫功能。故选 D。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939ceb63_GIyWaP030A21",
+            "id": "op_90006900b939cabee_Zv7j",
+            "content": "<p>婴幼儿期是大运动和精细运动发育的重要时期</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ceb63_GIyWaP030A21",
+            "id": "op_90006900b939cac36_84Kp",
+            "content": "<p>7~24 月龄是生长迟缓的高发期</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ceb63_GIyWaP030A21",
+            "id": "op_90006900b939cac7a_ZCl1",
+            "content": "<p>进食意外导致婴幼儿空息死亡的重要原因之一</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ceb63_GIyWaP030A21",
+            "id": "op_90006900b939cacbe_7bix",
+            "content": "<p>铁缺乏的高发期，易出现缺铁性贫血不会影响认知发育和免疫功能</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "7~24 月龄婴幼儿处于生命早期 1000 天健康机遇窗口期的第三阶段，描述错误的是()\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939ce9a7_5DAnK8KK0A28",
+        "type": 0,
+        "sort": 23,
+        "content": "<p>培养学龄前儿童淡口味，减少对高盐高糖高脂食物的摄入，有助于形成一生健康的饮食行为，描述正确的是()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939cb7fc_CD1W"
+          ]
+        ],
+        "analysis": "<p>培养学龄前儿童淡口味，减少对高盐高糖高脂食物的摄入，有助于形成一生健康的饮食行为。(1) 食盐: 建议学龄前儿童每日食盐摄入量 2~3 岁 &lt;2g,4~5 岁&lt;3g。烹饪少放盐，少用含盐量高的酱油、豆鼓、油、咸味汤料和酱料尽量不放味精或鸡精等调味料。不建议儿童经常食用加工食品或零食，如盐腌食品、膨化食品加工肉制品、饼干等。 (2) 添加糖: 过量摄入增加患肥胖、龋齿等疾病的风险。推荐 2~3 岁儿童不摄入添加糖，4~5 岁应控制在&lt;50g/d。不喝含糖饮料，首选白水。 (3) 烹调方面: 宜采用蒸、煮、炖、煜等，尽量少用油炸、烧烤、煎等方式。以淡口味为宜，不应过咸、油腻、辛辣，尽可能不用或少用鸡精、味精、糖精、色素等。控制食盐用量，少选含盐高的腌制食品或调味品。选用天然、新鲜香料 (葱姜蒜等)和新鲜蔬果汁 (番茄汁、柠檬、南瓜汁等) 进行调味。故选 C。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939ce9a7_5DAnK8KK0A28",
+            "id": "op_90006900b939cb771_wEBh",
+            "content": "<p>2~3 岁儿童食盐摄入量&lt;3g</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce9a7_5DAnK8KK0A28",
+            "id": "op_90006900b939cb7b7_QQT1",
+            "content": "<p>2~3 岁添加糖摄入量&lt;50g/d</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce9a7_5DAnK8KK0A28",
+            "id": "op_90006900b939cb7fc_CD1W",
+            "content": "<p>烹调时选用天然、新鲜香料、蔬果汁调味，不应过咸、油腻、辛辣</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce9a7_5DAnK8KK0A28",
+            "id": "op_90006900b939cb842_RLn0",
+            "content": "<p>零食可以经常选择盐炯坚果，膨化食品</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "培养学龄前儿童淡口味，减少对高盐高糖高脂食物的摄入，有助于形成一生健康的饮食行为，描述正确的是()\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939ce3ca_UJRiECU20A52",
+        "type": 0,
+        "sort": 24,
+        "content": "<p>[单选题]高龄老年人身体活动原则不正确的是()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939ce293_XoV8"
+          ]
+        ],
+        "analysis": "<p>高龄老年人坚持身体活动和益智活动的原则:①少坐多动，动则有益: 坐立优于卧床，行走优于静坐:②建议每周活动时间不少于 150 分钟，形式因人而异。③活动量和时间缓慢增加，做好热身和活动后的恢复。活动过程中要注意安全。④强调平衡训练、需氧和抗阻活动有机结合。高龄老年人可先进行平衡训练和抗阻活动。⑤卧床老年人以抗阻活动为主，防止和减少肌肉萎缩。⑥坚持脑力活动，如阅读、下棋、弹琴、玩游戏等，延缓认知功能衰退。故选B.</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939ce3ca_UJRiECU20A52",
+            "id": "op_90006900b939ce24b_bbEC",
+            "content": "<p>少坐多动，动则有益</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce3ca_UJRiECU20A52",
+            "id": "op_90006900b939ce293_XoV8",
+            "content": "<p>卧床老年人静卧休息，不要做抗阻运动</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce3ca_UJRiECU20A52",
+            "id": "op_90006900b939ce2d9_mJpm",
+            "content": "<p>建议每周活动时间不少于 150 分钟，活动量和时间缓慢增加</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce3ca_UJRiECU20A52",
+            "id": "op_90006900b939ce320_02zU",
+            "content": "<p>强调平衡训练、需氧和抗阻活动有机结</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]高龄老年人身体活动原则不正确的是()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939cea64_h6emh4hc0A25",
+        "type": 0,
+        "sort": 25,
+        "content": "<p>学龄前儿童进餐，应注意的事项，错误的是()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939cb2b7_PkND"
+          ]
+        ],
+        "analysis": "<p>进餐时的注意事项:①尽量定时定位就餐:②避免进餐同时有其他活动:③吃饭细嚼慢咽，但不拖延，30 分钟内完成: ④让儿童自己使用筷子、匙进食:⑤注意饮食行为和就餐礼仪的培养。故选 A。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939cea64_h6emh4hc0A25",
+            "id": "op_90006900b939cb2b7_PkND",
+            "content": "<p>饮食和就餐时随心所欲，家长不要过多干预</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cea64_h6emh4hc0A25",
+            "id": "op_90006900b939cb2ff_EGvK",
+            "content": "<p>尽量定时定位就餐，避免进餐同时有其他活动</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cea64_h6emh4hc0A25",
+            "id": "op_90006900b939cb344_pAom",
+            "content": "<p>吃饭细嚼慢咽，但不拖延，30 分钟内完成</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cea64_h6emh4hc0A25",
+            "id": "op_90006900b939cb388_pcra",
+            "content": "<p>让儿童自己使用筷子、匙进食，培养饮食行为和就餐礼仪</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "学龄前儿童进餐，应注意的事项，错误的是()\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939ce641_BWwB8NIR0A42",
+        "type": 0,
+        "sort": 26,
+        "content": "<p>良好的营养状况和身体活动可以延缓老年人肌肉衰减的进程，描述错误的是 ()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939cd0b4_UTRS"
+          ]
+        ],
+        "analysis": "<p>(1)生理变化: 40 岁左右开始出现肌肉量的减少，在 70 岁以前每十年大概会丢失 8%，以后每年丢失的速度加快，每 10 年丢失可达 15%。(2)肌肉衰减导致骨质疏松的风险增加，是老年人死亡的独立危险因素。(3)饮食营养: ①蛋白质:一般情况每日蛋白质摄入量在每千克体重 1.0~1.2g，日常进行抗阻训练的老年人每日蛋白质摄入量在每千克体重＞1.2~1.5g，优质蛋白质比例不低于 50%。有研究表明，乳清蛋白可促进肌肉合成，预防肌肉衰减很有益处。②牛奶及其制品: 300~400g/d 鲜牛奶或相当量蛋白质的奶制品 (相当于奶粉 30~36g)，乳糖不耐受者饮用低乳糖奶或酸奶。③每日三餐都有动物性食物，不宜集中在一餐摄入大量蛋白质。④研究表明脂肪酸、维生素D、C、E、类胡萝卜素、硒等抗氧化营养素有益于延缓肌肉衰减。⑤在医生或营养师的指导下合理补充维生素D 和含多种微量营养素的膳食营养补充剂。(4)阳光下的户外运动有利于维生素D 的合成，延缓骨质疏松和肌肉衰减的发生。通过锻炼可以增强心肺功能使头颈、躯干、四肢活动灵活，身体柔韧，减缓骨矿物质丢失、肌肉衰减，有效预防骨折和跌倒。故选 C。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939ce641_BWwB8NIR0A42",
+            "id": "op_90006900b939cd01f_tyIY",
+            "content": "<p>老年人在一般情况每日蛋白质摄入量在每千克体重 1.0~1.2g</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce641_BWwB8NIR0A42",
+            "id": "op_90006900b939cd068_oT5p",
+            "content": "<p>老年人每人每天 300~400g/d 鲜牛奶或相当量蛋白质的奶制品</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce641_BWwB8NIR0A42",
+            "id": "op_90006900b939cd0b4_UTRS",
+            "content": "<p>阳光下的户外运动有利于维生素D 的合成，与肌肉衰减的发生关联性不强</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce641_BWwB8NIR0A42",
+            "id": "op_90006900b939cd107_DUwr",
+            "content": "<p>研究表明脂肪酸、维生素D、类胡萝卜素、硒等抗氧化营养素有益于延缓肌肉衰减</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "良好的营养状况和身体活动可以延缓老年人肌肉衰减的进程，描述错误的是 ()\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939ce802_w1m7bbSt0A35",
+        "type": 0,
+        "sort": 27,
+        "content": "<p>学龄儿童每天应足量饮用清洁卫生的白水，在温和气候条件下，轻身体活动水平的 7~10 岁儿童和 14~17 岁儿童每天分别饮水 （）ml</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939cc362_jiZx"
+          ]
+        ],
+        "analysis": "<p>学龄儿童每天应足量饮用清洁卫生的白水。在温和气候条件下，轻身体活动水平的 6岁儿童每天饮食 800ml: 7~10 岁 1000ml/d; 11~13 岁男生 1300ml/d，女生 1100ml/d: 14~17 岁男生 1400ml/d，女生 1200ml/d。天气炎热、出汗较多、大量运动时适量增加饮水量。6 定时、少量多次饮水，不要等口渴时再喝水，建议每个课间喝水 100~200ml。故选 A。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939ce802_w1m7bbSt0A35",
+            "id": "op_90006900b939cc362_jiZx",
+            "content": "<p>1000，1200~1400</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce802_w1m7bbSt0A35",
+            "id": "op_90006900b939cc3aa_VSGB",
+            "content": "<p>800，1200~1400</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce802_w1m7bbSt0A35",
+            "id": "op_90006900b939cc3ef_QLFa",
+            "content": "<p>1000，1100~1300</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce802_w1m7bbSt0A35",
+            "id": "op_90006900b939cc434_o4wa",
+            "content": "<p>1100~1300，1200~1400</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "学龄儿童每天应足量饮用清洁卫生的白水，在温和气候条件下，轻身体活动水平的 7~10 岁儿童和 14~17 岁儿童每天分别饮水 （）ml\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939ce841_O5EpnZdI0A34",
+        "type": 0,
+        "sort": 28,
+        "content": "<p>社区和社会通过 ( )措施构建健康食物环境，帮助提高营养素养。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939cc1f7_tGM7"
+          ]
+        ],
+        "analysis": "<p>社区和社会对儿童营养健康也有不容忽视的影响和不可推卸的责任。①学校周边 200m范围内不进行食品的推广和促销活动，学校周边食品店不售卖“三无”食品，并增加易于被儿童识别和接受的食品营养标签。②政府管理部门对食品广告进行严格管理和限制。③食品企业应根据学龄儿童的营养需求，生产营养健康的产品。故选 B。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939ce841_O5EpnZdI0A34",
+            "id": "op_90006900b939cc1a9_0TsX",
+            "content": "<p>学校周边 200m 范围内可以进行食品的推广和促销活动</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce841_O5EpnZdI0A34",
+            "id": "op_90006900b939cc1f7_tGM7",
+            "content": "<p>政府管理部门对食品广告进行严格管理和限制</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce841_O5EpnZdI0A34",
+            "id": "op_90006900b939cc240_Y672",
+            "content": "<p>食品企业生产的任何食品都可以售卖给孩子</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce841_O5EpnZdI0A34",
+            "id": "op_90006900b939cc286_3ahR",
+            "content": "<p>学校周边食品店可以售卖任何食品</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "社区和社会通过 ( )措施构建健康食物环境，帮助提高营养素养。\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939cecd2_033q9xnJ0A15",
+        "type": 0,
+        "sort": 29,
+        "content": "<p>婴幼的生长不宜追求参考值的上限，其原因描述不正确的是()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939ca24f_UVpw"
+          ]
+        ],
+        "analysis": "<p>婴幼儿的生长不宜追求参考值的上限: ①每个婴幼儿出生体重不同，由于遗传和环境因素的影响，出生后增长速度和生长轨迹不可能完全一样。②在喂养得当、营养充分、健康良好的情况下、儿童的生长发育水平也存在一定的差异。③生长曲线和参考值是基于大部分儿童的生长发育数据推管的范围是群休研究结果，参老值的上限指的是同龄儿童中处于上游2%或 3%的水平显然不可能所有的儿童都处于此水平。④每一个儿童都会有其自己的生长曲线，并不是每个儿童的生长曲线一定处于平均水平或上游水平，大部分儿童的生长指标都会比较接近均值或中位数(P50) 水平，但均值或中位数水平也不是每个儿童的生长目标。⑤评价某一个儿童的生长时应将其现在的情况与以往进行比较，尤其应以其出生时的状况为基准，观察其发育动态，才更有意义。⑥如果盲目追求过快生长，可能会引起童年期肥胖，并增加成年期肥胖、糖尿病、高血压、心血管疾病的发生风险。因此，不要将婴儿的生长指标与参考值的上限相比，追求最高，也不要与平均水平相比，更不要与邻家孩子指标相比，让婴儿沿其自身的正常的生长轨迹成长。故选 C。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939cecd2_033q9xnJ0A15",
+            "id": "op_90006900b939ca1bb_2V5Q",
+            "content": "<p>婴幼儿出生后增长速度和生长轨迹不完全一样</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cecd2_033q9xnJ0A15",
+            "id": "op_90006900b939ca203_G0R0",
+            "content": "<p>每一个儿童都会有其自己的生长曲线，大部分儿童的生长指标都会比较接近均值或中位数<br/>(P50)水平</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cecd2_033q9xnJ0A15",
+            "id": "op_90006900b939ca24f_UVpw",
+            "content": "<p>均值或中位数水平是每个儿童的生长目标</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cecd2_033q9xnJ0A15",
+            "id": "op_90006900b939ca29b_hJxS",
+            "content": "<p>评价儿童生长时，应将其现在的情况与以往进行比较，不要将与参考值的上<br/>限、平均水平相比</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "婴幼的生长不宜追求参考值的上限，其原因描述不正确的是()\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939cedd9_Ucjr0WXc0A11",
+        "type": 0,
+        "sort": 30,
+        "content": "<p>重视新生儿出生后的早接触、早开奶、全吸吮，描述不合理的是 ()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939c9bef_bQmB"
+          ]
+        ],
+        "analysis": "<p>①初乳富含营养和免疫活性物质，有助于婴儿肠道成熟和功能发展，并提供免疫保护。分娩后母婴即刻开始不间断地肌肤接触，观察新生儿觅食表现，帮助开始母乳喂养，在出生后 1h 内让婴儿吸吮乳头和乳晕，刺激母乳分泌。②开奶时间越早越好，正常新生儿的第一次哺乳应在产房开始，分别吸吮双侧乳头各 3~5 分钟。③出生 10~30 分钟后即具备觅食和吸吮能力，生后 30 分钟至 1h 以前的吸吮有利于建立早期母乳喂养。④婴儿出生时具有一定的能量储备，可满足至少 3 天的代谢需求，开奶过程中不用担心新生儿饥饿可密切关注新生儿体重，体重下降只要不超过出生体重的 7%就应坚持母乳喂养。⑤有助于预防新生儿过敏，减轻新生儿黄痘、体重下降和低血糖的发生。故选 D。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939cedd9_Ucjr0WXc0A11",
+            "id": "op_90006900b939c9b17_OW9W",
+            "content": "<p>出生后 1 小时内开奶，重视尽早吸吮</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cedd9_Ucjr0WXc0A11",
+            "id": "op_90006900b939c9b5f_wGUk",
+            "content": "<p>开奶时间越早越好，正常新生儿的第-次哺乳应在产房开始</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cedd9_Ucjr0WXc0A11",
+            "id": "op_90006900b939c9ba9_GT6J",
+            "content": "<p>早吸吮和早接触可降低新生儿低血糖发生的风险</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cedd9_Ucjr0WXc0A11",
+            "id": "op_90006900b939c9bef_bQmB",
+            "content": "<p>开奶过程中密切关注新生儿体重，体重下降超过出生体重的 7%也坚持母乳喂亲</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "重视新生儿出生后的早接触、早开奶、全吸吮，描述不合理的是 ()\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939cec90_Y7A3XMiH0A16",
+        "type": 0,
+        "sort": 31,
+        "content": "<p>《中国居民膳食指南 (2023)》建议 10~12 月龄婴儿每天的母乳量约 () ml，由母乳提供的能量占全天总能量的 ()。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939ca378_j2dT"
+          ]
+        ],
+        "analysis": "<p>7~24 月龄间母乳为婴幼儿提供能量、蛋白质、钙等重要营养素，及各种免疫保护因子。继续母乳外扬可以减少感染性疾病发生，持续增进母子间情感联系，促进婴幼儿认知发育。7~9 月龄婴儿每天的母乳量&gt;600ml，由母乳提供的能量占全天总能量的 2/3，每天应保证母乳喂养&gt;4 次:10~12 月龄婴儿每天的母乳量 600ml，由母乳提供的能量占全天总能量的 1/2，每天应保证母乳喂养 4 次:13~24 月龄幼儿每天的母乳量 500ml，由母乳提供的能量占全天总能量的 1/3.每天母乳喂养&lt;4 次。故选 A。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939cec90_Y7A3XMiH0A16",
+            "id": "op_90006900b939ca378_j2dT",
+            "content": "<p>600,1/2</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cec90_Y7A3XMiH0A16",
+            "id": "op_90006900b939ca3be_m55x",
+            "content": "<p>600,2/3</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cec90_Y7A3XMiH0A16",
+            "id": "op_90006900b939ca402_hqp3",
+            "content": "<p>500,1/2</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cec90_Y7A3XMiH0A16",
+            "id": "op_90006900b939ca445_Y2JS",
+            "content": "<p>500,1/3</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "《中国居民膳食指南 (2023)》建议 10~12 月龄婴儿每天的母乳量约 () ml，由母乳提供的能量占全天总能量的 ()。\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939ceffc_sb0VYSJm0A3",
+        "type": 0,
+        "sort": 32,
+        "content": "<p>早孕反应是正常生理现象，为保证最基本能量供应，每天必需摄取至少含有 130g<br/>碳水化合物的食物，大约相当于 ()。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939c8e2a_ugIr"
+          ]
+        ],
+        "analysis": "<p>早孕反应是正常生理现象，反应不明显者维持孕前平衡膳食，孕吐较明显或食欲不佳者不必过分强调平衡膳食和进餐规律，可根据个人的饮食喜好和口味选用清淡适口、容易消化的食物，少食多餐，尽可能多的摄入食物，特别是富含碳水化合物的谷薯类食物。为保证最基本能量供应，每天必需摄取至少含有 130g 碳水化合物的食物大约相当于米 180g(生重)或面 180 (生重)或薯类 550g 或鲜玉米 550g。故选 B。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939ceffc_sb0VYSJm0A3",
+            "id": "op_90006900b939c8de4_bF4J",
+            "content": "<p>米 200g (生重)</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ceffc_sb0VYSJm0A3",
+            "id": "op_90006900b939c8e2a_ugIr",
+            "content": "<p>面 180g (生重)</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ceffc_sb0VYSJm0A3",
+            "id": "op_90006900b939c8e76_QG8s",
+            "content": "<p>薯类 500g</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ceffc_sb0VYSJm0A3",
+            "id": "op_90006900b939c8ebc_hOw3",
+            "content": "<p>鲜玉米 500g</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "早孕反应是正常生理现象，为保证最基本能量供应，每天必需摄取至少含有 130g\n碳水化合物的食物，大约相当于 ()。\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939ceb23_u5vweIur0A22",
+        "type": 0,
+        "sort": 33,
+        "content": "<p>学龄前儿童膳食指南，不包括的是 ()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939caea1_q2zs"
+          ]
+        ],
+        "analysis": "<p>学龄前儿童膳食指南的核心推荐包括: ①食物多样，规律就餐，自主进食，培养健康饮食习惯。②每天饮奶，足量饮水，合理选择零食。③合理烹调，少调料少油炸。④参与食物选择与制作增进对食物的认知与喜爱。⑤经常户外活动，定期体格测量，保障健康生长。故选 D。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939ceb23_u5vweIur0A22",
+            "id": "op_90006900b939cadba_7XXI",
+            "content": "<p>每天饮奶，足量饮水，合理选择零食</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ceb23_u5vweIur0A22",
+            "id": "op_90006900b939cae0e_84cS",
+            "content": "<p>食物多样，规律就餐，自主进食，培养健康饮食习惯</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ceb23_u5vweIur0A22",
+            "id": "op_90006900b939cae5c_yBvn",
+            "content": "<p>参与食物选择与制作，增进对食物的认知与喜爱</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ceb23_u5vweIur0A22",
+            "id": "op_90006900b939caea1_q2zs",
+            "content": "<p>提倡回应式喂养，鼓励但不强迫进食</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "学龄前儿童膳食指南，不包括的是 ()\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939ce704_X4By7Pfd0A39",
+        "type": 0,
+        "sort": 34,
+        "content": "<p>学龄儿童肥胖的防控需要儿童、家庭、学校和社会的共同参与，描述错误的是 ()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939ccbc4_77de"
+          ]
+        ],
+        "analysis": "<p>预防和控制肥胖:①肥胖儿童: 保证正常生长发育前提下，调整膳食结构，控制总能量摄入，减少高糖高脂高油摄入，合理安排三餐。②重度肥胖儿童:控制每天能量摄入，严格限制高能量摄入，在调整饮食的同时配合行为矫正，逐步增加运动频率、强度和时长，养成规律运动的习惯减少久坐活动。③在控制体重的过程中，需要注意监测体重的动态变化，以便及时调整控制体重的措施，④家庭·今丹以身作则通过示节作用，鼓励和支持孩子养成健康饮食行为和规律进行身体活动等习惯。父母应该营造健康的家庭食物环境，保证孩子经常并方便获得低能量、营养密度高的健康食物，减少提供高能量、营养密度低的不健康食物。⑤学校: 也是儿童肥胖防控的重要场所。提供与儿童年龄、身高、身体活动能力相匹配的身体活动设施，增加课外活动时间鼓励课间进行丰富多彩的体育活动，加强学校营养健康教育，提供营养均衡的学校餐，制定相关学校政策，减少或避免高盐、高糖及高脂食物的供应，保证纯牛奶、水果、坚果等食物的供应可以便捷地获得安全、免费的白水。⑥社会环境因素:尤其家庭及学校周边的食物售卖环境和建成环境，可能影响儿童食物选择以及身体活动水平，进而对体重产生影响，需建设支持性、健康的社会食物环境和身体活动环境。故选 D</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939ce704_X4By7Pfd0A39",
+            "id": "op_90006900b939ccad9_8btG",
+            "content": "<p>肥胖儿童应调整膳食结构，控制总能量摄入，合理安排三餐</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce704_X4By7Pfd0A39",
+            "id": "op_90006900b939ccb24_L5jW",
+            "content": "<p>父母以身作则，提供低能量、营养密度高的健康食物，营造健康的家庭食物环境</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce704_X4By7Pfd0A39",
+            "id": "op_90006900b939ccb73_Ah3c",
+            "content": "<p>学校应增加课外活动时间，加强营养健康教育，提供营养均衡的学校餐，制定相关学校政<br/>策</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce704_X4By7Pfd0A39",
+            "id": "op_90006900b939ccbc4_77de",
+            "content": "<p>无需刻意管理学校周边的售卖环境</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "学龄儿童肥胖的防控需要儿童、家庭、学校和社会的共同参与，描述错误的是 ()\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939ced16_r4awlbjt0A14",
+        "type": 0,
+        "sort": 35,
+        "content": "<p>0~6 月龄婴儿应定期监测体格指标，描述错误的是 ()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939ca0f4_lK3Z"
+          ]
+        ],
+        "analysis": "<p>《中国居民膳食指南》建议 0~6 月龄婴儿应定期检测体格指标，保持健康生长。①身长和体重是反映婴儿喂养和营养状况的直观指标。②6 月龄内婴儿每月测量一次身长、体重和头围，病后恢复期可适当增加测量次数。③选用国家卫生标准《5 岁以下儿童生长状况判定》 (WS/T 423-2013)判断生长状况。④出生体重正常婴儿的最佳生长模式是基本维持其出生时在群体中的分布水平。⑤婴儿生长有自身规律，不宜追求参考值上限。故选 D。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939ced16_r4awlbjt0A14",
+            "id": "op_90006900b939ca020_oA4G",
+            "content": "<p>婴儿每月测量一次身长、体重和头围病后恢复期可适当增加测量次数</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ced16_r4awlbjt0A14",
+            "id": "op_90006900b939ca069_ZEWd",
+            "content": "<p>判断依据是国家卫生标准《5 岁以下儿童生长状况判定》(WS/T423-2013)</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ced16_r4awlbjt0A14",
+            "id": "op_90006900b939ca0af_e5Uq",
+            "content": "<p>出生体重正常婴儿的最佳生长模式是基本维持其出生时在群体中的分布水平</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ced16_r4awlbjt0A14",
+            "id": "op_90006900b939ca0f4_lK3Z",
+            "content": "<p>婴儿生长追求参考值上限应追求参考值的上限</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "0~6 月龄婴儿应定期监测体格指标，描述错误的是 ()\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939cec23_ES2MT0Ga0A18",
+        "type": 0,
+        "sort": 36,
+        "content": "<p>《中国居民膳食指南》推荐适合 13~24 月龄幼儿的食物，不正确的是 ()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939ca797_c7bP"
+          ]
+        ],
+        "analysis": "<p>（1）《中国居民膳食指南》推荐 13~24 月龄幼儿 1 岁以后逐渐尝试淡口味的家庭膳食。①辅食添加的最终目的是在 24 月龄时过渡到由多样化食物组成的膳食模式，因此鼓励 13~24月龄幼儿尝试家庭食物，并可在满 24 月龄后与家人一起进餐。②适合食物: 少盐、少糖、少刺激性的淡口味食物，最好是家庭自制。③不适合食物: 经过烟熏、卤制和烧烤的，重油、甜腻和辛辣刺激性的重口味食物。 (2) 婴幼儿油脂适当多:①婴幼儿处于快速生长期，能量相对需要量高于成人，而油脂的能量密度高。②脂肪供能比: 6 月龄内母乳脂肪 50%: 7~12月龄 A140%，13~24 月龄 35%。③婴幼儿需要较多的 DHA、AA。 (3)《中国居民膳食宝塔》13~24 月龄婴儿推荐的食物量为:继续母乳喂养，逐渐过渡到谷类为主食，母乳 600~400ml;谷类 50~100g;蔬菜水果各 50~150g;蛋类 25~50g;畜禽肉鱼类 50~75g;油 5~15g;食盐 0~1.5g。故选 D。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939cec23_ES2MT0Ga0A18",
+            "id": "op_90006900b939ca6c5_iCpv",
+            "content": "<p>最好是家庭自制的少盐、少糖、少刺激性的淡口味食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cec23_ES2MT0Ga0A18",
+            "id": "op_90006900b939ca70d_OzuA",
+            "content": "<p>优选考虑营养素密度高的食材</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cec23_ES2MT0Ga0A18",
+            "id": "op_90006900b939ca752_zGeF",
+            "content": "<p>不选用烟熏、卤制、烧烤、甜腻和辛辣刺激性的重口味食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cec23_ES2MT0Ga0A18",
+            "id": "op_90006900b939ca797_c7bP",
+            "content": "<p>油脂食用和成人一致</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "《中国居民膳食指南》推荐适合 13~24 月龄幼儿的食物，不正确的是 ()\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939ce685_UEg398VO0A41",
+        "type": 0,
+        "sort": 37,
+        "content": "<p>老年人因种种原因容易发生营养不良，建议采取措施努力使老年人增进食欲，享受食物美味，描述不正确的是 ()。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939ccf51_OBsc"
+          ]
+        ],
+        "analysis": "<p>①食欲减退原因: 老年人身体功能的衰退，特别是味觉、视觉、嗅觉敏感度下降可以明显降低老年人的食欲:罹患慢性病，长期服药也容易出现食欲减退，表现为餐次、餐量减少，食物品种单。②营养不良预防措施: 鼓励积极参加群体活动，排除厌倦，保持乐观的精神:在确保安全的情况下，适度增加身体活动量，增强身体对营养的需要，提升进食欲望:采用不同烹调方式，丰富食物的色泽、风味，增加食物本身的吸引力。③注意事项: 避免健康宣传教育方面出现偏失科学宣传食物在维护生命健康方面的基础作用。故选 D。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939ce685_UEg398VO0A41",
+            "id": "op_90006900b939cce7b_Nbv6",
+            "content": "<p>积极参加群体活动，排除厌倦，保持乐观的精神</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce685_UEg398VO0A41",
+            "id": "op_90006900b939ccec4_mh4V",
+            "content": "<p>在确保安全的情况下，适度增加身体活动量，增强身体对营养的需要，提升进食欲望</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce685_UEg398VO0A41",
+            "id": "op_90006900b939ccf0b_ZwCY",
+            "content": "<p>变换烹调方式，丰富食物的色泽、风味，增加食物本身的吸引力</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce685_UEg398VO0A41",
+            "id": "op_90006900b939ccf51_OBsc",
+            "content": "<p>健康宣传教育时，多宣传食物中某种营养成分对身体的好处</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "老年人因种种原因容易发生营养不良，建议采取措施努力使老年人增进食欲，享受食物美味，描述不正确的是 ()。\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939ceaa5_OzZUmdNw0A24",
+        "type": 0,
+        "sort": 38,
+        "content": "<p>培养学龄前儿童自主进食，专注进食，说法不合理的是 ()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939cb191_zkBp"
+          ]
+        ],
+        "analysis": "<p>(1)儿童自我意识、模仿力和好奇心增强，容易出现挑食、偏食和进食不专注，需要引导儿童规律自主地、专心进餐，保持每天三餐两点，尽量固定进餐时间和座位，营造温馨进餐环境。(2)由于学龄前儿童注意力不集中，易受环境干扰，进食时玩玩具、做游戏等都会降低对食物的关注度，影响进食量和食物的消化吸收。(3) 鼓励儿童自主进食的能力，有利于增加儿童进食兴趣和培养自信心及独立能力，促进儿童故选 C。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939ceaa5_OzZUmdNw0A24",
+            "id": "op_90006900b939cb105_2rVV",
+            "content": "<p>学龄前儿童自我意识、模仿力和好奇心增强</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ceaa5_OzZUmdNw0A24",
+            "id": "op_90006900b939cb14d_mOH3",
+            "content": "<p>增加儿童进食兴趣和培养自信心及独立能力</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ceaa5_OzZUmdNw0A24",
+            "id": "op_90006900b939cb191_zkBp",
+            "content": "<p>可以在任何地方、时间进餐，边玩边吃</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ceaa5_OzZUmdNw0A24",
+            "id": "op_90006900b939cb1df_Zo2H",
+            "content": "<p>促进儿童手部精细动作及运动协调功能发育</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "培养学龄前儿童自主进食，专注进食，说法不合理的是 ()\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939cefb9_Mx84uoA80A4",
+        "type": 0,
+        "sort": 39,
+        "content": "<p>孕妇在孕中期和孕晚期需要分别增加（）mg() mg 铁，达到 24mg 和 29mg。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939c9028_igX9"
+          ]
+        ],
+        "analysis": "<p>《中国居民膳食营养素参考摄入量 (2023 版)》建议孕妇在非孕基础上，孕中期和孕晚期分别增加 4mg 和 9mg，分别达到 24mg 和 29mg。故选 C。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939cefb9_Mx84uoA80A4",
+            "id": "op_90006900b939c8f99_2VJH",
+            "content": "<p>0,4</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cefb9_Mx84uoA80A4",
+            "id": "op_90006900b939c8fdf_qOgD",
+            "content": "<p>0,9</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cefb9_Mx84uoA80A4",
+            "id": "op_90006900b939c9028_igX9",
+            "content": "<p>4,9</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cefb9_Mx84uoA80A4",
+            "id": "op_90006900b939c907a_NaPQ",
+            "content": "<p>9,4</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "孕妇在孕中期和孕晚期需要分别增加（）mg() mg 铁，达到 24mg 和 29mg。\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939ced99_Jfuruegp0A12",
+        "type": 0,
+        "sort": 40,
+        "content": "<p>婴幼儿喂养推荐回应式喂养，不合理的是（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939c9cc6_7e3i"
+          ]
+        ],
+        "analysis": "<p>(1)回应式喂养是指符合婴儿进食特性的喂养方式，强调喂养的时长和频次由婴儿进食意愿和需求决定，包括新生儿的按需喂养和日后逐渐形成的规律喂养方式。所谓回应式喂养，也称顺应喂养，就是要及时地对婴儿发出的进食需求，迅速做出喂养回应。(2) 按需喂养: 通过识别婴幼儿发出饥饿与进食的信号，在不限制哺乳次数和时长的前提下，立即、合理回应婴儿的进食需求。(3)婴儿饥饿是按需喂养的基础，哭闹是婴儿表达饥饿信号的最晚表现。故选 A。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939ced99_Jfuruegp0A12",
+            "id": "op_90006900b939c9cc6_7e3i",
+            "content": "<p>回应式喂养是指新生儿的按需喂养</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ced99_Jfuruegp0A12",
+            "id": "op_90006900b939c9d0f_XQar",
+            "content": "<p>回应式喂养强调喂养的时长和频次由婴儿进食意愿和需求决定</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ced99_Jfuruegp0A12",
+            "id": "op_90006900b939c9d54_IXGX",
+            "content": "<p>哭闹是婴儿表达饥饿信号的最晚表现</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ced99_Jfuruegp0A12",
+            "id": "op_90006900b939c9d98_PVNl",
+            "content": "<p>婴儿饥饿是按需喂养的基础</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "婴幼儿喂养推荐回应式喂养，不合理的是（）\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939ced59_0Hwi2O4z0A13",
+        "type": 0,
+        "sort": 41,
+        "content": "<p>纯母乳喂养儿不需要补 ()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939c9e77_oHZX"
+          ]
+        ],
+        "analysis": "<p>(1)婴儿通过阳光照射获得维生素D 难度高不确定性大，而补充维生素D 难度小，可靠性高，因此婴儿应每日口服维生素D 10ug，其原因:0 受当地季节、居住地纬度、环境污染等条件限制:2 阳光中的高能蓝光对婴儿视觉产生不利影响。3 婴儿皮肤娇嫩，过早暴露日光照射可能会对皮肤造成损伤。(2) 新生儿和婴儿补充维生素K 的原因: 母乳含量较低。2 新生儿(特别是剖宫产的新生儿) 肠道菌群不能及时建立，无法合成足够的维生素D 。3)大量使用抗生素的婴儿，肠道菌群可能被破坏，面临缺乏风险。(3)母乳中的钙可满足婴儿钙的 Al，无需额外补钙: 0 母乳中含量是稳态调节，不会因母亲摄入量的多少而变化。2为满足哺乳期钙需求，乳母体内会进行多种调节，最重要的调节是减少尿钙的排出。3 母乳中的钙磷比例约 2:1 母乳喂养的婴儿肠道内钙磷形成的不溶性化合物较少，提高了婴儿对母乳钙的吸收利用。母乳中的饱和脂肪酸(棕榈酸) 主要在 sn-2 位，减少皂钙的形成。 (4) 纯母乳喂养可以满足 6 月龄内婴儿对水和各种营养物质的需求，所以纯母乳喂养的婴儿一般不需要再额外喝水。故选 A。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939ced59_0Hwi2O4z0A13",
+            "id": "op_90006900b939c9e77_oHZX",
+            "content": "<p>钙</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ced59_0Hwi2O4z0A13",
+            "id": "op_90006900b939c9ec0_Ktft",
+            "content": "<p>维生素 D</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ced59_0Hwi2O4z0A13",
+            "id": "op_90006900b939c9f05_8hjw",
+            "content": "<p>维生素 K</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ced59_0Hwi2O4z0A13",
+            "id": "op_90006900b939c9f48_zkx8",
+            "content": "<p>鱼肝油</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "纯母乳喂养儿不需要补 ()\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939ce491_NoCwz7tP0A49",
+        "type": 0,
+        "sort": 42,
+        "content": "<p>[单选题]特医食品常用口服营养补充 (ONS) 方式，描述不正确的是()。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939cdd91_IGtD"
+          ]
+        ],
+        "analysis": "<p>特医食品常用口服营养补充 (ONS) 方式，使用量 400~600kcal/d，含蛋白质 15~30g，分 2~3 次服用，至少连续使用 4 周以上。ONS 应在两餐间使用，这样既可以达到营养补充目的，又不影响正餐进餐。对不能摄入普通食物的老年人，建议啜饮 (50~100ml/h)，以改善营养状况，维护身体功能，提高生活质量。故选 C。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939ce491_NoCwz7tP0A49",
+            "id": "op_90006900b939cdcfa_HqLR",
+            "content": "<p>使用量 400~600kcal/d，含蛋白质 15~30g，分 2~3 次服用</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce491_NoCwz7tP0A49",
+            "id": "op_90006900b939cdd46_lItz",
+            "content": "<p>至少连续使用 4 周以上</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce491_NoCwz7tP0A49",
+            "id": "op_90006900b939cdd91_IGtD",
+            "content": "<p>可作为正餐使用</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce491_NoCwz7tP0A49",
+            "id": "op_90006900b939cdde0_m5Zt",
+            "content": "<p>不能摄入普通食物的老年人，建议啜饮(50~100ml/h)</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]特医食品常用口服营养补充 (ONS) 方式，描述不正确的是()。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939ceba3_oDnlL8tG0A20",
+        "type": 0,
+        "sort": 43,
+        "content": "<p>针对 7~24 月龄婴幼儿“提倡回应式喂养鼓励但不强迫进食”，描述错误的是()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939caa37_iV4L"
+          ]
+        ],
+        "analysis": "<p>《中国居民膳食指南 (2023)》推荐“提倡回应式喂养，鼓励但不强迫进食”，其核心推荐:①进餐时父母或喂养者与婴幼儿应有充分的交流识别其饥饱信号，并及时回应。②耐心喂养，鼓励进食，但绝不强迫喂养。③鼓励并协助婴幼儿自主进食，培养进餐兴趣。④进餐时不看电视，不玩玩具，每次进餐时间不超过 20 分钟。⑤父母或喂养者应保持自身良好的进餐习惯，成为婴幼儿的榜样。故选 A。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939ceba3_oDnlL8tG0A20",
+            "id": "op_90006900b939caa37_iV4L",
+            "content": "<p>家长以身作则，进餐时“食不言&quot;</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ceba3_oDnlL8tG0A20",
+            "id": "op_90006900b939caa80_o1FK",
+            "content": "<p>耐心喂养，鼓励进食，但绝不强迫喂养</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ceba3_oDnlL8tG0A20",
+            "id": "op_90006900b939caaca_G1EQ",
+            "content": "<p>鼓励并协助婴幼儿自主进食，培养进餐兴趣</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ceba3_oDnlL8tG0A20",
+            "id": "op_90006900b939cab1e_OD5G",
+            "content": "<p>每次进餐时间不超过 20 分钟，不看电视，不玩玩具</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "针对 7~24 月龄婴幼儿“提倡回应式喂养鼓励但不强迫进食”，描述错误的是()\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939cea25_wMFZ5IwX0A26",
+        "type": 0,
+        "sort": 44,
+        "content": "<p>学龄前儿童是养成好的饮食习惯的关键时期，出现挑食、偏食等应及时纠正，说法错误的是()。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939cb48c_TSIp"
+          ]
+        ],
+        "analysis": "<p>避免挑食、偏食及过量进食:① 容许儿童自主选择食物:通过食物变换，通过味觉等刺激使儿童熟悉、接受、习惯某些特殊食物的味道，减少对某些食物的偏爱。②家长以身作则:③鼓励儿童选择多种多样的食物，及时纠正挑食、偏食及过量进食的不健康饮食行为: 反复尝试及时表扬:变换烹调方法，改变食物形式或质地、食物份量，更新盛放食物的容器。应避免以食物作为奖励或惩罚的措施。④家长和幼儿教师为儿童提供定时定位的进餐制度和整洁温馨的进餐环境。通过增加儿童活动量增进食欲，避免过度进食，养成专注进餐、自主进食和适量进食的饮食行为。故选 B。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939cea25_wMFZ5IwX0A26",
+            "id": "op_90006900b939cb445_aifK",
+            "content": "<p>家长以身作则，影响儿童的饮食行为</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cea25_wMFZ5IwX0A26",
+            "id": "op_90006900b939cb48c_TSIp",
+            "content": "<p>不容许儿童自主选择食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cea25_wMFZ5IwX0A26",
+            "id": "op_90006900b939cb4d1_vYEU",
+            "content": "<p>进餐定时定位，提供整洁温馨的进餐环境</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cea25_wMFZ5IwX0A26",
+            "id": "op_90006900b939cb516_mEiP",
+            "content": "<p>经常变换烹调方法，改变食物质地和份量，更新食物容器纠正挑食偏食</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "学龄前儿童是养成好的饮食习惯的关键时期，出现挑食、偏食等应及时纠正，说法错误的是()。\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939ce40f_z4zTQX6c0A51",
+        "type": 0,
+        "sort": 45,
+        "content": "<p>[单选题]通过饮水试验可以筛查患者有无吞咽障碍，且安全快捷。对饮水试验和结果判断描述正确的是()。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939ce0aa_aJNX"
+          ]
+        ],
+        "analysis": "<p>通过饮水试验可以筛查患者有无吞咽障碍，且安全快捷。试验时，患者端坐，喝下 30ml温开水，观察所需时间和呛咳情况。 (1) 1 级(优) :能顺利地 1 次将水咽下。 (2) 2 级(3) 3():分 2 次以上，能不呛咳地咽下。级(中):能 1 次咽下，但有呛咳。 (4) 4 级分 2 次以上咽下，但有呛咳。 (5) 5 级(:(差): 频繁呛咳，不能全部咽下。需要注意的是:D 正常: 1 级，5 秒之内。2 可疑: 1 级，5 秒以上或 2 级。3 异常: 3、4、5 级。故选 A。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939ce40f_z4zTQX6c0A51",
+            "id": "op_90006900b939ce0aa_aJNX",
+            "content": "<p>患者端坐，喝下 30ml 温开水</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce40f_z4zTQX6c0A51",
+            "id": "op_90006900b939ce0e9_81V7",
+            "content": "<p>分 2 次以上，能不呛咳地咽下为 1 级</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce40f_z4zTQX6c0A51",
+            "id": "op_90006900b939ce135_pLTd",
+            "content": "<p>能 1 次咽下，但有呛咳为 4 级</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce40f_z4zTQX6c0A51",
+            "id": "op_90006900b939ce17f_OVju",
+            "content": "<p>吞咽障碍异常为 1 级，5 秒以上或 2 级</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]通过饮水试验可以筛查患者有无吞咽障碍，且安全快捷。对饮水试验和结果判断描述正确的是()。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939ce9e5_mmCvW7kA0A27",
+        "type": 0,
+        "sort": 46,
+        "content": "<p>学龄前儿童不喝含糖饮料，首选白水，每天饮水量()ml。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939cb62e_sMZk"
+          ]
+        ],
+        "analysis": "<p>2~5 岁儿童新陈代谢旺盛，活动量大，出汗多需要及时补充水分，建议学龄前儿童每天水的总摄入量为 1300~1600ml/d，其中饮水量 600~800ml，首选白水，少量多次。不喝含糖饮料，更不能用含糖饮料替代白水，家长以身作则不喝含糖饮料。家庭或托幼机构不提供含糖饮料和高糖食品，烹调时尽量少加糖。故选 B。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939ce9e5_mmCvW7kA0A27",
+            "id": "op_90006900b939cb5e6_fnLY",
+            "content": "<p>1300~1600</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce9e5_mmCvW7kA0A27",
+            "id": "op_90006900b939cb62e_sMZk",
+            "content": "<p>600~800</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce9e5_mmCvW7kA0A27",
+            "id": "op_90006900b939cb672_gQFZ",
+            "content": "<p>1500~1700</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce9e5_mmCvW7kA0A27",
+            "id": "op_90006900b939cb6b4_Wk3U",
+            "content": "<p>800~1000</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "学龄前儿童不喝含糖饮料，首选白水，每天饮水量()ml。\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939ce743_jmzKjrAA0A38",
+        "type": 0,
+        "sort": 47,
+        "content": "<p>适宜的身高和体重是学龄儿童营养均衡的表现，评估学龄儿童体型的指标不包括 ()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939cc9ce_gDnn"
+          ]
+        ],
+        "analysis": "<p>正确认识和评估体型:①学龄儿童和家长应树立和倡导科学的健康观，保持适宜体重增长。②判断依据: 1)《学龄儿童青少年营养不良筛查》(WS/T 456-2014)，先采用年龄别身高判断是否生长迟缓，再用 BMI 界值范围进行消瘦判断。2)《学龄儿童青少年超重与肥胖筛查》(WS/T 586-2018) 判断超重肥胖。3)《7~18 岁儿童青少年高腰围查界值》(WSIT 611-2018)判断中心型肥胖。故选 D</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939ce743_jmzKjrAA0A38",
+            "id": "op_90006900b939cc8bd_3x3L",
+            "content": "<p>采用《学龄儿童青少年营养不良筛查》(WS/T456-2014) 年龄别身高和 BMI<br/>界值范围</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce743_jmzKjrAA0A38",
+            "id": "op_90006900b939cc910_LZJT",
+            "content": "<p>《学龄儿童青少年超重与肥胖筛查》(WS/T586-2018)</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce743_jmzKjrAA0A38",
+            "id": "op_90006900b939cc962_sMSO",
+            "content": "<p>《7~18 岁儿童青少年高腰围筛查界值》(WS/T611-2018)</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce743_jmzKjrAA0A38",
+            "id": "op_90006900b939cc9ce_gDnn",
+            "content": "<p>《5 岁以下儿童生长状况判断》 (WS/T423-2013)</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "适宜的身高和体重是学龄儿童营养均衡的表现，评估学龄儿童体型的指标不包括 ()\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939ce5c0_Fd5ZCWjc0A44",
+        "type": 0,
+        "sort": 48,
+        "content": "<p>老年人的体质指数以 () kg/m²为宜</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939cd3d6_qHhg"
+          ]
+        ],
+        "analysis": "<p>专家、学者们目前形成的基本共识是老年人的体重不宜过低，BMI 在 20~26.9kg/m²更为适宜。故选 A。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939ce5c0_Fd5ZCWjc0A44",
+            "id": "op_90006900b939cd3d6_qHhg",
+            "content": "<p>20~26.9</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce5c0_Fd5ZCWjc0A44",
+            "id": "op_90006900b939cd41d_Rv5I",
+            "content": "<p>18.5~23.9</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce5c0_Fd5ZCWjc0A44",
+            "id": "op_90006900b939cd466_czNC",
+            "content": "<p>18.5~26.9</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce5c0_Fd5ZCWjc0A44",
+            "id": "op_90006900b939cd4b5_0iGO",
+            "content": "<p>23.9~26.9</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "老年人的体质指数以 () kg/m²为宜\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939cee19_PQYlEy9x0A10",
+        "type": 0,
+        "sort": 49,
+        "content": "<p>关于母乳营养价值的描述，不合理的是（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939c9a31_8XyU"
+          ]
+        ],
+        "analysis": "<p>①不宜用母乳颜色、质地、母乳成分测定结果来判断母乳营养价值。②母乳颜色、黏稠度与哺乳阶段、母亲膳食和饮水，以及内循环等因素密切相关。比如初乳颜色比成熟乳颜色淡、但富含免疫因子。哺乳过程中后期脂肪含量高，乳汁浓稠。不同母亲的母乳，颜色和质地不同。③母乳中大部分物质并不是直接来源于母体当前摄入的膳食成分，而是直接或间接来源于母体内营养储备。④母乳成分测定需要精密和专业设备、专业操作技术，存在较大的技术挑战和测定误差。⑤大部分母乳成分含量差异和变化源于母亲个体差异及泌乳过程中的成分波动，并不都能反映母亲膳食状况和营养状况的轻微变化。故选 D</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939cee19_PQYlEy9x0A10",
+            "id": "op_90006900b939c994f_RJLG",
+            "content": "<p>母乳中的营养物质来源于母体摄入的膳食成分和营养储备</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cee19_PQYlEy9x0A10",
+            "id": "op_90006900b939c9999_wY9H",
+            "content": "<p>不宜用母乳颜色、质地、母乳成分测定结果来判断母乳营养价值</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cee19_PQYlEy9x0A10",
+            "id": "op_90006900b939c99e6_R7Md",
+            "content": "<p>母乳颜色、黏稠度与哺乳阶段、母亲膳食和饮水，以及内循环等因素密切相关</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939cee19_PQYlEy9x0A10",
+            "id": "op_90006900b939c9a31_8XyU",
+            "content": "<p>母乳颜色深、浓稠则营养价值高</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "关于母乳营养价值的描述，不合理的是（）\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939ce450_l4SfGemo0A50",
+        "type": 0,
+        "sort": 50,
+        "content": "<p>[单选题]已经出现营养素缺乏临床表现的老年人营养素补充是最快速有效的干预措施，描述正确的是()。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939cdf1e_cYvx"
+          ]
+        ],
+        "analysis": "<p>①营养补充剂是指以补充维生素、矿物质而不以提供能量为目的的产品，包括单一和复合的补充剂，分为营养素补充剂类保健食品、OTC 类微量营养素补充产品以及其他各种营养素产品。②营养补充剂具有预防相应营养素缺乏的作用，对于已经出现营养素缺乏临床表现的老年人，营养素补充是最快速有效的干预措施。③应在医生或营养师的指导下，选择适合于自己的营养素补充剂，机体对矿物质、维生素需要量有一定的范围，补充剂量应依据中国居民膳食营养素参考摄入量 (DRIs)，使用过程中既不能剂量太低，无法满足需要量要求，又不能过量摄入，对机体造成毒副作用。故选 B。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939ce450_l4SfGemo0A50",
+            "id": "op_90006900b939cded1_UQtX",
+            "content": "<p>蛋白质粉、鱼油都是营养素补充剂</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce450_l4SfGemo0A50",
+            "id": "op_90006900b939cdf1e_cYvx",
+            "content": "<p>中国居民膳食营养素参考摄入量 (DRIs)作为补充剂量的依据</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce450_l4SfGemo0A50",
+            "id": "op_90006900b939cdf69_2usR",
+            "content": "<p>老年人可以根据自己的情况自行使用</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce450_l4SfGemo0A50",
+            "id": "op_90006900b939cdfb4_nMHC",
+            "content": "<p>补充时可以多吃，无需看使用说明</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "[单选题]已经出现营养素缺乏临床表现的老年人营养素补充是最快速有效的干预措施，描述正确的是()。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939ce5ff_KXC4VvoB0A43",
+        "type": 0,
+        "sort": 51,
+        "content": "<p>安排老年人的运动负荷要量力而行，数心率是最简便的判断方法，常以 ()作为运动目标心率。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939cd285_6lcL"
+          ]
+        ],
+        "analysis": "<p>①老年人的肌肉质量、数量、最大收缩能力均有降低，支撑能力、平衡能力和稳定性下降，因此在选择锻炼方式和安排运动负荷时，应根据生理特点和健康状况确定运动强度、时间和频率，同时兼顾兴趣爱好和运动设施条件来选择多种身体活动的方式。②安排老年人的运动负荷要量力而行，切忌强度过大造成运动损伤，甚至跌倒或急性事件。从主观感觉来说，合适的运动负荷应是锻炼后睡眠正常、食欲良好、精神振奋、情绪愉快。客观上数心率是最简便的方法，170-年龄(岁)作为运动目标心率。故选 B。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939ce5ff_KXC4VvoB0A43",
+            "id": "op_90006900b939cd23b_DwQS",
+            "content": "<p>220-年龄</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce5ff_KXC4VvoB0A43",
+            "id": "op_90006900b939cd285_6lcL",
+            "content": "<p>170-年龄</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce5ff_KXC4VvoB0A43",
+            "id": "op_90006900b939cd2c9_fi7d",
+            "content": "<p>150-年龄</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939ce5ff_KXC4VvoB0A43",
+            "id": "op_90006900b939cd30c_3oBf",
+            "content": "<p>60~100 次/分</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "",
+        "describ": "安排老年人的运动负荷要量力而行，数心率是最简便的判断方法，常以 ()作为运动目标心率。\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939c88af_F0wJazEU1A6",
+        "type": 1,
+        "sort": 52,
+        "content": "<p>[多选题]学龄儿童应从小养成健康的饮食行为，做到（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939c8187_LCIJ"
+          ],
+          [
+            "op_90006900b939c81ce_wV2O"
+          ],
+          [
+            "op_90006900b939c8214_0VjH"
+          ],
+          [
+            "op_90006900b939c8258_XSRW"
+          ]
+        ],
+        "analysis": "<p>健康的饮食行为: ①吃好一日三餐，做到三餐规律，定时定量，尤其重视早餐营养质量。②合理选择和吃零食。③在外就餐注重食物多样、合理搭配。④做到不挑食偏食、不暴饮暴食、不过度节食。⑤日常饮食做到少盐少油少糖，减少隐形油盐糖摄入，享受食物天然的味道。故选 ABC。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939c88af_F0wJazEU1A6",
+            "id": "op_90006900b939c8187_LCIJ",
+            "content": "<p>三餐规律，定时定量，吃好早餐</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939c88af_F0wJazEU1A6",
+            "id": "op_90006900b939c81ce_wV2O",
+            "content": "<p>在外就餐注重食物多样、合理搭配</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939c88af_F0wJazEU1A6",
+            "id": "op_90006900b939c8214_0VjH",
+            "content": "<p>合理选择和吃零食</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939c88af_F0wJazEU1A6",
+            "id": "op_90006900b939c8258_XSRW",
+            "content": "<p>减少隐形油盐糖摄入，做到不挑食偏食、不暴饮暴食</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "[多选题]学龄儿童应从小养成健康的饮食行为，做到（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939c8870_MZBXvpzX1A7",
+        "type": 1,
+        "sort": 53,
+        "content": "<p>[多选题]高龄老年人的膳食指南包括（ ）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939c831b_2yjS"
+          ],
+          [
+            "op_90006900b939c8363_tGhr"
+          ],
+          [
+            "op_90006900b939c83aa_KXia"
+          ],
+          [
+            "op_90006900b939c83ef_0PEG"
+          ]
+        ],
+        "analysis": "<p>高龄老年人膳食指南 (80 岁及以上) 核心推荐包括: ①食物多样，鼓励多种方式进食。②选择质地细软，能量和营养素密度高的食物。③多吃鱼禽肉蛋奶和豆，适量蔬菜配水果。④关注体重丢失，定期营养筛查评估，预防营养不良。⑤适时合理补充营养，提高生活质量。⑥坚持健身与益智活动，促进身心健康。故选 ABCD。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939c8870_MZBXvpzX1A7",
+            "id": "op_90006900b939c831b_2yjS",
+            "content": "<p>食物多样，鼓励多种方式进食</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939c8870_MZBXvpzX1A7",
+            "id": "op_90006900b939c8363_tGhr",
+            "content": "<p>多吃鱼禽肉蛋奶和豆，适量蔬菜配水果</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939c8870_MZBXvpzX1A7",
+            "id": "op_90006900b939c83aa_KXia",
+            "content": "<p>选择质地细软，能量和营养素密度高的食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939c8870_MZBXvpzX1A7",
+            "id": "op_90006900b939c83ef_0PEG",
+            "content": "<p>关注体重丢失，定期营养筛查评估，预防营养不良</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "[多选题]高龄老年人的膳食指南包括（ ）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939c89aa_cd6uIN411A2",
+        "type": 1,
+        "sort": 54,
+        "content": "<p>[多选题]营养素养包括 ()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939c7a7a_XKoV"
+          ],
+          [
+            "op_90006900b939c7b1b_20wR"
+          ],
+          [
+            "op_90006900b939c7b58_797I"
+          ]
+        ],
+        "analysis": "<p>营养素养是个人获取、处理以及理解基本营养健康信息，并运用这些信息做出正确营养相关决策，维护和促进自身健康的能力，包括食物营养相关知识和理念，以及选择和制作食物所需要的技能。故选 ACD。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939c89aa_cd6uIN411A2",
+            "id": "op_90006900b939c7a7a_XKoV",
+            "content": "<p>食物营养相关知识</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939c89aa_cd6uIN411A2",
+            "id": "op_90006900b939c7ad2_yyJv",
+            "content": "<p>父母言传身教</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939c89aa_cd6uIN411A2",
+            "id": "op_90006900b939c7b1b_20wR",
+            "content": "<p>食物营养相关理念</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939c89aa_cd6uIN411A2",
+            "id": "op_90006900b939c7b58_797I",
+            "content": "<p>选择和制作食物的技能</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "[多选题]营养素养包括 ()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939c882e_0old8EIH1A8",
+        "type": 1,
+        "sort": 55,
+        "content": "<p>[多选题]吞咽障碍食品制作应遵循的原则包括()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939c84e6_4RXl"
+          ],
+          [
+            "op_90006900b939c852e_5kQB"
+          ],
+          [
+            "op_90006900b939c8572_gIBd"
+          ],
+          [
+            "op_90006900b939c85b5_rSfw"
+          ]
+        ],
+        "analysis": "<p>吞咽障碍食品制作应遵循的原则: 1)硬的变软，将较硬的食品搅拌粉碎，可便于其咀嚼和吞咽:2) 稀的增稠，在液体如水、饮料、果汁、牛奶中加入增稠，增加食物的黏稠度，降低食物在咽部和食管中流动的速度，3) 避免异相夹杂，避免固体和液体混合在一起食用，以及容易液固分相的食物: 4) 食物均质、顺滑。食物性状的选择应根据吞咽功能评估的结果确定，因地制宜地选择适当食物并进行合理配制。故选 ABCD。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939c882e_0old8EIH1A8",
+            "id": "op_90006900b939c84e6_4RXl",
+            "content": "<p>硬的变软</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939c882e_0old8EIH1A8",
+            "id": "op_90006900b939c852e_5kQB",
+            "content": "<p>避免容易液固分相的食物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939c882e_0old8EIH1A8",
+            "id": "op_90006900b939c8572_gIBd",
+            "content": "<p>食物均质、顺滑</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939c882e_0old8EIH1A8",
+            "id": "op_90006900b939c85b5_rSfw",
+            "content": "<p>稀的增稠，加入增稠剂</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "[多选题]吞咽障碍食品制作应遵循的原则包括()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939c87ea_Lg2hCLZu1A9",
+        "type": 1,
+        "sort": 56,
+        "content": "<p>[多选题]素食人群膳食指南包括 ()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939c867e_TfP9"
+          ],
+          [
+            "op_90006900b939c86c6_Up1i"
+          ],
+          [
+            "op_90006900b939c8701_tgFM"
+          ],
+          [
+            "op_90006900b939c8747_BaLM"
+          ]
+        ],
+        "analysis": "<p>素食人群膳食指南的核心推荐包括: ①食物多样，谷类为主;适量增加全谷物。②增加大豆及其制品的摄入，选用发酵豆制品。③常吃坚果、海藻和菌菇。④蔬菜、水果应充足。⑤合理选择烹调油。⑥定期检测营养状况。故选 ABCD。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939c87ea_Lg2hCLZu1A9",
+            "id": "op_90006900b939c867e_TfP9",
+            "content": "<p>食物多样，谷类为主，适量增加全谷物 A</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939c87ea_Lg2hCLZu1A9",
+            "id": "op_90006900b939c86c6_Up1i",
+            "content": "<p>常吃坚果、海藻和菌菇</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939c87ea_Lg2hCLZu1A9",
+            "id": "op_90006900b939c8701_tgFM",
+            "content": "<p>增加大豆及其制品的摄入，选用发酵豆制品</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939c87ea_Lg2hCLZu1A9",
+            "id": "op_90006900b939c8747_BaLM",
+            "content": "<p>蔬菜、水果应充足</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "[多选题]素食人群膳食指南包括 ()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939c892d_dAzh02CJ1A4",
+        "type": 1,
+        "sort": 57,
+        "content": "<p>[多选题]学龄儿童主动参与食物选择和制作，学会（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939c7e23_0mIR"
+          ],
+          [
+            "op_90006900b939c7e6d_bMNi"
+          ],
+          [
+            "op_90006900b939c7eb4_q4cv"
+          ],
+          [
+            "op_90006900b939c7efb_wOYS"
+          ]
+        ],
+        "analysis": "<p>主动参与食物选择和制作①学龄儿童应积极主动参与家庭的食物选购，了解并逐步掌握食物种类、搭配、食品安全等的原则和基本知识。在外就餐时，应参与点餐，了解食物的合理搭配。不购买路边摊食品，不购买和食用来历不明的食物，不食用野生动植物。②选择预包装食品时要学会阅读食品标签和营养标识，还要逐步学会通过看、闻、触摸等方式，对食品品质做出初步评。③较大儿童应熟悉厨房，了解安全用火、用气和用电等事项，和家人一起准备食物:了解食物的适宜储存方法，减少食物变质导致的浪费会进行简单的食物搭配:了解如何清洁食材:掌握先洗后切、适宜切制、生熟分开等原则:学会烹饪几种简单食物:会清洁餐具，并进行垃圾分类等。故选 ABCD。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939c892d_dAzh02CJ1A4",
+            "id": "op_90006900b939c7e23_0mIR",
+            "content": "<p>参与家庭的食物选购，逐步掌握食物种类、搭配等知识</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939c892d_dAzh02CJ1A4",
+            "id": "op_90006900b939c7e6d_bMNi",
+            "content": "<p>学会阅读食品标签和营养标识，通过看、闻、触摸等方式，对食品品质做出初步评判</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939c892d_dAzh02CJ1A4",
+            "id": "op_90006900b939c7eb4_q4cv",
+            "content": "<p>了解安全常识，学会食物的储存、清洁、烹饪等方法，减少食物浪费</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939c892d_dAzh02CJ1A4",
+            "id": "op_90006900b939c7efb_wOYS",
+            "content": "<p>在外就餐应参与点餐，了解食物的合理搭配，不购买和食用来历不明的食物</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "[多选题]学龄儿童主动参与食物选择和制作，学会（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939c896b_bDOrmRw01A3",
+        "type": 1,
+        "sort": 58,
+        "content": "<p>[多选题]积极学习营养健康知识是提高营养素养的内容之一，学龄儿童应学习 ()</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939c7c71_aZ0W"
+          ],
+          [
+            "op_90006900b939c7cbb_zwUs"
+          ],
+          [
+            "op_90006900b939c7d01_85KB"
+          ],
+          [
+            "op_90006900b939c7d46_FHbF"
+          ]
+        ],
+        "analysis": "<p>(1) 积极学习营养健康知识: ①根据不同年龄段的认知发展特点，让学龄儿童逐步了解食物营养的基本知识，了解食物营养与生长发育、健康的关系:②逐步认识食物与环境的相互影响，了解并传承中国饮食文化: ③认识不合理膳食对健康的影响以及饮食行为转变的好处，树立为自己健康和行为负责的信念。学龄儿童应知晓正规的营养健康信息来源:应把学校营养教育课程或活动，以及专业人员营养咨询作为信息的首要来源，还有政府部门、专业机构、大学、社会团体和行业协会、国际组织等发布的信息。故选 ABCD</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939c896b_bDOrmRw01A3",
+            "id": "op_90006900b939c7c71_aZ0W",
+            "content": "<p>了解食物营养与生长发育、健康的关系</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939c896b_bDOrmRw01A3",
+            "id": "op_90006900b939c7cbb_zwUs",
+            "content": "<p>了解食物营养的基本知识</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939c896b_bDOrmRw01A3",
+            "id": "op_90006900b939c7d01_85KB",
+            "content": "<p>认识不合理膳食对健康的影响以及饮食行为转变的好处</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939c896b_bDOrmRw01A3",
+            "id": "op_90006900b939c7d46_FHbF",
+            "content": "<p>逐步认识食物与环境的相互影响，了解并传承中国饮食文化</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "[多选题]积极学习营养健康知识是提高营养素养的内容之一，学龄儿童应学习 ()",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b939c88ee_bXmK2hro1A5",
+        "type": 1,
+        "sort": 59,
+        "content": "<p>[多选题]学校是学龄儿童学习和活动的主要场所可以通过 ()措施构建健康的食物环境</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b939c7fe2_4z2c"
+          ],
+          [
+            "op_90006900b939c8029_Y9T8"
+          ],
+          [
+            "op_90006900b939c806d_1PDJ"
+          ],
+          [
+            "op_90006900b939c80b1_1WbA"
+          ]
+        ],
+        "analysis": "<p>学校是学龄儿童学习和活动的主要场所，学校的营养健康政策、食物环境、同伴等因素对儿童的知识、信念和行为影响很大。①学校应制定并实施营养健康相关制度，如校园食品销售管理规定，食品店和自动售卖机不销售含糖饮料、学校活动不接受高脂肪、高糖、高能量食品企业赞助，实行学生餐校长负责和教师陪餐制度，成立家校联合健康管理委员会等。②学校应提供营养健康教育。根据不同年龄段儿童特点，充分利用教室、食堂等场所，采用课程、班会、竞赛、宣传栏、手抄报、校园广播和视频、同伴教育、帮厨等形式，开展营养教育。③学校应提供营养健康服务，如提供学生餐、健康体检、健康咨询、营养不足和超重肥胖的管理等。@学校配置相关设施与设备，如学校食堂和餐厅、饮水和清洁设备、小菜园等。故选 ABCD。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b939c88ee_bXmK2hro1A5",
+            "id": "op_90006900b939c7fe2_4z2c",
+            "content": "<p>应制定并实施营养健康相关制度</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939c88ee_bXmK2hro1A5",
+            "id": "op_90006900b939c8029_Y9T8",
+            "content": "<p>提供营养健康教育</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939c88ee_bXmK2hro1A5",
+            "id": "op_90006900b939c806d_1PDJ",
+            "content": "<p>配置相关设施与设备</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b939c88ee_bXmK2hro1A5",
+            "id": "op_90006900b939c80b1_1WbA",
+            "content": "<p>提供营养健康服务</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "[多选题]学校是学龄儿童学习和活动的主要场所可以通过 ()措施构建健康的食物环境",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      }
+    ]
+  }
+}

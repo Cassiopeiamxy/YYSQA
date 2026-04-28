@@ -1,0 +1,5613 @@
+{
+  "id": "uexam_69ef224f64467_zMGbd1OicI",
+  "title": "跟章-营养学基础【营养咨询和教育】（中国营养学会）",
+  "sourceUrl": "https://appa8aiyxhk5189.h5.tcm.xiaoeknow.com/xe.exam.question_list/1.0.0?app_id=appA8AIyXhk5189&content_app_id=&exam_id=ex_6904b1d88b02c_vjaVqOfx&uexam_id=uexam_69ef224f64467_zMGbd1OicI&is_analysis_page=1",
+  "sourceConfUrl": "https://appa8aiyxhk5189.h5.tcm.xiaoeknow.com/xe.exam.result.conf/1.0.0?exam_id=ex_6904b1d88b02c_vjaVqOfx&app_id=appA8AIyXhk5189",
+  "sourceNote": "import",
+  "importedAt": "2026-04-27T09:26:36.679Z",
+  "questions": [
+    {
+      "id": "qs_6900b3ab6cd9b_03O39E9d0A46",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 1,
+      "stem": "<p>[单选题]（）缺乏可引起坏血病两大类：脂溶性维生素主要包括维生素 A（视黄醇）、维生素 D（钙化醇，抗佝偻病维生素）、维生素 E（生育酚，抗不育维生素）、维生素 K（凝血维生素）；水溶性维生素主要包括维生素 B 族、维生素C,B 族中主要有维生素 B1（硫胺素、抗脚气病维生素）、维生素 B2（核黄素）、维生素 pp（尼克酸或烟酸、抗癞皮病维生素）、维生素 B6（吡哆醇、抗皮炎维生素），泛酸（遍多酸）、生物素、叶酸、维生素 B12（钴胺素、抗恶性贫血维生素）。故选 C。</p>",
+      "stemText": "[单选题]（）缺乏可引起坏血病两大类：脂溶性维生素主要包括维生素 A（视黄醇）、维生素 D（钙化醇，抗佝偻病维生素）、维生素 E（生育酚，抗不育维生素）、维生素 K（凝血维生素）；水溶性维生素主要包括维生素 B 族、维生素C,B 族中主要有维生素 B1（硫胺素、抗脚气病维生素）、维生素 B2（核黄素）、维生素 pp（尼克酸或烟酸、抗癞皮病维生素）、维生素 B6（吡哆醇、抗皮炎维生素），泛酸（遍多酸）、生物素、叶酸、维生素 B12（钴胺素、抗恶性贫血维生素）。故选 C。",
+      "options": [
+        {
+          "id": "op_90006900b3ab6bd14_KP1h",
+          "text": "<p>维生素 B1</p>",
+          "textPlain": "维生素 B1",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6bd61_oeYP",
+          "text": "<p>维生素 C</p>",
+          "textPlain": "维生素 C",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab6bdab_AuMF",
+          "text": "<p>维生素 A</p>",
+          "textPlain": "维生素 A",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6bdf4_xkI5",
+          "text": "<p>尼克酸</p>",
+          "textPlain": "尼克酸",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab6bd61_oeYP"
+      ],
+      "correctAnswer": "op_90006900b3ab6bd61_oeYP",
+      "analysis": "<p>基础知识 P147.维生素 C 又称“抗坏血酸”，缺乏时可引起坏血病。故选 B。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6d39b_TLvkRVIZ0A24",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 2,
+      "stem": "<p>[单选题]维持人体基本生命活动的能量消耗是（）</p>",
+      "stemText": "[单选题]维持人体基本生命活动的能量消耗是（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab696f1_FDKH",
+          "text": "<p>体力活动耗能</p>",
+          "textPlain": "体力活动耗能",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6973f_VhwX",
+          "text": "<p>基础代谢</p>",
+          "textPlain": "基础代谢",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab6978a_fvfS",
+          "text": "<p>非体力活动耗能</p>",
+          "textPlain": "非体力活动耗能",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab697d4_E6PH",
+          "text": "<p>食物热效应耗能</p>",
+          "textPlain": "食物热效应耗能",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab6973f_VhwX"
+      ],
+      "correctAnswer": "op_90006900b3ab6973f_VhwX",
+      "analysis": "<p>基础知识 P69.基础代谢（BM）是指人体在维持呼吸、心跳等最基本生命活动情况下的能量代谢，即在清晨而又极端安静的状态下，不受精神紧张、肌肉活动、食物和环境温度等因素影响时的能量代谢。故选 B。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6d94e_EFvcVJ9L0A3",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 3,
+      "stem": "<p>[单选题]评价食物蛋白质被消化吸收后在体内被利用程度的指标是（）</p>",
+      "stemText": "[单选题]评价食物蛋白质被消化吸收后在体内被利用程度的指标是（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab66f8f_DwCt",
+          "text": "<p>蛋白质消化率</p>",
+          "textPlain": "蛋白质消化率",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab66fdd_KwWB",
+          "text": "<p>蛋白质利用率</p>",
+          "textPlain": "蛋白质利用率",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab67027_0cpf",
+          "text": "<p>蛋白质真消化率</p>",
+          "textPlain": "蛋白质真消化率",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab67071_MkbN",
+          "text": "<p>蛋白质表观消化率</p>",
+          "textPlain": "蛋白质表观消化率",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab670bb_sHxH",
+          "text": "<p>氨基酸评分</p>",
+          "textPlain": "氨基酸评分",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab66fdd_KwWB"
+      ],
+      "correctAnswer": "op_90006900b3ab66fdd_KwWB",
+      "analysis": "<p>基础知识 P80.（1）蛋白质利用率是反映蛋白质被机体利用的程度。（2）ACD 都是蛋白质消化率，指蛋白质在消化道内被吸收的蛋白质占摄入蛋白质的百分数。（3）E 氨基酸评分是评价蛋白质与人体蛋白质的氨基酸模式的接近程度。故选 B。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6d056_zAKMYiop0A36",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 4,
+      "stem": "<p>[单选题]中国营养学会推荐成人脂肪摄入量应控制在总能量的（）</p>",
+      "stemText": "[单选题]中国营养学会推荐成人脂肪摄入量应控制在总能量的（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab6abeb_Q6Dw",
+          "text": "<p>45%</p>",
+          "textPlain": "45%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6ac3e_FJPS",
+          "text": "<p>25%~30%</p>",
+          "textPlain": "25%~30%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6ac8a_IXAq",
+          "text": "<p>20%以下</p>",
+          "textPlain": "20%以下",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6acd3_mJGl",
+          "text": "<p>20%~30%</p>",
+          "textPlain": "20%~30%",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab6acd3_mJGl"
+      ],
+      "correctAnswer": "op_90006900b3ab6acd3_mJGl",
+      "analysis": "<p>基础知识 P91.中国营养学会参考各国不同人群脂肪推荐摄入量，结合我国膳食结构的实际，提出成人脂肪适宜摄入量应控制在总能量的 20%~30%。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6ce24_Z9LOIZ1G0A44",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 5,
+      "stem": "<p>[单选题]按营养素新的分类，（）为微量营养素</p>",
+      "stemText": "[单选题]按营养素新的分类，（）为微量营养素",
+      "options": [
+        {
+          "id": "op_90006900b3ab6b9ae_Khwb",
+          "text": "<p>蛋白质</p>",
+          "textPlain": "蛋白质",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6b9fa_DT7j",
+          "text": "<p>脂肪</p>",
+          "textPlain": "脂肪",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6ba43_RgQ3",
+          "text": "<p>矿物质</p>",
+          "textPlain": "矿物质",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab6ba8c_ps6V",
+          "text": "<p>糖类</p>",
+          "textPlain": "糖类",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab6ba43_RgQ3"
+      ],
+      "correctAnswer": "op_90006900b3ab6ba43_RgQ3",
+      "analysis": "<p>基础知识 P54.蛋白质、脂肪、碳水化合物因为需要量多，在膳食中所占的比重大，称为宏量营养素。矿物质、维生素因为需要量较少，在膳食中所占比重也小，称为微量营养素。矿物质中又分为常量元素和微量元素，常量元素在人体内含量相对较多，微量元素在人体内含量较少。故选 C。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6d3e1_LhIjINBJ0A23",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 6,
+      "stem": "<p>[单选题]维生素 E 的主要食物来源是（）</p>",
+      "stemText": "[单选题]维生素 E 的主要食物来源是（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab69552_WH1K",
+          "text": "<p>植物油</p>",
+          "textPlain": "植物油",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab695a0_hqB5",
+          "text": "<p>肉类</p>",
+          "textPlain": "肉类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab695eb_xQ9u",
+          "text": "<p>鱼类</p>",
+          "textPlain": "鱼类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab69634_T55I",
+          "text": "<p>水果</p>",
+          "textPlain": "水果",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab69552_WH1K"
+      ],
+      "correctAnswer": "op_90006900b3ab69552_WH1K",
+      "analysis": "<p>基础知识 P132.维生素 E 广泛存在于食物中。植物种子和油料是其主要来源。故选 A。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6d64e_3enbyfA40A14",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 7,
+      "stem": "<p>[单选题]下列哪类物质的吸收不受植酸、磷酸的影响（）</p>",
+      "stemText": "[单选题]下列哪类物质的吸收不受植酸、磷酸的影响（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab684ef_SBIZ",
+          "text": "<p>血红素铁</p>",
+          "textPlain": "血红素铁",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab6853c_qAlt",
+          "text": "<p>非血红素铁</p>",
+          "textPlain": "非血红素铁",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab68588_RoOr",
+          "text": "<p>血红蛋白</p>",
+          "textPlain": "血红蛋白",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab685d2_N9im",
+          "text": "<p>硫酸铁</p>",
+          "textPlain": "硫酸铁",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6861b_97gs",
+          "text": "<p>硫酸亚铁</p>",
+          "textPlain": "硫酸亚铁",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab684ef_SBIZ"
+      ],
+      "correctAnswer": "op_90006900b3ab684ef_SBIZ",
+      "analysis": "<p>基础知识 P112.（1）铁在食物中主要以三价铁形式存在，少数为还原铁（亚铁）。肉类等食物中的铁 40%左右是血红素铁，其他为非血红素铁。（2）非血红素铁明显受膳食因素影响，在吸收前，必须与结合的有机物分离，而且必须在转化为亚铁后方可被吸收。有很多因素可影响其吸收。粮谷和蔬菜中的植酸盐、草酸盐以及茶叶和咖啡中的多酚类物质均可影响铁的吸收。胃中胃酸缺乏或服用过多的抗酸药物，不利于铁离子的释，也阻碍铁吸收。维生素C 、某些单糖、有机酸以及动物肉类有促进非血红素铁吸收的作用。肉、禽、鱼类食物中铁的吸收率较高，与动物肉中一种叫肉因子或肉鱼禽因子有关。（3）血红素铁在体内吸收时不受膳食中植酸、磷酸等的影响，但与非血红素铁一样都受体内铁需要量和储存量的影响。（4）铁是血红蛋白、肌红蛋白、细胞色素 A 以及一些呼吸酶的主要成分。故选 A。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6d909_V68udCwY0A4",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 8,
+      "stem": "<p>[单选题]蛋白质功效比值是评价蛋白质（）的指标。</p>",
+      "stemText": "[单选题]蛋白质功效比值是评价蛋白质（）的指标。",
+      "options": [
+        {
+          "id": "op_90006900b3ab67182_DmAW",
+          "text": "<p>消化率</p>",
+          "textPlain": "消化率",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab671d0_eca8",
+          "text": "<p>表观消化率</p>",
+          "textPlain": "表观消化率",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6721c_9cth",
+          "text": "<p>真消化率</p>",
+          "textPlain": "真消化率",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab67265_lyi2",
+          "text": "<p>转化率</p>",
+          "textPlain": "转化率",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab672ae_axK1",
+          "text": "<p>利用率</p>",
+          "textPlain": "利用率",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab672ae_axK1"
+      ],
+      "correctAnswer": "op_90006900b3ab672ae_axK1",
+      "analysis": "<p>基础知识 P81.蛋白质功效比值是以体重增加为基础的方法，是指在实验期内，动物平均每摄入 1g 蛋白质时所增加的体重克数。蛋白质利用率的评价指标包括生物价、蛋白质净利用率、蛋白质功效比值。故选 E。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6cbb1_DBet3IfU0A53",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 9,
+      "stem": "<p>[单选题]根据《中国居民膳食营养素参考摄入量》成人每日维生素C的推荐摄入量是 ()mg.</p>",
+      "stemText": "[单选题]根据《中国居民膳食营养素参考摄入量》成人每日维生素C的推荐摄入量是 ()mg.",
+      "options": [
+        {
+          "id": "op_90006900b3ab6c9dd_wHzL",
+          "text": "<p>60</p>",
+          "textPlain": "60",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6ca29_vFdY",
+          "text": "<p>80</p>",
+          "textPlain": "80",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6ca72_lAQD",
+          "text": "<p>100</p>",
+          "textPlain": "100",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab6cac4_Tjf9",
+          "text": "<p>120</p>",
+          "textPlain": "120",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6cb0d_4vGM",
+          "text": "<p>150</p>",
+          "textPlain": "150",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab6ca72_lAQD"
+      ],
+      "correctAnswer": "op_90006900b3ab6ca72_lAQD",
+      "analysis": "<p>根据《中国居民膳食营养素参考摄入量》，成人每日维生素 C 的推荐摄入量是 100mg。故选 C。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6d7f5_dnQEldxU0A8",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 10,
+      "stem": "<p>[单选题]脂肪酸碳链为 12 个碳原子的脂肪酸为（）</p>",
+      "stemText": "[单选题]脂肪酸碳链为 12 个碳原子的脂肪酸为（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab67910_nRMu",
+          "text": "<p>长链脂肪酸</p>",
+          "textPlain": "长链脂肪酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6795e_x3RX",
+          "text": "<p>中链脂肪酸</p>",
+          "textPlain": "中链脂肪酸",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab679ab_FehE",
+          "text": "<p>短链脂肪酸</p>",
+          "textPlain": "短链脂肪酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab679f5_3o0r",
+          "text": "<p>类脂肪酸</p>",
+          "textPlain": "类脂肪酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab67a3f_aT8a",
+          "text": "<p>胆固醇</p>",
+          "textPlain": "胆固醇",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab6795e_x3RX"
+      ],
+      "correctAnswer": "op_90006900b3ab6795e_x3RX",
+      "analysis": "<p>基础知识 P87.按碳链长度分为长链脂肪酸（14 碳以上）、中链脂肪酸（8~12 碳）、短链脂肪酸（6 碳以下）。故选 B。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6d71f_ptVx9OE70A11",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 11,
+      "stem": "<p>[单选题]食物脂肪在血液中主要的运输形式是（）</p>",
+      "stemText": "[单选题]食物脂肪在血液中主要的运输形式是（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab67f07_CRiO",
+          "text": "<p>长链脂肪酸</p>",
+          "textPlain": "长链脂肪酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab67f54_dUxf",
+          "text": "<p>中链脂肪酸</p>",
+          "textPlain": "中链脂肪酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab67f9e_o67V",
+          "text": "<p>短链脂肪酸</p>",
+          "textPlain": "短链脂肪酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab67fe8_mOld",
+          "text": "<p>乳糜微粒</p>",
+          "textPlain": "乳糜微粒",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab68031_4Kol",
+          "text": "<p>磷脂</p>",
+          "textPlain": "磷脂",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab67fe8_mOld"
+      ],
+      "correctAnswer": "op_90006900b3ab67fe8_mOld",
+      "analysis": "<p>基础知识 P89.血中的乳糜微粒是一种颗粒最大、密度最低的脂蛋白，是食物脂肪的主要运输形式，随血液流遍全身以满足机体对脂肪和能量的需要，最终被肝脏吸收。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6d693_R9YpqPLw0A13",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 12,
+      "stem": "<p>[单选题]作为 n-3 系列脂肪酸的前体可转变成 EPA、DHA 的必需脂肪酸是（）</p>",
+      "stemText": "[单选题]作为 n-3 系列脂肪酸的前体可转变成 EPA、DHA 的必需脂肪酸是（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab682f5_8wRk",
+          "text": "<p>亚麻油</p>",
+          "textPlain": "亚麻油",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab68343_zThW",
+          "text": "<p>亚麻酸</p>",
+          "textPlain": "亚麻酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6838d_3xfL",
+          "text": "<p>花生四烯酸</p>",
+          "textPlain": "花生四烯酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab683d7_5RQY",
+          "text": "<p>α-亚麻酸</p>",
+          "textPlain": "α-亚麻酸",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab68420_hCGk",
+          "text": "<p>γ-亚麻酸</p>",
+          "textPlain": "γ-亚麻酸",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab683d7_5RQY"
+      ],
+      "correctAnswer": "op_90006900b3ab683d7_5RQY",
+      "analysis": "<p>基础知识 P90.（1）必需脂肪酸包括亚油酸和α-亚麻酸。亚油酸作为 n-6 系列脂肪酸的前体可在体内转变成 y-亚麻酸、花生四烯酸等 n-6 系列的长链多不饱和脂肪酸。故排除BCE。（2）α-亚麻酸作为 n-3 系列脂肪酸的前体，可转变生成 EPA、DHA 等 n-3 系列脂肪酸。（3）亚麻油是一种食用油，主要含有 n-3 系列脂肪酸。故排除 A。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6d8c4_oBgUBck80A5",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 13,
+      "stem": "<p>[单选题]反应食物蛋白质消化吸收后，被机体利用程度的指标是蛋白质（）。</p>",
+      "stemText": "[单选题]反应食物蛋白质消化吸收后，被机体利用程度的指标是蛋白质（）。",
+      "options": [
+        {
+          "id": "op_90006900b3ab6736f_5drZ",
+          "text": "<p>消化率</p>",
+          "textPlain": "消化率",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab673bb_ooWN",
+          "text": "<p>真消化率</p>",
+          "textPlain": "真消化率",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab67405_SDfw",
+          "text": "<p>生物价</p>",
+          "textPlain": "生物价",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab6744e_IP9u",
+          "text": "<p>含量</p>",
+          "textPlain": "含量",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab67405_SDfw"
+      ],
+      "correctAnswer": "op_90006900b3ab67405_SDfw",
+      "analysis": "<p>基础知识 P81（1）蛋白质利用率是指食物蛋白质被消化吸收后在体内被利用的程度。蛋白质利用率的评价指标包括生物价、蛋白质净利用率、蛋白质功效比值。故 C 正确。（2）消化率和真消化率是反映食物蛋白质在消化道内被分解和吸收程度的指标。故排除 AB。（3）食物蛋白质含量是反映量的一个指标，而利用率是反映质的指标。故排除 D 。故选 C。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6d012_CAaFZpCx0A37",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 14,
+      "stem": "<p>[单选题]玉米中所含有的呈结合型的且不易被人体利用的维生素是（）</p>",
+      "stemText": "[单选题]玉米中所含有的呈结合型的且不易被人体利用的维生素是（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab6ad9e_5Vne",
+          "text": "<p>硫氨酸</p>",
+          "textPlain": "硫氨酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6adeb_cv0i",
+          "text": "<p>核黄素</p>",
+          "textPlain": "核黄素",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6ae36_tFjP",
+          "text": "<p>尼克酸</p>",
+          "textPlain": "尼克酸",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab6ae7e_6Hky",
+          "text": "<p>泛酸</p>",
+          "textPlain": "泛酸",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab6ae36_tFjP"
+      ],
+      "correctAnswer": "op_90006900b3ab6ae36_tFjP",
+      "analysis": "<p>基础知识 P141.烟酸又名尼克酸、维生素 PP、抗癞皮病因子烟酸、维生素 B3，包括游离型和结合型，玉米中的烟酸为结合型，不易被人体利用。故选 C。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6d1f2_65qsAAyG0A30",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 15,
+      "stem": "<p>[单选题]下列能被人体消化吸收的碳水化合物是（）</p>",
+      "stemText": "[单选题]下列能被人体消化吸收的碳水化合物是（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab6a177_VDKf",
+          "text": "<p>棉子糖</p>",
+          "textPlain": "棉子糖",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6a1c3_FjVO",
+          "text": "<p>果胶</p>",
+          "textPlain": "果胶",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6a20d_fxJU",
+          "text": "<p>纤维素</p>",
+          "textPlain": "纤维素",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6a256_HPjO",
+          "text": "<p>淀粉</p>",
+          "textPlain": "淀粉",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab6a256_HPjO"
+      ],
+      "correctAnswer": "op_90006900b3ab6a256_HPjO",
+      "analysis": "<p>基础知识 P156.（1）膳食纤维可分为可溶性膳食纤维和非可溶性膳食纤维。可溶性纤维包括少数半纤维素、果胶、树胶等。不可溶性膳食纤维包括纤维素、大部分半纤维素、木质素等。故排除 BC。（2）棉子糖和水苏糖属于寡糖，由于人体内缺乏水苏糖和棉子糖的水解酶，它们可不经消化吸收直接到达大肠内，可被双歧杆菌所利用。故排除 A。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6cc42_mN1e0idF0A51",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 16,
+      "stem": "<p>[单选题]长期摄入过量易在肝脏内蓄积，导致毒性作用的维生素是（）</p>",
+      "stemText": "[单选题]长期摄入过量易在肝脏内蓄积，导致毒性作用的维生素是（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab6c611_VhLL",
+          "text": "<p>维生素 B2</p>",
+          "textPlain": "维生素 B2",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6c65f_KeZr",
+          "text": "<p>维生素 A</p>",
+          "textPlain": "维生素 A",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab6c6aa_ViSE",
+          "text": "<p>维生素 C</p>",
+          "textPlain": "维生素 C",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6c6f4_Fhik",
+          "text": "<p>维生素 B1</p>",
+          "textPlain": "维生素 B1",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6c73d_Wacv",
+          "text": "<p>叶酸</p>",
+          "textPlain": "叶酸",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab6c65f_KeZr"
+      ],
+      "correctAnswer": "op_90006900b3ab6c65f_KeZr",
+      "analysis": "<p>基础知识 P126.（1）维生素 A 进入机体后排泄效率不高，长期过量摄入可在体内蓄积引起维生素 A 过多症。（2）ACDE 选项都为水溶性维生素，在体内不易蓄积。故选 B。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6d2c9_5gWy6fTh0A27",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 17,
+      "stem": "<p>[单选题]蛋白质生物价的计算公式是（）</p>",
+      "stemText": "[单选题]蛋白质生物价的计算公式是（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab69c1b_6W67",
+          "text": "<p>生物价=吸收氮×100%</p>",
+          "textPlain": "生物价=吸收氮×100%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab69c6e_zpcD",
+          "text": "<p>生物价=食物氮-（粪便-粪代谢氮）</p>",
+          "textPlain": "生物价=食物氮-（粪便-粪代谢氮）",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab69cbf_n7AA",
+          "text": "<p>生物价=吸收氮-（尿氮-尿内源氮）</p>",
+          "textPlain": "生物价=吸收氮-（尿氮-尿内源氮）",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab69d0c_gfrD",
+          "text": "<p>生物价=（储留氮÷吸收氮）×100</p>",
+          "textPlain": "生物价=（储留氮÷吸收氮）×100",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab69d0c_gfrD"
+      ],
+      "correctAnswer": "op_90006900b3ab69d0c_gfrD",
+      "analysis": "<p>基础知识 P81.生物价（BV）反映食物蛋白质消化吸收后，被机体利用的程度，最高值为 100，计算公式为（储留氮÷吸收氮）×100.故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6d539_23NNjlMM0A18",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 18,
+      "stem": "<p>[单选题]膳食蛋白质中条件必需氨基酸（）具有节约蛋氨酸的作用。</p>",
+      "stemText": "[单选题]膳食蛋白质中条件必需氨基酸（）具有节约蛋氨酸的作用。",
+      "options": [
+        {
+          "id": "op_90006900b3ab68cb4_KRYO",
+          "text": "<p>半胱氨酸</p>",
+          "textPlain": "半胱氨酸",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab68d02_ruxs",
+          "text": "<p>酪氨酸</p>",
+          "textPlain": "酪氨酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab68d4e_qPUb",
+          "text": "<p>精氨酸</p>",
+          "textPlain": "精氨酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab68d97_wcaN",
+          "text": "<p>丝氨酸</p>",
+          "textPlain": "丝氨酸",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab68cb4_KRYO"
+      ],
+      "correctAnswer": "op_90006900b3ab68cb4_KRYO",
+      "analysis": "<p>基础知识 P75 半胱氨酸和酪氨酸在体内可分别由蛋氨酸和苯丙氨酸转变而成，如果膳食中能直接提供这两种氨基酸，则人体对蛋氨酸和苯丙氨酸的需要量可分别减少 30%和50%。所以半胱氨酸和酪氨酸称为条件必需氨基酸或半必需氨基酸。故选 A。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6d83a_fUPtwzG60A7",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 19,
+      "stem": "<p>[单选题]根据国内稳定性同位素标识跟踪技术研究，我国成人按（）摄入蛋白质为宜。</p>",
+      "stemText": "[单选题]根据国内稳定性同位素标识跟踪技术研究，我国成人按（）摄入蛋白质为宜。",
+      "options": [
+        {
+          "id": "op_90006900b3ab67718_Ty3w",
+          "text": "<p>30g/日</p>",
+          "textPlain": "30g/日",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab67765_RD0q",
+          "text": "<p>1.5g/（kg·日）</p>",
+          "textPlain": "1.5g/（kg·日）",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab677b0_0Djz",
+          "text": "<p>1.0g/（kg·日）</p>",
+          "textPlain": "1.0g/（kg·日）",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab677fa_GGCY",
+          "text": "<p>1.6g/（kg·日）</p>",
+          "textPlain": "1.6g/（kg·日）",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab67844_V7tr",
+          "text": "<p>75g/日</p>",
+          "textPlain": "75g/日",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab677b0_0Djz"
+      ],
+      "correctAnswer": "op_90006900b3ab677b0_0Djz",
+      "analysis": "<p>基础知识 P84.根据国内稳定性同位素标识跟踪技术研究，我国成人蛋白质需要量为1g/(Kg.d),根据体重代表值确定中国成人的 RNI，男性 65g/d,女性 55g/d.故选 C。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6d6d8_srBvqdt30A12",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 20,
+      "stem": "<p>[单选题]不需要分解可以直接吸收的物质是（）</p>",
+      "stemText": "[单选题]不需要分解可以直接吸收的物质是（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab680f9_IEKv",
+          "text": "<p>甘油三酯</p>",
+          "textPlain": "甘油三酯",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab68146_hivE",
+          "text": "<p>甘油二酯</p>",
+          "textPlain": "甘油二酯",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab68192_W6j6",
+          "text": "<p>磷脂</p>",
+          "textPlain": "磷脂",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab681dc_pdAa",
+          "text": "<p>乳糜微粒</p>",
+          "textPlain": "乳糜微粒",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab68225_Qo32",
+          "text": "<p>胆固醇</p>",
+          "textPlain": "胆固醇",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab68225_Qo32"
+      ],
+      "correctAnswer": "op_90006900b3ab68225_Qo32",
+      "analysis": "<p>基础知识 P89.（1）在小肠内，来自胆囊中的胆汁首先将脂肪乳化，胰腺和小肠内分泌的脂肪酶将甘油三酯水解生成游离脂肪酸和甘油单酯，脂肪水解后的小分子，如甘油、短链和中链脂肪酸很容易被小肠细胞吸收直接进入血液。故排除 AB。（2）磷脂的消化吸收和甘油三酯相似。故排除 C。（3）乳糜微粒是食物脂肪在血液中的主要运输形式。故排除 D。（4）游离胆固醇在小肠上皮细胞直接被吸收入血。故选 E。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6cf88_diwHO7Ma0A39",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 21,
+      "stem": "<p>[单选题]下列关于钙吸收描述正确的是（）</p>",
+      "stemText": "[单选题]下列关于钙吸收描述正确的是（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab6b0ff_F9xG",
+          "text": "<p>草酸盐抑制吸收</p>",
+          "textPlain": "草酸盐抑制吸收",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab6b14c_55Lm",
+          "text": "<p>植酸盐促进吸收</p>",
+          "textPlain": "植酸盐促进吸收",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6b196_VVfJ",
+          "text": "<p>糖类抑制吸收</p>",
+          "textPlain": "糖类抑制吸收",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6b1e0_WgTD",
+          "text": "<p>膳食纤维无影响</p>",
+          "textPlain": "膳食纤维无影响",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab6b0ff_F9xG"
+      ],
+      "correctAnswer": "op_90006900b3ab6b0ff_F9xG",
+      "analysis": "<p>基础知识 P100.促进钙吸收的有利因素包括适量维生素D 、某些氨基酸（赖氨酸、精氨酸、色氨酸）、乳糖和适当的钙、磷比例。膳食中不利于钙吸收的因素包括谷物中的植酸、某些蔬菜（菠菜、苋菜、竹笋等）中的草酸、过多的膳食纤维、脂肪、碱性磷酸盐、酗酒等；抗酸药、四环素、肝素也不利于钙的吸收。蛋白质摄入多高，增加肾小球滤过率，降低肾小管对钙的再吸收，使钙排出增加。故选 A。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6d57c_9FZuzzxE0A17",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 22,
+      "stem": "<p>[单选题]维生素 E 中，以（）的生物活性最高</p>",
+      "stemText": "[单选题]维生素 E 中，以（）的生物活性最高",
+      "options": [
+        {
+          "id": "op_90006900b3ab68ac4_Bjr7",
+          "text": "<p>α-生育酚</p>",
+          "textPlain": "α-生育酚",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab68b10_rIwN",
+          "text": "<p>β-生育酚</p>",
+          "textPlain": "β-生育酚",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab68b5a_1zYe",
+          "text": "<p>γ-生育酚</p>",
+          "textPlain": "γ-生育酚",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab68ba4_67dW",
+          "text": "<p>α-三烯生育酚</p>",
+          "textPlain": "α-三烯生育酚",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab68bed_LDTZ",
+          "text": "<p>β-三烯生育酚</p>",
+          "textPlain": "β-三烯生育酚",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab68ac4_Bjr7"
+      ],
+      "correctAnswer": "op_90006900b3ab68ac4_Bjr7",
+      "analysis": "<p>基础知识 P131.维生素 E 又名生育酚，自然界中共有两类共 8 种化合物，即α、β、Γ、δ-生育酚和α、β、γ、δ-三烯生育酚，其中α-生育酚生物活性最高。故选 A。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6d124_n8sW4Evf0A33",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 23,
+      "stem": "<p>[单选题]膳食蛋白质中条件必需氨基酸（）具有节约苯丙氨酸的作用</p>",
+      "stemText": "[单选题]膳食蛋白质中条件必需氨基酸（）具有节约苯丙氨酸的作用",
+      "options": [
+        {
+          "id": "op_90006900b3ab6a6d5_mqOJ",
+          "text": "<p>半胱氨酸</p>",
+          "textPlain": "半胱氨酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6a722_8Aex",
+          "text": "<p>酪氨酸</p>",
+          "textPlain": "酪氨酸",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab6a76e_Xu0P",
+          "text": "<p>丙氨酸</p>",
+          "textPlain": "丙氨酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6a7b8_LCP4",
+          "text": "<p>丝氨酸</p>",
+          "textPlain": "丝氨酸",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab6a722_8Aex"
+      ],
+      "correctAnswer": "op_90006900b3ab6a722_8Aex",
+      "analysis": "<p>基础知识 P75.半胱氨酸和酪氨酸称为条件必需氨基酸或半必需氨基酸，半胱氨酸和酪氨酸在体内可分别由蛋氨酸和苯丙氨酸转变而成，如果膳食中能直接提供这两种氨基酸，则人体对蛋氨酸和苯丙氨酸的需要量可分别减少 30%和 50%，具有节约蛋氨酸和苯丙氨酸的作用。故选 B。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6cf43_kCTeS7600A40",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 24,
+      "stem": "<p>[单选题]以下对食物热效应的解释哪项是不正确的（）</p>",
+      "stemText": "[单选题]以下对食物热效应的解释哪项是不正确的（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab6b2a9_6YG3",
+          "text": "<p>过去称食物特殊动力作用</p>",
+          "textPlain": "过去称食物特殊动力作用",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6b2f6_FrL6",
+          "text": "<p>因摄食而引起的能量额外消耗</p>",
+          "textPlain": "因摄食而引起的能量额外消耗",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6b343_gJDj",
+          "text": "<p>这种额外能量消耗伴有体温升高</p>",
+          "textPlain": "这种额外能量消耗伴有体温升高",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6b38d_mvHr",
+          "text": "<p>这种额外能量消耗与摄食无关</p>",
+          "textPlain": "这种额外能量消耗与摄食无关",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab6b38d_mvHr"
+      ],
+      "correctAnswer": "op_90006900b3ab6b38d_mvHr",
+      "analysis": "<p>基础知识 P71.（1）食物热效应（TEF）是指由于进食而引起能量消耗额外增加的现象，过去称为食物特殊动力作用（SD A）。例如，进食碳水化合物可使能量消耗增加 5%~10%，进食脂肪增加 0%~5%，进食蛋白质增加 20%~30%。一般混合膳食约增加基础代谢的 10%。（2）食物热效应只能增加体热的外散和体温的升高，而不能增加可利用的能量。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6d4b0_sdCDWd7c0A20",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 25,
+      "stem": "<p>[单选题]以下哪种元素属于微量元素（）</p>",
+      "stemText": "[单选题]以下哪种元素属于微量元素（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab69012_lC9N",
+          "text": "<p>铁</p>",
+          "textPlain": "铁",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab6905f_vokd",
+          "text": "<p>钙</p>",
+          "textPlain": "钙",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab690aa_i900",
+          "text": "<p>磷</p>",
+          "textPlain": "磷",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab690fa_1Imq",
+          "text": "<p>硫</p>",
+          "textPlain": "硫",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab69012_lC9N"
+      ],
+      "correctAnswer": "op_90006900b3ab69012_lC9N",
+      "analysis": "<p>基础知识 p98.矿物质分为常量元素和微量元素，共有 20 多种，其中体内含量较多（&gt;；0.01%体重），每日膳食需要量都在 100mg 以上者，称为常量元素，有钙、镁、钾、钠、磷、硫、氯。微量元素是指含量小于体重的 0.01%，每人每日膳食需要量为微克至毫克的矿物质。1995 年 FAO/WHO 提出，人体必需微量元素包括铁 Fe、碘 I、锌 Zn、硒 Se、铜 Cu、钼 Mo、铬 Cr、钴 Co 等。BCD 选项属于常量元素。故选 A。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6cd12_40hGWmla0A48",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 26,
+      "stem": "<p>[单选题]下列哪个蛋白可作为参考蛋白（）</p>",
+      "stemText": "[单选题]下列哪个蛋白可作为参考蛋白（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab6c06c_bcNe",
+          "text": "<p>醇溶蛋白</p>",
+          "textPlain": "醇溶蛋白",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6c0b7_w3aD",
+          "text": "<p>牛肉蛋白</p>",
+          "textPlain": "牛肉蛋白",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6c101_BXKx",
+          "text": "<p>鸡蛋蛋白</p>",
+          "textPlain": "鸡蛋蛋白",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab6c14b_uWlv",
+          "text": "<p>鱼肉蛋白</p>",
+          "textPlain": "鱼肉蛋白",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab6c101_BXKx"
+      ],
+      "correctAnswer": "op_90006900b3ab6c101_BXKx",
+      "analysis": "<p>基础知识 P76.（1）食物蛋白质的必需氨基酸组成与参考蛋白质相比较，缺乏较多的氨基酸称限制氨基酸，缺乏最多的一种称第一限制氨基酸。由于该种氨基酸缺乏或不足限制或影响了其他氨基酸的利用，从而降低了食物蛋白质的营养价值。食物蛋白质氨基酸组成与人体必需氨基酸需要量模式接近的食物，在体内的利用率就高，反之则低。（2）动物蛋白质中的蛋、奶、肉、鱼等以及大豆蛋白质的氨基酸组成与人体必需氨基酸需要量模式较接近，所含的必需氨基酸在体内的利用率较高，故称为优质蛋白质。其中鸡蛋蛋白质的氨基酸组成与人体蛋白质氨基酸模式最为接近，在比较食物蛋白质营养价值时常作为参考蛋白质。而在植物蛋白质中，赖氨酸、蛋氨酸、苏氨酸和色氨酸含量相对较低，所以营养价值也相对较低。故选 C。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6d09b_9OqcagvD0A35",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 27,
+      "stem": "<p>[单选题]中国营养学会推荐我国居民的碳水化合物的膳食供给量应占总能量的（）</p>",
+      "stemText": "[单选题]中国营养学会推荐我国居民的碳水化合物的膳食供给量应占总能量的（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab6aa3e_U1Gw",
+          "text": "<p>45%~50%</p>",
+          "textPlain": "45%~50%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6aa8c_zvhu",
+          "text": "<p>70%以上</p>",
+          "textPlain": "70%以上",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6aad8_xhDE",
+          "text": "<p>50%~65%</p>",
+          "textPlain": "50%~65%",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab6ab21_apaP",
+          "text": "<p>30%以下</p>",
+          "textPlain": "30%以下",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab6aad8_xhDE"
+      ],
+      "correctAnswer": "op_90006900b3ab6aad8_xhDE",
+      "analysis": "<p>基础知识 P96.中国营养学会根据目前我国膳食碳水化合物的实际摄入量和 FAO/WHO的建议，建议膳食碳水化合物的参考摄入量为提供总能量的 50%~65%。故选 C。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6cccd_fyKudLQA0A49",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 28,
+      "stem": "<p>[单选题]下列哪种食物可以更好地促进人体对铁的吸收（）</p>",
+      "stemText": "[单选题]下列哪种食物可以更好地促进人体对铁的吸收（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab6c21b_HAYe",
+          "text": "<p>谷类</p>",
+          "textPlain": "谷类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6c268_bxtj",
+          "text": "<p>新鲜柑橘类水果</p>",
+          "textPlain": "新鲜柑橘类水果",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab6c2bb_eFL6",
+          "text": "<p>大豆类</p>",
+          "textPlain": "大豆类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6c306_uLST",
+          "text": "<p>海产品</p>",
+          "textPlain": "海产品",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6c34f_iJXz",
+          "text": "<p>鱼类</p>",
+          "textPlain": "鱼类",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab6c268_bxtj"
+      ],
+      "correctAnswer": "op_90006900b3ab6c268_bxtj",
+      "analysis": "<p>基础知识 P112.（1）铁在食物中主要以三价铁形式存在，少数为还原铁（亚铁）。肉类等食物中的铁 40%左右是血红素铁，其他为非血红素铁。（2）非血红素铁明显受膳食因素影响，在吸收前，必须与结合的有机物分离，而且必须在转化为亚铁后方可被吸收。有很多因素可影响其吸收。（3）粮谷和蔬菜中的植酸盐、草酸盐以及茶叶和咖啡中的多酚类物质均可影响铁的吸收。（4）胃中胃酸缺乏或服用过多的抗酸药物，不利于铁离子的释出，也阻碍铁吸收。（5）维生素C 、某些单糖、有机酸以及动物肉类有促进非血红素铁吸收的作用。（6）肉、禽、鱼类食物中铁的吸收率较高，与动物肉中一种叫肉因子（Meat Factor）或肉鱼禽因子（MFPFactor）有关。近年来的研究表明核黄素对铁的吸收、转运与储存均有良好影响。当核黄素缺乏时，铁吸收、转运与肝、脾储铁均受阻。（7）血红素铁在体内吸收时不受膳食中植酸、磷酸等的影响，但与非血红素铁一样都受体内铁需要量与储存量的影响。新鲜柑橘类水果富含维生素C ，故选 B。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6cddf_982Mp4ef0A45",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 29,
+      "stem": "<p>[单选题]（）易在体内蓄积。</p>",
+      "stemText": "[单选题]（）易在体内蓄积。",
+      "options": [
+        {
+          "id": "op_90006900b3ab6bb57_KpaU",
+          "text": "<p>维生素 C</p>",
+          "textPlain": "维生素 C",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6bba8_OH9M",
+          "text": "<p>维生素 B</p>",
+          "textPlain": "维生素 B",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6bbfa_sMe1",
+          "text": "<p>维生素 A</p>",
+          "textPlain": "维生素 A",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab6bc46_tENh",
+          "text": "<p>维生素 B6</p>",
+          "textPlain": "维生素 B6",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab6bbfa_sMe1"
+      ],
+      "correctAnswer": "op_90006900b3ab6bbfa_sMe1",
+      "analysis": "<p>基础知识 P125.（1）维生素是维持身体健康所必需的一类有机化合物，在体内既不是构成身体组织的原料，也不是能量的来源，而是一类生理调节物质，在物质代谢中起重要作用。（2）水溶性维生素在体内少量储存，供给不足易出现缺乏症。脂溶性维生素大部分贮存在脂肪组织，过量摄入可引起中毒。（3）维生素通常按溶解性质将其分为脂溶性和水溶性</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6d0df_uvrVpQIK0A34",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 30,
+      "stem": "<p>[单选题]蛋白质功效比值是（）</p>",
+      "stemText": "[单选题]蛋白质功效比值是（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab6a88f_wvSt",
+          "text": "<p>评价食物蛋白质含量的指标</p>",
+          "textPlain": "评价食物蛋白质含量的指标",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6a8dc_TI3H",
+          "text": "<p>评价食物蛋白质消化吸收率的指标</p>",
+          "textPlain": "评价食物蛋白质消化吸收率的指标",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6a928_bpDb",
+          "text": "<p>评价食物蛋白质利用率的指标</p>",
+          "textPlain": "评价食物蛋白质利用率的指标",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab6a972_j3Sd",
+          "text": "<p>评价食物蛋白质氨基酸含量的指标</p>",
+          "textPlain": "评价食物蛋白质氨基酸含量的指标",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab6a928_bpDb"
+      ],
+      "correctAnswer": "op_90006900b3ab6a928_bpDb",
+      "analysis": "<p>基础知识 P81.（1）蛋白质功效比值是以体重增加为基础的方法，是指在实验期内，动物平均每摄入 1g 蛋白质时所增加的体重克数。（2）蛋白质利用率是反映蛋白质被机体利用的程度。（3）蛋白质利用率的评价指标包括生物价、蛋白质净利用率、蛋白质功效比值。故选 C。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6d23b_XN2cXtEV0A29",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 31,
+      "stem": "<p>[单选题]维生素 B2 缺乏体征之一是（）</p>",
+      "stemText": "[单选题]维生素 B2 缺乏体征之一是（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab69f82_uqqJ",
+          "text": "<p>脂溢性皮炎</p>",
+          "textPlain": "脂溢性皮炎",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab69fe3_B9z7",
+          "text": "<p>周围神经炎</p>",
+          "textPlain": "周围神经炎",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6a033_kDLx",
+          "text": "<p>“三 D”症状</p>",
+          "textPlain": "“三 D”症状",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6a083_DQfF",
+          "text": "<p>牙龈疼痛出血</p>",
+          "textPlain": "牙龈疼痛出血",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab69f82_uqqJ"
+      ],
+      "correctAnswer": "op_90006900b3ab69f82_uqqJ",
+      "analysis": "<p>基础知识 P137.（1）维生素 B2 缺乏症：①口腔：舌炎（病初舌紫红、舌裂、舌乳头肥大，继之有不规则的侵蚀，常见于两侧舌缘，此时舌有疼痛与烧灼感，还可见红斑和舌头萎缩。典型者舌呈紫红色或红紫相间，出现中央红斑，边缘界线清楚如地图样变化，称为地图舌。若累及咽部黏膜，则有咽痛、咽部充血水肿）、唇炎和口角炎（初期唇黏膜水肿，有裂隙、溃疡及色素沉着，严重时可有唇黏膜萎缩。口角炎则表现为口角湿白、裂隙、疼痛、溃疡，常有小脓疱和结痂。）②眼部：患者可有视力模糊、畏光、流泪、视力疲劳、角膜充血等症状和球结膜充血，角膜周围血管增生，角膜溃疡，老年性白内障，暗适应能力下降等体征；维生素 B2 与视黄醇一起参与感光作用，维生素 B2 缺乏可以使暗适应能力降低。③脂溢性皮炎：好发于皮脂腺分泌旺盛的部位，如鼻唇沟、下颌、眉间、面颊、胸部及身体各皱褶处（如耳后、乳房下方、腋下及腹股沟等处）。初期皮脂增多，皮肤有轻度红斑，上有脂状黄色鳞片，在黄色鳞片之后有丝状赘疣或裂纹发生。④阴囊炎和阴唇炎：阴囊皮肤除渗液、糜烂、脱屑、结痂、皱裂及合并感染外，尚有浸润、增厚及皱褶深厚等变化，与阴囊湿疹极其相似，故又称为阴囊湿疹样皮炎。损伤范围可大可小，一般大于阴囊面积的 1/3.阴茎及会阴部有时也被波及。阴毛分布部位可有红色丘疹及脓疱发生，但左右两侧阴囊的接缝处则极少被侵害。病损可分为干性、湿性及化脓性三种。妇女可有会阴瘙痒、阴唇皮炎和白带过多的表现。典型的维生素 B2 缺乏症可同时出现舌炎、唇炎和口角炎、脂溢性皮炎、阴囊炎和阴唇炎等，故称为“口腔生殖综合征”。⑤贫血；⑥其他：影响生长发育；胎儿骨骼畸形等。（2）B 选项是为维生素 B1 的缺乏症状。C 选项是烟酸缺乏的症状。D 选项是维生素 C 缺乏的症状。故选 A。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6d5c2_leMnmT7U0A16",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 32,
+      "stem": "<p>[单选题]参与构成谷胱甘肽过氧化物酶的微量元素是（）</p>",
+      "stemText": "[单选题]参与构成谷胱甘肽过氧化物酶的微量元素是（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab688e0_Qo3E",
+          "text": "<p>铁</p>",
+          "textPlain": "铁",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6892d_vfyh",
+          "text": "<p>锌</p>",
+          "textPlain": "锌",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab68978_o3Pp",
+          "text": "<p>硒</p>",
+          "textPlain": "硒",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab689c1_JmVh",
+          "text": "<p>铜</p>",
+          "textPlain": "铜",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab68a0a_5BA2",
+          "text": "<p>碘</p>",
+          "textPlain": "碘",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab68978_o3Pp"
+      ],
+      "correctAnswer": "op_90006900b3ab68978_o3Pp",
+      "analysis": "<p>基础知识 P117.硒参与构成谷胱甘肽过氧化物酶。故选 C。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6ce72_9nCp2B0g0A43",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 33,
+      "stem": "<p>[单选题] “克山病”是体内缺乏（）而引起的。</p>",
+      "stemText": "[单选题] “克山病”是体内缺乏（）而引起的。",
+      "options": [
+        {
+          "id": "op_90006900b3ab6b813_DFAI",
+          "text": "<p>碘</p>",
+          "textPlain": "碘",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6b860_rb6O",
+          "text": "<p>硒</p>",
+          "textPlain": "硒",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab6b8aa_QiAL",
+          "text": "<p>磷</p>",
+          "textPlain": "磷",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6b8f3_EoiF",
+          "text": "<p>锌</p>",
+          "textPlain": "锌",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab6b860_rb6O"
+      ],
+      "correctAnswer": "op_90006900b3ab6b860_rb6O",
+      "analysis": "<p>基础知识 P117.硒缺乏已被证实是发生克山病的重要病因。故选 B。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6d7af_R6N9TnLV0A9",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 34,
+      "stem": "<p>[单选题]n-3 系列脂肪酸是（）分类</p>",
+      "stemText": "[单选题]n-3 系列脂肪酸是（）分类",
+      "options": [
+        {
+          "id": "op_90006900b3ab67b09_h6eS",
+          "text": "<p>按脂肪酸碳链长度</p>",
+          "textPlain": "按脂肪酸碳链长度",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab67b56_6M5O",
+          "text": "<p>按脂肪酸饱和程度</p>",
+          "textPlain": "按脂肪酸饱和程度",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab67ba1_I8Pg",
+          "text": "<p>按脂肪酸的空间结构</p>",
+          "textPlain": "按脂肪酸的空间结构",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab67beb_awpL",
+          "text": "<p>按第一个双键的位置</p>",
+          "textPlain": "按第一个双键的位置",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab67c35_7XTN",
+          "text": "<p>按胆固醇的数量</p>",
+          "textPlain": "按胆固醇的数量",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab67beb_awpL"
+      ],
+      "correctAnswer": "op_90006900b3ab67beb_awpL",
+      "analysis": "<p>基础知识 P87。脂肪酸的常见分类包括：①按脂肪酸碳链长度，分为长链脂肪酸、中链脂肪酸和短链脂肪酸；故排除 A。②按脂肪酸饱和程度，分为饱和脂肪酸、单不饱和脂肪酸和多不饱和脂肪酸。故排除 B。③按脂肪酸的空间结构分为顺式脂肪酸和反式脂肪酸。故排除 C。④按不饱和脂肪酸第一个双键的位置分类有两种，一是 A 编号系统从羧基碳原子算起；二是 n 或 w 编号系统从甲基端碳原子算起，如果第一个不饱和键所在的 n 碳原子的序号为 3，则为 n-3 或ω-3系脂肪酸。故 D 正确。⑤胆固醇属于类脂，故排除 E。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6d310_Uo2geyPH0A26",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 35,
+      "stem": "<p>[单选题]具有激素性质的维生素是（）</p>",
+      "stemText": "[单选题]具有激素性质的维生素是（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab69a5e_70pq",
+          "text": "<p>维生素 B1</p>",
+          "textPlain": "维生素 B1",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab69aac_i2sC",
+          "text": "<p>维生素 B2</p>",
+          "textPlain": "维生素 B2",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab69af7_UC93",
+          "text": "<p>维生素 D</p>",
+          "textPlain": "维生素 D",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab69b41_064F",
+          "text": "<p>维生素 PP</p>",
+          "textPlain": "维生素 PP",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab69af7_UC93"
+      ],
+      "correctAnswer": "op_90006900b3ab69af7_UC93",
+      "analysis": "<p>基础知识 P129 维生素 D3 是由储存于皮下的胆固醇衍生物——7-脱氢胆固醇，在紫外光照射下转变而成。由于维生素 D3 在皮肤中产生，但要运往靶器官才能发挥生理作用，故认为维生素D，实质上是一种激素。由于从膳食或由皮肤合成的维生素 D 没有生理活性，必须到其他部位激活才具有生理作用，即它们是有活性作用维生素 D 的前体，又称为激素原。在某些特定条件下，如工作或居住在日照不足、空气污染（阻碍紫外光照射）的地区，维生素 D 必须由膳食供给，才成为一种真正意义上的维生素，故又认为维生素 D 是条件性维生素。故选 C。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6d4f4_T3kMMG3B0A19",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 36,
+      "stem": "<p>[单选题]婴幼儿和青少年的蛋白质代谢状况应维持（）</p>",
+      "stemText": "[单选题]婴幼儿和青少年的蛋白质代谢状况应维持（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab68e67_RFjg",
+          "text": "<p>氮平衡</p>",
+          "textPlain": "氮平衡",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab68eb3_fXwk",
+          "text": "<p>负氮平衡</p>",
+          "textPlain": "负氮平衡",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab68efe_rlM5",
+          "text": "<p>排除足够的尿素氮</p>",
+          "textPlain": "排除足够的尿素氮",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab68f48_rvXo",
+          "text": "<p>正氮平衡</p>",
+          "textPlain": "正氮平衡",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab68f48_rvXo"
+      ],
+      "correctAnswer": "op_90006900b3ab68f48_rvXo",
+      "analysis": "<p>基础知识 P78.（1）当摄入氮和排出氮相等时为零氮平衡，健康成年人应维持零氮平衡并富余 5%。（2）如摄入氮多于排出氮则为正平衡，儿童处于生长发育期、妇女怀孕、疾病恢复时，以及运动、劳动等需要增加肌肉时均应保证适当的正氮平衡，以满足机体对蛋白质的需要。（3）摄入氮少于排除氮则为负氮平衡，人在饥饿、疾病及老年时等，一般处于负氮平衡，但应尽量避免。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6d87e_YnkRUrHd0A6",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 37,
+      "stem": "<p>[单选题]公式：（储留氮÷吸收氮）×100=()</p>",
+      "stemText": "[单选题]公式：（储留氮÷吸收氮）×100=()",
+      "options": [
+        {
+          "id": "op_90006900b3ab6751e_hi61",
+          "text": "<p>蛋白质功效比值</p>",
+          "textPlain": "蛋白质功效比值",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6756d_2akj",
+          "text": "<p>蛋白质真消化率</p>",
+          "textPlain": "蛋白质真消化率",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab675bb_OaEL",
+          "text": "<p>生物价</p>",
+          "textPlain": "生物价",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab67605_VzIp",
+          "text": "<p>蛋白质利用率</p>",
+          "textPlain": "蛋白质利用率",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6764f_Ej3K",
+          "text": "<p>蛋白质转化率</p>",
+          "textPlain": "蛋白质转化率",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab675bb_OaEL"
+      ],
+      "correctAnswer": "op_90006900b3ab675bb_OaEL",
+      "analysis": "<p>基础知识 P81.生物价（BV）反映食物蛋白质消化吸收后，被机体利用的程度，最高值为 100，计算公式为（储留氮÷吸收氮）×100.故选 C。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6d769_DDqis9jc0A10",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 38,
+      "stem": "<p>[单选题]在体内被称为“不动脂”的脂类是（）</p>",
+      "stemText": "[单选题]在体内被称为“不动脂”的脂类是（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab67d09_Cjbz",
+          "text": "<p>脂肪</p>",
+          "textPlain": "脂肪",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab67d56_Ydfo",
+          "text": "<p>饱和脂肪酸</p>",
+          "textPlain": "饱和脂肪酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab67da3_vSxl",
+          "text": "<p>单不饱和脂肪酸</p>",
+          "textPlain": "单不饱和脂肪酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab67ded_AKnd",
+          "text": "<p>多不饱和脂肪酸</p>",
+          "textPlain": "多不饱和脂肪酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab67e36_6mok",
+          "text": "<p>类脂</p>",
+          "textPlain": "类脂",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab67e36_6mok"
+      ],
+      "correctAnswer": "op_90006900b3ab67e36_6mok",
+      "analysis": "<p>基础知识 P88,.脂类分为脂肪和类脂。（1）脂肪又称为“中性脂肪”。人体脂肪含量常受营养状况和体力活动等因素的影响而有较大的变动，多吃碳水化合物和脂肪，其含量增加，饥饿则减少。因其含量不恒定，故有“可变脂”或“动脂”之称。故排除 A。（2）类脂主要由磷脂、糖脂、和类固醇等。类脂在体内的含量较恒定，即使肥胖患者其含量也不增多，反之饥饿状态也不减少，故有“固定脂”或“不动脂”之称。故 E 正确。（3）BCD 属于脂肪，故排除。故选 E。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6d993_9ag5mPoq0A2",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 39,
+      "stem": "<p>[单选题]真蛋白质消化率是评价（）</p>",
+      "stemText": "[单选题]真蛋白质消化率是评价（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab66d76_GFpA",
+          "text": "<p>摄入食物中未被吸收部分</p>",
+          "textPlain": "摄入食物中未被吸收部分",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab66dc7_VZNl",
+          "text": "<p>摄入蛋白质未被排出部分</p>",
+          "textPlain": "摄入蛋白质未被排出部分",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab66e15_bERQ",
+          "text": "<p>摄入食物中被吸收部分</p>",
+          "textPlain": "摄入食物中被吸收部分",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab66e61_ERfZ",
+          "text": "<p>摄入食物中蛋白质未被消化部分</p>",
+          "textPlain": "摄入食物中蛋白质未被消化部分",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab66eac_9BbS",
+          "text": "<p>肠道细菌中所含的氮</p>",
+          "textPlain": "肠道细菌中所含的氮",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab66e15_bERQ"
+      ],
+      "correctAnswer": "op_90006900b3ab66e15_bERQ",
+      "analysis": "<p>基础知识 P80.（1）蛋白质真消化率是反映蛋白质在消化道内被分解和吸收程度的一个指标。（2）在实验期内给予无氮膳食，测定粪代谢氮；然后再设置被测食物蛋白质实验期，分别测定摄入氮和粪氮，从被测食物蛋白质实验期的粪氮中减去无氮膳食期的粪代谢氮，才是摄入食物蛋白质中真正未被消化吸收的部分，故称真蛋白质消化率。（3）真蛋白质消化率（%）=[摄入氮-（粪氮-粪代谢氮）]/摄入氮×100%。根据题干描述，以及真蛋白质消化率的意义和公式分析，故选 C。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6cc88_OIsTgOtE0A50",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 40,
+      "stem": "<p>[单选题]健康成人应维持零氮平衡并富余（）</p>",
+      "stemText": "[单选题]健康成人应维持零氮平衡并富余（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab6c425_oIWk",
+          "text": "<p>5%</p>",
+          "textPlain": "5%",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab6c471_r1VY",
+          "text": "<p>10%</p>",
+          "textPlain": "10%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6c4bc_NjSI",
+          "text": "<p>15%</p>",
+          "textPlain": "15%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6c504_x3wl",
+          "text": "<p>20%</p>",
+          "textPlain": "20%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6c54d_LpPx",
+          "text": "<p>1%</p>",
+          "textPlain": "1%",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab6c425_oIWk"
+      ],
+      "correctAnswer": "op_90006900b3ab6c425_oIWk",
+      "analysis": "<p>基础知识 P78。（1）当摄入氮和排出氮相等时为零氮平衡，健康成年人应维持零氮平衡并富余 5%。（2）如摄入氮多于排出氮则为正平衡，儿童处于生长发育期、妇女怀孕、疾病恢复时，以及运动、劳动等需要增加肌肉时均应保证适当的正氮平衡，以满足机体对蛋白质的需要。（3）摄入氮少于排除氮则为负氮平衡，人在饥饿、疾病及老年时等，一般处于负氮平衡，但应尽量避免。故选 A。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6d427_QVY224Fo0A22",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 41,
+      "stem": "<p>[单选题]有关维生素的特点说法正确的是（）</p>",
+      "stemText": "[单选题]有关维生素的特点说法正确的是（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab69380_WM7p",
+          "text": "<p>能提供能量</p>",
+          "textPlain": "能提供能量",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab693d6_FOYD",
+          "text": "<p>能参与人体组织的构成</p>",
+          "textPlain": "能参与人体组织的构成",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab69423_hXeX",
+          "text": "<p>能在人体内大量储存</p>",
+          "textPlain": "能在人体内大量储存",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6946f_cYff",
+          "text": "<p>一般不能在人体合成（维生素 D 例外），或合成量太少，必须由食物提供</p>",
+          "textPlain": "一般不能在人体合成（维生素 D 例外），或合成量太少，必须由食物提供",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab6946f_cYff"
+      ],
+      "correctAnswer": "op_90006900b3ab6946f_cYff",
+      "analysis": "<p>基础知识 P124.（1）维生素是维持身体健康所必需的一类有机化合物，在体内既不是构成身体组织的原料，也不是能量的来源，而是一类生理调节物质，在物质代谢中起重要作用。故排除 AB。（2）水溶性维生素在体内少量储存，供给不足易出现缺乏症。脂溶性维生素大部分贮存在脂肪组织，过量摄入可引起中毒。故排除 C。（3）维生素由于体内不能合成或合成量不足，但必须由食物提供。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6d607_SjIQnpz10A15",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 42,
+      "stem": "<p>[单选题]下列水果中，血糖指数较低的水果是（）</p>",
+      "stemText": "[单选题]下列水果中，血糖指数较低的水果是（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab686f4_psnR",
+          "text": "<p>西瓜</p>",
+          "textPlain": "西瓜",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab68741_Texa",
+          "text": "<p>葡萄</p>",
+          "textPlain": "葡萄",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6878b_dk0a",
+          "text": "<p>猕猴桃</p>",
+          "textPlain": "猕猴桃",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab687d5_fdtu",
+          "text": "<p>香蕉</p>",
+          "textPlain": "香蕉",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab68822_jp1W",
+          "text": "<p>柚子</p>",
+          "textPlain": "柚子",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab68822_jp1W"
+      ],
+      "correctAnswer": "op_90006900b3ab68822_jp1W",
+      "analysis": "<p>基础知识 P97.西瓜 GI 为 72.0、葡萄 GI 为 43.0、猕猴桃 GI 为 52.0、香蕉 G 为 52.0、柚子 GI为 25.0.故选 E。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6cbfc_ZERXgtOz0A52",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 43,
+      "stem": "<p>[单选题]根据《中国居民膳食营养素参考摄入量》成人每日维生素 D 的推荐摄入量是（）Ug</p>",
+      "stemText": "[单选题]根据《中国居民膳食营养素参考摄入量》成人每日维生素 D 的推荐摄入量是（）Ug",
+      "options": [
+        {
+          "id": "op_90006900b3ab6c7fb_gSHE",
+          "text": "<p>5</p>",
+          "textPlain": "5",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6c847_VoIQ",
+          "text": "<p>10</p>",
+          "textPlain": "10",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab6c890_4FjX",
+          "text": "<p>15</p>",
+          "textPlain": "15",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6c8d9_5MDu",
+          "text": "<p>20</p>",
+          "textPlain": "20",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6c921_g1gl",
+          "text": "<p>25</p>",
+          "textPlain": "25",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab6c847_VoIQ"
+      ],
+      "correctAnswer": "op_90006900b3ab6c847_VoIQ",
+      "analysis": "<p>根据《中国居民膳食营养素参考摄入量》，成人每日维生素 D 的推荐摄入量是 10ug。故选 B。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6ceb8_WgpWzLy80A42",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 44,
+      "stem": "<p>[单选题]1g 脂肪在体内氧化能产生（）kc al 热量</p>",
+      "stemText": "[单选题]1g 脂肪在体内氧化能产生（）kc al 热量",
+      "options": [
+        {
+          "id": "op_90006900b3ab6b658_Ecc2",
+          "text": "<p>4</p>",
+          "textPlain": "4",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6b6a4_YtT4",
+          "text": "<p>16.7</p>",
+          "textPlain": "16.7",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6b6ee_Hnxu",
+          "text": "<p>9</p>",
+          "textPlain": "9",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab6b741_eLTY",
+          "text": "<p>6</p>",
+          "textPlain": "6",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab6b6ee_Hnxu"
+      ],
+      "correctAnswer": "op_90006900b3ab6b6ee_Hnxu",
+      "analysis": "<p>基础知识 P68.三种产能营养素在体内氧化实际产生能量，即“生理卡价”为：（1）1g 碳水化合物：17.15kJ×98%=16.81kJ（4.0kcal）；（2）1g 脂肪39.54kJ×95%=37.56kJ（9.0kcal）；（3）1g 蛋白质：18.2kJ×92%=16.74kJ（4.0kcal）。故选 C。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6cefd_pwMyRvfI0A41",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 45,
+      "stem": "<p>[单选题]以下各因素发生变化可降低食物的生糖指数的是（）</p>",
+      "stemText": "[单选题]以下各因素发生变化可降低食物的生糖指数的是（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab6b464_SlfM",
+          "text": "<p>延长谷类食物的烹制时间</p>",
+          "textPlain": "延长谷类食物的烹制时间",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6b4b2_uPSw",
+          "text": "<p>用果糖替代葡萄糖</p>",
+          "textPlain": "用果糖替代葡萄糖",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab6b4fd_ll0i",
+          "text": "<p>增加淀粉类食物的糊化程度</p>",
+          "textPlain": "增加淀粉类食物的糊化程度",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6b546_2PIi",
+          "text": "<p>食物压出水分，晒干、膨化</p>",
+          "textPlain": "食物压出水分，晒干、膨化",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6b590_nSNf",
+          "text": "<p>将大颗粒淀粉变成小颗粒淀粉后食用</p>",
+          "textPlain": "将大颗粒淀粉变成小颗粒淀粉后食用",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab6b4b2_uPSw"
+      ],
+      "correctAnswer": "op_90006900b3ab6b4b2_uPSw",
+      "analysis": "<p>技能操作 P366.（1）高 GI 食物进入胃肠后消化快，吸收完全，葡萄糖迅速进入血液；低 GI 食物胃肠停留时间长，释放缓慢，葡萄糖进入血液后峰值低，下降速度慢。（2）影响GI 的因素很多，①糖的类型：复合碳水化合物果糖；②糖的构成：直链淀粉 GI 低，支链淀粉 GI 高；③食物的物理性状和烹调加工：如淀粉的糊化程度越高，颗粒越小，G|越高，反之则低；④食物的化学成分和含量：食物中含有膳食纤维、脂肪、蛋白质，GI 偏低；酸度高则 GI 低。故选 B。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6d46b_LCjpHclt0A21",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 46,
+      "stem": "<p>[单选题]必需脂肪酸是指（）</p>",
+      "stemText": "[单选题]必需脂肪酸是指（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab691d6_UFk4",
+          "text": "<p>单不饱和脂肪酸</p>",
+          "textPlain": "单不饱和脂肪酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab69224_4Del",
+          "text": "<p>n-3 系列脂肪酸</p>",
+          "textPlain": "n-3 系列脂肪酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab69270_GxlA",
+          "text": "<p>n-6 系列脂肪酸</p>",
+          "textPlain": "n-6 系列脂肪酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab692bb_hni8",
+          "text": "<p>人体不可缺少而体内又不能合成的脂肪酸</p>",
+          "textPlain": "人体不可缺少而体内又不能合成的脂肪酸",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab692bb_hni8"
+      ],
+      "correctAnswer": "op_90006900b3ab692bb_hni8",
+      "analysis": "<p>基础知识 P90.必需脂肪酸指人体不可缺少又不能合成，必须通过食物供给的脂肪酸。包括亚油酸（n-6 系列脂肪酸）、α-亚麻酸（n-3 系列脂肪）。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6cfcd_IuOvGhSV0A38",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 47,
+      "stem": "<p>[单选题]下列食物中含铁量较多、吸收率最高的是（）</p>",
+      "stemText": "[单选题]下列食物中含铁量较多、吸收率最高的是（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab6af41_i1f4",
+          "text": "<p>大米</p>",
+          "textPlain": "大米",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6af90_yHui",
+          "text": "<p>黑豆</p>",
+          "textPlain": "黑豆",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6afdb_1BGI",
+          "text": "<p>奶类</p>",
+          "textPlain": "奶类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6b02e_sgut",
+          "text": "<p>肉类</p>",
+          "textPlain": "肉类",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab6b02e_sgut"
+      ],
+      "correctAnswer": "op_90006900b3ab6b02e_sgut",
+      "analysis": "<p>基础知识 P112.（1）铁广泛存在于各种食物中，但分布极不均衡，吸收率相差也极大。一般动物性食物铁的含量和吸收率均较高，因此膳食中铁的良好来源，主要为动物肝脏、动物全血、畜禽肉类、鱼类。（2）植物性食物中铁吸收率较动物性食物为低，如大米为 1%，玉米和黑豆为 3%，莴苣为 4%，小麦、面粉为 5%，鱼为 11%，动物肉、肝为 22%。（3）蛋类铁的吸收率较低，仅达 3%。（4）牛奶是贫铁食物，且吸收率不高，以致缺铁动物模型可以采用牛奶粉或其制品喂养动物以建立。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6d355_3OU4ToUM0A25",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 48,
+      "stem": "<p>[单选题]能促进钙吸收的措施是（）</p>",
+      "stemText": "[单选题]能促进钙吸收的措施是（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab69898_3BiF",
+          "text": "<p>常在户外晒太阳</p>",
+          "textPlain": "常在户外晒太阳",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab698e8_7GGE",
+          "text": "<p>经常做理疗（热敷）</p>",
+          "textPlain": "经常做理疗（热敷）",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab69933_QCEt",
+          "text": "<p>多吃谷类食物</p>",
+          "textPlain": "多吃谷类食物",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6997c_5612",
+          "text": "<p>多吃蔬菜、水果</p>",
+          "textPlain": "多吃蔬菜、水果",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab69898_3BiF"
+      ],
+      "correctAnswer": "op_90006900b3ab69898_3BiF",
+      "analysis": "<p>基础知识 P100、 P129..（1）影响钙吸收的有利因素包括适量维生素D 、某些氨基酸（赖氨酸、精氨酸、色氨酸）、乳糖和适当的钙、磷比例。膳食中不利于钙吸收的因素包括谷物中的植酸、某些蔬菜（菠菜、苋菜、竹笋等）中的草酸、过多的膳食纤维、脂肪、碱性磷酸盐、酗酒等；抗酸药、四环素、肝素也不利于钙的吸收。蛋白质摄入多高，增加肾小球滤过率，降低肾小管对钙的再吸收，使钙排出增加。（2）因谷物中的植酸、某些蔬菜（菠菜、苋菜、竹笋等）中的草酸、过多的膳食纤维不利于钙的吸收，多吃谷类食物、蔬菜和水果会影响钙的吸收，所以适量即可，故排除 CD。（3）维生素 D3 促进小肠黏膜对钙吸收，原因在于运至小肠的 1,25-二羟基维生素 D3 进入小肠黏膜细胞，并在该处诱发一种特异的钙结合蛋白的合成，这种蛋白质的作用是能把钙从刷状缘处主动转运，透过黏膜细胞进入血液循环。故 A 正确。故选 A。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6d284_Lvoo3l7n0A28",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 49,
+      "stem": "<p>[单选题]下列属于抗氧化营养素的是（）</p>",
+      "stemText": "[单选题]下列属于抗氧化营养素的是（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab69dda_zi00",
+          "text": "<p>泛酸</p>",
+          "textPlain": "泛酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab69e28_AaNo",
+          "text": "<p>β-胡萝卜素</p>",
+          "textPlain": "β-胡萝卜素",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab69e73_FhXa",
+          "text": "<p>维生素 B1</p>",
+          "textPlain": "维生素 B1",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab69ebd_AtVb",
+          "text": "<p>烟酸</p>",
+          "textPlain": "烟酸",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab69e28_AaNo"
+      ],
+      "correctAnswer": "op_90006900b3ab69e28_AaNo",
+      "analysis": "<p>基础知识 P126.具有抗氧化作用的维生素有维生素A 、维生素C 、维生素E. B 选项β- 胡萝卜素属于维生素A 原，故选 B。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6d1ad_5yeKOqp70A31",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 50,
+      "stem": "<p>[单选题]硒在人体组织与器官中含量相对最低的是（）</p>",
+      "stemText": "[单选题]硒在人体组织与器官中含量相对最低的是（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab6a31c_PbnI",
+          "text": "<p>肝脏</p>",
+          "textPlain": "肝脏",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6a368_S4wq",
+          "text": "<p>胰脏</p>",
+          "textPlain": "胰脏",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6a3b9_3nDh",
+          "text": "<p>肾脏</p>",
+          "textPlain": "肾脏",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6a402_AKGq",
+          "text": "<p>脂肪</p>",
+          "textPlain": "脂肪",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab6a402_AKGq"
+      ],
+      "correctAnswer": "op_90006900b3ab6a402_AKGq",
+      "analysis": "<p>基础知识 P117.成人体内硒总量在 3~20g，广泛分布于人体各组织器官和体液中，肾中硒浓度最高，肝脏次之，血液中相对低些，脂肪组织中含量最低。故选 D。解析：成人体内硒总量在 3~20g，广泛分布于人体各组织器官和体液中，肾中硒浓度最高，肝脏次之，血液中相对低些，脂肪组织中含量最低。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6d168_MWMok1Cg0A32",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 51,
+      "stem": "<p>[单选题]根据《中国居民膳食营养素参考摄入量》成年男性每日维生素 A 的推荐摄入量是() ugRAE。</p>",
+      "stemText": "[单选题]根据《中国居民膳食营养素参考摄入量》成年男性每日维生素 A 的推荐摄入量是() ugRAE。",
+      "options": [
+        {
+          "id": "op_90006900b3ab6a4e1_9qVx",
+          "text": "<p>50</p>",
+          "textPlain": "50",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6a537_huCM",
+          "text": "<p>600</p>",
+          "textPlain": "600",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6a582_FGOp",
+          "text": "<p>700</p>",
+          "textPlain": "700",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6a5ca_mU62",
+          "text": "<p>770</p>",
+          "textPlain": "770",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab6a612_02iF",
+          "text": "<p>1000</p>",
+          "textPlain": "1000",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab6a5ca_mU62"
+      ],
+      "correctAnswer": "op_90006900b3ab6a5ca_mU62",
+      "analysis": "<p>基础知识 P127 根据《中国居民膳食营养素参考摄入量》，成年男性每日维生素 A的推荐摄入量是 7 7 0ugRAE，女性的推荐量为 6 6 0ugRAE。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6cd56_4fIMf9670A47",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 52,
+      "stem": "<p>[单选题]钙是人体内含量最多的一种矿物质，其中 99%集中在（）</p>",
+      "stemText": "[单选题]钙是人体内含量最多的一种矿物质，其中 99%集中在（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab6bebe_P01i",
+          "text": "<p>骨骼和牙齿</p>",
+          "textPlain": "骨骼和牙齿",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab6bf13_8duh",
+          "text": "<p>软组织和细胞外液</p>",
+          "textPlain": "软组织和细胞外液",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6bf5f_LAgI",
+          "text": "<p>骨骼和软组织</p>",
+          "textPlain": "骨骼和软组织",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6bfa8_4br9",
+          "text": "<p>牙齿和血液</p>",
+          "textPlain": "牙齿和血液",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab6bebe_P01i"
+      ],
+      "correctAnswer": "op_90006900b3ab6bebe_P01i",
+      "analysis": "<p>基础知识 P98.钙约占体重的 2%。成人体内含钙总量约为 1200g，其中约 99%集中在骨骼和牙齿，存在形式主要为羟磷灰石；约 1%的钙常以游离的或结合的离子状态存在于软组织、细胞外液和血液中，统称为混溶钙池。故选 A。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab65d6d_VPcJfRoS1A51",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 53,
+      "stem": "<p>[多选题]微量元素锌被称为生命之花，它主要来源于（）。</p>",
+      "stemText": "[多选题]微量元素锌被称为生命之花，它主要来源于（）。",
+      "options": [
+        {
+          "id": "op_90006900b3ab65027_sc56",
+          "text": "<p>粮谷类</p>",
+          "textPlain": "粮谷类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab65074_GPF5",
+          "text": "<p>动物肝脏类</p>",
+          "textPlain": "动物肝脏类",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab650bf_FxGh",
+          "text": "<p>蔬菜类</p>",
+          "textPlain": "蔬菜类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab65108_F06X",
+          "text": "<p>海产品类</p>",
+          "textPlain": "海产品类",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab65074_GPF5",
+        "op_90006900b3ab65108_F06X"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab65074_GPF5",
+        "op_90006900b3ab65108_F06X"
+      ],
+      "analysis": "<p>基础知识 P116.锌的来源广泛，但食物中的锌含量差别很大，吸收利用率也有很大差异。贝壳类海产品、红色肉类、动物内脏都是锌的极好来源。植物性食物含锌较低，精细的粮食加工过程可导致锌大量丢失。故选 BD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab667ac_CHbdufDu1A13",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 54,
+      "stem": "<p>[多选题]引起维生素 D 缺乏病（如佝偻病和骨软化症）的常见原因有（）</p>",
+      "stemText": "[多选题]引起维生素 D 缺乏病（如佝偻病和骨软化症）的常见原因有（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab6097a_1646",
+          "text": "<p>阳光照射不足</p>",
+          "textPlain": "阳光照射不足",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab609c5_nbGv",
+          "text": "<p>维生素 D 摄入不足</p>",
+          "textPlain": "维生素 D 摄入不足",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab60a0e_lgud",
+          "text": "<p>钙、磷摄入不足</p>",
+          "textPlain": "钙、磷摄入不足",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab60a56_Yfd6",
+          "text": "<p>肠道钙、磷吸收障碍</p>",
+          "textPlain": "肠道钙、磷吸收障碍",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab60a9d_qBvy",
+          "text": "<p>肝、肾疾病</p>",
+          "textPlain": "肝、肾疾病",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab6097a_1646",
+        "op_90006900b3ab609c5_nbGv",
+        "op_90006900b3ab60a0e_lgud",
+        "op_90006900b3ab60a56_Yfd6",
+        "op_90006900b3ab60a9d_qBvy"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab6097a_1646",
+        "op_90006900b3ab609c5_nbGv",
+        "op_90006900b3ab60a0e_lgud",
+        "op_90006900b3ab60a56_Yfd6",
+        "op_90006900b3ab60a9d_qBvy"
+      ],
+      "analysis": "<p>基础知识 P129、P301.维生素 D 及钙、磷的原发性缺乏和代谢异常可导致维生素 D缺乏。引起维生素 D 缺乏的常见原因：①日光照射不足；②维生素 D 及钙、磷摄入不足；③维生素 D 及钙、磷的肠道吸收障碍。④其他原因，如肝肾疾病时可直接影响维生素 D 的正常合成代谢。故选 ABCDE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab66181_mgMIftNh1A36",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 55,
+      "stem": "<p>[多选题]有关玉米中的烟酸，说法正确的是（）</p>",
+      "stemText": "[多选题]有关玉米中的烟酸，说法正确的是（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab633ff_e7yd",
+          "text": "<p>含量并不低</p>",
+          "textPlain": "含量并不低",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab6341e_oKk6",
+          "text": "<p>为结合型</p>",
+          "textPlain": "为结合型",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab63468_5JyJ",
+          "text": "<p>用酸处理容易被机体利用</p>",
+          "textPlain": "用酸处理容易被机体利用",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab634b0_m7pI",
+          "text": "<p>用碱处理容易被机体利用</p>",
+          "textPlain": "用碱处理容易被机体利用",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab633ff_e7yd",
+        "op_90006900b3ab6341e_oKk6",
+        "op_90006900b3ab634b0_m7pI"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab633ff_e7yd",
+        "op_90006900b3ab6341e_oKk6",
+        "op_90006900b3ab634b0_m7pI"
+      ],
+      "analysis": "<p>基础知识 P142.玉米中含烟酸并不低，甚至高于小麦粉；玉米中烟酸呈结合型，不易被人体消化吸收，加碱处理后可使烟酸由结合型转变为游离型，被人体吸收利用。故选 ABD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab668b6_44sCkxOn1A9",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 56,
+      "stem": "<p>[多选题]维生素 A 缺乏可导致（）</p>",
+      "stemText": "[多选题]维生素 A 缺乏可导致（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab602bb_J3X8",
+          "text": "<p>夜盲症</p>",
+          "textPlain": "夜盲症",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab60307_ANWG",
+          "text": "<p>青光眼</p>",
+          "textPlain": "青光眼",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab60350_XFSd",
+          "text": "<p>角膜软化</p>",
+          "textPlain": "角膜软化",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab60399_vKsJ",
+          "text": "<p>眼睛干燥症</p>",
+          "textPlain": "眼睛干燥症",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab602bb_J3X8",
+        "op_90006900b3ab60350_XFSd",
+        "op_90006900b3ab60399_vKsJ"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab602bb_J3X8",
+        "op_90006900b3ab60350_XFSd",
+        "op_90006900b3ab60399_vKsJ"
+      ],
+      "analysis": "<p>基础知识 P125、P300.（1）维生素 A 缺乏病以儿童及青年较多见，男性多于女性，其病变可累及视网膜、上皮、骨骼等组织以及免疫、生殖功能。（2）眼部症状（眼部症状出现最早）：①眼干燥症。患者常感眼部不适、发干、有烧灼感并伴畏光、流泪；球结膜干燥时，失去正常光泽和弹性，透亮度减低，并可见毕脱斑 Bitot's spot），当眼球向左右转动时可出现球结膜的皱褶。②夜盲症。由于维生素 A 缺乏，视网膜上维持暗视觉的视紫红质生成障碍，影响视网膜对暗光的敏感度，导致暗适应能力降低以致夜盲。病人多在黎明及黄昏时看物不清，病情较重者则为夜盲。③角膜软化。维生素 A 缺乏严重时，可引起角膜出现软化、溃疡、穿孔，导致失明。（3）皮肤症状：轻者仅较正常干燥，严重时出现毛囊上皮角化，毛囊性丘疹，因其外表与蟾蜍的皮肤相似，又称“蟾皮症”。（4）骨骼系统：维生素 A缺乏时，在儿童可表现为骨组织停止生长，发育迟缓。出现齿龈增生角化，牙齿生长延缓，其表面可出现裂纹并容易发生龋齿。（5）生殖功能：维生素 A 缺乏，可影响女性受孕和怀胎，或导致胎儿畸形和死亡；男性精子减少，性激素合成障碍，从而影响生殖功能。（6）免疫功能：维生素 A 缺乏可使机体细胞免疫功能低下，患儿易发生反复呼吸道感染及腹泻等。故选 ACD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6636a_HdTQmKXH1A29",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 57,
+      "stem": "<p>[多选题]（）是蛋白质的重要生理功能</p>",
+      "stemText": "[多选题]（）是蛋白质的重要生理功能",
+      "options": [
+        {
+          "id": "op_90006900b3ab626f9_Rejl",
+          "text": "<p>组成人体组织，供给人体生长、更新、修补组织的材料</p>",
+          "textPlain": "组成人体组织，供给人体生长、更新、修补组织的材料",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab62746_Y56b",
+          "text": "<p>通过参与酶和激素以维持和调节生理功能，催化代谢</p>",
+          "textPlain": "通过参与酶和激素以维持和调节生理功能，催化代谢",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab62791_mpcn",
+          "text": "<p>与抗体形成，增强人体抵抗力有关</p>",
+          "textPlain": "与抗体形成，增强人体抵抗力有关",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab627da_ULgz",
+          "text": "<p>维持体液平衡，调节机体的渗透压（胶体）</p>",
+          "textPlain": "维持体液平衡，调节机体的渗透压（胶体）",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab626f9_Rejl",
+        "op_90006900b3ab62746_Y56b",
+        "op_90006900b3ab62791_mpcn",
+        "op_90006900b3ab627da_ULgz"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab626f9_Rejl",
+        "op_90006900b3ab62746_Y56b",
+        "op_90006900b3ab62791_mpcn",
+        "op_90006900b3ab627da_ULgz"
+      ],
+      "analysis": "<p>基础知识 P79.（1）构成机体组织：蛋白质是构成机体组织、器官的重要成分，人体各组织、器官无不含蛋白质。在人体的瘦组织中，如肌肉组织和心、肝、肾等器官均含有大量蛋白质；骨骼、牙齿，乃至指、趾也含有大量蛋白质；细胞中，除水分外，蛋白质约占细胞内物质的 80%。因此，构成机体组织、器官的成分是蛋白质最重要的生理功能。身体的生长发育可视为蛋白质的不断积累过程。这对生长发育期的儿童尤为重要。人体内各种组织细胞的蛋白质始终在不断更新。例如，人血浆蛋白质的半寿期约为 10 天，肝中大部分蛋白质的半寿期为 1~8 天，某些蛋白质的半寿期很短，只有数秒钟。只有摄入足够的蛋白质才能维持组织的更新。身体受伤后也需要蛋白质作为修复材料。故 A 正确。（2）调节生理功能：机体生命活动之所以能够有条不紊地进行，有赖于多种生理活性物质的调节。而蛋白质在体内是构成多种具有重要生理活性物质的成分，参与调节生理功能。例如，核蛋白构成细胞核并影响细胞功能；酶蛋白具有促进食物消化、吸收和利用的作用；免疫蛋白具有维持机体免疫功能的作用；收缩蛋白，如肌球蛋白具有调节肌肉收缩的功能；血液中的脂蛋白、运铁蛋白、视黄醇结合蛋白具有运送营养素的作用；血红蛋白具有携带、运送氧的功能；白蛋白具有调节渗透压、维持体液平衡的功能；由蛋白质或蛋白质衍生物构成的某些激素，如垂体激素、甲状腺素、胰岛素及肾上腺素等都是机体的重要调节物质。故 BCD 正确。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab662df_XfTGWqW71A31",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 58,
+      "stem": "<p>[多选题]含碘量丰富的食品有（）</p>",
+      "stemText": "[多选题]含碘量丰富的食品有（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab62ac8_q9DR",
+          "text": "<p>海带</p>",
+          "textPlain": "海带",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab62b15_lfw1",
+          "text": "<p>深绿色蔬菜</p>",
+          "textPlain": "深绿色蔬菜",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab62b5e_i7rK",
+          "text": "<p>干贝</p>",
+          "textPlain": "干贝",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab62ba6_g6OJ",
+          "text": "<p>紫菜</p>",
+          "textPlain": "紫菜",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab62bf8_UWJh",
+          "text": "<p>海鱼</p>",
+          "textPlain": "海鱼",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab62ac8_q9DR",
+        "op_90006900b3ab62b5e_i7rK",
+        "op_90006900b3ab62ba6_g6OJ",
+        "op_90006900b3ab62bf8_UWJh"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab62ac8_q9DR",
+        "op_90006900b3ab62b5e_i7rK",
+        "op_90006900b3ab62ba6_g6OJ",
+        "op_90006900b3ab62bf8_UWJh"
+      ],
+      "analysis": "<p>基础知识 P114.海洋生物含碘量丰富，是碘的良好来源，如海带、紫菜、海鱼、蚶干、蛤干、干贝、淡菜、海参、海蜇、龙虾等。其中干海带含碘量可达 36mg/k g。而远离海洋的内陆山区或不易被海风吹到的地区，土壤和空气中含碘量较低，这些地区的食物含碘量也不高。陆地食品含碘量动物性食品高于植物性食品，蛋、奶含碘量相对稍高（40～90μg/kg），其次为肉类，淡水鱼的含碘量低于肉类。故选 ACDE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab66831_mqtBgNu31A11",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 59,
+      "stem": "<p>[多选题]与造血功能有关的营养素有（）</p>",
+      "stemText": "[多选题]与造血功能有关的营养素有（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab60603_MvR8",
+          "text": "<p>铁</p>",
+          "textPlain": "铁",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab6064d_akXY",
+          "text": "<p>叶酸</p>",
+          "textPlain": "叶酸",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab60695_LZEy",
+          "text": "<p>铜</p>",
+          "textPlain": "铜",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab606dc_E73b",
+          "text": "<p>维生素 B12</p>",
+          "textPlain": "维生素 B12",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab60603_MvR8",
+        "op_90006900b3ab6064d_akXY",
+        "op_90006900b3ab60695_LZEy",
+        "op_90006900b3ab606dc_E73b"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab60603_MvR8",
+        "op_90006900b3ab6064d_akXY",
+        "op_90006900b3ab60695_LZEy",
+        "op_90006900b3ab606dc_E73b"
+      ],
+      "analysis": "<p>基础知识 P110、118、144、146（1）铁为血红蛋白与肌红蛋白、细胞色素 A 以及一些呼吸酶的主要成分，参与体内氧与二氧化碳的转运、交换和组织呼吸过程。铁与红细胞形成和成熟有关，铁在骨髓造血组织中进入幼红细胞内，与卟啉结合形成正铁血红素，后者再与珠蛋白合成血红蛋白。缺铁时，新生的红细胞中血红蛋白量不足，甚至影响 DNA 的合成及幼红细胞的分裂增殖，还可使红细胞寿命缩短、自身溶血增加。故 A 正确。（2）叶酸参与血红蛋白的合成，缺乏时骨髓内幼红细胞分裂增殖速度减慢，停留在幼红细胞阶段以致成熟受阻，细胞体积增大，核内染色质疏松，形成巨幼红细胞。骨髓中大的、不成熟的红细胞增多。叶酸缺乏同时也可引起血红蛋白合成减少，形成巨幼红细胞贫血。故 B 正确。（3）铜可维持正常的造血功能：铜蓝蛋白在肝脏合成，可催化二价铁氧化成三价铁，对生成运铁蛋白、促进铁的吸收和转运具有重要作用；铜蓝蛋白还能促进血红素和血红蛋白的合成，缺铜可引起缺铁性贫血。故 C 正确。（4）维生素 B12 作为蛋氨酸合成酶的辅酶参与同型半胱氨酸甲基化转变为蛋氨酸的反应。维生素 B12 缺乏时，5-甲基四氢叶酸上的甲基不能转移，使组织中游离的四氢叶酸含量减少，不能被重新利用，影响嘌呤和嘧啶的合成，最终导致核酸合成障碍，影响细胞分裂，结果产生巨幼红细胞贫血。故 D 正确。故选 ABCD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab66a94_PMxDWiGg1A2",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 60,
+      "stem": "<p>[多选题]评价蛋白质营养价值的指标包括（）</p>",
+      "stemText": "[多选题]评价蛋白质营养价值的指标包括（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab5f4ad_mmAM",
+          "text": "<p>蛋白质含量</p>",
+          "textPlain": "蛋白质含量",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab5f508_VexK",
+          "text": "<p>蛋白质消化率</p>",
+          "textPlain": "蛋白质消化率",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab5f554_2RYJ",
+          "text": "<p>蛋白质利用率</p>",
+          "textPlain": "蛋白质利用率",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab5f5a2_CuMC",
+          "text": "<p>氨基酸评分</p>",
+          "textPlain": "氨基酸评分",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab5f5ec_S34g",
+          "text": "<p>生物价</p>",
+          "textPlain": "生物价",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab5f4ad_mmAM",
+        "op_90006900b3ab5f508_VexK",
+        "op_90006900b3ab5f554_2RYJ",
+        "op_90006900b3ab5f5a2_CuMC",
+        "op_90006900b3ab5f5ec_S34g"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab5f4ad_mmAM",
+        "op_90006900b3ab5f508_VexK",
+        "op_90006900b3ab5f554_2RYJ",
+        "op_90006900b3ab5f5a2_CuMC",
+        "op_90006900b3ab5f5ec_S34g"
+      ],
+      "analysis": "<p>基础知识 P80.（1）蛋白质营养价值评价指标包括：蛋白质含量、蛋白质消化率、蛋白质利用率、氨基酸评分。（2）E 选项生物价是蛋白质利用率的一个指标。故选 ABCDE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab669c9_EqKQCzfE1A5",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 61,
+      "stem": "<p>[多选题]脂肪的生理功能包括（）</p>",
+      "stemText": "[多选题]脂肪的生理功能包括（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab5faf9_4370",
+          "text": "<p>维持体温</p>",
+          "textPlain": "维持体温",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab5fb48_D4vr",
+          "text": "<p>保护脏器</p>",
+          "textPlain": "保护脏器",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab5fb93_1exf",
+          "text": "<p>增加饱腹感</p>",
+          "textPlain": "增加饱腹感",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab5fbdd_Wn75",
+          "text": "<p>提高膳食感官性状</p>",
+          "textPlain": "提高膳食感官性状",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab5fc26_Tzk2",
+          "text": "<p>构成细胞膜</p>",
+          "textPlain": "构成细胞膜",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab5faf9_4370",
+        "op_90006900b3ab5fb48_D4vr",
+        "op_90006900b3ab5fb93_1exf",
+        "op_90006900b3ab5fbdd_Wn75"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab5faf9_4370",
+        "op_90006900b3ab5fb48_D4vr",
+        "op_90006900b3ab5fb93_1exf",
+        "op_90006900b3ab5fbdd_Wn75"
+      ],
+      "analysis": "<p>基础知识 P89.（1）甘油三酯的生理功能：①供给能量：脂肪是人体能量的重要来源，每克脂肪在体内氧化可供给能量 9kcal；②促进脂溶性维生素的吸收：脂肪是脂溶性维生素的溶媒，可促进脂溶性维生素的吸收。另外，有些食物脂肪含有脂溶性维生素，如鱼肝油、奶油含有丰富维生素 A 和维生素 D。③维持正常体温，保护脏器；④增加饱腹感：脂肪在胃内停留时间较长，使人不易感到饥饿；⑤提高膳食感官性状：脂肪可使膳食增味添香。故选 ABCD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab66665_uLUx3V6Y1A18",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 62,
+      "stem": "<p>[多选题]维生素 A 缺乏引起（）</p>",
+      "stemText": "[多选题]维生素 A 缺乏引起（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab612f6_Xlx9",
+          "text": "<p>干眼病</p>",
+          "textPlain": "干眼病",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab61341_oqse",
+          "text": "<p>脚气病</p>",
+          "textPlain": "脚气病",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6138a_2RNq",
+          "text": "<p>夜盲症</p>",
+          "textPlain": "夜盲症",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab613d1_L2Yw",
+          "text": "<p>坏血病</p>",
+          "textPlain": "坏血病",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab61419_JW5M",
+          "text": "<p>失明</p>",
+          "textPlain": "失明",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab612f6_Xlx9",
+        "op_90006900b3ab6138a_2RNq",
+        "op_90006900b3ab61419_JW5M"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab612f6_Xlx9",
+        "op_90006900b3ab6138a_2RNq",
+        "op_90006900b3ab61419_JW5M"
+      ],
+      "analysis": "<p>基础知识 P300.（1）维生素A 缺乏病以儿童及青年较多见，男性多于女性，其病变可累及视网膜、上皮、骨骼等组织以及免疫、生殖功能。（2）眼部症状（眼部症状出现最早）：①眼干燥症。患者常感眼部不适、发干、有烧灼感并伴畏光、流泪；球结膜干燥时，失去正常光泽和弹性，透亮度减低，并可见毕脱斑 Bitot's spot），当眼球向左右转动时可出现球结膜的皱褶。②夜盲症。由于维生素 A 缺乏，视网膜上维持暗视觉的视紫红质生成障碍，影响视网膜对暗光的敏感度，导致暗适应能力降低以致夜盲。病人多在黎明及黄昏时看物不清，病情较重者则为夜盲。③角膜软化。维生素 A 缺乏严重时，可引起角膜出现软化、溃疡、穿孔，导致失明。故 ACE 正确。（3）皮肤症状：轻者仅较正常干燥，严重时出现毛囊上皮角化，毛囊性丘疹，因其外表与蟾蜍的皮肤相似，又称“蟾皮症”。（4）骨骼系统：维生素A 缺乏时，在儿童可表现为骨组织停止生长，发育迟缓。出现齿龈增生角化，牙齿生长延缓，其表面可出现裂纹并容易发生龋齿。（5）生殖功能：维生素 A 缺乏，可影响女性受孕和怀胎，或导致胎儿畸形和死亡；男性精子减少，性激素合成障碍，从而影响生殖功能。（6）免疫功能：维生素 A 缺乏可使机体细胞免疫功能低下，患儿易发生反复呼吸道感染及腹泻等。（7）B 选项脚气病是由于缺乏维生素 B1 引起；D 选项抗坏血病是缺乏维生素 C 引起。故选 ACE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab663ae_EaIkdcNP1A28",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 63,
+      "stem": "<p>[多选题]属于优质蛋白的有（）</p>",
+      "stemText": "[多选题]属于优质蛋白的有（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab6250b_wRqA",
+          "text": "<p>谷蛋白</p>",
+          "textPlain": "谷蛋白",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab62556_F3Ix",
+          "text": "<p>大豆蛋白</p>",
+          "textPlain": "大豆蛋白",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab6259e_1kBJ",
+          "text": "<p>鸡肉蛋白</p>",
+          "textPlain": "鸡肉蛋白",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab625e5_412u",
+          "text": "<p>薯类蛋白</p>",
+          "textPlain": "薯类蛋白",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6262b_5jVm",
+          "text": "<p>鱼肉蛋白</p>",
+          "textPlain": "鱼肉蛋白",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab62556_F3Ix",
+        "op_90006900b3ab6259e_1kBJ",
+        "op_90006900b3ab6262b_5jVm"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab62556_F3Ix",
+        "op_90006900b3ab6259e_1kBJ",
+        "op_90006900b3ab6262b_5jVm"
+      ],
+      "analysis": "<p>基础知识 P76.食物中蛋白质的氨基酸模式与人体必需氨基酸需要量模式越接近，所含的必需氨基酸在体内的利用率较高，故称为优质蛋白质。例如动物蛋白质中的蛋、奶、肉、鱼及大豆蛋白等。故选 BCE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab65db3_NOGtoyDf1A50",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 64,
+      "stem": "<p>[多选题]蛋白质调节生理功能主要表现在参与（）的构成等方面。</p>",
+      "stemText": "[多选题]蛋白质调节生理功能主要表现在参与（）的构成等方面。",
+      "options": [
+        {
+          "id": "op_90006900b3ab64e63_raJ2",
+          "text": "<p>核蛋白</p>",
+          "textPlain": "核蛋白",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab64eb2_zmD6",
+          "text": "<p>免疫蛋白</p>",
+          "textPlain": "免疫蛋白",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab64efd_W9Pl",
+          "text": "<p>酶蛋白</p>",
+          "textPlain": "酶蛋白",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab64f46_cgOm",
+          "text": "<p>血红蛋白</p>",
+          "textPlain": "血红蛋白",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab64eb2_zmD6",
+        "op_90006900b3ab64efd_W9Pl",
+        "op_90006900b3ab64f46_cgOm"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab64eb2_zmD6",
+        "op_90006900b3ab64efd_W9Pl",
+        "op_90006900b3ab64f46_cgOm"
+      ],
+      "analysis": "<p>基础知识 P79.蛋白质的生理功能包括：：（1）构成机体组织。（2）调节生理功能。机体生命活动之所以能够有条不紊地进行，有赖于多种生理活性物质的调节。而蛋白质在体内是构成多种具有重要生理活性物质的成分，参与调节生理功能。例如，核蛋白构成细胞核并影响细胞功能；酶蛋白具有促进食物消化、吸收和利用的作用；免疫蛋白具有维持机体免疫功能的作用；收缩蛋白，如肌球蛋白具有调节肌肉收缩的功能；血液中的脂蛋白、运铁蛋白、视黄醇结合蛋白具有运送营养素的作用；血红蛋白具有携带、运送氧的功能；白蛋白具有调节渗透压、维持体液平衡的功能；由蛋白质或蛋白质衍生物构成的某些激素，如垂体激素、甲状腺素、胰岛素及肾上腺素等都是机体的重要调节物质。（3）供给能量。故选 ABCD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6606b_d5m82wMM1A40",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 65,
+      "stem": "<p>[多选题]下列属于脂溶性维生素的有（）</p>",
+      "stemText": "[多选题]下列属于脂溶性维生素的有（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab63ae8_TQHL",
+          "text": "<p>维生素 A</p>",
+          "textPlain": "维生素 A",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab63b37_0fo5",
+          "text": "<p>维生素 D</p>",
+          "textPlain": "维生素 D",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab63b82_rMQZ",
+          "text": "<p>维生素 E</p>",
+          "textPlain": "维生素 E",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab63bcb_9KVX",
+          "text": "<p>维生素 B1</p>",
+          "textPlain": "维生素 B1",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab63c15_tPeb",
+          "text": "<p>维生素 K</p>",
+          "textPlain": "维生素 K",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab63ae8_TQHL",
+        "op_90006900b3ab63b37_0fo5",
+        "op_90006900b3ab63b82_rMQZ",
+        "op_90006900b3ab63c15_tPeb"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab63ae8_TQHL",
+        "op_90006900b3ab63b37_0fo5",
+        "op_90006900b3ab63b82_rMQZ",
+        "op_90006900b3ab63c15_tPeb"
+      ],
+      "analysis": "<p>基础知识 P124.维生素通常按溶解性质将其分为脂溶性和水溶性两大类：脂溶性维生素主要包括维生素 A（视黄醇）、维生素 D（钙化醇，抗佝偻病维生素）、维生素 E（生育酚，抗不育维生素）、维生素 K（凝血维生素）；水溶性维生素主要包括维生素 B 族、维生素C,B族中主要有维生素 B1（硫胺素、抗脚气病维生素）、维生素 B2（核黄素）、维生素 pp（尼克酸或烟酸、抗癞皮病维生素）、维生素 B6（吡哆醇、抗皮炎维生素），泛酸（遍多酸）、生物素、叶酸、维生素 B12（钴胺素、抗恶性贫血维生素）。故选 ABCE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab663f4_lHSB6Fv41A27",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 66,
+      "stem": "<p>[多选题]下列矿物质中，属于必需微量元素的有（）</p>",
+      "stemText": "[多选题]下列矿物质中，属于必需微量元素的有（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab62315_ohQ2",
+          "text": "<p>锌</p>",
+          "textPlain": "锌",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab62360_CSCD",
+          "text": "<p>磷</p>",
+          "textPlain": "磷",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab623a8_LXXo",
+          "text": "<p>钙</p>",
+          "textPlain": "钙",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab623ef_k3BG",
+          "text": "<p>铁</p>",
+          "textPlain": "铁",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab62435_KT34",
+          "text": "<p>硒</p>",
+          "textPlain": "硒",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab62315_ohQ2",
+        "op_90006900b3ab623ef_k3BG",
+        "op_90006900b3ab62435_KT34"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab62315_ohQ2",
+        "op_90006900b3ab623ef_k3BG",
+        "op_90006900b3ab62435_KT34"
+      ],
+      "analysis": "<p>基础知识 P98.（1）矿物质分为常量元素和微量元素，共有 20 多种，其中体内含量较多（&gt;；0.01%体重），每日膳食需要量都在 100mg 以上者，称为常量元素，有钙、镁、钾、钠、磷、硫、氯。故排除 BC。（2）微量元素是指含量小于体重的 0.01%，每人每日膳食需要量为微克至毫克的矿物质。1995 年 FAO/WHO 提出，人体必需微量元素包括铁 Fe、碘 I、锌 Zn、硒 Se、铜 Cu、钼 Mo、铬 Cr、钴 Co 等。故选 ADE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab65c05_uobqWrfn1A56",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 67,
+      "stem": "<p>[多选题]评价食物蛋白质利用率常用的指标有（）</p>",
+      "stemText": "[多选题]评价食物蛋白质利用率常用的指标有（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab65a27_78dw",
+          "text": "<p>蛋白质消化率</p>",
+          "textPlain": "蛋白质消化率",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab65a76_8GxL",
+          "text": "<p>蛋白质真消化率</p>",
+          "textPlain": "蛋白质真消化率",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab65ac1_qBDx",
+          "text": "<p>蛋白质功效比值</p>",
+          "textPlain": "蛋白质功效比值",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab65b0b_8dRZ",
+          "text": "<p>蛋白质生物价</p>",
+          "textPlain": "蛋白质生物价",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab65b55_TZRc",
+          "text": "<p>氨基酸评分</p>",
+          "textPlain": "氨基酸评分",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab65ac1_qBDx",
+        "op_90006900b3ab65b0b_8dRZ",
+        "op_90006900b3ab65b55_TZRc"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab65ac1_qBDx",
+        "op_90006900b3ab65b0b_8dRZ",
+        "op_90006900b3ab65b55_TZRc"
+      ],
+      "analysis": "<p>基础知识 P80（1）蛋白质利用率是反映蛋白质被机体利用的程度。(2) AB 选项是评价蛋白质消化率的指标。(3）蛋白质利用率的评价指标包括生物价、蛋白质净利用率、蛋白质功效比值，故 CD 正确。(4）判断食物中蛋白质的氨基酸是否为限制氨基酸，可以采用氨基酸评分（ AAS )。氨基酸评分也称为氨基酸化学评分，是反映被测食物蛋白质氨基酸构成和利用率的指标。故排除 A B 。故选 CDE</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab66726_P3GqXtnr1A15",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 68,
+      "stem": "<p>[多选题]影响人体基础代谢的因素有（）</p>",
+      "stemText": "[多选题]影响人体基础代谢的因素有（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab60d0e_GhW5",
+          "text": "<p>体表面积与体型</p>",
+          "textPlain": "体表面积与体型",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab60d59_j236",
+          "text": "<p>年龄</p>",
+          "textPlain": "年龄",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab60da1_gM5p",
+          "text": "<p>甲状腺激素异常</p>",
+          "textPlain": "甲状腺激素异常",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab60de9_7GA8",
+          "text": "<p>寒冷</p>",
+          "textPlain": "寒冷",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab60e30_B5tZ",
+          "text": "<p>咖啡因</p>",
+          "textPlain": "咖啡因",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab60d0e_GhW5",
+        "op_90006900b3ab60d59_j236",
+        "op_90006900b3ab60da1_gM5p",
+        "op_90006900b3ab60de9_7GA8",
+        "op_90006900b3ab60e30_B5tZ"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab60d0e_GhW5",
+        "op_90006900b3ab60d59_j236",
+        "op_90006900b3ab60da1_gM5p",
+        "op_90006900b3ab60de9_7GA8",
+        "op_90006900b3ab60e30_B5tZ"
+      ],
+      "analysis": "<p>基础知识 P70.影响基础代谢的因素很多，主要包括：①体表面积。基础代谢率的高低与体重并不成比例关系，而与体表面积基本上成正比。因此，用每平方米体表面积为标准来衡量能量代谢率是比较合适的。肌肉发达，基础代谢水平高。②年龄。在人的一生中，婴幼儿阶段是代谢最活跃的阶段，其中包括基础代谢率，以后到青春期又出现一个较高代谢的阶段。成年以后，随着年龄的增加，代谢缓慢地降低，其中也有一定的个体差异。③性别。实际测定表明，在同一年龄、同一体表面积的情况下，女性基础代谢率低于男性。④激素。激素对细胞的代谢及调节都有较大影响。如甲状腺功能亢进可使基础代谢率明显升高；相反，患黏液水肿时，基础代谢率低于正常。去甲肾上腺素可使基础代谢率下降 25%。⑤季节与劳动强度。基础代谢率在不同季节和不同劳动强度人群中存在一定差别，说明气候和劳动强度对基础代谢率有一定影响。例如，寒季基础代谢率高于暑季，劳动强度高者高于劳动强度低者。⑥咖啡因与吸烟。尼古丁和咖啡因可使基础代谢升高。故选 ABCDE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab65f12_xysWfCN51A45",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 69,
+      "stem": "<p>[多选题]能促进非血红素铁吸收的食物有（）</p>",
+      "stemText": "[多选题]能促进非血红素铁吸收的食物有（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab644c3_I4Ur",
+          "text": "<p>蔬菜</p>",
+          "textPlain": "蔬菜",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab64510_bkki",
+          "text": "<p>水果</p>",
+          "textPlain": "水果",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab6455a_DwTu",
+          "text": "<p>肉类</p>",
+          "textPlain": "肉类",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab645a4_ybRr",
+          "text": "<p>抗酸药</p>",
+          "textPlain": "抗酸药",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab64510_bkki",
+        "op_90006900b3ab6455a_DwTu"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab64510_bkki",
+        "op_90006900b3ab6455a_DwTu"
+      ],
+      "analysis": "<p>（1）基础知识 P112.铁在食物中主要以三价铁形式存在，少数为还原铁（亚铁）。肉类等食物中的铁 40%左右是血红素铁，其他为非血红素铁。（2）非血红素铁明显受膳食因素影响，在吸收前，必须与结合的有机物分离，而且必须在转化为亚铁后方可被吸收。有很多因素可影响其吸收。①粮谷和蔬菜中的植酸盐、草酸盐以及茶叶和咖啡中的多酚类物质均可影响铁的吸收。②胃中胃酸缺乏或服用过多的抗酸药物，不利于铁离子的释出，也阻碍铁吸收。③维生素C 、某些单糖、有机酸以及动物肉类有促进非血红素铁吸收的作用。④肉、禽、鱼类食物中铁的吸收率较高，与动物肉中一种叫肉因子（Meat Factor）或肉鱼禽因子（MFPFactor）有关。近年来的研究表明核黄素对铁的吸收、转运与储存均有良好影响。当核黄素缺乏时，铁吸收、转运与肝、脾储铁均受阻。（3）血红素铁在体内吸收时不受膳食中植酸、磷酸等的影响，但与非血红素铁一样都受体内铁需要量与储存量的影响。故选 BC。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab66554_uz5eGjmh1A22",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 70,
+      "stem": "<p>[多选题]不溶性膳食纤维包括（）</p>",
+      "stemText": "[多选题]不溶性膳食纤维包括（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab61a1a_FT6c",
+          "text": "<p>纤维素</p>",
+          "textPlain": "纤维素",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab61a6f_Qxx8",
+          "text": "<p>甘露醇</p>",
+          "textPlain": "甘露醇",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab61abd_Hlzg",
+          "text": "<p>半纤维素</p>",
+          "textPlain": "半纤维素",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab61b06_hBrE",
+          "text": "<p>木质素</p>",
+          "textPlain": "木质素",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab61b4c_Nyzv",
+          "text": "<p>果胶</p>",
+          "textPlain": "果胶",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab61a1a_FT6c",
+        "op_90006900b3ab61abd_Hlzg",
+        "op_90006900b3ab61b06_hBrE"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab61a1a_FT6c",
+        "op_90006900b3ab61abd_Hlzg",
+        "op_90006900b3ab61b06_hBrE"
+      ],
+      "analysis": "<p>基础知识 P156.膳食纤维可分为可溶性膳食纤维和非可溶性膳食纤维。可溶性纤维包括少数半纤维素、果胶、树胶等。不可溶性膳食纤维包括纤维素、大部分半纤维素、木质素等。故 ACD 正确（2）B 选项甘露醇属于己糖衍生物，故排除 B。（3）E 果胶属于可溶性膳食纤维，故排除 E。故选 ACD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab666a8_tMOq3sFp1A17",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 71,
+      "stem": "<p>[多选题]下列哪些物质可以促进铁的吸收（）</p>",
+      "stemText": "[多选题]下列哪些物质可以促进铁的吸收（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab610f7_JOlg",
+          "text": "<p>维生素 B2</p>",
+          "textPlain": "维生素 B2",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab61142_uGMk",
+          "text": "<p>猪肉</p>",
+          "textPlain": "猪肉",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab61189_M0xx",
+          "text": "<p>抗酸药物</p>",
+          "textPlain": "抗酸药物",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab611d0_tgAk",
+          "text": "<p>植酸盐</p>",
+          "textPlain": "植酸盐",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab61217_AedR",
+          "text": "<p>维生素 C</p>",
+          "textPlain": "维生素 C",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab610f7_JOlg",
+        "op_90006900b3ab61142_uGMk",
+        "op_90006900b3ab61217_AedR"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab610f7_JOlg",
+        "op_90006900b3ab61142_uGMk",
+        "op_90006900b3ab61217_AedR"
+      ],
+      "analysis": "<p>基础知识 P112.（1）铁在食物中主要以三价铁形式存在，少数为还原铁（亚铁）。肉类等食物中的铁 40%左右是血红素铁，其他为非血红素铁。（2）非血红素铁明显受膳食因素影响，在吸收前，必须与结合的有机物分离，而且必须在转化为亚铁后方可被吸收。有很多因素可影响其吸收。（3）粮谷和蔬菜中的植酸盐、草酸盐以及茶叶和咖啡中的多酚类物质均可影响铁的吸收。故排除 D。（4）胃中胃酸缺乏或服用过多的抗酸药物，不利于铁离子的释出，也阻碍铁吸收。故排除 C。（5）维生素C 、某些单糖、有机酸以及动物肉类有促进非血红素铁吸收的作用。故 E 正确。（6）肉、禽、鱼类食物中铁的吸收率较高，与动物肉中一种叫肉因子（Meat Factor）或肉鱼禽因子（MF PFactor）有关。近年来的研究表明核黄素对铁的吸收、转运与储存均有良好影响。当核黄素缺乏时，铁吸收、转运与肝、脾储铁均受阻。故 AB 正确。（7）血红素铁在体内吸收时不受膳食中植酸、磷酸等的影响，但与非血红素铁一样都受体内铁需要量与储存量的影响。故选 ABE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab65e40_6cOkYOY91A48",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 72,
+      "stem": "<p>[多选题]蛋白质互补应遵循的原则是（）。</p>",
+      "stemText": "[多选题]蛋白质互补应遵循的原则是（）。",
+      "options": [
+        {
+          "id": "op_90006900b3ab64a80_Wjh8",
+          "text": "<p>食物的生物学种属越远越好</p>",
+          "textPlain": "食物的生物学种属越远越好",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab64acf_Dp07",
+          "text": "<p>动物性食物之间的混合较好</p>",
+          "textPlain": "动物性食物之间的混合较好",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab64b1a_QFyS",
+          "text": "<p>搭配的种类越多越好</p>",
+          "textPlain": "搭配的种类越多越好",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab64b64_wtby",
+          "text": "<p>食用时间越近越好</p>",
+          "textPlain": "食用时间越近越好",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab64bad_XqLr",
+          "text": "<p>食物的生物学种属越近越好</p>",
+          "textPlain": "食物的生物学种属越近越好",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab64a80_Wjh8",
+        "op_90006900b3ab64b1a_QFyS",
+        "op_90006900b3ab64b64_wtby"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab64a80_Wjh8",
+        "op_90006900b3ab64b1a_QFyS",
+        "op_90006900b3ab64b64_wtby"
+      ],
+      "analysis": "<p>基础知识 P84.为充分发挥食物蛋白质的互补作用，在调配膳食时，应遵循以下三个原则：第一，食物的生物学种属越远越好，如动物性和植物性食物之间的混合比单纯植物性食物之间的混合要好。第二，搭配的种类越多越好。第三，食用时间越近越好，同时食用最好，因为单个氨基酸在血液中的停留时间约 4h，然后到达组织器官，再合成组织器官的蛋白质，而合成组织器官蛋白质的氨基酸必须同时到达才能发挥互补作用，合成组织器官蛋白质。故选 ACD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6613c_gR7zVoxP1A37",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 73,
+      "stem": "<p>[多选题]脂肪酸按饱和度分为（）</p>",
+      "stemText": "[多选题]脂肪酸按饱和度分为（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab63577_bwhd",
+          "text": "<p>饱和脂肪酸</p>",
+          "textPlain": "饱和脂肪酸",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab635c2_25LL",
+          "text": "<p>反式脂肪酸</p>",
+          "textPlain": "反式脂肪酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6361a_SPUE",
+          "text": "<p>多不饱和脂肪酸</p>",
+          "textPlain": "多不饱和脂肪酸",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab6368c_acr6",
+          "text": "<p>单不饱和脂肪酸</p>",
+          "textPlain": "单不饱和脂肪酸",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab63577_bwhd",
+        "op_90006900b3ab6361a_SPUE",
+        "op_90006900b3ab6368c_acr6"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab63577_bwhd",
+        "op_90006900b3ab6361a_SPUE",
+        "op_90006900b3ab6368c_acr6"
+      ],
+      "analysis": "<p>基础知识 P87.（1）脂肪酸按照饱和程度可分为饱和脂肪酸、单不饱和脂肪酸和多不饱和脂肪酸。（2）B 选项根据脂肪酸的空间结构进行分类，可分为顺式脂肪酸和反式脂肪酸。故选 ACD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab65d27_L9hPMe0M1A52",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 74,
+      "stem": "<p>[多选题]下面说法正确的是（）。</p>",
+      "stemText": "[多选题]下面说法正确的是（）。",
+      "options": [
+        {
+          "id": "op_90006900b3ab651d8_IJQU",
+          "text": "<p>铬是体内葡萄糖耐量因子的重要组成成分</p>",
+          "textPlain": "铬是体内葡萄糖耐量因子的重要组成成分",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab65228_StHU",
+          "text": "<p>硒是谷胱甘肽硫转移酶的组成成分</p>",
+          "textPlain": "硒是谷胱甘肽硫转移酶的组成成分",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6527b_RJoV",
+          "text": "<p>锌参与蛋白质合成</p>",
+          "textPlain": "锌参与蛋白质合成",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab652c5_SkzA",
+          "text": "<p>人乳中的钙磷比例约为 1:1.5</p>",
+          "textPlain": "人乳中的钙磷比例约为 1:1.5",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6530e_HNiy",
+          "text": "<p>缺硒是发生克山病的重要原因</p>",
+          "textPlain": "缺硒是发生克山病的重要原因",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab651d8_IJQU",
+        "op_90006900b3ab6527b_RJoV",
+        "op_90006900b3ab6530e_HNiy"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab651d8_IJQU",
+        "op_90006900b3ab6527b_RJoV",
+        "op_90006900b3ab6530e_HNiy"
+      ],
+      "analysis": "<p>基础知识 P117.硒是谷胱甘肽过氧化物酶的组成成分，故 B 错误，正常人乳中的钙磷比为 2：1，故 D 错误。其余选项正确。故选 ACE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab66942_aJBFij3i1A7",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 75,
+      "stem": "<p>[多选题]烟酸缺乏可出现下列（）典型症状</p>",
+      "stemText": "[多选题]烟酸缺乏可出现下列（）典型症状",
+      "options": [
+        {
+          "id": "op_90006900b3ab5feca_9lzU",
+          "text": "<p>皮炎</p>",
+          "textPlain": "皮炎",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab5ff15_Frjk",
+          "text": "<p>贫血</p>",
+          "textPlain": "贫血",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab5ff69_aUZg",
+          "text": "<p>腹泻</p>",
+          "textPlain": "腹泻",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab5ffb3_976n",
+          "text": "<p>促进胃肠蠕动</p>",
+          "textPlain": "促进胃肠蠕动",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab5fffb_4UTC",
+          "text": "<p>痴呆</p>",
+          "textPlain": "痴呆",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab5feca_9lzU",
+        "op_90006900b3ab5ff69_aUZg",
+        "op_90006900b3ab5fffb_4UTC"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab5feca_9lzU",
+        "op_90006900b3ab5ff69_aUZg",
+        "op_90006900b3ab5fffb_4UTC"
+      ],
+      "analysis": "<p>基础知识 P141.烟酸缺乏可引起癞皮病（pellagra），此病起病缓慢，常有前驱症状，如体重减轻、疲劳乏力、记忆力差、失眠等。如不及时治疗，则可出现：皮炎（Dermatitis，裸露皮肤及易摩擦部位，对称性晒斑样损伤；杨梅舌）、腹泻（Diarrhea）、痴呆（Depr ession），即典型的“三 D”症状。故选 ACE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab665de_l1AKnGGf1A20",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 76,
+      "stem": "<p>[多选题]维生素 B1 在（）环境中不稳定。</p>",
+      "stemText": "[多选题]维生素 B1 在（）环境中不稳定。",
+      "options": [
+        {
+          "id": "op_90006900b3ab616d5_1V8O",
+          "text": "<p>碱性</p>",
+          "textPlain": "碱性",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab61721_pMos",
+          "text": "<p>酸性</p>",
+          "textPlain": "酸性",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6176a_wv5j",
+          "text": "<p>高温</p>",
+          "textPlain": "高温",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab617b1_5Tp7",
+          "text": "<p>亚硫酸盐</p>",
+          "textPlain": "亚硫酸盐",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab616d5_1V8O",
+        "op_90006900b3ab6176a_wv5j",
+        "op_90006900b3ab617b1_5Tp7"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab616d5_1V8O",
+        "op_90006900b3ab6176a_wv5j",
+        "op_90006900b3ab617b1_5Tp7"
+      ],
+      "analysis": "<p>基础知识 P135.维生素 B1 固态形式比较稳定，在 100℃时也很少破坏。水溶液呈酸性时稳定，在 pH 值小于 5 时，加热至 120℃仍可保持其生理活性，在 pH 值为 3 时，即使高压蒸煮至 140℃，1h 破坏也很少。对氧和光也比较稳定。碱性环境中易于被氧化失活，不耐热；在 pH 值大于 7 的情况下煮沸，可使其大部分或全部破坏，甚至在室温下储存，亦可逐渐破坏。中性、碱性环境易被氧化，二氧化硫、亚硫酸盐加速氧化。一般烹调损失不大（损失率 30%~40%），但不耐高温。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab66599_FcazDYLk1A21",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 77,
+      "stem": "<p>[多选题]维生素 B2 主要来源于（）食品。</p>",
+      "stemText": "[多选题]维生素 B2 主要来源于（）食品。",
+      "options": [
+        {
+          "id": "op_90006900b3ab61881_leJb",
+          "text": "<p>调味品类</p>",
+          "textPlain": "调味品类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab618c4_4FP9",
+          "text": "<p>奶类</p>",
+          "textPlain": "奶类",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab6190d_19PP",
+          "text": "<p>蔬菜类</p>",
+          "textPlain": "蔬菜类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab61954_Pbl2",
+          "text": "<p>动物内脏</p>",
+          "textPlain": "动物内脏",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab618c4_4FP9",
+        "op_90006900b3ab61954_Pbl2"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab618c4_4FP9",
+        "op_90006900b3ab61954_Pbl2"
+      ],
+      "analysis": "<p>基础知识 P137.维生素 B2 广泛存在于天然食物中，但因其来源不同，含量差异很大。动物性食品，尤以动物内脏如肝、肾、心肌含量最高；其次是蛋类、奶类；大豆和各种绿叶蔬菜也含有一定数量。其他植物性食物含量较低。故选 BD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6650d_9eHJWqw71A23",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 78,
+      "stem": "<p>[多选题]属于人体必需脂肪酸的为（）</p>",
+      "stemText": "[多选题]属于人体必需脂肪酸的为（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab61c17_DuNm",
+          "text": "<p>γ-亚麻酸</p>",
+          "textPlain": "γ-亚麻酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab61c61_U9V7",
+          "text": "<p>α-亚麻酸</p>",
+          "textPlain": "α-亚麻酸",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab61caa_pwvl",
+          "text": "<p>亚油酸</p>",
+          "textPlain": "亚油酸",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab61cf1_zRif",
+          "text": "<p>EPA</p>",
+          "textPlain": "EPA",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab61d37_u1pT",
+          "text": "<p>DHA</p>",
+          "textPlain": "DHA",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab61c61_U9V7",
+        "op_90006900b3ab61caa_pwvl"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab61c61_U9V7",
+        "op_90006900b3ab61caa_pwvl"
+      ],
+      "analysis": "<p>基础知识 P90.人体的必需脂肪酸有两种：亚油酸、α-亚麻酸。故选 BC。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab66253_lkXXV3vx1A33",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 79,
+      "stem": "<p>[多选题]维生素 D 的较好食物来源有（）</p>",
+      "stemText": "[多选题]维生素 D 的较好食物来源有（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab62e8f_kCcK",
+          "text": "<p>牛奶</p>",
+          "textPlain": "牛奶",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab62eda_un8T",
+          "text": "<p>蛋黄</p>",
+          "textPlain": "蛋黄",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab62f21_77mD",
+          "text": "<p>肝脏</p>",
+          "textPlain": "肝脏",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab62f68_lva9",
+          "text": "<p>谷类</p>",
+          "textPlain": "谷类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab62faf_99Ph",
+          "text": "<p>海鱼</p>",
+          "textPlain": "海鱼",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab62eda_un8T",
+        "op_90006900b3ab62f21_77mD",
+        "op_90006900b3ab62faf_99Ph"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab62eda_un8T",
+        "op_90006900b3ab62f21_77mD",
+        "op_90006900b3ab62faf_99Ph"
+      ],
+      "analysis": "<p>基础知识 P130.天然食物来源的维生素 D 不多，脂肪含量高的海鱼，动物肝脏，蛋黄，奶油，奶酪中相对较多。鱼肝油中的天然浓缩维生素 D 含量很高。故选 BCE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab664c6_mKdtWwp21A24",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 80,
+      "stem": "<p>[多选题]人体的条件必需氨基酸有（）</p>",
+      "stemText": "[多选题]人体的条件必需氨基酸有（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab61df5_jzpI",
+          "text": "<p>赖氨酸</p>",
+          "textPlain": "赖氨酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab61e3f_mX7A",
+          "text": "<p>酪氨酸</p>",
+          "textPlain": "酪氨酸",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab61e87_4dXT",
+          "text": "<p>半胱氨酸</p>",
+          "textPlain": "半胱氨酸",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab61ecf_AUnS",
+          "text": "<p>亮氨酸</p>",
+          "textPlain": "亮氨酸",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab61e3f_mX7A",
+        "op_90006900b3ab61e87_4dXT"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab61e3f_mX7A",
+        "op_90006900b3ab61e87_4dXT"
+      ],
+      "analysis": "<p>基础知识 P75.半胱氨酸和酪氨酸在体内可分别由蛋氨酸和苯丙氨酸转变而成，如果膳食中能直接提供这两种氨基酸，则人体对蛋氨酸和苯丙氨酸的需要量可分别减少 30%和50%。所以半胱氨酸和酪氨酸称为条件必需氨基酸或半必需氨基酸。故选 BC。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab66622_jRR84JHh1A19",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 81,
+      "stem": "<p>[多选题]膳食纤维的功能有（）</p>",
+      "stemText": "[多选题]膳食纤维的功能有（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab614e0_P715",
+          "text": "<p>能促进肠道蠕动</p>",
+          "textPlain": "能促进肠道蠕动",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab6152b_Tf1J",
+          "text": "<p>降低脂肪的吸收</p>",
+          "textPlain": "降低脂肪的吸收",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab6157c_S5dp",
+          "text": "<p>促进锌的吸收</p>",
+          "textPlain": "促进锌的吸收",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab615d6_uxAY",
+          "text": "<p>有饱腹感</p>",
+          "textPlain": "有饱腹感",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab614e0_P715",
+        "op_90006900b3ab6152b_Tf1J",
+        "op_90006900b3ab615d6_uxAY"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab614e0_P715",
+        "op_90006900b3ab6152b_Tf1J",
+        "op_90006900b3ab615d6_uxAY"
+      ],
+      "analysis": "<p>基础知识 P157.膳食纤维的生理功能包括：：（1）有利于食物的消化过程：膳食纤维能增加食物在口腔咀嚼的时间，可促进肠道消化酶分泌，同时加速肠道内容物的排泄，这些都有利于食物的消化吸收。故 A 正确。（2）降低血清胆固醇：膳食纤维可结合胆酸，故有降血脂作用，此作用以可溶性纤维（如果胶、树胶、豆胶）的降脂作用较明显，而非水溶性纤维无此种作用。（3）预防胆石形成：大部分胆石是由于胆汁内胆固醇过度饱和所致，当胆汁酸与胆固醇失去平衡时，就会析出小的胆固醇结晶而形成胆石。膳食纤维可降低胆汁和胆固醇的浓度，使胆固醇饱和度降低，而减少胆石症的发生。（4）维护结肠功能：肠道厌氧菌大量繁殖会使中性或酸性类固醇，特别是胆酸、胆固醇及其代谢物降解，产生的代谢产物可能是致癌物。膳食纤维可抑制厌氧菌，促使嗜氧菌的生长，使具有致癌性的代谢物减少；同时膳食纤维还可借其吸水性扩大粪便体积，缩短粪便在肠道的时间，防止致癌物质与易感的肠黏膜之间的长时间接触，从而减少产生癌变的可能性。（5）防止能量过剩和肥胖：膳食纤维有很强的吸水能力或结合水的能力，可增加胃内容物容积而增加饱腹感，从而减少摄入的食物和能量，有利于控制体重，防止肥胖。故 BD 正确。此外，食物膳食纤维还有防止习惯性便秘，预防食道裂孔疝、痔疮等作用。（6）阳离子交换作用：其作用与糖醛酸的羧基有关，可在胃肠内结合无机盐，如 K+、Na+、Fe3+等阳离子形成膳食纤维复合物，影响其吸收。故排除 C。故选 ABD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab660b0_7vrsWtyZ1A39",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 82,
+      "stem": "<p>[多选题]机体缺乏叶酸可导致（）的出现。</p>",
+      "stemText": "[多选题]机体缺乏叶酸可导致（）的出现。",
+      "options": [
+        {
+          "id": "op_90006900b3ab6392e_KvpP",
+          "text": "<p>坏血病</p>",
+          "textPlain": "坏血病",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6397c_H9JR",
+          "text": "<p>成人小细胞性贫血</p>",
+          "textPlain": "成人小细胞性贫血",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab639c7_mGur",
+          "text": "<p>胎儿神经管畸形</p>",
+          "textPlain": "胎儿神经管畸形",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab63a13_PhIn",
+          "text": "<p>成人巨幼红细胞贫血</p>",
+          "textPlain": "成人巨幼红细胞贫血",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab639c7_mGur",
+        "op_90006900b3ab63a13_PhIn"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab639c7_mGur",
+        "op_90006900b3ab63a13_PhIn"
+      ],
+      "analysis": "<p>基础知识 P144.（1）叶酸参与血红蛋白的合成，缺乏时骨髓内幼红细胞分裂增殖速度减慢，停留在幼红细胞阶段以致成熟受阻，细胞体积增大，核内染色质疏松，形成巨幼红细胞。骨髓中大的、不成熟的红细胞增多。叶酸缺乏同时也可引起血红蛋白合成减少，形成巨幼红细胞贫血。叶酸缺乏可导致巨幼红细胞性贫血；故 D 正确。（2）孕早期叶酸缺乏可引起胎儿神经管畸形，主要表现为脊柱裂和无脑畸形等中枢神经系统发育异常。故 C 正确。（3）A 选项坏血病是维生素 C 缺乏的症状。B 选项成人小细胞性贫血主要是因为铁缺乏引起的。故选 CD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab66026_JlMf1nUX1A41",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 83,
+      "stem": "<p>[多选题]烟酸又名（）</p>",
+      "stemText": "[多选题]烟酸又名（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab63ce5_EoZH",
+          "text": "<p>维生素 PP</p>",
+          "textPlain": "维生素 PP",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab63d31_CIZw",
+          "text": "<p>维生素 P</p>",
+          "textPlain": "维生素 P",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab63d7b_KdMS",
+          "text": "<p>抗癞皮病因子</p>",
+          "textPlain": "抗癞皮病因子",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab63dc4_9G8g",
+          "text": "<p>维生素 B6</p>",
+          "textPlain": "维生素 B6",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab63e0e_L80M",
+          "text": "<p>尼克酸</p>",
+          "textPlain": "尼克酸",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab63ce5_EoZH",
+        "op_90006900b3ab63d7b_KdMS",
+        "op_90006900b3ab63e0e_L80M"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab63ce5_EoZH",
+        "op_90006900b3ab63d7b_KdMS",
+        "op_90006900b3ab63e0e_L80M"
+      ],
+      "analysis": "<p>基础知识 P141.烟酸又名尼克酸、维生素 PP、抗癞皮病因子等，其氨基化合物为烟酰胺或尼克酰胺，二者都是吡啶的衍生物。故选 ACE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab66a0e_fMK3jHQ11A4",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 84,
+      "stem": "<p>[多选题]脂肪水解后容易被小肠黏膜细胞吸收的分子包括（）</p>",
+      "stemText": "[多选题]脂肪水解后容易被小肠黏膜细胞吸收的分子包括（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab5f8fd_zJAl",
+          "text": "<p>甘油</p>",
+          "textPlain": "甘油",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab5f948_817J",
+          "text": "<p>甘油单酯</p>",
+          "textPlain": "甘油单酯",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab5f983_STyv",
+          "text": "<p>甘油二酯</p>",
+          "textPlain": "甘油二酯",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab5f9cb_PSM8",
+          "text": "<p>乳糜微粒</p>",
+          "textPlain": "乳糜微粒",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab5fa12_oGUK",
+          "text": "<p>中链脂肪酸</p>",
+          "textPlain": "中链脂肪酸",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab5f8fd_zJAl",
+        "op_90006900b3ab5f948_817J",
+        "op_90006900b3ab5fa12_oGUK"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab5f8fd_zJAl",
+        "op_90006900b3ab5f948_817J",
+        "op_90006900b3ab5fa12_oGUK"
+      ],
+      "analysis": "<p>基础知识 P88.（1）在小肠内，来自胆囊中的胆汁首先将脂肪乳化，胰腺和小肠内分泌的脂肪酶将甘油三酯水解生成游离脂肪酸和甘油单酯，脂肪水解后的小分子，如甘油、短链和中链脂肪酸很容易被小肠细胞吸收直接进入血液。故 A E 正确，排除 C。（2）甘油单酯和长链脂肪酸被吸收后先在小肠细胞中重新合成甘油三酯，并与蛋白质、磷脂和胆固醇形成乳糜微粒（CM），通过淋巴系统进入血液。乳糜微粒是一种组合后的脂蛋白，食物脂肪的主要运输形式。故 B 正确，排除 D。故选 ABE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab65f57_PuFl5B3u1A44",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 85,
+      "stem": "<p>[多选题]膳食纤维的生理功能有（）</p>",
+      "stemText": "[多选题]膳食纤维的生理功能有（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab642b9_OBOR",
+          "text": "<p>降低血清胆固醇，预防冠心病</p>",
+          "textPlain": "降低血清胆固醇，预防冠心病",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab64310_Av1t",
+          "text": "<p>预防胆结石形成</p>",
+          "textPlain": "预防胆结石形成",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab6435a_CZou",
+          "text": "<p>促进结肠功能，预防结肠癌</p>",
+          "textPlain": "促进结肠功能，预防结肠癌",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab643a2_m35q",
+          "text": "<p>防止能量过剩和肥胖</p>",
+          "textPlain": "防止能量过剩和肥胖",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab643cc_Th4N",
+          "text": "<p>维持血糖正常平衡，防治糖尿病</p>",
+          "textPlain": "维持血糖正常平衡，防治糖尿病",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab642b9_OBOR",
+        "op_90006900b3ab64310_Av1t",
+        "op_90006900b3ab6435a_CZou",
+        "op_90006900b3ab643a2_m35q",
+        "op_90006900b3ab643cc_Th4N"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab642b9_OBOR",
+        "op_90006900b3ab64310_Av1t",
+        "op_90006900b3ab6435a_CZou",
+        "op_90006900b3ab643a2_m35q",
+        "op_90006900b3ab643cc_Th4N"
+      ],
+      "analysis": "<p>基础知识 P157.膳食纤维的生理功能包括：：（1）有利于食物的消化过程：膳食纤维能增加食物在口腔咀嚼的时间，可促进肠道消化酶分泌，同时加速肠道内容物的排泄，这些都有利于食物的消化吸收。（2）降低血清胆固醇：膳食纤维可结合胆酸，故有降血脂作用，此作用以可溶性纤维（如果胶、树胶、豆胶）的降脂作用较明显，而非水溶性纤维无此种作用。人群血清总胆固醇水平与冠心病的发病率和死亡率成正比，低密度脂蛋白胆固醇（LDL-C）为粥样斑块中胆固醇的主要来源，高密度脂蛋白胆固醇（HDL-C）与冠心病的发生成负相关。故 A 正确。（3）预防胆石形成：大部分胆石是由于胆汁内胆固醇过度饱和所致，当胆汁酸与胆固醇失去平衡时，就会析出小的胆固醇结晶而形成胆石。膳食纤维可降低胆汁和胆固醇的浓度，使胆固醇饱和度降低，而减少胆石症的发生。故 B 正确。（4）维护结肠功能：肠道厌氧菌大量繁殖会使中性或酸性类固醇，特别是胆酸、胆固醇及其代谢物降解，产生的代谢产物可能是致癌物。膳食纤维可抑制厌氧菌，促使嗜氧菌的生长，使具有致癌性的代谢物减少；同时膳食纤维还可借其吸水性扩大粪便体积，缩短粪便在肠道的时间，防止致癌物质与易感的肠黏膜之间的长时间接触，从而减少产生癌变的可能性。故 C 正确。（5）防止能量过剩和肥胖：膳食纤维有很强的吸水能力或结合水的能力，可增加胃内容物容积而增加饱腹感，从而减少摄入的食物和能量，有利于控制体重，防止肥胖。维持血糖正常平衡，防治糖尿病故 DE 正确。此外，食物膳食纤维还有防止习惯性便秘，预防食道裂孔疝、痔疮等作用。故选 ABCDE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab66325_NlYfT9xY1A30",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 86,
+      "stem": "<p>[多选题]下面说法正确的是（）</p>",
+      "stemText": "[多选题]下面说法正确的是（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab628cb_gOmg",
+          "text": "<p>血红素铁主要存在于动物性食品中</p>",
+          "textPlain": "血红素铁主要存在于动物性食品中",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab62917_4nGV",
+          "text": "<p>血红素铁在肠内的吸收并不受膳食因素的影响</p>",
+          "textPlain": "血红素铁在肠内的吸收并不受膳食因素的影响",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab62961_uahq",
+          "text": "<p>非血红素铁主要存在于动物性食品中</p>",
+          "textPlain": "非血红素铁主要存在于动物性食品中",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab629aa_VzqO",
+          "text": "<p>无论是血红素铁还是非血红素铁均受植酸、草酸盐的影响</p>",
+          "textPlain": "无论是血红素铁还是非血红素铁均受植酸、草酸盐的影响",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab629f2_3CuY",
+          "text": "<p>铁的吸收与体内铁的需要量有关</p>",
+          "textPlain": "铁的吸收与体内铁的需要量有关",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab628cb_gOmg",
+        "op_90006900b3ab62917_4nGV",
+        "op_90006900b3ab629f2_3CuY"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab628cb_gOmg",
+        "op_90006900b3ab62917_4nGV",
+        "op_90006900b3ab629f2_3CuY"
+      ],
+      "analysis": "<p>基础知识 P112.（1）血红素铁主要来自动物性食品的血红蛋白和肌红蛋白，在体内吸收时不受膳食中植酸、磷酸等的影响，但与非血红素铁一样都受体内铁需要量与储存量的影响。故 ABE 正确。（2）非血红素铁主要存在于植物和乳制品的铁盐中，吸收利用受膳食因素影响较大。在吸收前，必须与结合的有机物分离，而且必须在转化为亚铁后方可被吸收。故排除 CD。故选 ABE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab65c97_jPEyULdz1A54",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 87,
+      "stem": "<p>[多选题]下列哪些物质是富含镁的物质（）。</p>",
+      "stemText": "[多选题]下列哪些物质是富含镁的物质（）。",
+      "options": [
+        {
+          "id": "op_90006900b3ab6563a_yBw1",
+          "text": "<p>糙粮</p>",
+          "textPlain": "糙粮",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab65684_STA7",
+          "text": "<p>发菜</p>",
+          "textPlain": "发菜",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab656cc_HUGt",
+          "text": "<p>绿叶蔬菜</p>",
+          "textPlain": "绿叶蔬菜",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab65713_E5DJ",
+          "text": "<p>坚果</p>",
+          "textPlain": "坚果",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab65755_NjpA",
+          "text": "<p>黑米</p>",
+          "textPlain": "黑米",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab6563a_yBw1",
+        "op_90006900b3ab65684_STA7",
+        "op_90006900b3ab656cc_HUGt",
+        "op_90006900b3ab65713_E5DJ",
+        "op_90006900b3ab65755_NjpA"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab6563a_yBw1",
+        "op_90006900b3ab65684_STA7",
+        "op_90006900b3ab656cc_HUGt",
+        "op_90006900b3ab65713_E5DJ",
+        "op_90006900b3ab65755_NjpA"
+      ],
+      "analysis": "<p>基础知识 P102.镁普遍存在于各种食物中，但含量差异很大。由于叶绿素是镁卟啉的螯合物，所以绿叶蔬菜富含镁。食物中诸如糙粮、坚果含量也丰富，而肉类、淀粉类及牛奶中含量属于中等。故选 ABCDE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab66769_C7ANsv631A14",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 88,
+      "stem": "<p>[多选题]具有抗氧化作用的营养素是（）</p>",
+      "stemText": "[多选题]具有抗氧化作用的营养素是（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab60b72_Jtsq",
+          "text": "<p>锌</p>",
+          "textPlain": "锌",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab60bbc_bX6e",
+          "text": "<p>硒</p>",
+          "textPlain": "硒",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab60c05_KVho",
+          "text": "<p>维生素 C</p>",
+          "textPlain": "维生素 C",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab60c4d_tQPv",
+          "text": "<p>维生素 E</p>",
+          "textPlain": "维生素 E",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab60b72_Jtsq",
+        "op_90006900b3ab60bbc_bX6e",
+        "op_90006900b3ab60c05_KVho",
+        "op_90006900b3ab60c4d_tQPv"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab60b72_Jtsq",
+        "op_90006900b3ab60bbc_bX6e",
+        "op_90006900b3ab60c05_KVho",
+        "op_90006900b3ab60c4d_tQPv"
+      ],
+      "analysis": "<p>基础知识 P131、117、148、105.（1）锌、铜、锰是超氧化物歧化酶（SOD）的辅酶。故 A 正确。（2）硒具有抗氧化作用：由于硒是若干抗氧化酶（GPX、TR 等）的必需组分，通过消除脂质过氧化物，阻断活性氧和自由基的致病作用，起到延缓衰老乃至预防某些慢性病发生的功能。（3）维生素 C 可通过逐级供给电子而转变为半脱氢抗坏血酸和脱氢抗坏血酸的过程清除体内超氧阴离子（O2.）、羟自由基（OH·）、有机自由基（R·）和有机过氧基（ROO·）等自由基。故 C 正确。（4）维生素 E 是一种很强的抗氧化剂，能抑制细胞内和细胞膜上的脂质过氧化作用。它的主要作用在于阻止不饱和脂肪酸被氧化成氢过氧化物，从而保护细胞免受自由基的危害。此外，维生素 E 也能防止维生素A 、C 和三磷酸腺苷（ATP）的氧化，保证它们在体内发挥正常的生理作用。故 D 正确。故选 ABCD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab66a51_yCw4tc931A3",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 89,
+      "stem": "<p>[多选题]反映食物蛋白质消化吸收后，被机体利用程度的指标是蛋白质的（）</p>",
+      "stemText": "[多选题]反映食物蛋白质消化吸收后，被机体利用程度的指标是蛋白质的（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab5f704_vDeJ",
+          "text": "<p>功效比值</p>",
+          "textPlain": "功效比值",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab5f751_8gra",
+          "text": "<p>生物价</p>",
+          "textPlain": "生物价",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab5f79b_LTy5",
+          "text": "<p>氨基酸评分</p>",
+          "textPlain": "氨基酸评分",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab5f7e2_gTw2",
+          "text": "<p>真消化率</p>",
+          "textPlain": "真消化率",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab5f829_7FKX",
+          "text": "<p>消化率</p>",
+          "textPlain": "消化率",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab5f704_vDeJ",
+        "op_90006900b3ab5f751_8gra",
+        "op_90006900b3ab5f79b_LTy5"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab5f704_vDeJ",
+        "op_90006900b3ab5f751_8gra",
+        "op_90006900b3ab5f79b_LTy5"
+      ],
+      "analysis": "<p>基础知识 P81.（1）蛋白质利用率是指蛋白质被消化吸收后在机内被利用的程度。评价食物蛋白质利用率的指标有生物价、蛋白质净利用率、蛋白质功效比值。故 A B 正确。（2）C 选项氨基酸评分是指被测食物蛋白质的第一限制氨基酸与参考蛋白质中同种必需氨基酸的比值。（3）DE 是评价蛋白质消化率的指标。故选 ABC。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab66873_ZPgk3kA21A10",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 90,
+      "stem": "<p>[多选题]（）能为机体提供能量</p>",
+      "stemText": "[多选题]（）能为机体提供能量",
+      "options": [
+        {
+          "id": "op_90006900b3ab6047d_6jIq",
+          "text": "<p>碳水化合物</p>",
+          "textPlain": "碳水化合物",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab604c8_I19E",
+          "text": "<p>蛋白质</p>",
+          "textPlain": "蛋白质",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab60510_IOw8",
+          "text": "<p>矿物质</p>",
+          "textPlain": "矿物质",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6053e_vVqb",
+          "text": "<p>脂肪</p>",
+          "textPlain": "脂肪",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab6047d_6jIq",
+        "op_90006900b3ab604c8_I19E",
+        "op_90006900b3ab6053e_vVqb"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab6047d_6jIq",
+        "op_90006900b3ab604c8_I19E",
+        "op_90006900b3ab6053e_vVqb"
+      ],
+      "analysis": "<p>基础知识 P67.人体所需要的能量来源于脂肪、蛋白质、碳水化合物，三者统称为“产能营养素”或“热源质”。故选 ABD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6643a_klZa9Q6v1A26",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 91,
+      "stem": "<p>[多选题]（）缺乏可引起营养性贫血</p>",
+      "stemText": "[多选题]（）缺乏可引起营养性贫血",
+      "options": [
+        {
+          "id": "op_90006900b3ab62159_ErBh",
+          "text": "<p>铁</p>",
+          "textPlain": "铁",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab621a3_MGzO",
+          "text": "<p>钙</p>",
+          "textPlain": "钙",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab621eb_Huzy",
+          "text": "<p>叶酸</p>",
+          "textPlain": "叶酸",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab62232_a8Ui",
+          "text": "<p>蛋白质</p>",
+          "textPlain": "蛋白质",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab62159_ErBh",
+        "op_90006900b3ab621eb_Huzy",
+        "op_90006900b3ab62232_a8Ui"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab62159_ErBh",
+        "op_90006900b3ab621eb_Huzy",
+        "op_90006900b3ab62232_a8Ui"
+      ],
+      "analysis": "<p>基础知识 P110、144、79.（1）铁为血红蛋白与肌红蛋白、细胞色素 A 以及一些呼吸酶的主要成分，参与体内氧与二氧化碳的转运、交换和组织呼吸过程。铁与红细胞形成和成熟有关，铁在骨髓造血组织中进入幼红细胞内，与卟啉结合形成正铁血红素，后者再与珠蛋白合成血红蛋白。缺铁时，新生的红细胞中血红蛋白量不足，甚至影响 DNA 的合成及幼红细胞的分裂增殖，还可使红细胞寿命缩短、自身溶血增加。故 A 正确。（2）钙是骨骼和牙齿的重要成分，体内的钙约 99%集中在骨骼和牙齿。故排除 B。（3）叶酸参与血红蛋白的合成，缺乏时骨髓内幼红细胞分裂增殖速度减慢，停留在幼红细胞阶段以致成熟受阻，细胞体积增大，核内染色质疏松，形成巨幼红细胞。骨髓中大的、不成熟的红细胞增多。叶酸缺乏同时也可引起血红蛋白合成减少，形成巨幼红细胞贫血。故 C 正确。（4）细胞中除水分外，蛋白质约占细胞内物质的 80%；红细胞是血液中数量最多的血细胞，红细胞中充满着丰富的血红蛋白。缺乏蛋白质，血红蛋白合成受阻，出现贫血、故选 ACD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab667ef_cs67hoUF1A12",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 92,
+      "stem": "<p>[多选题]维生素 B2 以（）的形式参加体内能量生成。</p>",
+      "stemText": "[多选题]维生素 B2 以（）的形式参加体内能量生成。",
+      "options": [
+        {
+          "id": "op_90006900b3ab607cc_qLgx",
+          "text": "<p>FAD</p>",
+          "textPlain": "FAD",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab60817_2Mf3",
+          "text": "<p>FMN</p>",
+          "textPlain": "FMN",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab60860_loJe",
+          "text": "<p>NAD</p>",
+          "textPlain": "NAD",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab608a6_1ke8",
+          "text": "<p>NADP</p>",
+          "textPlain": "NADP",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab607cc_qLgx",
+        "op_90006900b3ab60817_2Mf3"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab607cc_qLgx",
+        "op_90006900b3ab60817_2Mf3"
+      ],
+      "analysis": "<p>基础知识 P137.（1）维生素 B2 在体内与 ATP 作用形成黄素单核苷酸（FMN）和黄素腺嘌呤二核苷酸（FAD），它们是多种氧化酶系统中不可缺少的部分，即黄酶的辅酶，在生物氧化中起到递氢体的作用，参与氨基酸、脂肪酸、碳水化合物的代谢。故 AB 正确。（2）CD 选项 NAD 和 NADP 是烟酸的辅酶。故选 A B。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab65cdd_0exYIOnI1A53",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 93,
+      "stem": "<p>[多选题]以下影响基础代谢的因素有（）。</p>",
+      "stemText": "[多选题]以下影响基础代谢的因素有（）。",
+      "options": [
+        {
+          "id": "op_90006900b3ab653f4_KToa",
+          "text": "<p>体表面积</p>",
+          "textPlain": "体表面积",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab6543f_zZOm",
+          "text": "<p>年龄</p>",
+          "textPlain": "年龄",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab65487_5Qli",
+          "text": "<p>性别</p>",
+          "textPlain": "性别",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab654ce_zglx",
+          "text": "<p>激素</p>",
+          "textPlain": "激素",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab65514_YA8A",
+          "text": "<p>劳动强度</p>",
+          "textPlain": "劳动强度",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab6555c_HSjJ",
+          "text": "<p>季节</p>",
+          "textPlain": "季节",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab653f4_KToa",
+        "op_90006900b3ab6543f_zZOm",
+        "op_90006900b3ab65487_5Qli",
+        "op_90006900b3ab654ce_zglx",
+        "op_90006900b3ab65514_YA8A",
+        "op_90006900b3ab6555c_HSjJ"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab653f4_KToa",
+        "op_90006900b3ab6543f_zZOm",
+        "op_90006900b3ab65487_5Qli",
+        "op_90006900b3ab654ce_zglx",
+        "op_90006900b3ab65514_YA8A",
+        "op_90006900b3ab6555c_HSjJ"
+      ],
+      "analysis": "<p>基础知识 P70.影响基础代谢的因素很多，主要包括：①体表面积。基础代谢率的高低与体重并不成比例关系，而与体表面积基本上成正比。因此，用每平方米体表面积为标准来衡量能量代谢率是比较合适的。肌肉发达，基础代谢水平高。②年龄。在人的一生中，婴幼儿阶段是代谢最活跃的阶段，其中包括基础代谢率，以后到青春期又出现一个较高代谢的阶段。成年以后，随着年龄的增加，代谢缓慢地降低，其中也有一定的个体差异。③性别。实际测定表明，在同一年龄、同一体表面积的情况下，女性基础代谢率低于男性。④激素。激素对细胞的代谢调节都有较大影响。如甲状腺功能亢进可使基础代谢率明显升高；相反，患黏液水肿时，基础代谢率低于正常。去甲肾上腺素可使基础代谢率下降 25%。⑤季节与劳动强度。基础代谢率在不同季节和不同劳动强度人群中存在一定差别，说明气候和劳动强度对基础代谢率有一定影响。例如，寒季基础代谢率高于暑季，劳动强度高者高于劳动强度低者。⑥咖啡因与吸烟。尼古丁和咖啡因可使基础代谢升高。故选 ABCDEF。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab65e87_V4A3sOOm1A47",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 94,
+      "stem": "<p>[多选题]影响食物蛋白质消化率的因素有（）。</p>",
+      "stemText": "[多选题]影响食物蛋白质消化率的因素有（）。",
+      "options": [
+        {
+          "id": "op_90006900b3ab6488a_ZFdK",
+          "text": "<p>蛋白质来源</p>",
+          "textPlain": "蛋白质来源",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab648d7_CCfJ",
+          "text": "<p>蛋白质性质</p>",
+          "textPlain": "蛋白质性质",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab64921_pG1C",
+          "text": "<p>膳食纤维</p>",
+          "textPlain": "膳食纤维",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab6496b_Uh4c",
+          "text": "<p>多酚类物质</p>",
+          "textPlain": "多酚类物质",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab649b6_Bblr",
+          "text": "<p>酶</p>",
+          "textPlain": "酶",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab6488a_ZFdK",
+        "op_90006900b3ab648d7_CCfJ",
+        "op_90006900b3ab64921_pG1C",
+        "op_90006900b3ab6496b_Uh4c",
+        "op_90006900b3ab649b6_Bblr"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab6488a_ZFdK",
+        "op_90006900b3ab648d7_CCfJ",
+        "op_90006900b3ab64921_pG1C",
+        "op_90006900b3ab6496b_Uh4c",
+        "op_90006900b3ab649b6_Bblr"
+      ],
+      "analysis": "<p>基础知识 P80.食物蛋白质消化率受到蛋白质性质、膳食纤维、多酚类物质和酶反应等因素影响。一般动物性食物的消化率高于植物性食物。如鸡蛋和牛奶蛋白质的消化率分别为 97%和 95%，而玉米和大米蛋白质的消化率分别为 85%和 88%。故选 ABCDE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab6620d_qwRSpZJK1A34",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 95,
+      "stem": "<p>[多选题]（）是导致维生素缺乏的主要原因。</p>",
+      "stemText": "[多选题]（）是导致维生素缺乏的主要原因。",
+      "options": [
+        {
+          "id": "op_90006900b3ab63081_7DIC",
+          "text": "<p>维生素摄入不足</p>",
+          "textPlain": "维生素摄入不足",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab630cf_k3Ik",
+          "text": "<p>需要量相对增加</p>",
+          "textPlain": "需要量相对增加",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab63127_AMtC",
+          "text": "<p>人的年龄</p>",
+          "textPlain": "人的年龄",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab63178_bh5S",
+          "text": "<p>吸收利用障碍</p>",
+          "textPlain": "吸收利用障碍",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab63081_7DIC",
+        "op_90006900b3ab630cf_k3Ik",
+        "op_90006900b3ab63178_bh5S"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab63081_7DIC",
+        "op_90006900b3ab630cf_k3Ik",
+        "op_90006900b3ab63178_bh5S"
+      ],
+      "analysis": "<p>基础知识 P124.维生素缺乏的原因包括：食物供给不足；食物中营养素缺乏；营养素吸收不良；营养素利用减少；营养素消耗和排泄增加；营养素需要量增加；营养素破坏增加。故选 ABD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab668fa_i7TOpyNv1A8",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 96,
+      "stem": "<p>[多选题]促进钙吸收的物质有（）</p>",
+      "stemText": "[多选题]促进钙吸收的物质有（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab600c8_bqec",
+          "text": "<p>维生素 D</p>",
+          "textPlain": "维生素 D",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab60113_cWux",
+          "text": "<p>乳糖</p>",
+          "textPlain": "乳糖",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab60153_JbP6",
+          "text": "<p>膳食纤维</p>",
+          "textPlain": "膳食纤维",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6019d_5sED",
+          "text": "<p>氨基酸</p>",
+          "textPlain": "氨基酸",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab601e4_D5b8",
+          "text": "<p>青霉素</p>",
+          "textPlain": "青霉素",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab600c8_bqec",
+        "op_90006900b3ab60113_cWux",
+        "op_90006900b3ab6019d_5sED",
+        "op_90006900b3ab601e4_D5b8"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab600c8_bqec",
+        "op_90006900b3ab60113_cWux",
+        "op_90006900b3ab6019d_5sED",
+        "op_90006900b3ab601e4_D5b8"
+      ],
+      "analysis": "<p>基础知识 P100.促进钙吸收的有利因素包括适量维生素D 、某些氨基酸（赖氨酸、精氨酸、色氨酸）、乳糖和适当的钙、磷比例。膳食中不利于钙吸收的因素包括谷物中的植酸、某些蔬菜（菠菜、苋菜、竹笋等）中的草酸、过多的膳食纤维、脂肪、碱性磷酸盐、酗酒等；蛋白质摄入多高，增加肾小球滤过率，降低肾小管对钙的再吸收，使钙排出增加。其他因素：抗酸药、四环素、肝素也不利于钙的吸收。一些抗生素如青霉素、氯霉素、新霉素有促进钙吸收的作用。故选ABDE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab661c7_dgtERJvG1A35",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 97,
+      "stem": "<p>[多选题]人体内的必需微量元素是（）</p>",
+      "stemText": "[多选题]人体内的必需微量元素是（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab6324e_a3g5",
+          "text": "<p>铁、碘、锌</p>",
+          "textPlain": "铁、碘、锌",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab6329d_XGF4",
+          "text": "<p>氟、镍、锌</p>",
+          "textPlain": "氟、镍、锌",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab632e8_CLJw",
+          "text": "<p>钴、铜、硒</p>",
+          "textPlain": "钴、铜、硒",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab63331_YGha",
+          "text": "<p>钴、汞、锡</p>",
+          "textPlain": "钴、汞、锡",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab6324e_a3g5",
+        "op_90006900b3ab632e8_CLJw"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab6324e_a3g5",
+        "op_90006900b3ab632e8_CLJw"
+      ],
+      "analysis": "<p>基础知识 P98.（1）矿物质分为常量元素和微量元素，共有 20 多种，其中体内含量较多（＞0.01%体重），每日膳食需要量都在 100mg 以上者，称为常量元素，有钙、镁、钾、钠、磷、硫、氯。（2）微量元素是指含量小于体重的 0.01%，每人每日膳食需要量为微克至毫克的矿物质。1995 年 FAO/WH O 提出，人体必需微量元素包括铁 Fe、碘 I、锌 Zn、硒Se、铜 Cu、钼 Mo、铬 Cr、钴 Co 等。故选 AC。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab666e3_toEJoyrz1A16",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 98,
+      "stem": "<p>[多选题]有关微量元素碘的正确说法是（）</p>",
+      "stemText": "[多选题]有关微量元素碘的正确说法是（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab60f0e_uvIo",
+          "text": "<p>碘是合成甲状腺素的主要原料</p>",
+          "textPlain": "碘是合成甲状腺素的主要原料",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab60f5b_7Kxg",
+          "text": "<p>缺碘可造成甲状腺肿</p>",
+          "textPlain": "缺碘可造成甲状腺肿",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab60fa4_qwA3",
+          "text": "<p>海产品含碘丰富</p>",
+          "textPlain": "海产品含碘丰富",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab60feb_EZfg",
+          "text": "<p>碘摄入过量也可导致甲状腺肿</p>",
+          "textPlain": "碘摄入过量也可导致甲状腺肿",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab61034_bjFu",
+          "text": "<p>胎儿、初生儿期缺碘，可导致克汀病</p>",
+          "textPlain": "胎儿、初生儿期缺碘，可导致克汀病",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab60f0e_uvIo",
+        "op_90006900b3ab60f5b_7Kxg",
+        "op_90006900b3ab60fa4_qwA3",
+        "op_90006900b3ab60feb_EZfg",
+        "op_90006900b3ab61034_bjFu"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab60f0e_uvIo",
+        "op_90006900b3ab60f5b_7Kxg",
+        "op_90006900b3ab60fa4_qwA3",
+        "op_90006900b3ab60feb_EZfg",
+        "op_90006900b3ab61034_bjFu"
+      ],
+      "analysis": "<p>基础知识 P113.（1）碘在体内主要参与甲状腺素的合成，其生理作用也是通过甲状腺素的作用表现出来的。故 A 正确。（2）碘缺乏不仅会引起甲状腺肿和少数克汀病发生，还可引起更多的亚临床克汀病和儿童智力低下的发生。孕妇严重缺碘，可殃及胎儿发育，使新生儿生长损伤，尤其是神经、肌肉、知能力低下，以及胚胎期和围产期死亡率上升。故 BE正确。（3）较长时间的高碘摄入也可导致高碘性甲状腺肿等的高碘性危害。高碘、低碘都可引起甲状腺肿，高碘时碘越多患病率也越高。WHO UNICEF/ICCIDD（国际控制碘缺乏病理事会）建议正常人每日碘摄人量在 1000g 以下是安全的。根据我国高碘性甲状腺肿的发病情况，当人群（儿童）尿碘达 800ug/儿，则可造成高碘性甲状腺肿流行。缺碘地区应用加碘食盐后 1~3 年内，碘性甲亢的发病率上升，而后降至加碘前水平，可见补碘时，碘摄入量不宜过高、不宜过快提高剂量，补碘后其尿碘水平应低于 300ug/儿。故 D 正确。（4）海洋生物含碘量丰富，是碘的良好来源，如海带、紫菜、海鱼、蚶干、蛤干、干贝、淡菜、海参、海蜇、龙虾等。其中干海带含碘量可达 36mg/k g。而远离海洋的内陆山区或不易被海风吹到的地区，土壤和空气中含碘量较低，这些地区的食物含碘量也不高。陆地食品含碘量动物性食品高于植物性食品，蛋、奶含碘量相对稍高（40～90μg/kg），其次为肉类，淡水鱼的含碘量低于肉类。故 C 正确。故选 ABCDE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab66985_6qtpbIcG1A6",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 99,
+      "stem": "<p>[多选题]碳水化合物的来源包括（）</p>",
+      "stemText": "[多选题]碳水化合物的来源包括（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab5fcfb_I1B1",
+          "text": "<p>复合碳水化合物淀粉</p>",
+          "textPlain": "复合碳水化合物淀粉",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab5fd49_SgC8",
+          "text": "<p>不消化的抗性淀粉</p>",
+          "textPlain": "不消化的抗性淀粉",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab5fd6b_z0Vi",
+          "text": "<p>麦芽糖</p>",
+          "textPlain": "麦芽糖",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab5fdb4_mWJn",
+          "text": "<p>低聚糖等碳水化合物</p>",
+          "textPlain": "低聚糖等碳水化合物",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab5fdfd_uvH8",
+          "text": "<p>非淀粉多糖</p>",
+          "textPlain": "非淀粉多糖",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab5fcfb_I1B1",
+        "op_90006900b3ab5fd49_SgC8",
+        "op_90006900b3ab5fdb4_mWJn",
+        "op_90006900b3ab5fdfd_uvH8"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab5fcfb_I1B1",
+        "op_90006900b3ab5fd49_SgC8",
+        "op_90006900b3ab5fdb4_mWJn",
+        "op_90006900b3ab5fdfd_uvH8"
+      ],
+      "analysis": "<p>旧版教材.新版删减。（1）中国营养学会对碳水化合物的来源也作出要求，即应包括复合碳水化合物、不消化的抗性淀粉、膳食纤维、非淀粉多糖和低聚糖等碳水化合物；限制纯能量食物如糖的摄入量，以保障人体能量和营养素的需要及改善胃肠道环境和预防龋齿的需要。故 A BDE。（2）C 选项麦芽糖是双糖，属于简单糖，应尽量避免，故排除 C。故选ABDE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab65f9b_z1ecVgX11A43",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 100,
+      "stem": "<p>[多选题]水的生理功能有（）</p>",
+      "stemText": "[多选题]水的生理功能有（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab64099_DVo6",
+          "text": "<p>构成细胞和体液的重要组成成分</p>",
+          "textPlain": "构成细胞和体液的重要组成成分",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab640e4_rvAm",
+          "text": "<p>参与人体内新陈代谢</p>",
+          "textPlain": "参与人体内新陈代谢",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab6412d_s0U6",
+          "text": "<p>调节人体体温</p>",
+          "textPlain": "调节人体体温",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab64174_bRVw",
+          "text": "<p>润滑作用</p>",
+          "textPlain": "润滑作用",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab641bb_HaFQ",
+          "text": "<p>提供能量</p>",
+          "textPlain": "提供能量",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab64099_DVo6",
+        "op_90006900b3ab640e4_rvAm",
+        "op_90006900b3ab6412d_s0U6",
+        "op_90006900b3ab64174_bRVw"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab64099_DVo6",
+        "op_90006900b3ab640e4_rvAm",
+        "op_90006900b3ab6412d_s0U6",
+        "op_90006900b3ab64174_bRVw"
+      ],
+      "analysis": "<p>基础知识 P152.（1）构成细胞和体液的重要组成成分：成人体内水分含量约占体重的 65%，血液中含水量占 80%以上，水广泛分布在组织细胞内外，构成人体的内环境。故 A正确。（2）参与人体内新陈代谢：水的溶解力很强，并有较大的电解力，可使水溶物质以溶解状态和电解质离子状态存在；水具有较大的流动性，在消化、吸收、循环、排泄过程中，可协助加速营养物质的运送和废物的排泄，使人体内新陈代谢和生理化学反应得以顺利进行。故 B 正确。（3）调节人体体温：水的比热值大，lg 水升高或降低 1℃需要约 4.2J 的能量，大量的水可吸收代谢过程中产生的能量，使体温不至于显著升高。水的蒸发热大，在 37℃体温的条件下，蒸发 lg 水可带走 2.4kJ 的能量。因此在高温下，体热可随水分经皮肤蒸发散热，以维持人体体温的恒定。故 C 正确。（4）润滑作用：在关节、胸腔、腹腔和胃肠道等部位，都存在一定量的水分，对器官、关节、肌肉、组织能起到缓冲、润滑、保护的作用。故 D 正确。故选 ABCD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab65ecc_JAymyVxU1A46",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 101,
+      "stem": "<p>[多选题]关于含维生素 B2 的食物下列说法正确的有（）。</p>",
+      "stemText": "[多选题]关于含维生素 B2 的食物下列说法正确的有（）。",
+      "options": [
+        {
+          "id": "op_90006900b3ab64689_4POW",
+          "text": "<p>动物性食品含量高，动物内脏含量多，其次是蛋类奶类</p>",
+          "textPlain": "动物性食品含量高，动物内脏含量多，其次是蛋类奶类",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab646db_umwH",
+          "text": "<p>大豆和各种绿叶蔬菜也含有 VB2</p>",
+          "textPlain": "大豆和各种绿叶蔬菜也含有 VB2",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab64727_dt9B",
+          "text": "<p>牛乳的含量比金针菜高</p>",
+          "textPlain": "牛乳的含量比金针菜高",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab64772_SOGp",
+          "text": "<p>绿叶蔬菜含量比瓜茄类高</p>",
+          "textPlain": "绿叶蔬菜含量比瓜茄类高",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab647bc_dKkD",
+          "text": "<p>牛乳的含量比花菜高</p>",
+          "textPlain": "牛乳的含量比花菜高",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab64689_4POW",
+        "op_90006900b3ab646db_umwH",
+        "op_90006900b3ab64772_SOGp",
+        "op_90006900b3ab647bc_dKkD"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab64689_4POW",
+        "op_90006900b3ab646db_umwH",
+        "op_90006900b3ab64772_SOGp",
+        "op_90006900b3ab647bc_dKkD"
+      ],
+      "analysis": "<p>基础知识 P137.（1）维生素 B2 广泛存在于天然食物中，但因来源不同，含量差异很大。动物性食品，尤以动物内脏如肝、肾、心肌等含量最高，其次是蛋类、奶类。大豆和绿叶蔬菜也含有一定数量，其他植物性食物较低。故 ABD 正确。（2）100g 牛乳中含维生素B20.14mg，100g 金针菜中含维生素 B20.21mg，100g 菜花中含维生素 B20.04mG，故 E 正确，排除 C。故选 ABDE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab65c4f_IrkFifEF1A55",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 102,
+      "stem": "<p>[多选题]应维持正氮平衡的人群包括 ()</p>",
+      "stemText": "[多选题]应维持正氮平衡的人群包括 ()",
+      "options": [
+        {
+          "id": "op_90006900b3ab65829_UMX3",
+          "text": "<p>儿童</p>",
+          "textPlain": "儿童",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab65876_y38i",
+          "text": "<p>孕妇</p>",
+          "textPlain": "孕妇",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab658c0_bOou",
+          "text": "<p>疾病恢复期</p>",
+          "textPlain": "疾病恢复期",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab6590b_SeLp",
+          "text": "<p>健康成人</p>",
+          "textPlain": "健康成人",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab65955_uxQp",
+          "text": "<p>肥胖</p>",
+          "textPlain": "肥胖",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab65829_UMX3",
+        "op_90006900b3ab65876_y38i",
+        "op_90006900b3ab658c0_bOou"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab65829_UMX3",
+        "op_90006900b3ab65876_y38i",
+        "op_90006900b3ab658c0_bOou"
+      ],
+      "analysis": "<p>基础知识 P78.(1)当摄入氮和排出氮相等时为零氮平衡，健康成年人应维持零氮平衡并富余 5%。故排除 D。(2) 如摄入氮多于排出氮则为正平衡，儿童处于生长发育期、妇女怀孕、疾病恢复时，以及运动、劳动等需要增加肌肉时均应保证适当的正氮平衡，以满足机体对蛋白质的需要。故 ABC 正确。 (3) 摄入氮少于排除氮则为负氮平衡，人在饥饿、疾病及老年时等，一般处于负氮平衡，但应尽量避免。 (4) 肥胖在饮食上要控制总能量的摄入，每天应摄入的总能量 (kcal)理想体重 (kg)x(20~25) (kcal/ka) :给予适当的营养素分配比例。肥胖者应维持零氮平衡，不能出现负氮平衡。故选 ABC。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab660f5_ew1BHLe21A38",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 103,
+      "stem": "<p>[多选题]常见的单糖有（）</p>",
+      "stemText": "[多选题]常见的单糖有（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab63767_wreP",
+          "text": "<p>麦芽糖</p>",
+          "textPlain": "麦芽糖",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab637b3_xfK2",
+          "text": "<p>蔗糖</p>",
+          "textPlain": "蔗糖",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab6380f_4jRL",
+          "text": "<p>葡萄糖</p>",
+          "textPlain": "葡萄糖",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab63860_A87Z",
+          "text": "<p>半乳糖</p>",
+          "textPlain": "半乳糖",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab6380f_4jRL",
+        "op_90006900b3ab63860_A87Z"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab6380f_4jRL",
+        "op_90006900b3ab63860_A87Z"
+      ],
+      "analysis": "<p>基础知识 P92.（1）单糖包括葡萄糖、果糖、半乳糖等。故 CD 正确。（2）AB 选项麦芽糖和蔗糖是双糖。故选 CD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab66480_TKXvCKpq1A25",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 104,
+      "stem": "<p>[多选题]食物能量的来源是（）</p>",
+      "stemText": "[多选题]食物能量的来源是（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab61f95_CEg5",
+          "text": "<p>碳水化合物</p>",
+          "textPlain": "碳水化合物",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab61fe1_pShn",
+          "text": "<p>酒精</p>",
+          "textPlain": "酒精",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab62029_Ktqv",
+          "text": "<p>脂肪</p>",
+          "textPlain": "脂肪",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab62071_W4yE",
+          "text": "<p>蛋白质</p>",
+          "textPlain": "蛋白质",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab62093_H3AR",
+          "text": "<p>矿物质</p>",
+          "textPlain": "矿物质",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab61f95_CEg5",
+        "op_90006900b3ab61fe1_pShn",
+        "op_90006900b3ab62029_Ktqv",
+        "op_90006900b3ab62071_W4yE"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab61f95_CEg5",
+        "op_90006900b3ab61fe1_pShn",
+        "op_90006900b3ab62029_Ktqv",
+        "op_90006900b3ab62071_W4yE"
+      ],
+      "analysis": "<p>基础知识 P67.（1）人体所需要的能量来源于脂肪、蛋白质、碳水化合物，三者统称为“产能营养素”或“热源质”。故 AC D 正确。（2）酒精中主要含乙醇，每克可提供 7kcal的能量。故 B 正确。故选 ABCD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab65fe0_EFUOeVSK1A42",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 105,
+      "stem": "<p>[多选题]膳食纤维包含（）</p>",
+      "stemText": "[多选题]膳食纤维包含（）",
+      "options": [
+        {
+          "id": "op_90006900b3ab63ed1_EFGB",
+          "text": "<p>半纤维素</p>",
+          "textPlain": "半纤维素",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab63f1d_ljiF",
+          "text": "<p>果胶</p>",
+          "textPlain": "果胶",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab63f65_f6ds",
+          "text": "<p>树胶</p>",
+          "textPlain": "树胶",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab63fad_TnvH",
+          "text": "<p>纤维素</p>",
+          "textPlain": "纤维素",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab63fd4_Crof",
+          "text": "<p>木质素</p>",
+          "textPlain": "木质素",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab63ed1_EFGB",
+        "op_90006900b3ab63f1d_ljiF",
+        "op_90006900b3ab63f65_f6ds",
+        "op_90006900b3ab63fad_TnvH",
+        "op_90006900b3ab63fd4_Crof"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab63ed1_EFGB",
+        "op_90006900b3ab63f1d_ljiF",
+        "op_90006900b3ab63f65_f6ds",
+        "op_90006900b3ab63fad_TnvH",
+        "op_90006900b3ab63fd4_Crof"
+      ],
+      "analysis": "<p>基础知识 P156.膳食纤维可分为可溶性膳食纤维和非可溶性膳食纤维。可溶性纤维包括半纤维素、果胶、树胶等。不可溶性膳食纤维包括纤维素、木质素等。故选 ABCDE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab65dfa_i17hrUUL1A49",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 106,
+      "stem": "<p>[多选题]下列哪些蛋白可作为参考蛋白（）。</p>",
+      "stemText": "[多选题]下列哪些蛋白可作为参考蛋白（）。",
+      "options": [
+        {
+          "id": "op_90006900b3ab64c79_DFbZ",
+          "text": "<p>醇溶蛋白</p>",
+          "textPlain": "醇溶蛋白",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab64cc6_VY6Z",
+          "text": "<p>酪蛋白</p>",
+          "textPlain": "酪蛋白",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab64d11_j5hm",
+          "text": "<p>鸡蛋蛋白</p>",
+          "textPlain": "鸡蛋蛋白",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab64d5a_1Ehv",
+          "text": "<p>鱼肉蛋白</p>",
+          "textPlain": "鱼肉蛋白",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab64da3_AqJo",
+          "text": "<p>牛肉蛋白</p>",
+          "textPlain": "牛肉蛋白",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab64cc6_VY6Z",
+        "op_90006900b3ab64d11_j5hm"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab64cc6_VY6Z",
+        "op_90006900b3ab64d11_j5hm"
+      ],
+      "analysis": "<p>基础知识 P76.</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3ab66299_T9eRmyE91A32",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 107,
+      "stem": "<p>[多选题]（）不利于钙的消化与吸收</p>",
+      "stemText": "[多选题]（）不利于钙的消化与吸收",
+      "options": [
+        {
+          "id": "op_90006900b3ab62ce1_iYuX",
+          "text": "<p>柠檬酸</p>",
+          "textPlain": "柠檬酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3ab62d2c_0ris",
+          "text": "<p>草酸</p>",
+          "textPlain": "草酸",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab62d74_hN5f",
+          "text": "<p>单宁</p>",
+          "textPlain": "单宁",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3ab62dbb_379m",
+          "text": "<p>植酸</p>",
+          "textPlain": "植酸",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3ab62d2c_0ris",
+        "op_90006900b3ab62d74_hN5f",
+        "op_90006900b3ab62dbb_379m"
+      ],
+      "correctAnswer": [
+        "op_90006900b3ab62d2c_0ris",
+        "op_90006900b3ab62d74_hN5f",
+        "op_90006900b3ab62dbb_379m"
+      ],
+      "analysis": "<p>基础知识 P100.促进钙吸收的有利因素包括适量维生素D 、某些氨基酸（赖氨酸、精氨酸、色氨酸）、乳糖和适当的钙、磷比例。膳食中不利于钙吸收的因素包括谷物中的植酸、某些蔬菜（菠菜、苋菜、竹笋等）中的草酸、过多的膳食纤维、脂肪、碱性磷酸盐、酗酒等；抗酸药、四环素、肝素也不利于钙的吸收。蛋白质摄入多高，增加肾小球滤过率，降低肾小管对钙的再吸收，使钙排出增加。故选 BCD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    }
+  ],
+  "scoring": {
+    "exam": {
+      "fullScore": null,
+      "passScore": null
+    },
+    "fromQuestions": {
+      "leafQuestionCount": 107,
+      "totalConfiguredScore": 214
+    }
+  },
+  "_stats": {
+    "questionCount": 107,
+    "leafQuestionCount": 107,
+    "totalConfiguredScore": 214
+  }
+}

@@ -1,0 +1,5286 @@
+{
+  "id": "uexam_69ef2ef65f81c_GlWdzY2mvM",
+  "title": "跟章-食品卫生（中国营养学会）",
+  "sourceUrl": "https://appa8aiyxhk5189.h5.tcm.xiaoeknow.com/xe.exam.question_list/1.0.0?app_id=appA8AIyXhk5189&content_app_id=&exam_id=ex_6904b331ee46c_Mp0dvQNb&uexam_id=uexam_69ef2ef65f81c_GlWdzY2mvM&is_analysis_page=1",
+  "sourceConfUrl": "https://appa8aiyxhk5189.h5.tcm.xiaoeknow.com/xe.exam.result.conf/1.0.0?exam_id=ex_6904b331ee46c_Mp0dvQNb&app_id=appA8AIyXhk5189",
+  "sourceNote": "import",
+  "importedAt": "2026-04-27T09:41:27.383Z",
+  "questions": [
+    {
+      "id": "qs_6900b8e00d5a2_S0EoicRT0A2",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 1,
+      "stem": "<p>[单选题]下列动物性食品中脂肪含量最高的是（）</p>",
+      "stemText": "[单选题]下列动物性食品中脂肪含量最高的是（）",
+      "options": [
+        {
+          "id": "op_90006900b8e005318_qVd4",
+          "text": "<p>猪肉</p>",
+          "textPlain": "猪肉",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e00537c_4FFN",
+          "text": "<p>鱼</p>",
+          "textPlain": "鱼",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e0053dc_Klls",
+          "text": "<p>鸡</p>",
+          "textPlain": "鸡",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e005436_iPgv",
+          "text": "<p>鸭</p>",
+          "textPlain": "鸭",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e005318_qVd4"
+      ],
+      "correctAnswer": "op_90006900b8e005318_qVd4",
+      "analysis": "<p>基础知识 P171。脂肪含量因动物的品种、年龄、肥瘦程度、部位不同有较大差异，低者为 2%，高者可达 89%以上。（1）在畜肉中猪肉的脂肪含量最高，羊肉次之，牛肉最低，兔肉仅为 2.2%。（2）在禽肉中，火鸡肉和鹌鹑肉的脂肪含量较低，在 3%左右；鸡肉和鸽子肉为 9~14%；鸭肉和鹅肉大 20%左右。（3）与畜肉相比，禽肉类脂肪含量较少，而且熔点低（23~40℃），并含有 20%的亚油酸，易于消化吸收。（4）鱼类脂肪含量约为 1%~10%，平均为 5%左右。故选 A。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00cc6c_pLgXV5ig0A32",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 2,
+      "stem": "<p>[单选题]某厂生产的一批啤酒中检出一种有毒化学物质，经动物实验证实可通过呼吸道、消化道、皮下或肌肉注射或皮肤接触诱发肿瘤，致癌的主要靶器官是胃，该化合物可能是（）</p>",
+      "stemText": "[单选题]某厂生产的一批啤酒中检出一种有毒化学物质，经动物实验证实可通过呼吸道、消化道、皮下或肌肉注射或皮肤接触诱发肿瘤，致癌的主要靶器官是胃，该化合物可能是（）",
+      "options": [
+        {
+          "id": "op_90006900b8e0097e7_ZcDZ",
+          "text": "<p>黄曲霉毒素</p>",
+          "textPlain": "黄曲霉毒素",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e009828_jCls",
+          "text": "<p>N-亚硝基化合物</p>",
+          "textPlain": "N-亚硝基化合物",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e009877_x5Zc",
+          "text": "<p>杂环胺</p>",
+          "textPlain": "杂环胺",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e0098c1_N7RL",
+          "text": "<p>甲醛</p>",
+          "textPlain": "甲醛",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e009828_jCls"
+      ],
+      "correctAnswer": "op_90006900b8e009828_jCls",
+      "analysis": "<p>基础知识 P350。N-亚硝基化合物可通过呼吸道、消化道、皮下或肌肉注射或皮肤接触诱发肿瘤。至今，在 300 多种 N-亚硝基化合物中，已发现大约 80%以上能对动物诱发肿瘤，最多见的是肝癌、食管癌及胃癌。在一些加工食品中，如熏鱼、腌肉、腌菜、酱渍菜、发酵食品、啤酒以及油煎咸肉均含有一定量的 N-亚硝基化合物。故选 B。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00ca61_GQYD99gp0A38",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 3,
+      "stem": "<p>[单选题]屠宰后的肉品经“后熟产酸”处理可杀死（）</p>",
+      "stemText": "[单选题]屠宰后的肉品经“后熟产酸”处理可杀死（）",
+      "options": [
+        {
+          "id": "op_90006900b8e00a37e_NXUd",
+          "text": "<p>炭疽杆菌</p>",
+          "textPlain": "炭疽杆菌",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00a3e1_Vl4H",
+          "text": "<p>鼻疽杆菌</p>",
+          "textPlain": "鼻疽杆菌",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00a43f_9jcn",
+          "text": "<p>口蹄疫病毒</p>",
+          "textPlain": "口蹄疫病毒",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e00a495_gwnM",
+          "text": "<p>布氏杆菌</p>",
+          "textPlain": "布氏杆菌",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e00a43f_9jcn"
+      ],
+      "correctAnswer": "op_90006900b8e00a43f_9jcn",
+      "analysis": "<p>牲畜屠宰时肉呈中性或弱碱性（PH7.0~7.4），宰后畜肉从新鲜到腐败变质要经僵直、后熟、自溶和腐败四个过程。僵直后，肉内糖原继续分解为乳酸，使 pH 进一步下降，肌肉结缔组织变软并具有一定的弹性，此时肉松软多汁、滋味鲜美，表面因蛋白凝固形成一层干膜，可以阻止微生物侵入，这一过程称为后熟。后熟过程与畜肉中糖原含量和外界温度有关。疲劳牲畜的肌肉中糖原少，其后熟过程延长。一般在 4℃时 1~3 天可完成后熟过程，温度越高后熟速度越快。此外，肌肉中形成的乳酸具有一定的杀菌作用，如患口蹄疫的病畜肉经后熟过程，即可达到无害化的目的。畜肉处于僵直和后熟阶段为新鲜肉。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00c92a_nzinmkCl0A42",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 4,
+      "stem": "<p>[单选题]夏、秋季节海产鱼、虾中检出率较高的致病菌是（）</p>",
+      "stemText": "[单选题]夏、秋季节海产鱼、虾中检出率较高的致病菌是（）",
+      "options": [
+        {
+          "id": "op_90006900b8e00accf_6VQ9",
+          "text": "<p>沙门菌属</p>",
+          "textPlain": "沙门菌属",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00ad2a_TIxA",
+          "text": "<p>副溶血性弧菌</p>",
+          "textPlain": "副溶血性弧菌",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e00ad80_5w0H",
+          "text": "<p>葡萄球菌</p>",
+          "textPlain": "葡萄球菌",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00add5_bdTs",
+          "text": "<p>肉毒梭菌</p>",
+          "textPlain": "肉毒梭菌",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e00ad2a_TIxA"
+      ],
+      "correctAnswer": "op_90006900b8e00ad2a_TIxA",
+      "analysis": "<p>基础知识 P379。（1）副溶血弧菌是一种嗜盐性细菌，存在于近岸海水、海底沉积物以及鱼、贝类等海产品，为革兰氏阴性、兼性厌氧。（2）发病特点：①副溶血性弧菌食物中毒多发生在 6-9 月份高温季节，海产品大量上市时。②中毒食品主要是海产品、其次为咸菜、熟肉类、禽肉、禽蛋类，约半数为腌制品。③中毒原因主要是烹调时未烧熟、煮透，或熟制品污染后未再彻底加热。故选 B。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00c74c_KNT39mTC0A48",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 5,
+      "stem": "<p>[单选题]从粮食中检出一种污染物，不溶于水，可在紫外光下产生蓝色荧光，加碱处理后荧光消失。这一污染物最有可能为（）</p>",
+      "stemText": "[单选题]从粮食中检出一种污染物，不溶于水，可在紫外光下产生蓝色荧光，加碱处理后荧光消失。这一污染物最有可能为（）",
+      "options": [
+        {
+          "id": "op_90006900b8e00bc82_tQ8f",
+          "text": "<p>B(α)P</p>",
+          "textPlain": "B(α)P",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00bcd1_A76R",
+          "text": "<p>AFB1</p>",
+          "textPlain": "AFB1",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e00bd1b_XnZh",
+          "text": "<p>亚硝胺</p>",
+          "textPlain": "亚硝胺",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00bd64_x5c8",
+          "text": "<p>铅</p>",
+          "textPlain": "铅",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e00bcd1_A76R"
+      ],
+      "correctAnswer": "op_90006900b8e00bcd1_A76R",
+      "analysis": "<p>基础知识 P338。黄曲霉毒素能够溶解于氯仿、甲醇及乙醇等，但不溶解于水、己烷、石油醚和乙醚中。在紫外线照射下产生荧光，可利用该特性测定黄曲毒素。根据荧光颜色、电泳分离特性（Rf 值）及结构的不同加以答定分别命名为黄曲霉毒素 B1、B2、G1、G2、M1、M2、P 及 Q1 等。黄曲霉毒素耐热，在一般的烹调加工温度下不被破坏。在 280℃时发生裂解，其毒性被破坏。在加氢氧化钠的碱性条件下，黄曲霉毒素的内酯环被破坏，形成香豆素钠盐，该钠盐溶于水，故可通过水洗予以去除。但如碱处理不够，酸化将使反应逆转形成原来的黄曲毒毒素。故选 B。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00d36b_XWGntqyY0A9",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 6,
+      "stem": "<p>[单选题]下列不是细菌性食物中毒特点的是（）</p>",
+      "stemText": "[单选题]下列不是细菌性食物中毒特点的是（）",
+      "options": [
+        {
+          "id": "op_90006900b8e0064d0_0RcK",
+          "text": "<p>多发于每年 5-10 月</p>",
+          "textPlain": "多发于每年 5-10 月",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00652c_lgPK",
+          "text": "<p>发病急、发病与进食有关</p>",
+          "textPlain": "发病急、发病与进食有关",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00655e_megl",
+          "text": "<p>病死率低</p>",
+          "textPlain": "病死率低",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e0065b3_tfGe",
+          "text": "<p>可相互传染</p>",
+          "textPlain": "可相互传染",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e0065b3_tfGe"
+      ],
+      "correctAnswer": "op_90006900b8e0065b3_tfGe",
+      "analysis": "<p>基础知识 P375。（1）食物中毒的共同特点：①发病呈暴发性，潜伏期短，来势急剧，短期内可能有多数人发病，发病曲线呈现上升趋势；②中毒病人具有相似的临床表现，常常出现恶心、呕吐、腹痛、腹泻等消化道症状；③发病与食物有关；④食物中毒病人对健康人不具传染性。（2）细菌性食物中毒全年皆可发生，但在夏秋季节发生较多，引起细菌性食物中毒的食物主要为动物性食品。一般病程短、恢复快、愈后良好。对抵抗力低的人群，如老人、儿童、病人和身体衰弱者，发病症状常较为严重。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00c976_Om5zJFwk0A41",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 7,
+      "stem": "<p>[单选题]交叉污染是引起细菌性食物中毒的常见原因，通常是指（）（学会删减）</p>",
+      "stemText": "[单选题]交叉污染是引起细菌性食物中毒的常见原因，通常是指（）（学会删减）",
+      "options": [
+        {
+          "id": "op_90006900b8e00aa54_8TY8",
+          "text": "<p>食品从业人员带菌，造成对食品的污染</p>",
+          "textPlain": "食品从业人员带菌，造成对食品的污染",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00aab5_PKIo",
+          "text": "<p>生、熟食品及加工用具、容器未严格分开，造成熟食污染</p>",
+          "textPlain": "生、熟食品及加工用具、容器未严格分开，造成熟食污染",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e00ab11_oJQz",
+          "text": "<p>屠宰过程中造成的肉类食品污染</p>",
+          "textPlain": "屠宰过程中造成的肉类食品污染",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00ab70_OzBV",
+          "text": "<p>餐具未严格消毒造成的食品污染</p>",
+          "textPlain": "餐具未严格消毒造成的食品污染",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e00aab5_PKIo"
+      ],
+      "correctAnswer": "op_90006900b8e00aab5_PKIo",
+      "analysis": "<p>基础知识 P376。PPT 做了更改</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00cef0_oxJgwxUX0A24",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 8,
+      "stem": "<p>[单选题]引起副溶血性弧菌中毒的常见食物是（）</p>",
+      "stemText": "[单选题]引起副溶血性弧菌中毒的常见食物是（）",
+      "options": [
+        {
+          "id": "op_90006900b8e0087d1_DmwJ",
+          "text": "<p>奶类</p>",
+          "textPlain": "奶类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e008829_fZRI",
+          "text": "<p>肉类</p>",
+          "textPlain": "肉类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e008882_1CRz",
+          "text": "<p>海产品</p>",
+          "textPlain": "海产品",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e0088dd_j6Uf",
+          "text": "<p>发酵食品</p>",
+          "textPlain": "发酵食品",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e008882_1CRz"
+      ],
+      "correctAnswer": "op_90006900b8e008882_1CRz",
+      "analysis": "<p>基础知识 P379。（1）副溶血弧菌是一种嗜盐性细菌，存在于近岸海水、海底沉积物以及鱼、贝类等海产品，为革兰氏阴性、兼性厌氧。（2）发病特点：①副溶血性弧菌食物中毒多发生在 6-9 月份高温季节，海产品大量上市时。②中毒食品主要是海产品、其次为咸菜、熟肉类、禽肉、禽蛋类，约半数为腌制品。③中毒原因主要是烹调时未烧熟、煮透，或熟制品污染后未再彻底加热。故选 C。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00cde9_NWITJlFN0A27",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 9,
+      "stem": "<p>[单选题]食物中毒是（）</p>",
+      "stemText": "[单选题]食物中毒是（）",
+      "options": [
+        {
+          "id": "op_90006900b8e008e2d_jd11",
+          "text": "<p>因暴饮暴食引起的急性肠胃炎</p>",
+          "textPlain": "因暴饮暴食引起的急性肠胃炎",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e008e82_Ou5Z",
+          "text": "<p>正常人在正常情况下，经口摄入正常数量的、可食状态食物后，所发生的非传染性急性或<br/>亚急性疾病</p>",
+          "textPlain": "正常人在正常情况下，经口摄入正常数量的、可食状态食物后，所发生的非传染性急性或 亚急性疾病",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e008edb_10LQ",
+          "text": "<p>有毒食物引起的急慢性中毒</p>",
+          "textPlain": "有毒食物引起的急慢性中毒",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e008f2d_dAf9",
+          "text": "<p>经食物传播的各种疾病</p>",
+          "textPlain": "经食物传播的各种疾病",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e008e82_Ou5Z"
+      ],
+      "correctAnswer": "op_90006900b8e008e82_Ou5Z",
+      "analysis": "<p>基础知识 P375。食物中毒是指摄入了含有生物性或化学性有毒有害物质的食物，或把有毒有害物质当作食物摄入后出现的非传染性疾病。食物中毒既不包括因暴饮暴食而引起的急性胃肠炎、寄生虫病以及经饮食肠道传染的疾病，也不包括因一次大量或长期少量多次摄入某些有毒、有害物质而引起的以慢性毒害为主要特征的疾病。故选 B。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00d157_cCwvTRBM0A16",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 10,
+      "stem": "<p>[单选题]在某工地食堂用餐过后半小时左右，有多名工人口唇、指甲和全身皮肤出现紫绀，并有精神萎靡、头晕、头痛、乏力、心跳加速，有的并有恶心，呕吐、腹胀，烦躁不安，呼吸困难。其最大可能是（）</p>",
+      "stemText": "[单选题]在某工地食堂用餐过后半小时左右，有多名工人口唇、指甲和全身皮肤出现紫绀，并有精神萎靡、头晕、头痛、乏力、心跳加速，有的并有恶心，呕吐、腹胀，烦躁不安，呼吸困难。其最大可能是（）",
+      "options": [
+        {
+          "id": "op_90006900b8e007489_yJCn",
+          "text": "<p>河豚鱼中毒</p>",
+          "textPlain": "河豚鱼中毒",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e0074dd_XFaD",
+          "text": "<p>四季豆中毒</p>",
+          "textPlain": "四季豆中毒",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00753a_1yli",
+          "text": "<p>亚硝酸盐中毒</p>",
+          "textPlain": "亚硝酸盐中毒",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e00758d_Bx13",
+          "text": "<p>沙门菌中毒</p>",
+          "textPlain": "沙门菌中毒",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e00753a_1yli"
+      ],
+      "correctAnswer": "op_90006900b8e00753a_1yli",
+      "analysis": "<p>基础知识 P387。亚硝酸盐食物中毒是指食用了含硝酸盐及亚硝酸盐的蔬菜或误食亚硝酸盐后引起的一种高铁血红蛋白血症，也称肠源性青紫症，误食纯亚硝酸盐食物中毒潜伏期一般为 10~15 分钟，症状体征有头痛、头晕、无力胸闷、气短、嗜睡、心悸、恶心、呕吐、腹痛、腹泻，口唇、指甲及全身皮肤、黏膜发绀等，严重者可有心率减慢、心律不齐、昏迷和惊厥等症状，常因呼吸衰竭而死亡。故选 C。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00cfd9_DfsGdHtN0A21",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 11,
+      "stem": "<p>[单选题]苦杏仁引起中毒的成分为（）</p>",
+      "stemText": "[单选题]苦杏仁引起中毒的成分为（）",
+      "options": [
+        {
+          "id": "op_90006900b8e008137_IZCE",
+          "text": "<p>组胺</p>",
+          "textPlain": "组胺",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00818a_1oIW",
+          "text": "<p>龙葵素</p>",
+          "textPlain": "龙葵素",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e0081da_L7jj",
+          "text": "<p>皂甙</p>",
+          "textPlain": "皂甙",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00822b_at2p",
+          "text": "<p>氰甙</p>",
+          "textPlain": "氰甙",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e00822b_at2p"
+      ],
+      "correctAnswer": "op_90006900b8e00822b_at2p",
+      "analysis": "<p>基础知识 P386。氰苷引起食物中毒的往往是杏、桃、李和枇杷等核仁和木薯。杏仁中含有苦杏仁苷，木薯和亚麻子中含有亚麻苦苷。苦杏仁苷在苦杏仁中含量比甜杏仁高20~30 倍，引起的食物中毒最为常见，后果最为严重。当果仁在口腔中咀嚼和在胃肠内进行消化时，氰苷在酶或酸的作用下释放出氢氰酸，并迅速被粘膜吸收入血引起中毒。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00d23d_EGkwIIP10A13",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 12,
+      "stem": "<p>[单选题]下列不属于食品污染物范畴的是（）</p>",
+      "stemText": "[单选题]下列不属于食品污染物范畴的是（）",
+      "options": [
+        {
+          "id": "op_90006900b8e006d15_OfXf",
+          "text": "<p>重金属</p>",
+          "textPlain": "重金属",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e006d8a_ayTO",
+          "text": "<p>食品添加剂</p>",
+          "textPlain": "食品添加剂",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e006ded_t1uv",
+          "text": "<p>寄生虫</p>",
+          "textPlain": "寄生虫",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e006e4c_ahfN",
+          "text": "<p>微生物</p>",
+          "textPlain": "微生物",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e006ea4_Te9T",
+          "text": "<p>河豚毒素</p>",
+          "textPlain": "河豚毒素",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e006ea4_Te9T"
+      ],
+      "correctAnswer": "op_90006900b8e006ea4_Te9T",
+      "analysis": "<p>基础知识 P332。食品污染是指食品被外来的、有害人体健康的物质所污染。按污染物的性质，食品污染可分为生物性、化学性及物理性污染三类。（1）生物性污染包括微生物、寄生虫、昆虫污染。其中以微生物污染范围最广、危害也最大，主要有细菌与细菌毒素、霉菌与霉菌毒素。寄生虫和虫卵主要有囊虫、蛔虫、绦虫、中华支睾吸虫等。昆虫污染主要有甲虫类、螨类、谷蛾、蝇、蛆等。有害昆虫主要是损坏食品质量，使食品感官性状恶化，降低食品营养价值。（2）化学性污染种类繁多，来源复杂，主要是食品受到各种有害的无机或有机化合物的污染，如农药使用不当、工业三废（废气、废水、废渣）不合理排放、食品容器包装材料质量低劣或使用不当，非法添加非食用物质及滥用食品添加剂。（3）物理性污染包括食品在生产、储藏、运输、销售等过程中发生的杂物污染，以及放射性物质的开采、冶炼、生产，在生活中的应用与排放，核爆炸、核废物的污染。故选 E。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00ccb9_QXS2SBU10A31",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 13,
+      "stem": "<p>[单选题]食用某一种毒蕈后，会引起体内大部分器官发生细胞变性，其毒素属细胞原浆毒，中毒后病情凶险，死亡率高，这种毒蕈为（）</p>",
+      "stemText": "[单选题]食用某一种毒蕈后，会引起体内大部分器官发生细胞变性，其毒素属细胞原浆毒，中毒后病情凶险，死亡率高，这种毒蕈为（）",
+      "options": [
+        {
+          "id": "op_90006900b8e0095c1_tXqU",
+          "text": "<p>毒蝇伞</p>",
+          "textPlain": "毒蝇伞",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e0095fe_sQlO",
+          "text": "<p>鹿花蕈</p>",
+          "textPlain": "鹿花蕈",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00966b_6U5u",
+          "text": "<p>白毒伞</p>",
+          "textPlain": "白毒伞",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e0096bf_ayVB",
+          "text": "<p>胶陀螺</p>",
+          "textPlain": "胶陀螺",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e00966b_6U5u"
+      ],
+      "correctAnswer": "op_90006900b8e00966b_6U5u",
+      "analysis": "<p>基础知识 P384。毒蕈中毒的临床表现复杂多样，因毒蕈种类与有毒成分不同，临床表现也不同。按临床表现可分为胃肠炎型、神经精神型、溶血型、脏器损害型和日光性皮炎。根据题干描述属于脏器损害型。脏器损害型毒蕈中毒最为严重，病情凶险，如不及时抢救，死亡率极高。毒素为剧毒，主要有毒成分是毒肽类和毒伞肽类，存在于毒伞属（如毒伞、白毒伞、鳞柄白毒伞）、褐鳞小伞蕈及秋生盔孢伞蕈。在脏器损害期，病人出现肝、肾、心、脑等脏器损害，以肝、肾损害为严重。故选 C。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00ce35_nkysxSif0A26",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 14,
+      "stem": "<p>[单选题]关于炭疽病的叙述，错误的是（）</p>",
+      "stemText": "[单选题]关于炭疽病的叙述，错误的是（）",
+      "options": [
+        {
+          "id": "op_90006900b8e008bfa_QoOA",
+          "text": "<p>病畜肉经高温处理可工业用</p>",
+          "textPlain": "病畜肉经高温处理可工业用",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e008c50_SKdg",
+          "text": "<p>炭疽杆菌未形成芽孢前抵抗力弱</p>",
+          "textPlain": "炭疽杆菌未形成芽孢前抵抗力弱",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e008cc2_mi5O",
+          "text": "<p>经消化道感染较少</p>",
+          "textPlain": "经消化道感染较少",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e008d15_Zqa6",
+          "text": "<p>发现炭疽病现场，应 6h 内彻底消毒</p>",
+          "textPlain": "发现炭疽病现场，应 6h 内彻底消毒",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e008bfa_QoOA"
+      ],
+      "correctAnswer": "op_90006900b8e008bfa_QoOA",
+      "analysis": "<p>基础知识 P365。（1）炭疽是对人畜危害最大的传染病，病原体是炭疽杆菌。炭疽杆菌在未形成芽孢前，对外界环境抵抗力很弱，形成芽孢后抵抗力增强，55℃经 10~15 分钟死亡。但形成芽孢后抵抗力增强，140℃3min 干热或 100℃蒸汽 5min 才能杀灭。在土壤中可存活 15 年以上。（2）人感染炭疽的主要方式是皮肤接触或空气吸入，也可由被污染的食品感染胃肠型炭疽。（3）炭疽杆菌在空气中经 6h 即可形成芽孢，因此发现炭疽后，必须在 6h内立即采取措施，进行隔离消毒。故选 A。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00c79c_M8APXhTX0A47",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 15,
+      "stem": "<p>[单选题]某住户全家因食物中毒住院，经调查，可疑食物为卤猪肉，病人潜伏期多为10~12h，主要临床症状为恶心、呕吐、头晕、头痛、乏力，并伴有阵发性剧烈腹痛，腹泻多呈水样便并伴有黏液、恶臭，少数病人有面部及全身皮肤潮红，体温大多低于 39℃，可初步诊断为（）食物中毒。</p>",
+      "stemText": "[单选题]某住户全家因食物中毒住院，经调查，可疑食物为卤猪肉，病人潜伏期多为10~12h，主要临床症状为恶心、呕吐、头晕、头痛、乏力，并伴有阵发性剧烈腹痛，腹泻多呈水样便并伴有黏液、恶臭，少数病人有面部及全身皮肤潮红，体温大多低于 39℃，可初步诊断为（）食物中毒。",
+      "options": [
+        {
+          "id": "op_90006900b8e00b93c_ebgM",
+          "text": "<p>沙门菌属</p>",
+          "textPlain": "沙门菌属",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00b99c_wkrW",
+          "text": "<p>副溶血性弧菌</p>",
+          "textPlain": "副溶血性弧菌",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00b9f2_pKPn",
+          "text": "<p>组胺</p>",
+          "textPlain": "组胺",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00ba57_6fWn",
+          "text": "<p>变形杆菌</p>",
+          "textPlain": "变形杆菌",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e00ba57_6fWn"
+      ],
+      "correctAnswer": "op_90006900b8e00ba57_6fWn",
+      "analysis": "<p>基础知识 P382。潜伏期 5~18h，表现为急性腹泻，伴恶心、呕吐、头痛、发热、体温一般在 38-39℃，病程 1-3 天。中毒食物以动物性食物为主，其次为豆制品和凉拌菜。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00d10b_cLy13oWy0A17",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 16,
+      "stem": "<p>[单选题]河豚毒素属于（）</p>",
+      "stemText": "[单选题]河豚毒素属于（）",
+      "options": [
+        {
+          "id": "op_90006900b8e0076a6_2cyA",
+          "text": "<p>神经毒</p>",
+          "textPlain": "神经毒",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e0076f9_Fd3A",
+          "text": "<p>肝脏毒</p>",
+          "textPlain": "肝脏毒",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00774c_duuR",
+          "text": "<p>肾脏毒</p>",
+          "textPlain": "肾脏毒",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e0077a3_BopR",
+          "text": "<p>血液毒</p>",
+          "textPlain": "血液毒",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e0076a6_2cyA"
+      ],
+      "correctAnswer": "op_90006900b8e0076a6_2cyA",
+      "analysis": "<p>基础知识 P382。河豚鱼的有毒成分是河豚毒素，是一种神经毒。故选 A。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00c9c5_ego2yYck0A40",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 17,
+      "stem": "<p>[单选题]长期饮用劣质白酒可引起视力减退甚至失明，其原因与酒中下列有毒物质含量较高有关（）</p>",
+      "stemText": "[单选题]长期饮用劣质白酒可引起视力减退甚至失明，其原因与酒中下列有毒物质含量较高有关（）",
+      "options": [
+        {
+          "id": "op_90006900b8e00a817_vvVJ",
+          "text": "<p>甲醇</p>",
+          "textPlain": "甲醇",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e00a869_9y71",
+          "text": "<p>杂醇油</p>",
+          "textPlain": "杂醇油",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00a8b6_tg3J",
+          "text": "<p>醛类</p>",
+          "textPlain": "醛类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00a903_67F8",
+          "text": "<p>氢氰酸</p>",
+          "textPlain": "氢氰酸",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e00a817_vvVJ"
+      ],
+      "correctAnswer": "op_90006900b8e00a817_vvVJ",
+      "analysis": "<p>酒中的卫生问题主要包括：（1）甲醇：酒中的甲醇主要来自制酒原辅料（薯干、马铃薯、水果、糠麸等）中的果胶，在原料蒸煮过程中，果胶的半乳糖醛酸甲酯中的甲氧基分解生成甲醇。糖化发酵温度过高，时间过长也会是甲醇含量增加。甲醇具有剧烈的神经毒性，在体内代谢可生成毒性更强的甲醛和甲酸。甲醇主要侵害视神经，导致视网膜受损、视神经萎缩、视力减退和双目失明。（2）杂醇油：由原料和酵母中蛋白质、氨基酸及糖类分解和代谢产生。杂醇油在体内氧化分解缓慢，可使中枢神经系统充血，因此，饮用杂醇油含量高的酒使饮用者头痛及醉酒。（3）醛类：醛类包括甲醛、乙醛、糠醛和丁醛等，醛类的毒性大于醇类，如甲醛的毒性比甲醇大 30 倍。醛类中以甲醛的毒性为最大，属于原浆细胞毒，使蛋白质变性和酶失活，当浓度在 30mg/100ml 时即可产生粘膜刺激症状，出现灼烧感和呕吐等。（4）氰化物：以木薯或果核为原料制酒时，原料中的氰苷经水解后产生氢氰酸。氢氰酸可与细胞色素氧化酶中的铁结合，阻止酶的递氧作用，导致组织缺氧，使机体陷于窒息状态，同时，还能使呼吸中枢及血管运动中枢麻痹，导致死亡。故选 A。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00d0be_XAKtjpIh0A18",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 18,
+      "stem": "<p>[单选题]苦杏仁中毒属于（）</p>",
+      "stemText": "[单选题]苦杏仁中毒属于（）",
+      "options": [
+        {
+          "id": "op_90006900b8e0078a5_PAUn",
+          "text": "<p>神经毒</p>",
+          "textPlain": "神经毒",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e007909_sWuC",
+          "text": "<p>肝脏毒</p>",
+          "textPlain": "肝脏毒",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e007960_i9pq",
+          "text": "<p>肾脏毒</p>",
+          "textPlain": "肾脏毒",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e0079b5_dQep",
+          "text": "<p>原浆毒</p>",
+          "textPlain": "原浆毒",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e0079b5_dQep"
+      ],
+      "correctAnswer": "op_90006900b8e0079b5_dQep",
+      "analysis": "<p>基础知识 P386。苦杏仁中毒机制：氰甙在酶或酸的作用下水解放出氢氰酸，氢氰酸是一种细胞原浆毒。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00cf8d_vmAZtpw30A22",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 19,
+      "stem": "<p>[单选题]某小学发生一起食物中毒。患者临床表现主要是剧烈呕吐、上腹部剧烈疼痛、腹泻，少数患者有低热。病人在当天上午都吃过学校供应的课间餐（外购的奶油蛋糕），未吃<br/>者不发病。潜伏期最短为 1h，最长为 6h。最可能的诊断是（）</p>",
+      "stemText": "[单选题]某小学发生一起食物中毒。患者临床表现主要是剧烈呕吐、上腹部剧烈疼痛、腹泻，少数患者有低热。病人在当天上午都吃过学校供应的课间餐（外购的奶油蛋糕），未吃 者不发病。潜伏期最短为 1h，最长为 6h。最可能的诊断是（）",
+      "options": [
+        {
+          "id": "op_90006900b8e008342_hcWJ",
+          "text": "<p>沙门菌属食物中毒</p>",
+          "textPlain": "沙门菌属食物中毒",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00839a_go08",
+          "text": "<p>副溶血性弧菌食物中毒</p>",
+          "textPlain": "副溶血性弧菌食物中毒",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e0083ee_mBpX",
+          "text": "<p>葡萄球菌肠毒素食物中毒</p>",
+          "textPlain": "葡萄球菌肠毒素食物中毒",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e008444_bwIE",
+          "text": "<p>肉毒梭菌毒素食物中毒</p>",
+          "textPlain": "肉毒梭菌毒素食物中毒",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e0083ee_mBpX"
+      ],
+      "correctAnswer": "op_90006900b8e0083ee_mBpX",
+      "analysis": "<p>基础知识 P378。（1）葡萄球菌食物中毒发病特点：①中毒多发生于夏、秋季节，其他季节亦可发生；②中毒食品主要为乳类及其制品、蛋及其制品、各类熟肉制品，其次为含有乳制品的冷冻食品，个别也有含淀粉类食物；③中毒原因主要是被葡萄球菌污染后的食品在较高温下保存时间过长。（2）中毒表现：起病急，潜伏期短，一般在 2~3h，多在 4h，最短 1h，最长不超过 10h。中毒表现为典型的胃肠道症状，恶心，剧烈而频繁的呕吐（重者可呈喷射状，吐物中常有胆汁、粘液和血）、腹痛、腹泻（水样便）等。故选 C。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00c7ec_PlBBpG8t0A46",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 20,
+      "stem": "<p>[单选题]四季豆中毒的有毒成分是（）</p>",
+      "stemText": "[单选题]四季豆中毒的有毒成分是（）",
+      "options": [
+        {
+          "id": "op_90006900b8e00b6bc_ZRQM",
+          "text": "<p>秋水仙碱</p>",
+          "textPlain": "秋水仙碱",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00b711_mHDH",
+          "text": "<p>皂素</p>",
+          "textPlain": "皂素",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e00b7bd_8Sjl",
+          "text": "<p>龙葵素</p>",
+          "textPlain": "龙葵素",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00b81c_B7CU",
+          "text": "<p>毒蝇碱</p>",
+          "textPlain": "毒蝇碱",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e00b711_mHDH"
+      ],
+      "correctAnswer": "op_90006900b8e00b711_mHDH",
+      "analysis": "<p>基础知识 P387。（1）引起四季豆中毒的有毒成分是皂素和植物血凝素。故 B 正确。（2）引起鲜黄花菜中毒的有毒成分是秋水仙碱。引起发芽马铃薯中毒的有毒成分是龙葵素。毒蝇碱存在于毒蝇伞蕈、丝盖伞属及杯伞属蕈、豹斑毒伞蕈等毒蕈中。故选 B。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00cb74_dYliyXmj0A35",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 21,
+      "stem": "<p>[单选题]有一大批花生经检查黄曲霉毒素 B1 超标，最好的去毒措施是（）</p>",
+      "stemText": "[单选题]有一大批花生经检查黄曲霉毒素 B1 超标，最好的去毒措施是（）",
+      "options": [
+        {
+          "id": "op_90006900b8e009dfb_XFoQ",
+          "text": "<p>挑选霉粒法</p>",
+          "textPlain": "挑选霉粒法",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e009e42_CSpr",
+          "text": "<p>碾压加工法</p>",
+          "textPlain": "碾压加工法",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e009e87_SPcs",
+          "text": "<p>加水搓洗法</p>",
+          "textPlain": "加水搓洗法",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e009ecb_I8Qr",
+          "text": "<p>榨油、加碱、水洗法</p>",
+          "textPlain": "榨油、加碱、水洗法",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e009dfb_XFoQ"
+      ],
+      "correctAnswer": "op_90006900b8e009dfb_XFoQ",
+      "analysis": "<p>基础知识 P339。黄曲霉毒素污染粮食后，可采用不同的方法去毒。（1）挑出霉粒：对花生、玉米去毒效果最好；（2）研磨加工：发霉的大米加工成精米，可降低毒素含量；（3）加水反复搓洗、加碱或用高压锅煮饭；（4）加碱破坏：适用于含黄曲霉毒素较高的植物油；（5）吸附去毒：在含毒素的植物油中加入白陶土或活性炭等吸附剂，经搅拌、静置，毒素可被吸附而去除。故选 A。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00d1a4_6l2ETxLM0A15",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 22,
+      "stem": "<p>[单选题]某地区种植的蔬菜中硝酸盐和亚硝酸盐的含量较高，为降低其含量可使用（）</p>",
+      "stemText": "[单选题]某地区种植的蔬菜中硝酸盐和亚硝酸盐的含量较高，为降低其含量可使用（）",
+      "options": [
+        {
+          "id": "op_90006900b8e007260_SY4M",
+          "text": "<p>氮肥</p>",
+          "textPlain": "氮肥",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e0072bf_IMB5",
+          "text": "<p>磷肥</p>",
+          "textPlain": "磷肥",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e007313_cBgq",
+          "text": "<p>钾肥</p>",
+          "textPlain": "钾肥",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e007363_wPnm",
+          "text": "<p>钼肥</p>",
+          "textPlain": "钼肥",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e007363_wPnm"
+      ],
+      "correctAnswer": "op_90006900b8e007363_wPnm",
+      "analysis": "<p>基础知识 P351。防治措施包括：（1）制定食品中硝酸盐、亚硝酸盐使用量及残留量标准。（2）防止微生物污染及食物霉变。防止蔬菜、鱼肉腐败变质，产生亚硝酸盐及仲胺，对降低食物中亚硝基化合物的含量极为重要。（3）阻断亚硝胺合成。维生素C 具有阻断 N- 亚硝基化合物合成的作用。维生素E 、维生素A 、大蒜及大蒜素可抑制亚硝胺的合成，茶叶、猕猴桃、沙棘果汁也有阻断亚硝胺合成的作用。（4）施用钼肥。施用钼肥可以使粮食增产，且使硝酸盐含量下降。钼在植物中的作用主要是固氮和还原硝酸盐。如植物体内缺钼，则硝酸盐含量增加。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00d072_g9IGzenu0A19",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 23,
+      "stem": "<p>[单选题]肉毒梭菌毒素属于（）</p>",
+      "stemText": "[单选题]肉毒梭菌毒素属于（）",
+      "options": [
+        {
+          "id": "op_90006900b8e007ad4_hIE8",
+          "text": "<p>神经毒</p>",
+          "textPlain": "神经毒",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e007d45_pTDU",
+          "text": "<p>肝脏毒</p>",
+          "textPlain": "肝脏毒",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e007dae_SmG4",
+          "text": "<p>肾脏毒</p>",
+          "textPlain": "肾脏毒",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e007e04_6CC2",
+          "text": "<p>血液毒</p>",
+          "textPlain": "血液毒",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e007ad4_hIE8"
+      ],
+      "correctAnswer": "op_90006900b8e007ad4_hIE8",
+      "analysis": "<p>基础知识 P379。肉毒梭菌是一种革兰氏阳性厌氧菌，具有芽孢，主要存在于土壤、江河湖海的淤泥及人畜粪便中。食物中毒是由肉毒梭菌产生的外毒素即肉毒毒素所致。该类毒素是一种强烈的神经毒素，毒性比氰化钾强 1 万倍。故选 A。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00ca91_qnjPlV1m0A37",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 24,
+      "stem": "<p>[单选题]亚硝酸盐食物中毒的机理是（）</p>",
+      "stemText": "[单选题]亚硝酸盐食物中毒的机理是（）",
+      "options": [
+        {
+          "id": "op_90006900b8e00a166_QHRd",
+          "text": "<p>巯基酶失活</p>",
+          "textPlain": "巯基酶失活",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00a1bc_eubg",
+          "text": "<p>胆碱酯酶活性被抑制</p>",
+          "textPlain": "胆碱酯酶活性被抑制",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00a214_uyZo",
+          "text": "<p>溶血作用</p>",
+          "textPlain": "溶血作用",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00a265_bNA1",
+          "text": "<p>低铁血红蛋白氧化成高铁血红蛋白</p>",
+          "textPlain": "低铁血红蛋白氧化成高铁血红蛋白",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e00a265_bNA1"
+      ],
+      "correctAnswer": "op_90006900b8e00a265_bNA1",
+      "analysis": "<p>基础知识 P387.亚硝酸盐食物中毒的机理：亚硝酸盐经消化道被迅速吸收入血，使血液中的亚铁血红蛋白氧化成为高铁血红蛋白，从而失去携氧能力，造成组织缺氧。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00c6f7_O05MJ23G0A49",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 25,
+      "stem": "<p>[单选题]采用 K 值来评价食品早期腐败变质时，若鱼体绝对新鲜，则 K 值可能等于（）</p>",
+      "stemText": "[单选题]采用 K 值来评价食品早期腐败变质时，若鱼体绝对新鲜，则 K 值可能等于（）",
+      "options": [
+        {
+          "id": "op_90006900b8e00be44_GrDl",
+          "text": "<p>19%</p>",
+          "textPlain": "19%",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e00be93_nTPq",
+          "text": "<p>23%</p>",
+          "textPlain": "23%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00bee7_EtKw",
+          "text": "<p>25%</p>",
+          "textPlain": "25%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00bf4b_NEN2",
+          "text": "<p>31%</p>",
+          "textPlain": "31%",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e00be44_GrDl"
+      ],
+      "correctAnswer": "op_90006900b8e00be44_GrDl",
+      "analysis": "<p>基础知识 P334。食品腐败变质的鉴定，一般是从感官、物理、化学和微生物等四个方面进行评价。（1）蛋白质含量丰富的食物鉴定，目前仍以感官指标最为敏感可靠，特别是通过嗅觉可以判断食品是否有极轻微的腐败变质。（2）有关物理指标，主要是根据蛋白质分解时低分子物质增多的现象，可采用食品浸出物量、浸出液电导度、折光率、冰点下降、黏度上升及 pH 等指标。（3）化学指标通常有三项，一是挥发性碱基总氮；二是二甲胺与三甲胺，主要用干鱼虾等水产品；三是 K 值，指 ATP 分解的低级产物肌酐和次黄嘌呤占 ATP 系列分解产物（含 ATP、ADP、AMP、IMP、Hx R、Hx）的百分比。K 值主要适用于鉴定鱼类早期腐败。若 K≤20%说明鱼体绝对新鲜，K≥40%说明鱼体开始有腐败迹象。（4）微生物学的常用的指标是细菌总数和大肠菌群。故选 A。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00d478_a7wnJW4C0A6",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 26,
+      "stem": "<p>[单选题]食用油脂中可能存在的有害物质不包括（）</p>",
+      "stemText": "[单选题]食用油脂中可能存在的有害物质不包括（）",
+      "options": [
+        {
+          "id": "op_90006900b8e005cab_GlDm",
+          "text": "<p>黄曲霉毒素</p>",
+          "textPlain": "黄曲霉毒素",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e005d02_QQJn",
+          "text": "<p>多环芳烃</p>",
+          "textPlain": "多环芳烃",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e005d54_LcMS",
+          "text": "<p>高温加热形成的多聚体</p>",
+          "textPlain": "高温加热形成的多聚体",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e005da3_JxUU",
+          "text": "<p>杂醇油</p>",
+          "textPlain": "杂醇油",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e005da3_JxUU"
+      ],
+      "correctAnswer": "op_90006900b8e005da3_JxUU",
+      "analysis": "<p>基础知识 P338，352.（1）A 选项黄曲霉毒素在自然界分布广泛，土壤、粮食、油料作物、种子均可见到。易污染的品种以花生、花生油、玉米最严重，大米、小麦、面粉较轻，豆类一般很少污染。（2）熏烤食品时，所使用的熏烟中含有多环芳烃，烤制食物时，滴于火上的食物脂肪焦化产物发生聚合反应，形成多环芳烃类化合物，附着于食物表面。（3）D 选项杂醇油是酒类产品中容易存在的有害物质。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00cd4f_v5wSqT8I0A29",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 27,
+      "stem": "<p>[单选题]对 N-亚硝基化合物致癌作用有抵抗力的动物是（）</p>",
+      "stemText": "[单选题]对 N-亚硝基化合物致癌作用有抵抗力的动物是（）",
+      "options": [
+        {
+          "id": "op_90006900b8e009224_7Jzn",
+          "text": "<p>豚鼠</p>",
+          "textPlain": "豚鼠",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e009270_DLYN",
+          "text": "<p>猫</p>",
+          "textPlain": "猫",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e0092b5_setL",
+          "text": "<p>黑舌狗</p>",
+          "textPlain": "黑舌狗",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e0092f9_gW2Y",
+          "text": "<p>尚未发现</p>",
+          "textPlain": "尚未发现",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e0092f9_gW2Y"
+      ],
+      "correctAnswer": "op_90006900b8e0092f9_gW2Y",
+      "analysis": "<p>N-亚硝基化合物对动物具有致癌性是公认的，尚未发现对 N-亚硝基化合物致癌作用有抵抗力的动物。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00d3b5_1Ig0BcUD0A8",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 28,
+      "stem": "<p>[单选题]下列不属于人畜共患传染病的是（）</p>",
+      "stemText": "[单选题]下列不属于人畜共患传染病的是（）",
+      "options": [
+        {
+          "id": "op_90006900b8e00626a_7Khm",
+          "text": "<p>炭疽</p>",
+          "textPlain": "炭疽",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e0062cd_dztq",
+          "text": "<p>布氏杆菌病</p>",
+          "textPlain": "布氏杆菌病",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00632c_CbXh",
+          "text": "<p>口蹄疫</p>",
+          "textPlain": "口蹄疫",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e006386_gVb1",
+          "text": "<p>猪瘟</p>",
+          "textPlain": "猪瘟",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e006386_gVb1"
+      ],
+      "correctAnswer": "op_90006900b8e006386_gVb1",
+      "analysis": "<p>基础知识 P365。对人有传染性的牲畜疾病，称为人畜共患传染病。如炭疽、布氏杆菌病和口蹄疫等。有些牲畜疾病如猪瘟、猪出血性败血症不感染人，但当牲畜患病以后，全身抵抗力下降，其肌肉和内脏往往伴有沙门氏菌继发感染，人可因食入病畜肉引起沙门氏菌食物中毒。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00cd9b_INEzu2I10A28",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 29,
+      "stem": "<p>[单选题]当前，我国引起细菌性食物中毒的首位食品是（）</p>",
+      "stemText": "[单选题]当前，我国引起细菌性食物中毒的首位食品是（）",
+      "options": [
+        {
+          "id": "op_90006900b8e009032_zaVK",
+          "text": "<p>豆类及其制品</p>",
+          "textPlain": "豆类及其制品",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e009072_AJkg",
+          "text": "<p>肉类及其制品</p>",
+          "textPlain": "肉类及其制品",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e0090cc_sw2c",
+          "text": "<p>蛋类及其制品</p>",
+          "textPlain": "蛋类及其制品",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00911b_8W5I",
+          "text": "<p>奶类及其制品</p>",
+          "textPlain": "奶类及其制品",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e009072_AJkg"
+      ],
+      "correctAnswer": "op_90006900b8e009072_AJkg",
+      "analysis": "<p>基础知识 377.根据食物中毒流行病学调查，动物性食物是引起中毒的主要食物，其中畜肉类及其制品居首位，其次为禽肉、鱼、乳、蛋类。植物性食物如剩米饭、米糕、米粉则易引起金黄色葡萄球菌、蜡样芽胞杆菌食物中毒。故选 B。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00cc20_Vx8MiVy50A33",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 30,
+      "stem": "<p>[单选题]冰岛居民习惯于以熏羊肉作为主食，当地的胃癌发病率一直居高不下。至 1950年以后，由于减少自制熏制食品的食用，发病率呈下降趋势，这可能是与熏羊肉受到了哪一<br/>类污染有关（）</p>",
+      "stemText": "[单选题]冰岛居民习惯于以熏羊肉作为主食，当地的胃癌发病率一直居高不下。至 1950年以后，由于减少自制熏制食品的食用，发病率呈下降趋势，这可能是与熏羊肉受到了哪一 类污染有关（）",
+      "options": [
+        {
+          "id": "op_90006900b8e0099cf_M0lD",
+          "text": "<p>B（α）P</p>",
+          "textPlain": "B（α）P",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e009a20_8opP",
+          "text": "<p>食品防腐剂</p>",
+          "textPlain": "食品防腐剂",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e009a82_70p6",
+          "text": "<p>二甲基亚硝胺</p>",
+          "textPlain": "二甲基亚硝胺",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e009ae7_QjLm",
+          "text": "<p>黄曲霉毒素</p>",
+          "textPlain": "黄曲霉毒素",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e0099cf_M0lD"
+      ],
+      "correctAnswer": "op_90006900b8e0099cf_M0lD",
+      "analysis": "<p>基础知识 P352。熏烤食品时所使用的熏烟中含有多环芳烃（包括 B（α）P）。烤制时，滴于火上的食物脂肪焦化产物发生热聚合反应，形成 B（α）P，附着于食物表面。食物碳化时，脂肪热聚合生产 B（α）P。故选 A。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00c66c_QIkMpVep0A51",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 31,
+      "stem": "<p>[单选题]卫生监督所对精炼食用植物油进行抽样检查，其中一份检测出酸价为 5.2.该植物油（）</p>",
+      "stemText": "[单选题]卫生监督所对精炼食用植物油进行抽样检查，其中一份检测出酸价为 5.2.该植物油（）",
+      "options": [
+        {
+          "id": "op_90006900b8e00c263_IKln",
+          "text": "<p>不符合国家标准</p>",
+          "textPlain": "不符合国家标准",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e00c2b7_3YQI",
+          "text": "<p>加醋后可食用</p>",
+          "textPlain": "加醋后可食用",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00c306_xKFd",
+          "text": "<p>可加热后食用</p>",
+          "textPlain": "可加热后食用",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00c36a_iKpB",
+          "text": "<p>可辐照后食用</p>",
+          "textPlain": "可辐照后食用",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e00c263_IKln"
+      ],
+      "correctAnswer": "op_90006900b8e00c263_IKln",
+      "analysis": "<p>基础知识 P358。我国现行食品安全国家标准规定，食用植物油酸价应≤3mg/g，食用动物油应≤2.5mg/g，食用油脂制品≤1mg/g，食用植物油煎炸过程中应≤5mg/g。故选 A。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00c6b2_LhZaGEWH0A50",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 32,
+      "stem": "<p>[单选题]某地发生一起急性中毒事件，257 人出现恶心、呕吐，视力模糊，重者出现失明、呼吸困难、昏迷，12 人死亡，经调查发现患者发病前均食用了散装白酒。引起这一事件的有毒成分可能为（）</p>",
+      "stemText": "[单选题]某地发生一起急性中毒事件，257 人出现恶心、呕吐，视力模糊，重者出现失明、呼吸困难、昏迷，12 人死亡，经调查发现患者发病前均食用了散装白酒。引起这一事件的有毒成分可能为（）",
+      "options": [
+        {
+          "id": "op_90006900b8e00c05a_BywP",
+          "text": "<p>甲醛</p>",
+          "textPlain": "甲醛",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00c0ac_SZsI",
+          "text": "<p>杂醇油</p>",
+          "textPlain": "杂醇油",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00c0f7_YDtg",
+          "text": "<p>甲醇</p>",
+          "textPlain": "甲醇",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e00c142_z09s",
+          "text": "<p>氢氰酸</p>",
+          "textPlain": "氢氰酸",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e00c0f7_YDtg"
+      ],
+      "correctAnswer": "op_90006900b8e00c0f7_YDtg",
+      "analysis": "<p>酒中的卫生问题主要包括：（1）甲醇：酒中的甲醇主要来自制酒原辅料（薯干、马铃薯、水果、糠麸等）中的果胶，在原料蒸煮过程中，果胶的半乳糖醛酸甲酯中的甲氧基分解生成甲醇。糖化发酵温度过高，时间过长也会是甲醇含量增加。甲醇具有剧烈的神经毒性，在体内代谢可生成毒性更强的甲醛和甲酸。甲醇主要侵害视神经，导致视网膜受损、视神经萎缩、视力减退和双目失明。（2）杂醇油：由原料和酵母中蛋白质、氨基酸及糖类分解和代谢产生。杂醇油在体内氧化分解缓慢，可使中枢神经系统充血，因此，饮用杂醇油含量高的酒使饮用者头痛及醉酒。（3）醛类：醛类包括甲醛、乙醛、糠醛和丁醛等，醛类的毒性大于醇类，如甲醛的毒性比甲醇大 30 倍。醛类中以甲醛的毒性为最大，属于原浆细胞毒，使蛋白质变性和酶失活，当浓度在 30mg/100ml 时即可产生粘膜刺激症状，出现灼烧感和呕吐等。（4）氰化物：以木薯或果核为原料制酒时，原料中的氰苷经水解后产生氢氰酸。氢氰酸可与细胞色素氧化酶中的铁结合，阻止酶的递氧作用，导致组织缺氧，使机体陷于窒息状态，<br/>同时，还能使呼吸中枢及血管运动中枢麻痹，导致死亡。故选 C。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00d508_LwQ1rMti0A4",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 33,
+      "stem": "<p>[单选题]引起食品腐败的主要原因是（）</p>",
+      "stemText": "[单选题]引起食品腐败的主要原因是（）",
+      "options": [
+        {
+          "id": "op_90006900b8e00583b_G5Fq",
+          "text": "<p>水分</p>",
+          "textPlain": "水分",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e005898_ExfY",
+          "text": "<p>微生物</p>",
+          "textPlain": "微生物",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e0058f0_Jj7v",
+          "text": "<p>紫外线</p>",
+          "textPlain": "紫外线",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e005946_ACcg",
+          "text": "<p>氧</p>",
+          "textPlain": "氧",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e005898_ExfY"
+      ],
+      "correctAnswer": "op_90006900b8e005898_ExfY",
+      "analysis": "<p>基础知识 P333。（1）食品本身的组成和性质：动植物食品本身含有各种酶类。在适宜温度下酶类活动增强，使食品发生各种改变，如新鲜的肉和鱼的后熟，粮食、蔬菜、水果的呼吸作用。这些作用可引起食品组成成分分解，加速食品的腐败变质。（2）环境因素。主要有温度、湿度、紫外线和氧等。合适的环境温度可加速食品内的化学反应过程，且有利于微生物的生长繁殖。水分含量高的食品易于腐败变质。紫外线和空气中的氧均有加速食品组成成分氧化分解作用，特别是对油脂作用尤为显著。（3）微生物的作用。在食品腐败变质中起主要作用的是微生物。除一般食品细菌外还包括酵母与霉菌，但在一般情况下细菌常比酵母占优势。微生物本身具有分解食品中特定成分的酶的能力，一种是细胞外酶，可将食物中的多糖、蛋白质水解为简单的物质；另一种是细胞内酶，能分解细胞内的简单物质，其产物能使食品具有不良的气味和味道。故选 B。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00c83b_FGv3ovOY0A45",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 34,
+      "stem": "<p>[单选题]陶瓷容器中可能移入食品的有害金属是（）</p>",
+      "stemText": "[单选题]陶瓷容器中可能移入食品的有害金属是（）",
+      "options": [
+        {
+          "id": "op_90006900b8e00b475_dWeR",
+          "text": "<p>铅、镉</p>",
+          "textPlain": "铅、镉",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e00b4e0_BhmA",
+          "text": "<p>铁、锌</p>",
+          "textPlain": "铁、锌",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00b52e_p2qx",
+          "text": "<p>铜、钴</p>",
+          "textPlain": "铜、钴",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00b57c_YNwW",
+          "text": "<p>钼、镍</p>",
+          "textPlain": "钼、镍",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e00b475_dWeR"
+      ],
+      "correctAnswer": "op_90006900b8e00b475_dWeR",
+      "analysis": "<p>基础知识 P348。（1）陶瓷以黏土为主要原料，加入长石、石英等，经配料、粉碎、炼泥、成型、干燥、上釉、彩饰，再经 1000~1200℃的高温烧结而成。（2）存在的主要工生问题：陶瓷的瓷釉是硅酸盐和金属盐类，着色颜料也多使用金属盐物质，这些含有铅、镉等重金属。当烧制质量不好时，彩釉未能形成不溶性硅酸盐，在酸性、温度较高条件下使用时，陶瓷产品中的铅、镉等重金属很容易溶出，污染食品。故选 A。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00cd05_n6wTatbo0A30",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 35,
+      "stem": "<p>[单选题]有一类鱼如鲐巴鱼，含组氨酸丰富，当鱼体不新鲜时或腐败时，易形成大量有毒作用物质，食用后引起中毒，其主要症状不包括（）</p>",
+      "stemText": "[单选题]有一类鱼如鲐巴鱼，含组氨酸丰富，当鱼体不新鲜时或腐败时，易形成大量有毒作用物质，食用后引起中毒，其主要症状不包括（）",
+      "options": [
+        {
+          "id": "op_90006900b8e0093c2_aPZq",
+          "text": "<p>四肢肌肉麻木，丧失运动能力</p>",
+          "textPlain": "四肢肌肉麻木，丧失运动能力",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e009412_3VNB",
+          "text": "<p>面部、胸部及全身皮肤潮红</p>",
+          "textPlain": "面部、胸部及全身皮肤潮红",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e009457_vXpD",
+          "text": "<p>色觉和位置觉错乱，视觉模糊</p>",
+          "textPlain": "色觉和位置觉错乱，视觉模糊",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e0094aa_J2Um",
+          "text": "<p>瞳孔缩小</p>",
+          "textPlain": "瞳孔缩小",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e0094aa_J2Um"
+      ],
+      "correctAnswer": "op_90006900b8e0094aa_J2Um",
+      "analysis": "<p>基础知识 P383.当含组胺高的鱼不新鲜或腐败时，鱼体中游离组氨酸经脱羧酶作用产生组胺，当组胺积蓄至一定量时，食后便可引起中毒。中毒表现以局部或全身毛细血管扩张、通透性增强、支气管收缩为主，主要症状有脸红、头晕、头痛、心慌、脉快、胸闷和呼吸促迫等，部分病人出现眼结膜充血、瞳孔散大、视物模糊、脸发胀、唇水肿、口、舌及四肢发麻、恶心、呕吐、腹痛、荨麻疹、全身潮红、血压下降等。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00d3fe_KpBSZ14N0A7",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 36,
+      "stem": "<p>[单选题]可产生氢氰酸的制酒原料是（）</p>",
+      "stemText": "[单选题]可产生氢氰酸的制酒原料是（）",
+      "options": [
+        {
+          "id": "op_90006900b8e005ec5_cPDK",
+          "text": "<p>大米</p>",
+          "textPlain": "大米",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e005f1c_jOIr",
+          "text": "<p>高粱</p>",
+          "textPlain": "高粱",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e005fa6_q4wM",
+          "text": "<p>玉米</p>",
+          "textPlain": "玉米",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e0060e5_wlj9",
+          "text": "<p>木薯</p>",
+          "textPlain": "木薯",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e0060e5_wlj9"
+      ],
+      "correctAnswer": "op_90006900b8e0060e5_wlj9",
+      "analysis": "<p>基础知识 P386。氰苷引起食物中毒的往往是杏、桃、李和枇杷等核仁和木薯。木薯和亚麻子中含有亚麻苦苷。当果仁在口腔中咀嚼和在胃肠内进行消化时，氰苷在酶或酸的作用下释放出氢氰酸，并迅速被粘膜吸收入血引起中毒。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00d28c_7am3OSOA0A12",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 37,
+      "stem": "<p>[单选题]在一批霉变的食品中检出大量硝酸盐和仲胺，它们在适宜的条件下可形成（）</p>",
+      "stemText": "[单选题]在一批霉变的食品中检出大量硝酸盐和仲胺，它们在适宜的条件下可形成（）",
+      "options": [
+        {
+          "id": "op_90006900b8e006abc_7MaU",
+          "text": "<p>腐胺</p>",
+          "textPlain": "腐胺",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e006b08_Dpt2",
+          "text": "<p>亚硝胺</p>",
+          "textPlain": "亚硝胺",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e006b5d_2m8Q",
+          "text": "<p>甲胺</p>",
+          "textPlain": "甲胺",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e006bc6_roEO",
+          "text": "<p>组胺</p>",
+          "textPlain": "组胺",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e006b08_Dpt2"
+      ],
+      "correctAnswer": "op_90006900b8e006b08_Dpt2",
+      "analysis": "<p>基础知识 P350。肠道硝酸盐还原菌能将仲胺和硝酸盐合成亚硝胺。故选 B。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00ce83_7VKstcKu0A25",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 38,
+      "stem": "<p>[单选题]鲜黄花菜中毒的有毒成分是（）</p>",
+      "stemText": "[单选题]鲜黄花菜中毒的有毒成分是（）",
+      "options": [
+        {
+          "id": "op_90006900b8e0089f5_FCKB",
+          "text": "<p>类秋水仙碱</p>",
+          "textPlain": "类秋水仙碱",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e008a50_uGY4",
+          "text": "<p>皂素</p>",
+          "textPlain": "皂素",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e008aa1_SFIM",
+          "text": "<p>龙葵素</p>",
+          "textPlain": "龙葵素",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e008af1_ujaZ",
+          "text": "<p>植物血凝素</p>",
+          "textPlain": "植物血凝素",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e0089f5_FCKB"
+      ],
+      "correctAnswer": "op_90006900b8e0089f5_FCKB",
+      "analysis": "<p>基础知识 P387。（1）引起鲜黄花菜中毒的有毒成分是类秋水仙碱。（2）皂素和植物血凝素是四季豆中毒的有毒成分，故排除 BD.C 选项龙葵素是发芽马铃薯中毒的有毒成分，故排除 C。故选 A。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00c889_JaUDYuRm0A44",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 39,
+      "stem": "<p>[单选题]引起食品腐败变质的主要原因有（）</p>",
+      "stemText": "[单选题]引起食品腐败变质的主要原因有（）",
+      "options": [
+        {
+          "id": "op_90006900b8e00b1e9_fRKs",
+          "text": "<p>渗透压</p>",
+          "textPlain": "渗透压",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00b257_fLTj",
+          "text": "<p>湿度</p>",
+          "textPlain": "湿度",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00b2af_4eR6",
+          "text": "<p>pH 值</p>",
+          "textPlain": "pH 值",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00b301_JuhJ",
+          "text": "<p>微生物</p>",
+          "textPlain": "微生物",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e00b301_JuhJ"
+      ],
+      "correctAnswer": "op_90006900b8e00b301_JuhJ",
+      "analysis": "<p>基础知识 P333。（1）食品本身的组成和性质：动植物食品本身含有各种酶类。在适宜温度下酶类活动增强，使食品发生各种改变，如新鲜的肉和鱼的后熟，粮食、蔬菜、水果的呼吸作用。这些作用可引起食品组成成分分解，加速食品的腐败变质。（2）环境因素。主要有温度、湿度、紫外线和氧等。合适的环境温度可加速食品内的化学反应过程，且有利于微生物的生长繁殖。水分含量高的食品易于腐败变质。紫外线和空气中的氧均有加速食品组成成分氧化分解作用，特别是对油脂作用尤为显著。（3）微生物的作用。在食品腐败变质中起主要作用的是微生物。除一般食品细菌外还包括酵母与霉菌，但在一般情况下细菌常比酵母占优势。微生物本身具有分解食品中特定成分的酶的能力，一种是细胞外酶，可将食物中的多糖、蛋白质水解为简单的物质；另一种是细胞内酶，能分解细胞内的简单物质，其产物能使食品具有不良的气味和味道。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00d1f2_KON396ga0A14",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 40,
+      "stem": "<p>[单选题]对市场出售的一批鲜猪肉进行鉴定，判定其是否腐败变质敏感的指标是（）</p>",
+      "stemText": "[单选题]对市场出售的一批鲜猪肉进行鉴定，判定其是否腐败变质敏感的指标是（）",
+      "options": [
+        {
+          "id": "op_90006900b8e007012_2cCK",
+          "text": "<p>感观检验</p>",
+          "textPlain": "感观检验",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e007064_myLT",
+          "text": "<p>挥发性盐基氮</p>",
+          "textPlain": "挥发性盐基氮",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e0070cc_gZcn",
+          "text": "<p>过氧化物值</p>",
+          "textPlain": "过氧化物值",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00711b_zP5q",
+          "text": "<p>菌落总数</p>",
+          "textPlain": "菌落总数",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e007012_2cCK"
+      ],
+      "correctAnswer": "op_90006900b8e007012_2cCK",
+      "analysis": "<p>基础知识 P334。食品腐败变质的鉴定，一般是从感官、物理、化学和微生物等四个方面进行评价。（1）蛋白质含量丰富的食物鉴定，目前仍以感官指标最为敏感可靠，特别是通过嗅觉可以判断食品是否有极轻微的腐败变质。（2）有关物理指标，主要是根据蛋白质分解时低分子物质增多的现象，可采用食品浸出物量、浸出液电导度、折光率、冰点下降、黏度上升及 pH 等指标。（3）化学指标通常有三项，一是挥发性碱基总氮；二是二甲胺与三甲胺，主要用干鱼虾等水产品；三是 K 值，指 ATP 分解的低级产物肌酐和次黄嘌呤占 ATP 系列分解产物（含 ATP、ADP、AMP、IMP、Hx R、Hx）的百分比。K 值主要适用于鉴定鱼类早期腐败。若 K≤20%说明鱼体绝对新鲜，K≥40%说明鱼体开始有腐败迹象。（4）微生物学的常用的指标是细菌总数和大肠菌群。故选 A。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00d4c2_feyquVQ90A5",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 41,
+      "stem": "<p>[单选题]黄曲霉毒素急性中毒时主要损伤的器官是（）</p>",
+      "stemText": "[单选题]黄曲霉毒素急性中毒时主要损伤的器官是（）",
+      "options": [
+        {
+          "id": "op_90006900b8e005a91_Kucy",
+          "text": "<p>心</p>",
+          "textPlain": "心",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e005ade_RV9q",
+          "text": "<p>肝</p>",
+          "textPlain": "肝",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e005b28_XVIr",
+          "text": "<p>脾</p>",
+          "textPlain": "脾",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e005b72_tDLX",
+          "text": "<p>肾</p>",
+          "textPlain": "肾",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e005ade_RV9q"
+      ],
+      "correctAnswer": "op_90006900b8e005ade_RV9q",
+      "analysis": "<p>基础知识 P338.黄曲霉毒素属剧毒物质，其毒性为氰化钾的 10 倍，黄曲霉毒素属肝脏毒，一次口服中毒剂量后，可出现肝实质细胞环死、胆管上皮增生、肝脂肪浸润及肝出血等急性病变。人体组织的体外试验证实，黄曲霉毒素可使人胚肝细胞 RNA 减少，细胞核形状改变，抑制肝细胞 DNA 和 RNA 的合成。中毒临床表现以黄疸为主，兼有呕吐、厌食和发热，重者出现腹水、下肢水肿、肝脾肿大及肝硬变，肝脏有广泛肝胆管增生及胆汁淤积。故选 B。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00ca1a_WAsDCo3h0A39",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 42,
+      "stem": "<p>[单选题]防止油脂酸败不可采取的措施为（）</p>",
+      "stemText": "[单选题]防止油脂酸败不可采取的措施为（）",
+      "options": [
+        {
+          "id": "op_90006900b8e00a5c8_itiJ",
+          "text": "<p>控制油脂水分含量</p>",
+          "textPlain": "控制油脂水分含量",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00a626_zxDs",
+          "text": "<p>低温储存</p>",
+          "textPlain": "低温储存",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00a678_5elD",
+          "text": "<p>采用密封，不透光的容器</p>",
+          "textPlain": "采用密封，不透光的容器",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00a6c7_KfZa",
+          "text": "<p>加入防腐剂</p>",
+          "textPlain": "加入防腐剂",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e00a6c7_KfZa"
+      ],
+      "correctAnswer": "op_90006900b8e00a6c7_KfZa",
+      "analysis": "<p>（1）基础知识 P333.食品腐败变质的原因包括：①食品本身的组成和性质：动植物食品本身含有各种酶类。在适宜温度下酶类活动增强，使食品发生各种改变，如新鲜的肉和鱼的后熟，粮食、蔬菜、水果的呼吸作用。这些作用可引起食品组成成分分解，加速食品的腐败变质。②环境因素。主要有温度、湿度、紫外线和氧等。合适的环境温度可加速食品内的化学反应过程，且有利于微生物的生长繁殖。水分含量高的食品易于腐败变质。紫外线和空气中的氧均有加速食品组成成分氧化分解作用，特别是对油脂作用尤为显著。③微生物的作用。在食品腐败变质中起主要作用的是微生物。（2）食用油脂与食品脂肪的酸败受脂肪酸饱和程度、紫外线、氧、水分、天然抗氧化物质以及食品中微生物的解脂酶等多种因素的影响。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00cb18_2Ghzdc6T0A36",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 43,
+      "stem": "<p>[单选题]河豚毒素含量最高的是河豚鱼的（）</p>",
+      "stemText": "[单选题]河豚毒素含量最高的是河豚鱼的（）",
+      "options": [
+        {
+          "id": "op_90006900b8e009f9e_znuX",
+          "text": "<p>眼睛</p>",
+          "textPlain": "眼睛",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e009fed_0yEc",
+          "text": "<p>血液</p>",
+          "textPlain": "血液",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00a038_oxw7",
+          "text": "<p>肾脏</p>",
+          "textPlain": "肾脏",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00a094_7AoL",
+          "text": "<p>卵巢</p>",
+          "textPlain": "卵巢",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e00a094_7AoL"
+      ],
+      "correctAnswer": "op_90006900b8e00a094_7AoL",
+      "analysis": "<p>基础知识 P382。河豚鱼的卵巢、肝脏毒性最强；其次为肾脏、血液、眼睛、鳃、皮肤。鱼死后较久时，河豚毒素可渗入肌肉，使本来无毒的肌肉也含毒。河豚的毒素常随季节变化而有差异，每年 2~5 月为生殖产卵器，毒性最强。6~7 月产卵后，卵巢萎缩，毒性减弱。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00d2d5_43hMQFAx0A11",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 44,
+      "stem": "<p>[单选题]黄曲霉毒素的特点是（）</p>",
+      "stemText": "[单选题]黄曲霉毒素的特点是（）",
+      "options": [
+        {
+          "id": "op_90006900b8e00691b_ybxp",
+          "text": "<p>主要污染干燥、冷藏食品</p>",
+          "textPlain": "主要污染干燥、冷藏食品",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e006945_DxPc",
+          "text": "<p>在酸性环境中易破坏</p>",
+          "textPlain": "在酸性环境中易破坏",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e006995_yCv8",
+          "text": "<p>属于肝脏毒</p>",
+          "textPlain": "属于肝脏毒",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e0069df_Qe4e",
+          "text": "<p>不耐热</p>",
+          "textPlain": "不耐热",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e006995_yCv8"
+      ],
+      "correctAnswer": "op_90006900b8e006995_yCv8",
+      "analysis": "<p>基础知识 P328。（1）黄曲霉毒素耐热，在一般的烹调加工温度下，不被破坏。在 280℃时发生裂解，其毒性被破坏。在加氢氧化钠的碱性条件下，黄曲霉毒素的内酯环被破坏，形成香豆素钠盐，该钠盐溶于水，故可通过水洗予以去除。但如果加碱不够，酸化将使反应逆转形成原来的黄曲霉毒素。故排除 BC。（2）黄曲霉毒素在自然界分布广泛，土壤、粮食、油料作物、种子均可见到。受黄曲霉毒素污染较重的地区是长江流域以及长江以南的广大高温高湿地区，北方各省污染较轻。污染的品种以花生、花生油、玉米最严重，大米、小麦、面粉较轻。故排除 A。（3）黄曲霉毒素属剧毒物质，其毒性为氰化钾的 10 倍，黄曲霉毒素属肝脏毒，一次口服中毒剂量后，可出现肝实质细胞环死、胆管上皮增生、肝脂肪浸润及肝出血等急性病变。故选 C。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00c8d9_PExmoWna0A43",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 45,
+      "stem": "<p>[单选题]食品卫生检查发现某个体户出售的猪肉有肉眼可见白色，绿豆大小半透明的水泡状包囊，包囊一段为乳白色，在 40cm2 的肌肉切面上检出包囊 8 个。这是患何种疾病的病畜肉（）</p>",
+      "stemText": "[单选题]食品卫生检查发现某个体户出售的猪肉有肉眼可见白色，绿豆大小半透明的水泡状包囊，包囊一段为乳白色，在 40cm2 的肌肉切面上检出包囊 8 个。这是患何种疾病的病畜肉（）",
+      "options": [
+        {
+          "id": "op_90006900b8e00af09_uLJS",
+          "text": "<p>口蹄疫</p>",
+          "textPlain": "口蹄疫",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00af5c_Y4eR",
+          "text": "<p>猪水泡病</p>",
+          "textPlain": "猪水泡病",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00afa3_KH7G",
+          "text": "<p>囊虫病</p>",
+          "textPlain": "囊虫病",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e00b012_7Jxf",
+          "text": "<p>旋毛虫病</p>",
+          "textPlain": "旋毛虫病",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e00afa3_KH7G"
+      ],
+      "correctAnswer": "op_90006900b8e00afa3_KH7G",
+      "analysis": "<p>基础知识 P366。囊虫病：肉眼可见白色，绿豆大小、半透明的水泡状包囊，包囊一端为乳白色不透明头节。受感染的猪肉一般称为“米猪肉”。故选 C。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00d323_sjAbemFI0A10",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 46,
+      "stem": "<p>[单选题]下列不属于影响食品腐败变质条件的是（）</p>",
+      "stemText": "[单选题]下列不属于影响食品腐败变质条件的是（）",
+      "options": [
+        {
+          "id": "op_90006900b8e0066ef_9h4D",
+          "text": "<p>蛋白质含量</p>",
+          "textPlain": "蛋白质含量",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e006743_WeOR",
+          "text": "<p>B 族维生素</p>",
+          "textPlain": "B 族维生素",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e006792_dUmJ",
+          "text": "<p>水分含量</p>",
+          "textPlain": "水分含量",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e0067e1_GzdU",
+          "text": "<p>pH 高低</p>",
+          "textPlain": "pH 高低",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e006743_WeOR"
+      ],
+      "correctAnswer": "op_90006900b8e006743_WeOR",
+      "analysis": "<p>基础知识 P333.（1）食品本身的组成和性质：动植物食品本身含有各种酶类。在适宜温度下酶类活动增强，使食品发生各种改变，如新鲜的肉和鱼的后熟，粮食、蔬菜、水果的呼吸作用。这些作用可引起食品组成成分分解，加速食品的腐败变质。（2）环境因素。主要有温度、湿度、紫外线和氧等。合适的环境温度可加速食品内的化学反应过程，且有利于微生物的生长繁殖。水分含量高的食品易于腐败变质。紫外线和空气中的氧均有加速食品组成成分氧化分解作用，特别是对油脂作用尤为显著。（3）微生物的作用。在食品腐败变质中起主要作用的是微生物。除一般食品细菌外还包括酵母与霉菌，但在一般情况下细菌常比酵母占优势。微生物本身具有分解食品中特定成分的酶的能力，一种是细胞外酶，可将食物中的多糖、蛋白质水解为简单的物质；另一种是细胞内酶，能分解细胞内的简单物质，其产物能使食品具有不良的气味和味道。故选 B。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00d553_R69Cck1H0A3",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 47,
+      "stem": "<p>[单选题]预防四季豆中毒的措施是（）</p>",
+      "stemText": "[单选题]预防四季豆中毒的措施是（）",
+      "options": [
+        {
+          "id": "op_90006900b8e0055c5_HRoe",
+          "text": "<p>烹调前用水浸泡并洗净</p>",
+          "textPlain": "烹调前用水浸泡并洗净",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e005627_0tIh",
+          "text": "<p>烹调时要烧熟煮透</p>",
+          "textPlain": "烹调时要烧熟煮透",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e005683_Dfkd",
+          "text": "<p>烹调时加醋</p>",
+          "textPlain": "烹调时加醋",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e0056de_K2gJ",
+          "text": "<p>熟食要冷藏</p>",
+          "textPlain": "熟食要冷藏",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e005627_0tIh"
+      ],
+      "correctAnswer": "op_90006900b8e005627_0tIh",
+      "analysis": "<p>基础知识 P387。四季豆中毒主要是四季豆中的有毒成分皂甙、植物血凝素引起，预防四季豆中毒的措施是要充分煮熟。故选 B。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00cbcd_itc7MBvx0A34",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 48,
+      "stem": "<p>[单选题]街头烤羊肉串，是将小块羊肉串在铁钎上，直接在炭火上烤制，这种羊肉串中含量较高的有（）</p>",
+      "stemText": "[单选题]街头烤羊肉串，是将小块羊肉串在铁钎上，直接在炭火上烤制，这种羊肉串中含量较高的有（）",
+      "options": [
+        {
+          "id": "op_90006900b8e009bfe_iZjq",
+          "text": "<p>黄曲霉毒素</p>",
+          "textPlain": "黄曲霉毒素",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e009c60_FPoZ",
+          "text": "<p>B（α）P</p>",
+          "textPlain": "B（α）P",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e009cb1_bkZo",
+          "text": "<p>氯丙烷</p>",
+          "textPlain": "氯丙烷",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e009d00_iRhI",
+          "text": "<p>丙烯酰胺</p>",
+          "textPlain": "丙烯酰胺",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e009c60_FPoZ"
+      ],
+      "correctAnswer": "op_90006900b8e009c60_FPoZ",
+      "analysis": "<p>基础知识 P352。熏烤食品时所使用的熏烟中含有多环芳烃（包括 B（α）P）。烤制时，滴于火上的食物脂肪焦化产物发生热聚合反应，形成 B（α）P，附着于食物表面。食物碳化时，脂肪热聚合生产 B（α）P。故选 B。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00cf41_kKgDSp9x0A23",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 49,
+      "stem": "<p>[单选题]某小学发生一起食物中毒。患者临床表现主要是剧烈呕吐、上腹部剧烈疼痛、腹泻，少数患者有低热。病人在当天上午都吃过学校供应的课间餐（外购的奶油蛋糕），未吃<br/>者不发病。潜伏期最短为 1h，最长为 6h。引起此类中毒的食物除了奶制品、含奶糕点外，还有（）</p>",
+      "stemText": "[单选题]某小学发生一起食物中毒。患者临床表现主要是剧烈呕吐、上腹部剧烈疼痛、腹泻，少数患者有低热。病人在当天上午都吃过学校供应的课间餐（外购的奶油蛋糕），未吃 者不发病。潜伏期最短为 1h，最长为 6h。引起此类中毒的食物除了奶制品、含奶糕点外，还有（）",
+      "options": [
+        {
+          "id": "op_90006900b8e00859a_4iXO",
+          "text": "<p>病死畜肉</p>",
+          "textPlain": "病死畜肉",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e0085f2_7PUC",
+          "text": "<p>剩饭、凉粉</p>",
+          "textPlain": "剩饭、凉粉",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e008648_k34j",
+          "text": "<p>罐头制品</p>",
+          "textPlain": "罐头制品",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00869d_t7GE",
+          "text": "<p>海产品</p>",
+          "textPlain": "海产品",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e0085f2_7PUC"
+      ],
+      "correctAnswer": "op_90006900b8e0085f2_7PUC",
+      "analysis": "<p>基础知识 P378。葡萄球菌食物中毒发病特点：①中毒多发生于夏、秋季节，其他季节亦可发生；②中毒食品主要为乳类及其制品、蛋及其制品、各类熟肉制品，其次为含有乳制品的冷冻食品，个别也有含淀粉类食物；③中毒原因主要是被葡萄球菌污染后的食品在较高温下保存时间过长。故选 B。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00d026_aLgKfUSe0A20",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 50,
+      "stem": "<p>[单选题]发芽马铃薯引起中毒的成分为（）</p>",
+      "stemText": "[单选题]发芽马铃薯引起中毒的成分为（）",
+      "options": [
+        {
+          "id": "op_90006900b8e007f1c_0HwW",
+          "text": "<p>组胺</p>",
+          "textPlain": "组胺",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e007f71_2aam",
+          "text": "<p>龙葵素</p>",
+          "textPlain": "龙葵素",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e007fc1_dJeU",
+          "text": "<p>皂甙</p>",
+          "textPlain": "皂甙",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e008010_VZcj",
+          "text": "<p>棉酚</p>",
+          "textPlain": "棉酚",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e007f71_2aam"
+      ],
+      "correctAnswer": "op_90006900b8e007f71_2aam",
+      "analysis": "<p>基础知识 P387。发芽马铃薯中毒有毒成分是龙葵素，0.2~0.4g 可致人中毒。故选 B。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00c620_4a6yByP20A52",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 51,
+      "stem": "<p>[单选题]粮仓虫害有甲虫、螨虫、蛾类，最适宜这些昆虫卵孵化繁殖的温度和湿度分别是（）</p>",
+      "stemText": "[单选题]粮仓虫害有甲虫、螨虫、蛾类，最适宜这些昆虫卵孵化繁殖的温度和湿度分别是（）",
+      "options": [
+        {
+          "id": "op_90006900b8e00c45e_Zwrf",
+          "text": "<p>10~15℃，&gt;65%</p>",
+          "textPlain": "10~15℃，&gt;65%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00c4a8_kBz5",
+          "text": "<p>18~21℃，&gt;60%</p>",
+          "textPlain": "18~21℃，&gt;60%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00c4f2_1mHL",
+          "text": "<p>18~21℃，&gt;65%</p>",
+          "textPlain": "18~21℃，&gt;65%",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e00c53d_Ralp",
+          "text": "<p>22~25℃，&gt;60%</p>",
+          "textPlain": "22~25℃，&gt;60%",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e00c4f2_1mHL"
+      ],
+      "correctAnswer": "op_90006900b8e00c4f2_1mHL",
+      "analysis": "<p>基础知识 P362。我国常见的仓储害虫有甲虫（大谷盗、米象、黑粉虫等）、螨虫（粉螨）及蛾类（螟蛾）等 50 余种。当仓库温度在 18~21℃、相对湿度在 65%以上时，适于虫卵孵化及害虫繁殖；当仓库温度在 10℃以下时，害虫活动减少。仓储害虫在原粮、半成品粮豆上都能生长并使其失去或降低食用价值。故选 C。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e004a0c_71SMWVjo1A14",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 52,
+      "stem": "<p>[多选题]N-亚硝基化合物的前体物包括（）</p>",
+      "stemText": "[多选题]N-亚硝基化合物的前体物包括（）",
+      "options": [
+        {
+          "id": "op_90006900b8dff151c_Wph6",
+          "text": "<p>硝酸盐</p>",
+          "textPlain": "硝酸盐",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff1571_cT0f",
+          "text": "<p>亚硝酸盐</p>",
+          "textPlain": "亚硝酸盐",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff15c9_IHc7",
+          "text": "<p>胺类物质</p>",
+          "textPlain": "胺类物质",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff161b_rQ73",
+          "text": "<p>氨</p>",
+          "textPlain": "氨",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8dff166b_zSia",
+          "text": "<p>铵盐</p>",
+          "textPlain": "铵盐",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8dff151c_Wph6",
+        "op_90006900b8dff1571_cT0f",
+        "op_90006900b8dff15c9_IHc7"
+      ],
+      "correctAnswer": [
+        "op_90006900b8dff151c_Wph6",
+        "op_90006900b8dff1571_cT0f",
+        "op_90006900b8dff15c9_IHc7"
+      ],
+      "analysis": "<p>基础知识 P350。N-亚硝基化合物的前体物包括 N-亚硝化剂和可亚硝化的含氮有机化合物。N-亚硝化剂包括硝酸盐和亚硝酸盐及其他氮氧化物，还包括与卤素离子或硫氰酸盐产生的复合物；可亚硝化的有机含氮化合物主要涉及胺、氨基酸、多肽、脲、脲烷、呱啶、酰胺等。故选 ABC。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00438a_ubu15aob1A34",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 53,
+      "stem": "<p>[多选题]有机形式毒性比无机形式的毒性强的重金属是（）</p>",
+      "stemText": "[多选题]有机形式毒性比无机形式的毒性强的重金属是（）",
+      "options": [
+        {
+          "id": "op_90006900b8dff4230_i5In",
+          "text": "<p>砷</p>",
+          "textPlain": "砷",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e000048_CwaX",
+          "text": "<p>汞</p>",
+          "textPlain": "汞",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e00009b_qTzb",
+          "text": "<p>镉</p>",
+          "textPlain": "镉",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e0000f0_v5KW",
+          "text": "<p>铅</p>",
+          "textPlain": "铅",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e000048_CwaX",
+        "op_90006900b8e00009b_qTzb",
+        "op_90006900b8e0000f0_v5KW"
+      ],
+      "correctAnswer": [
+        "op_90006900b8e000048_CwaX",
+        "op_90006900b8e00009b_qTzb",
+        "op_90006900b8e0000f0_v5KW"
+      ],
+      "analysis": "<p>基础知识 P346-349。食品中砷的毒性与其存在形式有关，食品中的砷有无机砷和有机砷两类，一般情况下，三价砷的毒性大于五价砷，无机砷的毒性大于有机砷。故选 BCD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e0042e8_R6cc6mo61A36",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 54,
+      "stem": "<p>[多选题]属于人畜共患传染病的是（）</p>",
+      "stemText": "[多选题]属于人畜共患传染病的是（）",
+      "options": [
+        {
+          "id": "op_90006900b8e00046d_DOpV",
+          "text": "<p>炭疽</p>",
+          "textPlain": "炭疽",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e0004c2_sKPm",
+          "text": "<p>旋毛虫病</p>",
+          "textPlain": "旋毛虫病",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e000516_ztBm",
+          "text": "<p>布氏杆菌病</p>",
+          "textPlain": "布氏杆菌病",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e00056a_r9lu",
+          "text": "<p>口蹄疫</p>",
+          "textPlain": "口蹄疫",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e00046d_DOpV",
+        "op_90006900b8e0004c2_sKPm",
+        "op_90006900b8e000516_ztBm",
+        "op_90006900b8e00056a_r9lu"
+      ],
+      "correctAnswer": [
+        "op_90006900b8e00046d_DOpV",
+        "op_90006900b8e0004c2_sKPm",
+        "op_90006900b8e000516_ztBm",
+        "op_90006900b8e00056a_r9lu"
+      ],
+      "analysis": "<p>基础知识 365.对人有传染性的牲畜疾病，称为人畜共患传染病。如炭疽、布氏杆菌病和口蹄疫等。有些牲畜疾病如猪瘟、猪出血性败血症不感染人，但当牲畜患病以后，全身抵抗力下降，其肌肉和内脏往往伴有沙门氏菌继发感染，人可因食入病畜肉引起沙门氏菌食物中毒。故选 ABCD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e004aaf_hI2Ocjgf1A12",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 55,
+      "stem": "<p>[多选题]发病主要在夏秋季的食物中毒为（）</p>",
+      "stemText": "[多选题]发病主要在夏秋季的食物中毒为（）",
+      "options": [
+        {
+          "id": "op_90006900b8dff10ff_Rp6U",
+          "text": "<p>沙门菌食物中毒</p>",
+          "textPlain": "沙门菌食物中毒",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff114c_fGmz",
+          "text": "<p>河豚鱼食物中毒</p>",
+          "textPlain": "河豚鱼食物中毒",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8dff1198_zHkS",
+          "text": "<p>葡萄球菌肠毒素中毒</p>",
+          "textPlain": "葡萄球菌肠毒素中毒",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff11e6_OP2j",
+          "text": "<p>肉毒梭菌毒素中毒</p>",
+          "textPlain": "肉毒梭菌毒素中毒",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8dff10ff_Rp6U",
+        "op_90006900b8dff1198_zHkS"
+      ],
+      "correctAnswer": [
+        "op_90006900b8dff10ff_Rp6U",
+        "op_90006900b8dff1198_zHkS"
+      ],
+      "analysis": "<p>基础知识 P377-379.（1）沙门菌食物中毒和葡萄球菌肠毒素中毒全年都可发生，多见于夏秋两季。故 AC 正确。（2）河豚的毒素常随季节变化而有差异，每年 2~5 月为生殖产卵器，毒性最强。6～7 月产卵后，卵巢萎缩，毒性减弱，所以河豚鱼食物中毒多发生于春季。故排除 B。（3）D 选项肉毒梭菌食物中毒四季均可发生，冬、春季节多发。故排除 D。故选AC。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e0040cb_Y5e1RWG81A42",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 56,
+      "stem": "<p>[多选题]包装材料的主要卫生问题为（）</p>",
+      "stemText": "[多选题]包装材料的主要卫生问题为（）",
+      "options": [
+        {
+          "id": "op_90006900b8e001401_Fjtk",
+          "text": "<p>聚合物单体</p>",
+          "textPlain": "聚合物单体",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e00145e_cyz1",
+          "text": "<p>降解产物的毒性</p>",
+          "textPlain": "降解产物的毒性",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e0014ba_POCF",
+          "text": "<p>添加助剂的使用</p>",
+          "textPlain": "添加助剂的使用",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e001514_521E",
+          "text": "<p>有毒重金属</p>",
+          "textPlain": "有毒重金属",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e001569_A0oA",
+          "text": "<p>以上都不是</p>",
+          "textPlain": "以上都不是",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e001401_Fjtk",
+        "op_90006900b8e00145e_cyz1",
+        "op_90006900b8e0014ba_POCF",
+        "op_90006900b8e001514_521E"
+      ],
+      "correctAnswer": [
+        "op_90006900b8e001401_Fjtk",
+        "op_90006900b8e00145e_cyz1",
+        "op_90006900b8e0014ba_POCF",
+        "op_90006900b8e001514_521E"
+      ],
+      "analysis": "<p>基础知识 355.（1）食品接触用塑料材料含有的低分子化合物，包括游离单体、低聚合度化合物、低分子降解产物，易向食品中迁移，可能对人体有一定的毒性作用。（2）含有的添加剂在一定条件下向食品中迁移。（3）印刷油墨和黏合剂中存在有毒化学物质：如油墨由颜料、黏合剂和添加剂构成，颜料中的铅、镉、汞、铬等有毒金属和苯及多环芳烃类，可向食品中迁移。故选 ABCD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e004481_IcENCavf1A31",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 57,
+      "stem": "<p>[多选题]不是由食品污染引起的食物中毒是（）</p>",
+      "stemText": "[多选题]不是由食品污染引起的食物中毒是（）",
+      "options": [
+        {
+          "id": "op_90006900b8dff3ab2_FLcw",
+          "text": "<p>河豚鱼中毒</p>",
+          "textPlain": "河豚鱼中毒",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff3b09_0Pgl",
+          "text": "<p>木薯中毒</p>",
+          "textPlain": "木薯中毒",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff3b5c_8eo4",
+          "text": "<p>毒蕈中毒</p>",
+          "textPlain": "毒蕈中毒",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff3bb0_hbmf",
+          "text": "<p>肉毒梭菌中毒</p>",
+          "textPlain": "肉毒梭菌中毒",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8dff3c03_OqnZ",
+          "text": "<p>发芽马铃薯中毒</p>",
+          "textPlain": "发芽马铃薯中毒",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8dff3ab2_FLcw",
+        "op_90006900b8dff3b09_0Pgl",
+        "op_90006900b8dff3b5c_8eo4",
+        "op_90006900b8dff3c03_OqnZ"
+      ],
+      "correctAnswer": [
+        "op_90006900b8dff3ab2_FLcw",
+        "op_90006900b8dff3b09_0Pgl",
+        "op_90006900b8dff3b5c_8eo4",
+        "op_90006900b8dff3c03_OqnZ"
+      ],
+      "analysis": "<p>基础知识 376。（1）食物中毒按病原物质分为细菌性食物中毒、有毒动植物中毒、化学性食物中毒、真菌毒素和霉变食品中毒。河豚鱼中毒、木薯中毒、毒蕈中毒、发芽马铃薯中毒都是由于食物本身含有的有毒物质导致的食物中毒，不是由于食品污染引起的。故ABCE 正确。（2）D 选项肉毒梭菌食物中毒中毒原因主要是被污染了肉毒毒素的食品在食用前未进行彻底的加热处理。故选 ABCE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e0041cd_1iiJxEFz1A39",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 58,
+      "stem": "<p>[多选题]硝胺在（）条件下不稳定。</p>",
+      "stemText": "[多选题]硝胺在（）条件下不稳定。",
+      "options": [
+        {
+          "id": "op_90006900b8e000bd2_MYWT",
+          "text": "<p>酸性环境</p>",
+          "textPlain": "酸性环境",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e000c2a_dsn0",
+          "text": "<p>中性环境</p>",
+          "textPlain": "中性环境",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e000c7e_MWuz",
+          "text": "<p>碱性环境</p>",
+          "textPlain": "碱性环境",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e000cd1_6yJU",
+          "text": "<p>pH=4</p>",
+          "textPlain": "pH=4",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e000d23_QlXv",
+          "text": "<p>PH=10</p>",
+          "textPlain": "PH=10",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e000c2a_dsn0",
+        "op_90006900b8e000c7e_MWuz",
+        "op_90006900b8e000d23_QlXv"
+      ],
+      "correctAnswer": [
+        "op_90006900b8e000c2a_dsn0",
+        "op_90006900b8e000c7e_MWuz",
+        "op_90006900b8e000d23_QlXv"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e003ebd_iuLMIoJn1A48",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 59,
+      "stem": "<p>[多选题]食醋具有腐蚀性，故不应储存于（）中。</p>",
+      "stemText": "[多选题]食醋具有腐蚀性，故不应储存于（）中。",
+      "options": [
+        {
+          "id": "op_90006900b8e002445_YivF",
+          "text": "<p>玻璃容器</p>",
+          "textPlain": "玻璃容器",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00249d_lE2w",
+          "text": "<p>金属容器</p>",
+          "textPlain": "金属容器",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e0024f5_IgbC",
+          "text": "<p>不耐酸的塑料容器</p>",
+          "textPlain": "不耐酸的塑料容器",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e00254b_BCNu",
+          "text": "<p>搪瓷容器</p>",
+          "textPlain": "搪瓷容器",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e00259a_LAsh",
+          "text": "<p>陶瓷容器</p>",
+          "textPlain": "陶瓷容器",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e00249d_lE2w",
+        "op_90006900b8e0024f5_IgbC",
+        "op_90006900b8e00254b_BCNu",
+        "op_90006900b8e00259a_LAsh"
+      ],
+      "correctAnswer": [
+        "op_90006900b8e00249d_lE2w",
+        "op_90006900b8e0024f5_IgbC",
+        "op_90006900b8e00254b_BCNu",
+        "op_90006900b8e00259a_LAsh"
+      ],
+      "analysis": "<p>技能操作 P196.(1)食醋的主要成分为醋酸，放在金属容器和不耐酸容器中易导致重金属溶出以及塑料容器的溶解。(2)酸性食品如醋、果汁等可溶解金属、搪瓷、陶瓷等容器中的铅、镉等有害金属而造成污染。故选 BCDE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e003fc5_fzJyyTbl1A45",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 60,
+      "stem": "<p>[多选题]防止油脂酸败，宜采取的措施是（）</p>",
+      "stemText": "[多选题]防止油脂酸败，宜采取的措施是（）",
+      "options": [
+        {
+          "id": "op_90006900b8e001c51_9CW5",
+          "text": "<p>加防腐剂</p>",
+          "textPlain": "加防腐剂",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e001cab_PJDW",
+          "text": "<p>加抗氧化剂</p>",
+          "textPlain": "加抗氧化剂",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e001d00_Qs9I",
+          "text": "<p>避免金属污染</p>",
+          "textPlain": "避免金属污染",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e001d59_6gUu",
+          "text": "<p>严格精炼，提高纯度</p>",
+          "textPlain": "严格精炼，提高纯度",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e001db8_wWOs",
+          "text": "<p>避光、隔氧、低温存放</p>",
+          "textPlain": "避光、隔氧、低温存放",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e001cab_PJDW",
+        "op_90006900b8e001d00_Qs9I",
+        "op_90006900b8e001d59_6gUu",
+        "op_90006900b8e001db8_wWOs"
+      ],
+      "correctAnswer": [
+        "op_90006900b8e001cab_PJDW",
+        "op_90006900b8e001d00_Qs9I",
+        "op_90006900b8e001d59_6gUu",
+        "op_90006900b8e001db8_wWOs"
+      ],
+      "analysis": "<p>基础知识 P333.食品中脂肪酸败程度主要受脂肪酸的饱和程度、紫外线、氧、水分、天然抗氧化物、食品中微生物的脂肪酶等多种因素的影响。此外，铜、铁、镍等金属离子及油料中的动植物残渣均有促进油脂酸败的作用。根据其影响因素，采取适当的措施。故选BCDE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e0045ba_OHFFExVo1A27",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 61,
+      "stem": "<p>[多选题]蔬菜水果的主要卫生问题是（）</p>",
+      "stemText": "[多选题]蔬菜水果的主要卫生问题是（）",
+      "options": [
+        {
+          "id": "op_90006900b8dff3021_8D5d",
+          "text": "<p>微生物的污染</p>",
+          "textPlain": "微生物的污染",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff306a_fIng",
+          "text": "<p>寄生虫的污染</p>",
+          "textPlain": "寄生虫的污染",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff30bc_1lM1",
+          "text": "<p>工业废水的污染</p>",
+          "textPlain": "工业废水的污染",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff3113_AN4M",
+          "text": "<p>农药残留的污染</p>",
+          "textPlain": "农药残留的污染",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff3168_xekS",
+          "text": "<p>人畜粪便的污染</p>",
+          "textPlain": "人畜粪便的污染",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8dff3021_8D5d",
+        "op_90006900b8dff306a_fIng",
+        "op_90006900b8dff30bc_1lM1",
+        "op_90006900b8dff3113_AN4M",
+        "op_90006900b8dff3168_xekS"
+      ],
+      "correctAnswer": [
+        "op_90006900b8dff3021_8D5d",
+        "op_90006900b8dff306a_fIng",
+        "op_90006900b8dff30bc_1lM1",
+        "op_90006900b8dff3113_AN4M",
+        "op_90006900b8dff3168_xekS"
+      ],
+      "analysis": "<p>基础知识 P363。蔬菜水果的主要卫生问题：微生物和寄生虫卵的污染；工业废水和生活污水的污染；蔬菜和水果中的农药残留；腐败变质与亚硝酸盐含量。故选 ABCDE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e004867_YPVc0gKP1A19",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 62,
+      "stem": "<p>[多选题]细菌性食物中毒的流行病学特点是（）</p>",
+      "stemText": "[多选题]细菌性食物中毒的流行病学特点是（）",
+      "options": [
+        {
+          "id": "op_90006900b8dff20b7_R63j",
+          "text": "<p>一般病程短，病死率低</p>",
+          "textPlain": "一般病程短，病死率低",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff20ff_76Qa",
+          "text": "<p>全年皆可发病，尤以 7-9 月高发</p>",
+          "textPlain": "全年皆可发病，尤以 7-9 月高发",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff2145_gHV0",
+          "text": "<p>全年皆可发病，一般以 3-5 月高发</p>",
+          "textPlain": "全年皆可发病，一般以 3-5 月高发",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8dff2189_SDcM",
+          "text": "<p>引起中毒的食品以植物性食品为主</p>",
+          "textPlain": "引起中毒的食品以植物性食品为主",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8dff21cf_d3QD",
+          "text": "<p>是最常见的一类食物中毒</p>",
+          "textPlain": "是最常见的一类食物中毒",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8dff20b7_R63j",
+        "op_90006900b8dff20ff_76Qa",
+        "op_90006900b8dff21cf_d3QD"
+      ],
+      "correctAnswer": [
+        "op_90006900b8dff20b7_R63j",
+        "op_90006900b8dff20ff_76Qa",
+        "op_90006900b8dff21cf_d3QD"
+      ],
+      "analysis": "<p>基础知识 P376-377。细菌性食物中毒是最常见的一类食物中毒，全年皆可发生，但在夏秋季发生较多，引起细菌性食物中毒的食物主要是动物性食品。一般病程短、恢复快、愈后良好。对抵抗力低的人群，如老人、儿童、病人和身体衰弱者，发病症状较为严重。故选 ABE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00417a_Ecn3Vn3z1A40",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 63,
+      "stem": "<p>[多选题]单端孢霉烯族类化合物毒作用的共同特点是有较强的（）</p>",
+      "stemText": "[多选题]单端孢霉烯族类化合物毒作用的共同特点是有较强的（）",
+      "options": [
+        {
+          "id": "op_90006900b8e000e45_tkkO",
+          "text": "<p>细胞毒性</p>",
+          "textPlain": "细胞毒性",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e000ea9_8LJ8",
+          "text": "<p>免疫抑制作用</p>",
+          "textPlain": "免疫抑制作用",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e000f11_oQfs",
+          "text": "<p>致畸作用</p>",
+          "textPlain": "致畸作用",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e000f9a_xF1S",
+          "text": "<p>生殖毒性</p>",
+          "textPlain": "生殖毒性",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e001008_5hgc",
+          "text": "<p>抑制胆碱脂酶活性</p>",
+          "textPlain": "抑制胆碱脂酶活性",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e000e45_tkkO",
+        "op_90006900b8e000ea9_8LJ8",
+        "op_90006900b8e000f11_oQfs"
+      ],
+      "correctAnswer": [
+        "op_90006900b8e000e45_tkkO",
+        "op_90006900b8e000ea9_8LJ8",
+        "op_90006900b8e000f11_oQfs"
+      ],
+      "analysis": "<p>基础知识 P341.单端孢霉烯族化合物毒性作用的共同特点是有较强的细胞毒性、免疫抑制作用及致畸作用，部分有弱的致癌作用。故选 ABC。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00401e_KzW2qXNx1A44",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 64,
+      "stem": "<p>[多选题]食物中毒的特点是（）</p>",
+      "stemText": "[多选题]食物中毒的特点是（）",
+      "options": [
+        {
+          "id": "op_90006900b8e00198e_oolB",
+          "text": "<p>发病呈暴发性</p>",
+          "textPlain": "发病呈暴发性",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e0019e6_y90p",
+          "text": "<p>中毒病人一般具有相似的临床的表现</p>",
+          "textPlain": "中毒病人一般具有相似的临床的表现",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e001a3e_Q5Rx",
+          "text": "<p>发病与进食有关</p>",
+          "textPlain": "发病与进食有关",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e001a92_lW4m",
+          "text": "<p>食物中毒病人对健康人没有传染性</p>",
+          "textPlain": "食物中毒病人对健康人没有传染性",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e001ae8_XgdG",
+          "text": "<p>食物中毒病人对健康人有传染性</p>",
+          "textPlain": "食物中毒病人对健康人有传染性",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e00198e_oolB",
+        "op_90006900b8e0019e6_y90p",
+        "op_90006900b8e001a3e_Q5Rx",
+        "op_90006900b8e001a92_lW4m"
+      ],
+      "correctAnswer": [
+        "op_90006900b8e00198e_oolB",
+        "op_90006900b8e0019e6_y90p",
+        "op_90006900b8e001a3e_Q5Rx",
+        "op_90006900b8e001a92_lW4m"
+      ],
+      "analysis": "<p>基础知识 P375。食物中毒发生的原因各不相同，但发病具有下述共同特点：（1）发病呈暴发性，潜伏期短，来势急剧，短时间内可能有多数人发病，发病曲线呈上升的趋势；（2）中毒病人一般具有相似的临床表现，常常出现恶心、呕吐、腹痛、腹泻等消化道症状；（3）发病与食物相关，患者在近期内都食用过同样的食物，发病范围局限在食用该有毒食物的人群，停止食用该食物后很快停止，发病曲线在突然上升之后突然呈下降趋势，无余波；（4）食物中毒病人对健康人不具传染性。故选 ABCD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e004af9_37mmQOu21A11",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 65,
+      "stem": "<p>[多选题]不属于食物中毒的为（）</p>",
+      "stemText": "[多选题]不属于食物中毒的为（）",
+      "options": [
+        {
+          "id": "op_90006900b8dff0f16_qo0g",
+          "text": "<p>暴饮暴食引起的肠胃炎</p>",
+          "textPlain": "暴饮暴食引起的肠胃炎",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff0f55_7LdA",
+          "text": "<p>寄生虫病</p>",
+          "textPlain": "寄生虫病",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff0f9c_shaF",
+          "text": "<p>痢疾</p>",
+          "textPlain": "痢疾",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff0fe6_JHNn",
+          "text": "<p>霉变甘蔗中毒</p>",
+          "textPlain": "霉变甘蔗中毒",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8dff0f16_qo0g",
+        "op_90006900b8dff0f55_7LdA",
+        "op_90006900b8dff0f9c_shaF"
+      ],
+      "correctAnswer": [
+        "op_90006900b8dff0f16_qo0g",
+        "op_90006900b8dff0f55_7LdA",
+        "op_90006900b8dff0f9c_shaF"
+      ],
+      "analysis": "<p>基础知识 P375。（1）食物中毒是指摄入了含有生物性或化学性有毒有害物质的食物，或把有毒有害物质当作食物摄入后出现的非传染性疾病。食物中毒既不包括因暴饮暴食引起的急性胃肠炎、寄生虫病以及经饮食肠道传染的疾病，也不包括因一次大量或长期少量多次摄入某些有毒有害物质而引起的以慢性毒害未主要特征的疾病。故 AB 正确。（2）痢疾可引起肠道传染性疾病，故 C 正确。（3）D 选项霉变甘蔗中毒属于真菌毒素引起的食物中毒。故排除 D。故选 ABC。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e003f6f_2KGKkOpZ1A46",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 66,
+      "stem": "<p>[多选题]发现购进的鱼品中混入河豚鱼时，首先要做的是（）（学会删减）</p>",
+      "stemText": "[多选题]发现购进的鱼品中混入河豚鱼时，首先要做的是（）（学会删减）",
+      "options": [
+        {
+          "id": "op_90006900b8e001f23_8hUp",
+          "text": "<p>立即废弃不食用</p>",
+          "textPlain": "立即废弃不食用",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e001f86_5uGO",
+          "text": "<p>去内脏后烧熟煮透</p>",
+          "textPlain": "去内脏后烧熟煮透",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e001fe3_XF7M",
+          "text": "<p>立即报告当地卫生监督部门</p>",
+          "textPlain": "立即报告当地卫生监督部门",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e00203e_ucNT",
+          "text": "<p>通知供货单位</p>",
+          "textPlain": "通知供货单位",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e002098_1iIn",
+          "text": "<p>把鱼品封存，等待处理</p>",
+          "textPlain": "把鱼品封存，等待处理",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e001fe3_XF7M",
+        "op_90006900b8e002098_1iIn"
+      ],
+      "correctAnswer": [
+        "op_90006900b8e001fe3_XF7M",
+        "op_90006900b8e002098_1iIn"
+      ],
+      "analysis": "<p></p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e003a6f_VaFQ8joU1A50",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 67,
+      "stem": "<p>[多选题]油脂中天然存在的有害物质包括（）</p>",
+      "stemText": "[多选题]油脂中天然存在的有害物质包括（）",
+      "options": [
+        {
+          "id": "op_90006900b8e00297b_gPxW",
+          "text": "<p>棉酚</p>",
+          "textPlain": "棉酚",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e0029d2_syD9",
+          "text": "<p>芥子甙</p>",
+          "textPlain": "芥子甙",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e002a2e_gp2X",
+          "text": "<p>芥酸</p>",
+          "textPlain": "芥酸",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e002c88_J1t4",
+          "text": "<p>大豆皂甙</p>",
+          "textPlain": "大豆皂甙",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e002cf3_UYFg",
+          "text": "<p>大豆异黄酮</p>",
+          "textPlain": "大豆异黄酮",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e00297b_gPxW",
+        "op_90006900b8e0029d2_syD9",
+        "op_90006900b8e002a2e_gp2X"
+      ],
+      "correctAnswer": [
+        "op_90006900b8e00297b_gPxW",
+        "op_90006900b8e0029d2_syD9",
+        "op_90006900b8e002a2e_gp2X"
+      ],
+      "analysis": "<p>食用油脂天然存在的有害物质包括：（1）棉酚：棉籽的色素腺体内含有多种毒性物质，如棉酚、棉酚紫和棉酚绿，其中棉酚有游离型和结合型之分。具有毒性作用的游离棉酚是一种原浆毒，一次性大量食用或长期少量食用含有较高游离棉酚的棉籽油可引起亚急性或慢性中毒，主要对生殖系统、神经系统和心、肝、肾等实质脏器产生严重损害。棉籽油中游离棉酚的含量因加工方法不同而有明显差异，采用冷榨法生产的棉籽油中游离棉酚的含量很高，可达 0.8%以上；热榨时棉籽经蒸炒加热，游离棉酚与蛋白质作用形成结合棉酚、压榨时大多数留在棉籽饼中，故用热榨法生产的棉籽油中游离棉酚的含量可明显降低，仅为冷榨法的5%~10%。（2）芥子油苷：芥子油苷普遍存在于十字花科植物中，以油菜籽中含量较多。芥子油苷在植物组织中葡萄糖硫苷酶的作用下可水解为硫氰酸酯、异硫氰酸盐和腈。硫氰化物具有致甲状腺肿作用，其机制为阻断甲状腺对碘的吸收，使甲状腺代偿性肿大。腈的毒性很强，能抑制动物生长发育或致死。但这些硫化合物大多为挥发性物质，在加热过程中可因挥发而被去除。（3）芥酸：一种二十二碳单不饱和脂肪酸，普通菜籽油中含量约为 20%~55%。动物试验表明，芥酸可促使脂肪在多种动物心肌中聚积，导致心肌的单核细胞浸润和纤维化、心肌坏死，并损害肝、肾等器官。此外，芥酸还可导致动物生长发育障碍和生殖功能下降。（4）大豆皂甙和大豆异黄酮是大豆中的有益成分。故选 ABC。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e0048bc_i5KxUevW1A18",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 68,
+      "stem": "<p>[多选题]菌落总数的食品卫生学意义为（）</p>",
+      "stemText": "[多选题]菌落总数的食品卫生学意义为（）",
+      "options": [
+        {
+          "id": "op_90006900b8dff1e7b_RDMf",
+          "text": "<p>食品清洁状态标志</p>",
+          "textPlain": "食品清洁状态标志",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff1ed4_gLuT",
+          "text": "<p>食品曾受温血动物粪便污染</p>",
+          "textPlain": "食品曾受温血动物粪便污染",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8dff1f4b_xIsS",
+          "text": "<p>预测致病菌污染可能性</p>",
+          "textPlain": "预测致病菌污染可能性",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8dff1f96_9bHs",
+          "text": "<p>预测食品耐保藏性</p>",
+          "textPlain": "预测食品耐保藏性",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff1fdc_Zbv7",
+          "text": "<p>食品对人体健康的危害程度</p>",
+          "textPlain": "食品对人体健康的危害程度",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8dff1e7b_RDMf",
+        "op_90006900b8dff1f96_9bHs"
+      ],
+      "correctAnswer": [
+        "op_90006900b8dff1e7b_RDMf",
+        "op_90006900b8dff1f96_9bHs"
+      ],
+      "analysis": "<p>基础知识 P337。菌落总数是指被检测样品单位重量（g）、单位容积（mL）或单位表面积（cm2）内，所含能在严格规定的条件下（培养基、PH、培养温度与时间、计数方法等）培养所生长得细菌菌落总数。其意义在于，它是判断食品清洁状态和预测食品的耐保藏性的标志。故选 AD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e004817_DSKlGxuv1A20",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 69,
+      "stem": "<p>[多选题]亚硝酸盐中毒（）</p>",
+      "stemText": "[多选题]亚硝酸盐中毒（）",
+      "options": [
+        {
+          "id": "op_90006900b8dff229d_EDR6",
+          "text": "<p>属化学性食物中毒</p>",
+          "textPlain": "属化学性食物中毒",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff22d3_yxxO",
+          "text": "<p>由于食入腌制过久的蔬菜</p>",
+          "textPlain": "由于食入腌制过久的蔬菜",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8dff231d_AJxq",
+          "text": "<p>皮肤可出现青紫症状</p>",
+          "textPlain": "皮肤可出现青紫症状",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff2362_zxvD",
+          "text": "<p>可出现全身组织缺氧表现</p>",
+          "textPlain": "可出现全身组织缺氧表现",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff23a6_R9Df",
+          "text": "<p>潜伏期较长</p>",
+          "textPlain": "潜伏期较长",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8dff229d_EDR6",
+        "op_90006900b8dff231d_AJxq",
+        "op_90006900b8dff2362_zxvD"
+      ],
+      "correctAnswer": [
+        "op_90006900b8dff229d_EDR6",
+        "op_90006900b8dff231d_AJxq",
+        "op_90006900b8dff2362_zxvD"
+      ],
+      "analysis": "<p>基础知识 P387。（1）食物中毒按病原物质分为细菌性食物中毒、有毒动植物中毒、化学性食物中毒、真菌毒素和霉变食品中毒。亚硝酸盐食物中毒属于化学性食物中毒。故 A正确。（2）亚硝酸盐中毒指食用了含硝酸盐及亚硝酸盐的蔬菜或误食亚硝酸盐后引起的一种高铁血红蛋白血症，也称肠源性青紫症。亚硝酸盐中毒机理：经消化道被迅速吸收入血，使血液中的亚铁血红蛋白氧化成为高铁血红蛋白，从而失去携氧能，造成组织缺氧。故 CD 正确。（3）亚硝酸盐的来源：①新鲜的叶类菜如菠菜、芹菜、大白菜、小白菜、圆白菜、生菜、韭菜、甜菜、菜花等含有硝酸盐，但一般摄入量并无碍，如大量摄入后，在肠道内由于硝酸盐还原菌的作用也可转化为亚硝酸盐。因此新鲜蔬菜煮熟后若存置太久，或不新鲜的蔬菜中，亚硝酸盐的含量会明显增加；②刚腌制不久的蔬菜（暴腌菜）含有大量亚硝酸盐，尤其是加盐量少于 12%，气温高于 20℃的情况下，可使菜中亚硝酸盐含量增加，第 7~8 天达高峰，一般于腌后 20 天降至最低。故排除 B。③苦井水含较多的硝酸盐，当用该水煮粥或食物，再在不洁的锅内放置过夜后，则硝酸盐在细菌作用下可还原成亚硝酸盐。④使用蔬菜过多时，大量硝酸盐进入肠道，对于儿童胃肠机能紊乱、贫血、蛔虫症等消化功能欠佳者，肠道内细菌可将硝酸盐转化为亚硝酸盐，且由于形成过多、过快而来不及分解，结果大量亚硝酸盐进入血液导致中毒。⑤腌肉制品加入过量硝酸盐或亚硝酸盐。⑥误将亚硝酸盐当做食盐应用。（4）误食纯亚硝酸盐引起的中毒，潜伏期一般为 10-15min；大量食入蔬菜或未腌透类者，潜伏期一般为 1~3h，个别长达 20h 发病。故选 ACD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e0047cf_f2GtQqaH1A21",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 70,
+      "stem": "<p>[多选题]食物中毒的发病特点是（）</p>",
+      "stemText": "[多选题]食物中毒的发病特点是（）",
+      "options": [
+        {
+          "id": "op_90006900b8dff2493_ZWuY",
+          "text": "<p>发病潜伏期短</p>",
+          "textPlain": "发病潜伏期短",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff24db_ti0a",
+          "text": "<p>发病与食物有关</p>",
+          "textPlain": "发病与食物有关",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff2520_bnPY",
+          "text": "<p>中毒病人的临床表现相似</p>",
+          "textPlain": "中毒病人的临床表现相似",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff2564_RT3u",
+          "text": "<p>能造成人与人之间的传染</p>",
+          "textPlain": "能造成人与人之间的传染",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8dff25a9_qPDG",
+          "text": "<p>病情严重，常导致死亡</p>",
+          "textPlain": "病情严重，常导致死亡",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8dff2493_ZWuY",
+        "op_90006900b8dff24db_ti0a",
+        "op_90006900b8dff2520_bnPY"
+      ],
+      "correctAnswer": [
+        "op_90006900b8dff2493_ZWuY",
+        "op_90006900b8dff24db_ti0a",
+        "op_90006900b8dff2520_bnPY"
+      ],
+      "analysis": "<p>基础知识 P375。食物中毒发生的原因各不相同，但发病具有下述共同特点：（1）发病呈爆发性，潜伏期短，来势急剧，短时间内可能有多数人发病，发病曲线呈上升的趋势；（2）中毒病人一般具有相似的临床表现，常常出现恶心、呕吐、腹痛、腹泻等消化道症状；（3）发病与食物相关，患者在近期内都食用过同样的食物，发病范围局限在食用该有毒食物的人群，停止食用该食物后很快停止，发病曲线在突然上升之后突然呈下降趋势，无余波；（4）食物中毒病人对健康人不具传染性。故选 ABC。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00456d_IIj2cynY1A28",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 71,
+      "stem": "<p>[多选题]蔬菜水果在正常情况下，硝酸盐和亚硝酸盐的含量都是很低的，如果升高是因为<br/>（）</p>",
+      "stemText": "[多选题]蔬菜水果在正常情况下，硝酸盐和亚硝酸盐的含量都是很低的，如果升高是因为 （）",
+      "options": [
+        {
+          "id": "op_90006900b8dff328e_X8Bn",
+          "text": "<p>生长时碰到干旱</p>",
+          "textPlain": "生长时碰到干旱",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff32e6_U2sB",
+          "text": "<p>收获后，在不恰当的环境中储存</p>",
+          "textPlain": "收获后，在不恰当的环境中储存",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff333a_4J55",
+          "text": "<p>蔬菜进行腌制</p>",
+          "textPlain": "蔬菜进行腌制",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff3391_iosH",
+          "text": "<p>大棚中的蔬菜</p>",
+          "textPlain": "大棚中的蔬菜",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8dff33eb_XxOc",
+          "text": "<p>微生物污染</p>",
+          "textPlain": "微生物污染",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8dff328e_X8Bn",
+        "op_90006900b8dff32e6_U2sB",
+        "op_90006900b8dff333a_4J55",
+        "op_90006900b8dff33eb_XxOc"
+      ],
+      "correctAnswer": [
+        "op_90006900b8dff328e_X8Bn",
+        "op_90006900b8dff32e6_U2sB",
+        "op_90006900b8dff333a_4J55",
+        "op_90006900b8dff33eb_XxOc"
+      ],
+      "analysis": "<p>基础知识 P350。肥料和土壤中氨氮除大部分参加了蛋白质合成外，还有一小部分通过硝化及亚硝化作用形成硝酸盐及亚硝酸盐。正常生长情况下，蔬菜水果中硝酸盐与亚硝酸盐的含量是很少的，但在生长时干旱、收获后不恰当的环境下存放或腌制时，硝酸盐与亚硝酸盐的量即有所增加。施用硝酸盐化肥可使蔬菜中含有较多的硝酸盐，腌渍时，因时间、盐分不够，蔬菜容易腐败变质，腐败菌可将硝酸盐还原为亚硝酸盐，导致亚硝酸盐含量增高。故选 ABCE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e004a5e_2gPRQcxr1A13",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 72,
+      "stem": "<p>[多选题]属于真菌毒素中毒的为（）</p>",
+      "stemText": "[多选题]属于真菌毒素中毒的为（）",
+      "options": [
+        {
+          "id": "op_90006900b8dff12f8_7dHf",
+          "text": "<p>副溶血弧菌食物中毒</p>",
+          "textPlain": "副溶血弧菌食物中毒",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8dff132d_buEu",
+          "text": "<p>青皮红肉腐败鱼中毒</p>",
+          "textPlain": "青皮红肉腐败鱼中毒",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8dff1381_eht8",
+          "text": "<p>赤霉病麦中毒</p>",
+          "textPlain": "赤霉病麦中毒",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff13d0_femP",
+          "text": "<p>霉变甘蔗中毒</p>",
+          "textPlain": "霉变甘蔗中毒",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8dff1381_eht8",
+        "op_90006900b8dff13d0_femP"
+      ],
+      "correctAnswer": [
+        "op_90006900b8dff1381_eht8",
+        "op_90006900b8dff13d0_femP"
+      ],
+      "analysis": "<p>基础知识 P389-390。（1）食物中毒按病原物质分为细菌性食物中毒、有毒动植物中毒、化学性食物中毒、真菌毒素和霉变食品中毒。A 选项副溶血弧菌食物中毒属于细菌性食物中毒，故排除 A。（2）当含组胺高的鱼不新鲜或腐败时，鱼体中游离组氨酸经脱羧酶作用产生组胺，当组胺积蓄至一定量时，食后便可引起中毒。引起组胺中毒的鱼类主要是海产鱼中的青皮红肉鱼类。故排除 B。（3）赤霉病麦中毒是由于误食赤霉菌（一类真菌）侵染的麦类引起，引起麦类赤霉病的真菌，主要为镰刀菌属中的禾谷镰刀菌。故 C 正确。（4）霉变甘蔗中毒是霉变甘蔗中的节菱孢霉产生的 3-硝基丙酸引起，故 D 正确。故选 CD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e004d1e_2EW6UOOb1A4",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 73,
+      "stem": "<p>[多选题]属于神经毒素的有（）</p>",
+      "stemText": "[多选题]属于神经毒素的有（）",
+      "options": [
+        {
+          "id": "op_90006900b8dfefcd5_66KF",
+          "text": "<p>黄曲霉毒素</p>",
+          "textPlain": "黄曲霉毒素",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8dfefd22_8MN1",
+          "text": "<p>河豚毒素</p>",
+          "textPlain": "河豚毒素",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dfefd6a_eo6t",
+          "text": "<p>致呕毒素</p>",
+          "textPlain": "致呕毒素",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8dfefdad_3hWd",
+          "text": "<p>3-硝基丙酸</p>",
+          "textPlain": "3-硝基丙酸",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8dfefd22_8MN1",
+        "op_90006900b8dfefdad_3hWd"
+      ],
+      "correctAnswer": [
+        "op_90006900b8dfefd22_8MN1",
+        "op_90006900b8dfefdad_3hWd"
+      ],
+      "analysis": "<p>基础知识 P338，382，342.（1）选项 A 黄曲霉毒素具有肝脏毒性，一次口服中毒剂量后，可出现肝实质细胞环死、胆管上皮增生、肝脂肪浸润及肝出血等急性病变。故排除 A。（2）B 选项河豚毒素是一种神经毒，可引起中毒的河豚毒素可分为河豚素、河豚酸、河豚卵巢毒素及河豚肝脏毒素。故 B 正确。（3）C 选项致呕毒素具有较强的细胞毒性、免疫抑制作用及致畸作用。故排除 C。（4）3-硝基丙酸主要损害中枢神经系统。故选 BD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e0046b4_puNCg7jR1A25",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 74,
+      "stem": "<p>[多选题]粮豆类食品的主要卫生问题是（）</p>",
+      "stemText": "[多选题]粮豆类食品的主要卫生问题是（）",
+      "options": [
+        {
+          "id": "op_90006900b8dff2c36_3di4",
+          "text": "<p>霉菌和霉菌毒素的污染</p>",
+          "textPlain": "霉菌和霉菌毒素的污染",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff2c7d_eBNQ",
+          "text": "<p>农药残留的污染</p>",
+          "textPlain": "农药残留的污染",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff2cc2_Ia1T",
+          "text": "<p>寄生虫的污染</p>",
+          "textPlain": "寄生虫的污染",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8dff2d05_2hE7",
+          "text": "<p>仓储虫害的污染</p>",
+          "textPlain": "仓储虫害的污染",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff2d48_ksJd",
+          "text": "<p>污水灌溉</p>",
+          "textPlain": "污水灌溉",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8dff2c36_3di4",
+        "op_90006900b8dff2c7d_eBNQ",
+        "op_90006900b8dff2d05_2hE7",
+        "op_90006900b8dff2d48_ksJd"
+      ],
+      "correctAnswer": [
+        "op_90006900b8dff2c36_3di4",
+        "op_90006900b8dff2c7d_eBNQ",
+        "op_90006900b8dff2d05_2hE7",
+        "op_90006900b8dff2d48_ksJd"
+      ],
+      "analysis": "<p>基础知识 P362。粮豆类食品主要卫生问题：（1）霉菌和霉菌毒素污染：粮豆类在农田生产期、收获及储藏过程中的各个环节均可受到霉菌污染。当环境湿度较大、温度增高时，<br/>菌易在粮豆中生长繁殖使粮豆发生霉变。故 A 正确。（2）农药残留：粮豆中农药残留可来自防治病虫害和除草时直接施用的农药和通过水、空气、土壤等途径将环境中污染的农药吸收、进入粮豆作物中。故 B 正确。（3）有毒有害物质的污染：主要是汞、镉、砷、铅、铬、酚和氰化物，其原因主要是用未经处理或处理不彻底的工业废水和生活污水对农田、菜地灌溉。故 E 正确。（4）仓储害虫。我国常见的仓储害虫有甲虫（大谷盗、米象、谷盘和黑粉虫等）、螨虫（粉螨）及蛾类（织蛾）等 50 余种。当仓库温度在 18～21℃、相对湿度在 65%以上时，适于虫卵孵化及害虫繁殖；当仓库温度在 10℃以下时，害虫活动减少。仓储害虫在原粮、半成品粮豆上都能生长并使其失去或降低食用价值。故 D 正确。（5）其他污染。包括无机夹杂物和有毒种子的污染。泥土、沙石和金属是粮豆中的主要无机夹杂物，可来自田园、晒场、农具和加工机核，影响粮豆的感官性状，且可能损伤牙齿和胃肠道组织。此外，粮豆在农田生长期和收割时，可混杂入有毒植物种子，如麦角、毒麦、麦仙翁子、槐子、毛果洋茉莉子、曼陀罗子、苍耳子等。（6）掺伪。故选 ABDE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e004b8f_2Xa97QgP1A9",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 75,
+      "stem": "<p>[多选题]不法粮商的掺伪行为包括（）</p>",
+      "stemText": "[多选题]不法粮商的掺伪行为包括（）",
+      "options": [
+        {
+          "id": "op_90006900b8dff0a29_dOgq",
+          "text": "<p>在大米里掺入少量霉变米</p>",
+          "textPlain": "在大米里掺入少量霉变米",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff0a91_eqzR",
+          "text": "<p>面粉里面掺入滑石粉</p>",
+          "textPlain": "面粉里面掺入滑石粉",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff0af3_FY0L",
+          "text": "<p>粮食中掺入沙石</p>",
+          "textPlain": "粮食中掺入沙石",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff0b66_E41W",
+          "text": "<p>面粉里面添加维生素B2</p>",
+          "textPlain": "面粉里面添加维生素B2",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8dff0a29_dOgq",
+        "op_90006900b8dff0a91_eqzR",
+        "op_90006900b8dff0af3_FY0L"
+      ],
+      "correctAnswer": [
+        "op_90006900b8dff0a29_dOgq",
+        "op_90006900b8dff0a91_eqzR",
+        "op_90006900b8dff0af3_FY0L"
+      ],
+      "analysis": "<p>基础知识 P363。（1）不法粮商对粮食的掺伪有：①为了掩盖霉变，在大米中掺入少量霉变米、陈米。将陈小米洗后染色冒充新小米，煮食这种粮食有苦辣味、霉味。②为了增白，掺入有毒物质，如在米粉和粉丝中加入有毒的荧光增白剂。在面粉中掺入滑石粉、太白粉、石膏，面制品中掺入禁用的吊白块等。③以掺假、掺杂或以低质量的食物冒充高质量的食物，如在粮食中掺入沙石、糯米中掺入大米、藕粉中掺入薯干淀粉。还有的从面粉中抽出面筋后，其余部分仍冒充面粉或混入好面粉中出售。故 ABC 正确。（2）D 选项面粉里面添加维生素B2 是为了补充面粉在加工过程中损失的维生素B2，属于食品强化。故选 ABC。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e004433_4Wqoe7FU1A32",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 76,
+      "stem": "<p>[多选题]引起亚硝酸盐食物中毒的物质有（）</p>",
+      "stemText": "[多选题]引起亚硝酸盐食物中毒的物质有（）",
+      "options": [
+        {
+          "id": "op_90006900b8dff3d3e_DVrx",
+          "text": "<p>不新鲜的蔬菜</p>",
+          "textPlain": "不新鲜的蔬菜",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff3d94_ZHdE",
+          "text": "<p>腌菜</p>",
+          "textPlain": "腌菜",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff3de7_UutJ",
+          "text": "<p>苦井水</p>",
+          "textPlain": "苦井水",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff3e2b_zxtK",
+          "text": "<p>卤肉</p>",
+          "textPlain": "卤肉",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff3e7f_BSkw",
+          "text": "<p>腌肉</p>",
+          "textPlain": "腌肉",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8dff3d3e_DVrx",
+        "op_90006900b8dff3d94_ZHdE",
+        "op_90006900b8dff3de7_UutJ",
+        "op_90006900b8dff3e2b_zxtK",
+        "op_90006900b8dff3e7f_BSkw"
+      ],
+      "correctAnswer": [
+        "op_90006900b8dff3d3e_DVrx",
+        "op_90006900b8dff3d94_ZHdE",
+        "op_90006900b8dff3de7_UutJ",
+        "op_90006900b8dff3e2b_zxtK",
+        "op_90006900b8dff3e7f_BSkw"
+      ],
+      "analysis": "<p>基础知识 P387。亚硝酸盐的来源：①新鲜的叶类菜如菠菜、芹菜、大白菜、小白菜、圆白菜、生菜、韭菜、甜菜、菜花等含有硝酸盐，但一般摄入量并无碍，如大量摄入后，在肠道内由于硝酸盐还原菌的作用也可转化为亚硝酸盐。因此新鲜蔬菜煮熟后若存置太久，或不新鲜的蔬菜中，亚硝酸盐的含量会明显增加。②刚腌制不久的蔬菜（暴腌菜）含有大量亚硝酸盐，尤其是加盐量少于 12%，气温高于 20℃的情况下，可使菜中亚硝酸盐含量增加，第 7~8 天达高峰，一般于腌后 20 天降至最低。③苦井水含较多的硝酸盐，当用该水煮粥或食物，再在不洁的锅内放置过夜后，则硝酸盐在细菌作用下可还原成亚硝酸盐。④使用蔬菜过多时，大量硝酸盐进入肠道，对于儿童胃肠机能紊乱、贫血、蛔虫症等消化功能欠佳者，肠道内细菌可将硝酸盐转化为亚硝酸盐，且由于形成过多、过快而来不及分解，结果大量亚硝酸盐进入血液导致中毒。⑤腌肉制品加入过量硝酸盐或亚硝酸盐。⑥误将亚硝酸盐当做食盐应用。故选 ABCDE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e003f18_DvJL65hb1A47",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 77,
+      "stem": "<p>[多选题]食盐按生产工艺可分为（）</p>",
+      "stemText": "[多选题]食盐按生产工艺可分为（）",
+      "options": [
+        {
+          "id": "op_90006900b8e0021b9_w3nm",
+          "text": "<p>精制盐</p>",
+          "textPlain": "精制盐",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e002212_huM8",
+          "text": "<p>粉碎洗涤盐</p>",
+          "textPlain": "粉碎洗涤盐",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e00225d_CECL",
+          "text": "<p>日晒盐</p>",
+          "textPlain": "日晒盐",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e0022a9_Y6Ez",
+          "text": "<p>加碘盐</p>",
+          "textPlain": "加碘盐",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e002305_Opg1",
+          "text": "<p>加硒盐</p>",
+          "textPlain": "加硒盐",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e0021b9_w3nm",
+        "op_90006900b8e002212_huM8",
+        "op_90006900b8e00225d_CECL"
+      ],
+      "correctAnswer": [
+        "op_90006900b8e0021b9_w3nm",
+        "op_90006900b8e002212_huM8",
+        "op_90006900b8e00225d_CECL"
+      ],
+      "analysis": "<p>食用盐可根据资源、加工方法及用途进行分类。①按资源分类：一般可分为海盐、湖盐、井矿盐；，②按加工方法分类：可分为精制盐、粉碎洗涤盐、日晒盐；③按用途分类，可分为加碘盐和多品种盐，后者是指添加了营养强化剂、调味辅料或经特殊工艺加工制得的食用盐，包括营养强化盐、调味盐、低钠盐（在食用盐中添加适量的氯化钾或硫酸镁以降低氯化钠含量的产品）等。故选 ABC。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e004b43_pdS8nyB31A10",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 78,
+      "stem": "<p>[多选题]下列物质属于有机磷农药的是（）</p>",
+      "stemText": "[多选题]下列物质属于有机磷农药的是（）",
+      "options": [
+        {
+          "id": "op_90006900b8dff0ca8_Clqi",
+          "text": "<p>敌敌畏</p>",
+          "textPlain": "敌敌畏",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff0d03_Pmk9",
+          "text": "<p>乐果</p>",
+          "textPlain": "乐果",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff0d5f_UjaH",
+          "text": "<p>马拉硫磷</p>",
+          "textPlain": "马拉硫磷",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff0db7_Ok1a",
+          "text": "<p>西维因</p>",
+          "textPlain": "西维因",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8dff0e06_UAT9",
+          "text": "<p>溴氰菊酯</p>",
+          "textPlain": "溴氰菊酯",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8dff0ca8_Clqi",
+        "op_90006900b8dff0d03_Pmk9",
+        "op_90006900b8dff0d5f_UjaH"
+      ],
+      "correctAnswer": [
+        "op_90006900b8dff0ca8_Clqi",
+        "op_90006900b8dff0d03_Pmk9",
+        "op_90006900b8dff0d5f_UjaH"
+      ],
+      "analysis": "<p>基础知识 P344。（1）有机磷农药是目前使用量最大的一种杀虫剂，常用产品是敌百虫、敌敌畏、乐果、马拉硫磷等。（2）D 选项西维因是氨基甲酸酯类，E 选项溴氰菊酯是拟除虫菊酯类。故排除 DE。故选 ABC。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e004701_VmUfLIOM1A24",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 79,
+      "stem": "<p>[多选题]低温储存食品的基本原理是（）</p>",
+      "stemText": "[多选题]低温储存食品的基本原理是（）",
+      "options": [
+        {
+          "id": "op_90006900b8dff2a5a_wOT2",
+          "text": "<p>利用低温控制微生物的生长繁殖</p>",
+          "textPlain": "利用低温控制微生物的生长繁殖",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff2a9b_r90d",
+          "text": "<p>控制酶的活动</p>",
+          "textPlain": "控制酶的活动",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff2ae9_w8R7",
+          "text": "<p>杀灭所有的微生物</p>",
+          "textPlain": "杀灭所有的微生物",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8dff2b2e_3zbm",
+          "text": "<p>停止酶的活动</p>",
+          "textPlain": "停止酶的活动",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8dff2b72_TK8R",
+          "text": "<p>去除食品中的杂质</p>",
+          "textPlain": "去除食品中的杂质",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8dff2a5a_wOT2",
+        "op_90006900b8dff2a9b_r90d"
+      ],
+      "correctAnswer": [
+        "op_90006900b8dff2a5a_wOT2",
+        "op_90006900b8dff2a9b_r90d"
+      ],
+      "analysis": "<p>基础知识 P335。低温保藏：降低食品所处的储藏温度，维持低温水平或冻结状态，抑制微生物生长繁殖，延缓食品中的生化反应，抑制酶的活力，以保藏食品的方法。故选AB。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00451f_fLG70cUW1A29",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 80,
+      "stem": "<p>[多选题]猪肉中常见的寄生虫有（）</p>",
+      "stemText": "[多选题]猪肉中常见的寄生虫有（）",
+      "options": [
+        {
+          "id": "op_90006900b8dff3546_LRzB",
+          "text": "<p>旋毛虫</p>",
+          "textPlain": "旋毛虫",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff359e_q4kE",
+          "text": "<p>华支睾吸虫</p>",
+          "textPlain": "华支睾吸虫",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8dff35f2_MNb6",
+          "text": "<p>姜片虫</p>",
+          "textPlain": "姜片虫",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8dff3645_6aW1",
+          "text": "<p>囊虫</p>",
+          "textPlain": "囊虫",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff36a7_MVxI",
+          "text": "<p>猪带绦虫</p>",
+          "textPlain": "猪带绦虫",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8dff3546_LRzB",
+        "op_90006900b8dff3645_6aW1",
+        "op_90006900b8dff36a7_MVxI"
+      ],
+      "correctAnswer": [
+        "op_90006900b8dff3546_LRzB",
+        "op_90006900b8dff3645_6aW1",
+        "op_90006900b8dff36a7_MVxI"
+      ],
+      "analysis": "<p>基础知识 P366。A 选项旋毛虫多寄生在猪、狗、猫、鼠等体内。B 选项华支睾吸虫第一中间宿主是淡水螺。C 选项姜片虫是寄生于人体小肠中的大型吸虫，可致姜片虫病。D选项囊虫，病原体在牛为无钩绦虫，在猪为有钩绦虫，牛、猪是绦虫的中间宿主，其幼虫在<br/>猪和牛肌肉组织内形成囊尾蚴。受感染的猪肉一般称为“米猪肉”。人食入未经煮熟含囊尾蚴的肉，即可感染患绦虫病，并成为绦虫的终末宿主。故选 ADE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e004bdf_wi4svo2e1A8",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 81,
+      "stem": "<p>[多选题]食品中 B(α)P 污染来源有（）</p>",
+      "stemText": "[多选题]食品中 B(α)P 污染来源有（）",
+      "options": [
+        {
+          "id": "op_90006900b8dff05e5_FA3u",
+          "text": "<p>熏烤食品</p>",
+          "textPlain": "熏烤食品",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff063a_V31r",
+          "text": "<p>用报纸包装食品</p>",
+          "textPlain": "用报纸包装食品",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff0694_COQg",
+          "text": "<p>柏油路上晾晒粮食</p>",
+          "textPlain": "柏油路上晾晒粮食",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff06ec_JdbT",
+          "text": "<p>使用工业机油润滑食品机械</p>",
+          "textPlain": "使用工业机油润滑食品机械",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8dff05e5_FA3u",
+        "op_90006900b8dff063a_V31r",
+        "op_90006900b8dff0694_COQg",
+        "op_90006900b8dff06ec_JdbT"
+      ],
+      "correctAnswer": [
+        "op_90006900b8dff05e5_FA3u",
+        "op_90006900b8dff063a_V31r",
+        "op_90006900b8dff0694_COQg",
+        "op_90006900b8dff06ec_JdbT"
+      ],
+      "analysis": "<p>基础知识 P352。食物中 B（α）P 的污染来源：（1）熏烤食品：熏烤食品时所使用的熏烟中含有多环芳烃（包括 B（α）P）。烤制时，滴于火上的食物脂肪焦化产物发生热聚合反应，形成 B（α）P，附着于食物表面。食物碳化时，脂肪热聚合生产 B（α）P。（2）油墨污染：油墨中含有炭黑，炭黑含有几种致癌性多环芳烃。有些食品包装纸带有油墨未干时，炭黑里的多环芳烃可以污染食品。（3）沥青污染。沥青有煤焦沥青及石油沥青两种。煤焦油的蒽油以上的高沸点馏分中含有多环芳烃，石油沥青 B（α）P 含量较煤焦沥青含的少。将粮食晒在用煤焦沥青铺的马路上，可致多环芳烃污染。（4）石蜡油污染。通过包装纸上的不纯石蜡油，可以使食品污染多环芳烃。（5）环境污染。环境中的大气、水和土壤如果含有多环芳烃，则可使植物污染。一些粮食作物、蔬菜和水果的污染较突出。故选 ABCD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e004224_06UjIRg51A38",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 82,
+      "stem": "<p>[多选题]我国使用最多的农药是（）</p>",
+      "stemText": "[多选题]我国使用最多的农药是（）",
+      "options": [
+        {
+          "id": "op_90006900b8e000939_zfhj",
+          "text": "<p>除草剂</p>",
+          "textPlain": "除草剂",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e00098d_y6Kh",
+          "text": "<p>杀虫剂</p>",
+          "textPlain": "杀虫剂",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e0009e0_DtfL",
+          "text": "<p>杀菌剂</p>",
+          "textPlain": "杀菌剂",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e000a33_mmBB",
+          "text": "<p>植物生长调节剂</p>",
+          "textPlain": "植物生长调节剂",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e000a86_tFtN",
+          "text": "<p>杀鼠剂</p>",
+          "textPlain": "杀鼠剂",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e000939_zfhj",
+        "op_90006900b8e00098d_y6Kh",
+        "op_90006900b8e0009e0_DtfL"
+      ],
+      "correctAnswer": [
+        "op_90006900b8e000939_zfhj",
+        "op_90006900b8e00098d_y6Kh",
+        "op_90006900b8e0009e0_DtfL"
+      ],
+      "analysis": "<p>基础知识 P343.目前，我国使用的农药有近两百种原药和近千种制剂，原药年产量近40 万吨，居世界第二位。农药按化学结构可分为有机氯类、有机磷类、有机氮类、氨基酸酯、有机硫、拟除虫菊酯、有机砷、有机汞等多种类型。如按用途可分为杀（昆）虫剂、杀（真）菌剂、除草剂、杀线虫剂、杀螨剂、杀鼠剂、落叶剂和植物生长调节剂等类型。使用较多的是杀虫剂、杀菌剂和除草剂三大类。故选 ABC。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e0049b6_r64uKATf1A15",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 83,
+      "stem": "<p>[多选题]食品腐败变质的鉴定指标有（）</p>",
+      "stemText": "[多选题]食品腐败变质的鉴定指标有（）",
+      "options": [
+        {
+          "id": "op_90006900b8dff1780_WbNK",
+          "text": "<p>感官指标</p>",
+          "textPlain": "感官指标",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff17cc_c6U5",
+          "text": "<p>物理指标</p>",
+          "textPlain": "物理指标",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff1810_nQn0",
+          "text": "<p>化学指标</p>",
+          "textPlain": "化学指标",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff1855_Dn8U",
+          "text": "<p>微生物指标</p>",
+          "textPlain": "微生物指标",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff189a_ymSc",
+          "text": "<p>放射性指标</p>",
+          "textPlain": "放射性指标",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8dff1780_WbNK",
+        "op_90006900b8dff17cc_c6U5",
+        "op_90006900b8dff1810_nQn0",
+        "op_90006900b8dff1855_Dn8U"
+      ],
+      "correctAnswer": [
+        "op_90006900b8dff1780_WbNK",
+        "op_90006900b8dff17cc_c6U5",
+        "op_90006900b8dff1810_nQn0",
+        "op_90006900b8dff1855_Dn8U"
+      ],
+      "analysis": "<p>基础知识 P334。食品腐败变质的鉴定，一般是从感官、物理、化学和微生物等四个方面进行评价。（1）蛋白质含量丰富的食物鉴定，目前仍以感官指标最为敏感可靠，特别是通过嗅觉可以判断食品是否有极轻微的腐败变质。（2）有关物理指标，主要是根据蛋白质分解时低分子物质增多的现象，可采用食品浸出物量、浸出液电导度、折光率、冰点下降、黏度上升及 pH 等指标。（3）化学指标通常有三项，一是挥发性碱基总氮；二是二甲胺与三甲胺，主要用干鱼虾等水产品；三是 K 值，K 值主要适用于鉴定鱼类早期腐败。（4）微生物学的常用的指标是细菌总数和大肠菌群。故选 ABCD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e0039d6_Uek334OL1A52",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 84,
+      "stem": "<p>[多选题]鲜蛋应在（）条件下储藏。</p>",
+      "stemText": "[多选题]鲜蛋应在（）条件下储藏。",
+      "options": [
+        {
+          "id": "op_90006900b8e00339f_1c7v",
+          "text": "<p>1~5°℃</p>",
+          "textPlain": "1~5°℃",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e0033f4_Wp7T",
+          "text": "<p>4~10℃</p>",
+          "textPlain": "4~10℃",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e003446_954s",
+          "text": "<p>相对湿度 85%~90%</p>",
+          "textPlain": "相对湿度 85%~90%",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e00349c_7uVR",
+          "text": "<p>相对湿度 80%~90%</p>",
+          "textPlain": "相对湿度 80%~90%",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e003503_Uvqv",
+          "text": "<p>10~15℃</p>",
+          "textPlain": "10~15℃",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e00339f_1c7v",
+        "op_90006900b8e003446_954s"
+      ],
+      "correctAnswer": [
+        "op_90006900b8e00339f_1c7v",
+        "op_90006900b8e003446_954s"
+      ],
+      "analysis": "<p>技能操作 P197.为了防止微生物对禽蛋的污染，提高鲜蛋的卫生质量，应加强禽类饲养条件的卫生管理，保持禽体及产蛋场所的卫生。鲜蛋应贮存在 1~5℃，相对湿度 87%~97%的条件下，一般可保存 4~5 个月。自冷库取出时应先在预暖室内放置一段时间，防止因产生冷凝水而造成微生物对禽蛋的污染。故选 AC。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e004965_OoBJuyn61A16",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 85,
+      "stem": "<p>[多选题]属于人畜共患传染病的是（）</p>",
+      "stemText": "[多选题]属于人畜共患传染病的是（）",
+      "options": [
+        {
+          "id": "op_90006900b8dff1974_Owbl",
+          "text": "<p>囊虫病</p>",
+          "textPlain": "囊虫病",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff19bb_l1uQ",
+          "text": "<p>炭疽</p>",
+          "textPlain": "炭疽",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff1a00_JlPf",
+          "text": "<p>鼻疽</p>",
+          "textPlain": "鼻疽",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff1a48_kuw3",
+          "text": "<p>旋毛虫病</p>",
+          "textPlain": "旋毛虫病",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff1a9a_5CO3",
+          "text": "<p>口蹄疫</p>",
+          "textPlain": "口蹄疫",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8dff1974_Owbl",
+        "op_90006900b8dff19bb_l1uQ",
+        "op_90006900b8dff1a00_JlPf",
+        "op_90006900b8dff1a48_kuw3",
+        "op_90006900b8dff1a9a_5CO3"
+      ],
+      "correctAnswer": [
+        "op_90006900b8dff1974_Owbl",
+        "op_90006900b8dff19bb_l1uQ",
+        "op_90006900b8dff1a00_JlPf",
+        "op_90006900b8dff1a48_kuw3",
+        "op_90006900b8dff1a9a_5CO3"
+      ],
+      "analysis": "<p>基础知识 P365。对人有传染性的牲畜疾病，称为人畜共患传染病。如炭疽、布氏杆菌病和口蹄疫等。有些牲畜疾病如猪瘟、猪出血性败血症不感染人，但当牲畜患病以后，全身抵抗力下降，其肌肉和内脏往往伴有沙门氏菌继发感染，人可因食入病畜肉引起沙门氏菌食物中毒。故选 ABCDE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e004076_qYsVs9JV1A43",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 86,
+      "stem": "<p>[多选题]食源性疾病的病原物可概括为（）</p>",
+      "stemText": "[多选题]食源性疾病的病原物可概括为（）",
+      "options": [
+        {
+          "id": "op_90006900b8e0016c2_RSY6",
+          "text": "<p>寄生虫</p>",
+          "textPlain": "寄生虫",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e001721_jUNO",
+          "text": "<p>生物性病原物</p>",
+          "textPlain": "生物性病原物",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e00179e_j0pb",
+          "text": "<p>化学性病原物</p>",
+          "textPlain": "化学性病原物",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e0017f7_KxDY",
+          "text": "<p>物理性病原物</p>",
+          "textPlain": "物理性病原物",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e00184a_NSvz",
+          "text": "<p>放射性核素</p>",
+          "textPlain": "放射性核素",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e001721_jUNO",
+        "op_90006900b8e00179e_j0pb",
+        "op_90006900b8e0017f7_KxDY"
+      ],
+      "correctAnswer": [
+        "op_90006900b8e001721_jUNO",
+        "op_90006900b8e00179e_j0pb",
+        "op_90006900b8e0017f7_KxDY"
+      ],
+      "analysis": "<p>能引起人类食源性疾病的致病因子多种多样，主要包括生物性、化学性和物理性三大类。故选 BCD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e004339_8FNJfUTq1A35",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 87,
+      "stem": "<p>[多选题]可以阻断亚硝胺合成的为（）</p>",
+      "stemText": "[多选题]可以阻断亚硝胺合成的为（）",
+      "options": [
+        {
+          "id": "op_90006900b8e00022b_RMXw",
+          "text": "<p>维生素C</p>",
+          "textPlain": "维生素C",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e000281_mbt5",
+          "text": "<p>维生素E</p>",
+          "textPlain": "维生素E",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e0002d3_mB1i",
+          "text": "<p>维生素A</p>",
+          "textPlain": "维生素A",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e000325_ZlHR",
+          "text": "<p>茶叶</p>",
+          "textPlain": "茶叶",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e00022b_RMXw",
+        "op_90006900b8e000281_mbt5",
+        "op_90006900b8e0002d3_mB1i",
+        "op_90006900b8e000325_ZlHR"
+      ],
+      "correctAnswer": [
+        "op_90006900b8e00022b_RMXw",
+        "op_90006900b8e000281_mbt5",
+        "op_90006900b8e0002d3_mB1i",
+        "op_90006900b8e000325_ZlHR"
+      ],
+      "analysis": "<p>基础知识 P351。维生素C 具有阻断 N-亚硝基化合物合成的作用。维生素E 、维生素A 、大蒜及大蒜素可抑制亚硝胺的合成，茶叶、猕猴桃、沙棘果汁也有阻断亚硝胺合成的作用。故选 ABCD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e004d67_NoUE6v6q1A3",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 88,
+      "stem": "<p>[多选题]评价食品卫生质量的细菌污染指标常用（）</p>",
+      "stemText": "[多选题]评价食品卫生质量的细菌污染指标常用（）",
+      "options": [
+        {
+          "id": "op_90006900b8dfefb04_pXGq",
+          "text": "<p>菌落总数</p>",
+          "textPlain": "菌落总数",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dfefb4d_1iKE",
+          "text": "<p>大肠菌群</p>",
+          "textPlain": "大肠菌群",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dfefb92_zGU1",
+          "text": "<p>霉菌菌相</p>",
+          "textPlain": "霉菌菌相",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8dfefbd4_6k8I",
+          "text": "<p>肠球菌</p>",
+          "textPlain": "肠球菌",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8dfefb04_pXGq",
+        "op_90006900b8dfefb4d_1iKE",
+        "op_90006900b8dfefbd4_6k8I"
+      ],
+      "correctAnswer": [
+        "op_90006900b8dfefb04_pXGq",
+        "op_90006900b8dfefb4d_1iKE",
+        "op_90006900b8dfefbd4_6k8I"
+      ],
+      "analysis": "<p>基础知识 P337。（1）评价细菌污染指标常用菌落总数和大肠菌群表示，近年来也有用肠球菌作为粪便污染的指示菌。（2）C 选项霉菌菌相是评价霉菌污染的指标，故排除 C。（3）故选 ABD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e004607_uEbL4tv11A26",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 89,
+      "stem": "<p>[多选题]粮豆类食品受霉菌污染的危险因素是（）</p>",
+      "stemText": "[多选题]粮豆类食品受霉菌污染的危险因素是（）",
+      "options": [
+        {
+          "id": "op_90006900b8dff2e3a_L3A6",
+          "text": "<p>环境湿度较大</p>",
+          "textPlain": "环境湿度较大",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff2e83_Kfc4",
+          "text": "<p>温度增高</p>",
+          "textPlain": "温度增高",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff2ed0_XTNl",
+          "text": "<p>粮豆颗粒完整</p>",
+          "textPlain": "粮豆颗粒完整",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8dff2f19_e1cc",
+          "text": "<p>温度低</p>",
+          "textPlain": "温度低",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8dff2f61_1L2Y",
+          "text": "<p>以上都是</p>",
+          "textPlain": "以上都是",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8dff2e3a_L3A6",
+        "op_90006900b8dff2e83_Kfc4"
+      ],
+      "correctAnswer": [
+        "op_90006900b8dff2e3a_L3A6",
+        "op_90006900b8dff2e83_Kfc4"
+      ],
+      "analysis": "<p>基础知识 P362。粮豆类在农田生产期、收获及储藏过程中的各个环节均可收到霉菌污染。当环境湿度较大、温度增高时，霉菌易在粮豆中生长繁殖使粮豆发生霉变。故选 AB。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e004747_l243k4jZ1A23",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 90,
+      "stem": "<p>[多选题]烧烤后肉食品中（）</p>",
+      "stemText": "[多选题]烧烤后肉食品中（）",
+      "options": [
+        {
+          "id": "op_90006900b8dff2863_YLmU",
+          "text": "<p>维生素增加</p>",
+          "textPlain": "维生素增加",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8dff28b0_UbA4",
+          "text": "<p>多环芳烃增加</p>",
+          "textPlain": "多环芳烃增加",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff28f8_pPPW",
+          "text": "<p>脂肪降低</p>",
+          "textPlain": "脂肪降低",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8dff293d_n6CG",
+          "text": "<p>杂环胺增加</p>",
+          "textPlain": "杂环胺增加",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff2981_65d1",
+          "text": "<p>亚硝胺增加</p>",
+          "textPlain": "亚硝胺增加",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8dff28b0_UbA4",
+        "op_90006900b8dff293d_n6CG",
+        "op_90006900b8dff2981_65d1"
+      ],
+      "correctAnswer": [
+        "op_90006900b8dff28b0_UbA4",
+        "op_90006900b8dff293d_n6CG",
+        "op_90006900b8dff2981_65d1"
+      ],
+      "analysis": "<p>（1）烧烤会使维生素A 、维生素B 和维生素C 大部分损失，故排除A。（2）熏烤食品时所使用的熏烟中含有多环芳烃（包括 B（a）P）。烤制时，滴于火上的食物脂肪焦化产物发生热聚合反应，形成 B（a）P，附着于食物表面。食物碳化时，脂肪热聚合生产 B（a）P。故 B 正确。（3）烧烤会使脂肪、蛋白质和氨基酸受损，但不一定使脂肪降低。故排除 C。（4）加热温度越高、时间越长，水分含量越少，产生的杂环胺越多。故烧、烤、煎、炸等直接与火接触或与灼热的金属表面接触的烹调方法，由于可使水分很快丧失且温度较高，产生杂环胺的数量远大于炖、焖、煨、煮及微波炉烹调等温度较低、水分较多的烹调方法。故 D 正确。（5）肉、鱼类食品加工时，常用硝酸盐做防腐剂、发色剂，食品中的硝酸盐在细菌硝基还原酶的作用下，可形成亚硝酸盐。仲胺和亚硝酸盐在一定条件下，可在体内，也可在体外合成亚硝胺。有些加工食品，如熏鱼、腌肉、酱油、酸渍菜、腌菜、发酵食品、啤酒以及油煎咸肉均含有一定量的 N-亚硝基化合物。故 E 正确。故选 BDE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e004c2f_JOMbPMln1A7",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 91,
+      "stem": "<p>[多选题]油脂酸败常用的卫生学指标有（）</p>",
+      "stemText": "[多选题]油脂酸败常用的卫生学指标有（）",
+      "options": [
+        {
+          "id": "op_90006900b8dff030e_Yk7P",
+          "text": "<p>酸价</p>",
+          "textPlain": "酸价",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff0369_AYhn",
+          "text": "<p>农药</p>",
+          "textPlain": "农药",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8dff03e1_7UA7",
+          "text": "<p>过氧化值</p>",
+          "textPlain": "过氧化值",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff043e_KAjM",
+          "text": "<p>羧基化合物</p>",
+          "textPlain": "羧基化合物",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff0494_UROZ",
+          "text": "<p>有害金属</p>",
+          "textPlain": "有害金属",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8dff030e_Yk7P",
+        "op_90006900b8dff03e1_7UA7",
+        "op_90006900b8dff043e_KAjM"
+      ],
+      "correctAnswer": [
+        "op_90006900b8dff030e_Yk7P",
+        "op_90006900b8dff03e1_7UA7",
+        "op_90006900b8dff043e_KAjM"
+      ],
+      "analysis": "<p>基础知识 P334。（1）食用油脂与食品脂肪的酸败受脂肪酸饱和程度、紫外线、氧、水分、天然抗氧化物质以及食品中微生物的解脂酶等多种因素的影响。（2）脂肪分解酸败时，先是过氧化值上升，这是脂肪酸败早期指标。其后由于生成各种脂酸，以致油脂酸度（酸价）增高。过氧化值和酸价是脂肪酸败的常用指标。脂肪分解时，其固有的碘价（值）、凝固点（熔点）、比重、折光系数、皂化价等也发生明显变化。醛、酮等羧基化合物能使酸败油脂带有“哈喇味”。这些都是脂肪酸败较为敏感和实用的指标。故选 ACD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e004297_vQ6UfKif1A37",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 92,
+      "stem": "<p>[多选题]（）对金属毒物的吸收和毒性有较大影响。</p>",
+      "stemText": "[多选题]（）对金属毒物的吸收和毒性有较大影响。",
+      "options": [
+        {
+          "id": "op_90006900b8e00069f_8D3Z",
+          "text": "<p>蛋白质</p>",
+          "textPlain": "蛋白质",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e0006f6_oaXk",
+          "text": "<p>碳水化合物</p>",
+          "textPlain": "碳水化合物",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e000749_GcnB",
+          "text": "<p>维生素C</p>",
+          "textPlain": "维生素C",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e0007a3_KmxV",
+          "text": "<p>维生素B</p>",
+          "textPlain": "维生素B",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e0007f7_OBt2",
+          "text": "<p>水</p>",
+          "textPlain": "水",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e00069f_8D3Z",
+        "op_90006900b8e000749_GcnB"
+      ],
+      "correctAnswer": [
+        "op_90006900b8e00069f_8D3Z",
+        "op_90006900b8e000749_GcnB"
+      ],
+      "analysis": "<p>基础知识 346-349.（1）食物中某些营养素影响有毒金属的毒性：膳食成分可以影响有毒金属的毒性，如膳食蛋白质与有毒金属结合，延缓其在肠道的吸收；含硫氨基酸可提供巯基而拮抗有毒金属的作用；维生素 C 使六价铬还原为三价铬，降低其毒性；铁与铅竞争肠黏膜载体蛋白和其他相关的吸收及转运载体，从而减少的吸收，故铁可拮抗铅的毒性作用；锌可与镉竞争含巯基的金属硫蛋白，所以锌可拮抗镉的毒性作用。（2）另一方面，某些有毒金属元素间也可产生协同作用。如砷和镉的协同作用可造成对巯基酶的严重抑制而增加其毒性；汞和铅可共同作用于神经系统，从而加重其毒性作用。故选 AC。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e003977_ILrQvjfB1A53",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 93,
+      "stem": "<p>[多选题]我国营养强化盐除了全民推广的碘盐，还有（）</p>",
+      "stemText": "[多选题]我国营养强化盐除了全民推广的碘盐，还有（）",
+      "options": [
+        {
+          "id": "op_90006900b8e00369d_RBgT",
+          "text": "<p>硒强化盐</p>",
+          "textPlain": "硒强化盐",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e003706_rURD",
+          "text": "<p>铬强化盐</p>",
+          "textPlain": "铬强化盐",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00376a_8xVU",
+          "text": "<p>锌强化盐</p>",
+          "textPlain": "锌强化盐",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e0037c7_SDzd",
+          "text": "<p>铁强化盐</p>",
+          "textPlain": "铁强化盐",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e00383e_6DCo",
+          "text": "<p>钙盐</p>",
+          "textPlain": "钙盐",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e00369d_RBgT",
+        "op_90006900b8e00376a_8xVU",
+        "op_90006900b8e0037c7_SDzd",
+        "op_90006900b8e00383e_6DCo"
+      ],
+      "correctAnswer": [
+        "op_90006900b8e00369d_RBgT",
+        "op_90006900b8e00376a_8xVU",
+        "op_90006900b8e0037c7_SDzd",
+        "op_90006900b8e00383e_6DCo"
+      ],
+      "analysis": "<p>食用盐是安全而有效的营养素强化载体，国内营养强化食用盐除了碘盐，尚有铁、锌、钙、硒、核黄素等强化盐，生产此类食用盐时，营养强化剂的使用应符合食品强化的原则及《食品安全国家标准食品营养强化剂使用标准》（GB14880—2012）、《食品安全国家标准食用盐碘含量》（GB26878-2011）的有关规定。故选 ACDE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00411f_AJJt7Ipq1A41",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 94,
+      "stem": "<p>[多选题]黄曲霉毒素 B1 在体内的主要代谢途径为（）</p>",
+      "stemText": "[多选题]黄曲霉毒素 B1 在体内的主要代谢途径为（）",
+      "options": [
+        {
+          "id": "op_90006900b8e001155_IRWK",
+          "text": "<p>脱甲基</p>",
+          "textPlain": "脱甲基",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e0011ab_NrI1",
+          "text": "<p>环氧化</p>",
+          "textPlain": "环氧化",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e0011ff_HRi6",
+          "text": "<p>过氧化</p>",
+          "textPlain": "过氧化",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e001252_vnXA",
+          "text": "<p>羟化</p>",
+          "textPlain": "羟化",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e0012a6_lM2R",
+          "text": "<p>还原</p>",
+          "textPlain": "还原",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e001155_IRWK",
+        "op_90006900b8e0011ab_NrI1",
+        "op_90006900b8e001252_vnXA"
+      ],
+      "correctAnswer": [
+        "op_90006900b8e001155_IRWK",
+        "op_90006900b8e0011ab_NrI1",
+        "op_90006900b8e001252_vnXA"
+      ],
+      "analysis": "<p>基础知识 338.在粮油食品中以 AFB1 污染最多见，而且其毒性和致癌性最强。AFB1进入体内主要在肝脏进行代谢，在肝细胞微粒体混合功能氧化酶系的催化下，AFB1 发生羟化、脱甲基和环氧化反应。故选 ABD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e0044d1_rI5byq1o1A30",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 95,
+      "stem": "<p>[多选题]鱼发生腐败变质的特征为（）</p>",
+      "stemText": "[多选题]鱼发生腐败变质的特征为（）",
+      "options": [
+        {
+          "id": "op_90006900b8dff37f7_wjfu",
+          "text": "<p>鱼鳞脱落</p>",
+          "textPlain": "鱼鳞脱落",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff384f_50w8",
+          "text": "<p>眼球下陷</p>",
+          "textPlain": "眼球下陷",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff38a2_kiyn",
+          "text": "<p>鱼鳃呈暗褐色</p>",
+          "textPlain": "鱼鳃呈暗褐色",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff38fa_8zih",
+          "text": "<p>有臭味</p>",
+          "textPlain": "有臭味",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff3952_oLkt",
+          "text": "<p>腹部膨胀</p>",
+          "textPlain": "腹部膨胀",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8dff37f7_wjfu",
+        "op_90006900b8dff384f_50w8",
+        "op_90006900b8dff38a2_kiyn",
+        "op_90006900b8dff38fa_8zih",
+        "op_90006900b8dff3952_oLkt"
+      ],
+      "correctAnswer": [
+        "op_90006900b8dff37f7_wjfu",
+        "op_90006900b8dff384f_50w8",
+        "op_90006900b8dff38a2_kiyn",
+        "op_90006900b8dff38fa_8zih",
+        "op_90006900b8dff3952_oLkt"
+      ],
+      "analysis": "<p>基础知识 P367。活鱼的肉一般是无菌的，但鱼的体表、鳃及肠道中都有一定量的细菌。当鱼开始腐败时，体表黏液蛋白被细菌酶分解，呈现浑浊并有臭味；由于表皮结缔组织被分解，致使鱼鳞易于脱落；眼球周围组织被分解，使眼球下陷，浑浊无光。在细菌作用下鳃由鲜红色变成暗褐色并有臭味。因肠内细菌大量繁殖产气，使腹部膨胀，肛门膨出，放在水中时鱼体上浮。细菌侵至脊柱使两侧大血管破裂，而使脊柱周围呈现红色。微生物再继续作用，可导致肌肉与鱼骨脱离。至此，鱼已达里腐败阶段。腐败变质的鱼意味着有大量细菌繁殖，并有大量蛋白质分解产物，对健康有害，不得食用。故选 ABCDE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e004db0_xs0thNDe1A2",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 96,
+      "stem": "<p>[多选题]属于食品腐败变质的控制方法包括（）</p>",
+      "stemText": "[多选题]属于食品腐败变质的控制方法包括（）",
+      "options": [
+        {
+          "id": "op_90006900b8dfef8a3_93qm",
+          "text": "<p>低温</p>",
+          "textPlain": "低温",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dfef900_11cC",
+          "text": "<p>高温灭菌防腐</p>",
+          "textPlain": "高温灭菌防腐",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dfef952_HFod",
+          "text": "<p>脱水和干燥</p>",
+          "textPlain": "脱水和干燥",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dfef99c_tpht",
+          "text": "<p>添加化学防腐剂</p>",
+          "textPlain": "添加化学防腐剂",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8dfef8a3_93qm",
+        "op_90006900b8dfef900_11cC",
+        "op_90006900b8dfef952_HFod",
+        "op_90006900b8dfef99c_tpht"
+      ],
+      "correctAnswer": [
+        "op_90006900b8dfef8a3_93qm",
+        "op_90006900b8dfef900_11cC",
+        "op_90006900b8dfef952_HFod",
+        "op_90006900b8dfef99c_tpht"
+      ],
+      "analysis": "<p>基础知识 P335。食品腐败变质的控制措施：（1）低温。低温防腐一般能抑制微生物生长繁殖和酶的活动，使组织自溶和营养素的分解变慢，并不能杀灭微生物，也不能将酶破坏，食品质量变化并未完全停止，因此保藏时间应有一定的期限。（2）高温灭菌防腐。高温灭菌防腐方法主要有高温灭菌法和巴氏消毒法两类。高温灭菌法的目的在于杀灭微生物。食品加热到 115℃左右的温度，持续约 20min，可杀灭所有繁殖型细菌和绝大部分芽孢，同时可破坏酶类，获得接近无菌的食品。（3）脱水与干燥。将食品水分含量降至一定限度以下（如控制细菌为 10%以下，霉菌为 13%~16%以下，酵母为 20%以下），微生物则不易生长繁殖，酶的活性也受抑制，从而可以防止食品腐败变质。脱水可采用日晒、阴干、加热蒸发、减压蒸发或冰冻干燥等方法。（4）提高渗透压。常用方法有盐腌法和糖溃法。食盐浓度为 8%～10%时，可停止大部分微生物的繁殖，但杀灭微生物需要食盐的浓度达到 15%~20%。糖渍法是利用高浓度（60%~65%以上）糖液作为高渗溶液来抑制微生物繁殖。不过此类食品还应在密封和防湿条件下保存，否则容易吸水，降低其防腐作用。常见的糖渍食品有甜炼乳、果脯、蜜钱等。（5）提高氢离子浓度。大多数细菌不能在 pH4.5 以下生长繁殖，故可利用提高氢离子浓度的办法进行防腐。其方法主要有醋渍和酸发酵。醋渍法是向食品内加食醋或醋酸；酸发酵法则是利用乳酸菌和醋酸菌等微生物发酵产酸来防止食品腐败。（6）添加化学防腐剂。食品添加剂中防腐剂的作用是抑制或杀灭食品中引起腐败变质的微生物。（7）辐照。故选 ABCD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e00478b_rPARQHV71A22",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 97,
+      "stem": "<p>[多选题]食物中亚硝胺盐主要来源（）</p>",
+      "stemText": "[多选题]食物中亚硝胺盐主要来源（）",
+      "options": [
+        {
+          "id": "op_90006900b8dff2677_Y7LC",
+          "text": "<p>腌菜</p>",
+          "textPlain": "腌菜",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff26b2_VqdG",
+          "text": "<p>咸鱼</p>",
+          "textPlain": "咸鱼",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff26fc_lrNo",
+          "text": "<p>啤酒</p>",
+          "textPlain": "啤酒",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff2745_g1Po",
+          "text": "<p>霉变花生</p>",
+          "textPlain": "霉变花生",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8dff278c_AWOc",
+          "text": "<p>发色剂</p>",
+          "textPlain": "发色剂",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8dff2677_Y7LC",
+        "op_90006900b8dff26b2_VqdG",
+        "op_90006900b8dff26fc_lrNo",
+        "op_90006900b8dff278c_AWOc"
+      ],
+      "correctAnswer": [
+        "op_90006900b8dff2677_Y7LC",
+        "op_90006900b8dff26b2_VqdG",
+        "op_90006900b8dff26fc_lrNo",
+        "op_90006900b8dff278c_AWOc"
+      ],
+      "analysis": "<p>基础知识 P350。食品中天然存在的亚硝胺含量极微，一般在 10μg/kg 以下，但其前身亚硝酸盐及仲胺等则广泛存在于自然界。施用硝酸盐化肥可使蔬菜中含有较多的硝酸盐，蔬菜腌渍时，因时间、盐分不够，蔬菜容易腐败变质，腐败菌可将硝酸盐还原为亚硝酸盐，导致亚硝酸盐含量增高。食物在烹调、烟熏、制罐过程中可使仲胺含量增高，食物霉变后，仲胺含量可增高数十倍至数百倍。肉、鱼类食品加工时，常用硝酸盐做防腐剂、发色剂，食品中的硝酸盐在细菌硝基还原酶的作用下，可形成亚硝酸盐。仲胺和亚硝酸盐在一定条件下，可在体内，也可在体外合成亚硝胺。有些加工食品，如熏鱼、腌肉、酱油、酸渍菜、腌菜、发酵食品、啤酒以及油煎咸肉均含有一定量的 N-亚硝基化合物。故 ABCE 正确。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e003e5c_yq8W8Gur1A49",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 98,
+      "stem": "<p>[多选题]酱油按生产工艺可分为（）</p>",
+      "stemText": "[多选题]酱油按生产工艺可分为（）",
+      "options": [
+        {
+          "id": "op_90006900b8e0026da_LY9b",
+          "text": "<p>配制酱油</p>",
+          "textPlain": "配制酱油",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e002739_mIoy",
+          "text": "<p>发酵酱油</p>",
+          "textPlain": "发酵酱油",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e002792_EhKv",
+          "text": "<p>化学酱油</p>",
+          "textPlain": "化学酱油",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e0027e8_essk",
+          "text": "<p>蒸馏酱油</p>",
+          "textPlain": "蒸馏酱油",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00283d_U87Y",
+          "text": "<p>氨基酸态酱油</p>",
+          "textPlain": "氨基酸态酱油",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e0026da_LY9b",
+        "op_90006900b8e002739_mIoy"
+      ],
+      "correctAnswer": [
+        "op_90006900b8e0026da_LY9b",
+        "op_90006900b8e002739_mIoy"
+      ],
+      "analysis": "<p>酱油是以富含蛋白质的豆类和富含淀粉的谷类及其制品为主要原料，在微生物酶的催化作用下分解熟成，并经浸滤提取的调味汁液。按生产工艺可分为酿造酱油和配制酱油（以酿造酱油为主体，与酸水解植物蛋白调味液、食品添加剂等配制而成）；按食用方法可分为烹调酱油和餐桌酱油，前者适用于烹调，后者适于直接食用，市售的老抽酱油即为烹调酱油，而生抽酱油则为餐桌酱油。故选 AB。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e004913_s5BXR6ZF1A17",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 99,
+      "stem": "<p>[多选题]我国禁止使用有机氯农药的原因是其（）</p>",
+      "stemText": "[多选题]我国禁止使用有机氯农药的原因是其（）",
+      "options": [
+        {
+          "id": "op_90006900b8dff1be3_DpkM",
+          "text": "<p>半衰期长</p>",
+          "textPlain": "半衰期长",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff1c3c_9Lmk",
+          "text": "<p>蓄积性强</p>",
+          "textPlain": "蓄积性强",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff1c91_z0lQ",
+          "text": "<p>稳定性强</p>",
+          "textPlain": "稳定性强",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff1ce3_E7cg",
+          "text": "<p>脂溶性强</p>",
+          "textPlain": "脂溶性强",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff1d38_tKAx",
+          "text": "<p>致癌作用</p>",
+          "textPlain": "致癌作用",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8dff1be3_DpkM",
+        "op_90006900b8dff1c3c_9Lmk",
+        "op_90006900b8dff1c91_z0lQ",
+        "op_90006900b8dff1ce3_E7cg",
+        "op_90006900b8dff1d38_tKAx"
+      ],
+      "correctAnswer": [
+        "op_90006900b8dff1be3_DpkM",
+        "op_90006900b8dff1c3c_9Lmk",
+        "op_90006900b8dff1c91_z0lQ",
+        "op_90006900b8dff1ce3_E7cg",
+        "op_90006900b8dff1d38_tKAx"
+      ],
+      "analysis": "<p>基础知识 P344。有机氯农药主要包括六六六及 DDT 等，在环境中稳定性强，不易降解，在环境和食品中残留期长，均系脂溶性物质，通过食物链进入人体后，主要蓄积于脂肪组织中。由于有机氯农药化学性质稳定，不易降解，在环境和食品中长期残留，并通过食物链逐级浓缩，具有一定得潜在危害和三致（致死、致畸、致突变）毒性作用，我国已于 1984年停止使用。故选 ABCDE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e003a28_amRzsPHP1A51",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 100,
+      "stem": "<p>[多选题]粮豆在农田生长期和收割时混杂的有毒植物种子有（）</p>",
+      "stemText": "[多选题]粮豆在农田生长期和收割时混杂的有毒植物种子有（）",
+      "options": [
+        {
+          "id": "op_90006900b8e0030b5_dBn6",
+          "text": "<p>麦角、毒麦</p>",
+          "textPlain": "麦角、毒麦",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e003120_T24l",
+          "text": "<p>槐子</p>",
+          "textPlain": "槐子",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e003178_yRlT",
+          "text": "<p>麦仙翁子</p>",
+          "textPlain": "麦仙翁子",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8e0031d5_HqI8",
+          "text": "<p>芥菜子</p>",
+          "textPlain": "芥菜子",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8e00324f_AN4J",
+          "text": "<p>苍耳子</p>",
+          "textPlain": "苍耳子",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8e0030b5_dBn6",
+        "op_90006900b8e003120_T24l",
+        "op_90006900b8e003178_yRlT",
+        "op_90006900b8e00324f_AN4J"
+      ],
+      "correctAnswer": [
+        "op_90006900b8e0030b5_dBn6",
+        "op_90006900b8e003120_T24l",
+        "op_90006900b8e003178_yRlT",
+        "op_90006900b8e00324f_AN4J"
+      ],
+      "analysis": "<p>基础知识 P363.粮豆类的主要卫生问题除了霉菌和霉菌毒素的污染、农药残留、有毒有害物质的污染和仓储害虫外，还包括无机夹杂物和有毒种子的污染。泥土、沙石和金属是粮豆中的主要无机夹杂物，可来自田园、晒场、农具和加工机械，影响粮豆的感官性状，且可能损伤牙齿和胃肠道组织。此外，粮豆在农田生长期和收割时，可混杂入有毒植物种子，如麦角、毒麦、麦仙翁子、槐子、毛果洋茉莉子、曼陀罗子、苍耳子等。故选 ABCE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e004cd3_DQ5Ekir01A5",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 101,
+      "stem": "<p>[多选题]黄曲霉毒素主要污染的食物（）</p>",
+      "stemText": "[多选题]黄曲霉毒素主要污染的食物（）",
+      "options": [
+        {
+          "id": "op_90006900b8dfefe7a_XNa2",
+          "text": "<p>咸肉</p>",
+          "textPlain": "咸肉",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8dfefec6_AP3h",
+          "text": "<p>蔬菜</p>",
+          "textPlain": "蔬菜",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8dfeff12_Z6B7",
+          "text": "<p>玉米</p>",
+          "textPlain": "玉米",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dfeff50_oEiR",
+          "text": "<p>花生</p>",
+          "textPlain": "花生",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8dfeff12_Z6B7",
+        "op_90006900b8dfeff50_oEiR"
+      ],
+      "correctAnswer": [
+        "op_90006900b8dfeff12_Z6B7",
+        "op_90006900b8dfeff50_oEiR"
+      ],
+      "analysis": "<p>基础知识 P338。黄曲霉毒素在自然界分布广泛，土壤、粮食、油料作物、种子均可见到。受黄曲霉毒素污染较重的地区是长江流域以及长江以南的广大高温高湿地区，北方各省污染较轻。污染的品种以花生、花生油、玉米最严重，大米、小麦、面粉较轻，豆类一般很少受到污染。故选 CD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e0043de_69ujfXOG1A33",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 102,
+      "stem": "<p>[多选题]可作为肉鱼类食品腐败变质的化学指标为（）</p>",
+      "stemText": "[多选题]可作为肉鱼类食品腐败变质的化学指标为（）",
+      "options": [
+        {
+          "id": "op_90006900b8dff3fd5_ZrWU",
+          "text": "<p>挥发性碱基总氮</p>",
+          "textPlain": "挥发性碱基总氮",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff402b_7ti4",
+          "text": "<p>皂化价</p>",
+          "textPlain": "皂化价",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b8dff4083_5MI2",
+          "text": "<p>K 值</p>",
+          "textPlain": "K 值",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff40dd_v0Wv",
+          "text": "<p>过氧化值</p>",
+          "textPlain": "过氧化值",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8dff3fd5_ZrWU",
+        "op_90006900b8dff4083_5MI2"
+      ],
+      "correctAnswer": [
+        "op_90006900b8dff3fd5_ZrWU",
+        "op_90006900b8dff4083_5MI2"
+      ],
+      "analysis": "<p>基础知识 P333。肉、鱼、禽、蛋和大豆类等富含蛋白质的食物，主要是以蛋白质分解为其腐败变质的特性。食品腐败变质的鉴定，一般是从感官、物理、化学和微生物等四个方面进行评价。（1）蛋白质含量丰富的食物鉴定，目前仍以感官指标最为敏感可靠，特别是通过嗅觉可以判断食品是否有极轻微的腐败变质。（2）有关物理指标，主要是根据蛋白质分解时低分子物质增多的现象，可采用食品浸出物量、浸出液电导度、折光率、冰点下降、黏度上升及 pH 等指标。（3）化学指标通常有三项，一是挥发性碱基总氮；二是二甲胺与三甲胺，主要用干鱼虾等水产品；三是 K 值，指 AT P 分解的低级产物肌酐和次黄嘌呤占 ATP系列分解产物（含 ATP、ADP、AMP、IMP、HxR、H x）的百分比。K 值主要适用于鉴定鱼类早期腐败。若 K≤20%说明鱼体绝对新鲜，K≥40%说明鱼体开始有腐败迹象。（4）微生物学的常用的指标是细菌总数和大肠菌群。故选 AC。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b8e004c83_9DflxsBa1A6",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 103,
+      "stem": "<p>[多选题]能够通过生物富集作用使水生动物体内毒性成分含量增加的为（）</p>",
+      "stemText": "[多选题]能够通过生物富集作用使水生动物体内毒性成分含量增加的为（）",
+      "options": [
+        {
+          "id": "op_90006900b8dff00b0_Tjoc",
+          "text": "<p>六六六</p>",
+          "textPlain": "六六六",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff00ff_nXwl",
+          "text": "<p>DDT</p>",
+          "textPlain": "DDT",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff014b_n0Bp",
+          "text": "<p>甲基汞</p>",
+          "textPlain": "甲基汞",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b8dff0195_bGgS",
+          "text": "<p>有机磷</p>",
+          "textPlain": "有机磷",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b8dff00b0_Tjoc",
+        "op_90006900b8dff00ff_nXwl",
+        "op_90006900b8dff014b_n0Bp"
+      ],
+      "correctAnswer": [
+        "op_90006900b8dff00b0_Tjoc",
+        "op_90006900b8dff00ff_nXwl",
+        "op_90006900b8dff014b_n0Bp"
+      ],
+      "analysis": "<p>基础知识 P344.（1）生物富集作用指生物将环境中低浓度的化学物质，通过食物链的转运和蓄积达到较浓度的能力。化学物质在沿着食物链转移的过程中可产生生物富集作用，即每经过一种生物体，其浓度就有一次明显的提高。所以，位于食物链最高端的人体，接触的污染物最多，对其危害也最大。某些理化性质较稳定的农药，如有机氯、有机汞和有机砷制剂等，脂溶性强，与酶和蛋白质有较大的亲和力，不易排出体外，可在食物链中逐级在生物体内浓缩，使残留量增高。（2）六六六、DDT 属于有机氯农药。故 AB 正确。（3）汞包括有机汞和无机汞，甲基汞属于有机汞，故 C 正确。故选 ABC。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    }
+  ],
+  "scoring": {
+    "exam": {
+      "fullScore": null,
+      "passScore": null
+    },
+    "fromQuestions": {
+      "leafQuestionCount": 103,
+      "totalConfiguredScore": 206
+    }
+  },
+  "_stats": {
+    "questionCount": 103,
+    "leafQuestionCount": 103,
+    "totalConfiguredScore": 206
+  }
+}

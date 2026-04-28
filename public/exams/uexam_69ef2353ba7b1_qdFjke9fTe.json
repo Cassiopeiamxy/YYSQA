@@ -1,0 +1,4199 @@
+{
+  "id": "uexam_69ef2353ba7b1_qdFjke9fTe",
+  "title": "跟章-食物营养（中国营养学会）",
+  "sourceUrl": "https://appa8aiyxhk5189.h5.tcm.xiaoeknow.com/xe.exam.question_list/1.0.0?app_id=appA8AIyXhk5189&content_app_id=&exam_id=ex_6904b23eb747e_tCHT10gB&uexam_id=uexam_69ef2353ba7b1_qdFjke9fTe&is_analysis_page=1",
+  "sourceConfUrl": "https://appa8aiyxhk5189.h5.tcm.xiaoeknow.com/xe.exam.result.conf/1.0.0?exam_id=ex_6904b23eb747e_tCHT10gB&app_id=appA8AIyXhk5189",
+  "sourceNote": "import",
+  "importedAt": "2026-04-27T09:11:18.844Z",
+  "questions": [
+    {
+      "id": "qs_6900b3d2045dc_98RY4byK0A21",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 1,
+      "stem": "<p>[单选题]和肉类相比较，鱼类中（）</p>",
+      "stemText": "[单选题]和肉类相比较，鱼类中（）",
+      "options": [
+        {
+          "id": "op_90006900b3d202c94_jEI8",
+          "text": "<p>脂肪含量较高，且多为饱和脂肪酸</p>",
+          "textPlain": "脂肪含量较高，且多为饱和脂肪酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d202cdf_tjd7",
+          "text": "<p>脂肪含量较低，且多为饱和脂肪酸</p>",
+          "textPlain": "脂肪含量较低，且多为饱和脂肪酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d202d26_yDuT",
+          "text": "<p>脂肪含量较高，且多为不饱和脂肪酸</p>",
+          "textPlain": "脂肪含量较高，且多为不饱和脂肪酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d202d6b_FWdm",
+          "text": "<p>脂肪含量较低，且多为不饱和脂肪酸</p>",
+          "textPlain": "脂肪含量较低，且多为不饱和脂肪酸",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d202d6b_FWdm"
+      ],
+      "correctAnswer": "op_90006900b3d202d6b_FWdm",
+      "analysis": "<p>基础知识 P175。鱼类脂肪含量在 1～10%，平均为 5%左右，呈不均匀分布，主要存在于皮下和脏器周围，肌肉组织中含量甚少。鱼类脂肪多由不饱和脂肪酸组成，一般占 60%以上，熔点较低，通常呈液态，消化率为 95%左右。不饱和脂肪酸的碳链较长，其碳原子数 14~22 个，不饱和双键有 1~6 个，多为 n-3 系列。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d2044de_UVsyymX30A25",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 2,
+      "stem": "<p>[单选题]含维生素 A 原相对较高的食物是（）</p>",
+      "stemText": "[单选题]含维生素 A 原相对较高的食物是（）",
+      "options": [
+        {
+          "id": "op_90006900b3d20337f_J6TS",
+          "text": "<p>菠菜</p>",
+          "textPlain": "菠菜",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d2033c6_ODD8",
+          "text": "<p>卷心菜</p>",
+          "textPlain": "卷心菜",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d20340b_3dfq",
+          "text": "<p>豌豆</p>",
+          "textPlain": "豌豆",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d203450_fWwn",
+          "text": "<p>土豆</p>",
+          "textPlain": "土豆",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d20337f_J6TS"
+      ],
+      "correctAnswer": "op_90006900b3d20337f_J6TS",
+      "analysis": "<p>基础知识 P127。（1）维生素 A 是第一个被发现的维生素，是一类不饱和一元醇，包括维生素 A1 和维生素 A2 两种。维生素 A1 存在于哺乳动物及咸水鱼的肝脏中，即视黄醇；维生素 A2 存在于淡水鱼的肝脏中。维生素 A1 是含有β-白芷酮环的不饱和一元醇；而维生素 A2 则是 3-脱氢视黄醇，其活性约为 A1 的 40%。植物体内存在的黄、红色素中很多是胡萝卜素，多为类胡萝卜素。其中最重要的是β-胡萝卜素，它常与叶绿素并存。也能分解成为维生素 A。凡能分解形成维生素 A 的类胡萝卜素称为维生素 A 原。（2）维生素 A 在动物性食物由含量丰富，最好的来源是各种动物的肝脏、鱼肝油、全奶、蛋黄等。植物性食物只含β-胡萝卜素，最好的来源为有色蔬菜，如菠菜、胡萝卜、韭菜、雪里蕻，水果中的杏、香蕉、柿子等。故选 A。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d204a48_tMgRF1y90A3",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 3,
+      "stem": "<p>[单选题]深绿色、橙黄色蔬菜等较浅色蔬菜富含（）</p>",
+      "stemText": "[单选题]深绿色、橙黄色蔬菜等较浅色蔬菜富含（）",
+      "options": [
+        {
+          "id": "op_90006900b3d200c6b_P6ZV",
+          "text": "<p>碳水化合物</p>",
+          "textPlain": "碳水化合物",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d200cb4_3uJX",
+          "text": "<p>胡萝卜素</p>",
+          "textPlain": "胡萝卜素",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d200cfa_eFaB",
+          "text": "<p>蛋白质</p>",
+          "textPlain": "蛋白质",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d200d3d_dIeb",
+          "text": "<p>纤维素</p>",
+          "textPlain": "纤维素",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d200cb4_3uJX"
+      ],
+      "correctAnswer": "op_90006900b3d200cb4_3uJX",
+      "analysis": "<p>基础知识 P166。蔬菜品类繁多，多富含维生素、矿物质和膳食纤维等营养物质，其中深绿和橙色蔬菜维生素含量较为丰富，特别是类胡萝卜素含量较高。故选 B。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d204774_W1UJuj920A14",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 4,
+      "stem": "<p>[单选题]女，28 岁，患缺铁性贫血。膳食中应注意选择含铁丰富且吸收率高的食物尤其<br/>是（）</p>",
+      "stemText": "[单选题]女，28 岁，患缺铁性贫血。膳食中应注意选择含铁丰富且吸收率高的食物尤其 是（）",
+      "options": [
+        {
+          "id": "op_90006900b3d201fd3_QsPr",
+          "text": "<p>猪肝、瘦肉</p>",
+          "textPlain": "猪肝、瘦肉",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d20201c_5PqT",
+          "text": "<p>牛奶、鸡蛋</p>",
+          "textPlain": "牛奶、鸡蛋",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d202063_00YV",
+          "text": "<p>大豆及豆制品</p>",
+          "textPlain": "大豆及豆制品",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d2020ad_OOv1",
+          "text": "<p>蔬菜、水果</p>",
+          "textPlain": "蔬菜、水果",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d201fd3_QsPr"
+      ],
+      "correctAnswer": "op_90006900b3d201fd3_QsPr",
+      "analysis": "<p>基础知识 P112。（1）铁广泛存在于各种食物中，但分布极不均衡，吸收率相差也极大。一般动物性食物铁的含量和吸收率均较高，因此膳食中铁的良好来源，主要为动物肝脏、动物全血、畜禽肉类、鱼类。（2）植物性食物中铁吸收率较动物性食物为低，如大米为 1%，玉米和黑豆为 3%，莴苣为 4%，小麦、面粉为 5%，鱼为 11%，动物肉、肝为 22%。（3）蛋类铁的吸收率较低，仅达 3%。（4）牛奶是贫铁食物，且吸收率不高，以致缺铁动物模型可以采用牛奶粉或其制品喂养动物以建立。故选 A。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d20493f_8yg8N9g00A7",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 5,
+      "stem": "<p>[单选题]某些鱼类中含丰富的 DHA 和 EPA，有降低血脂作用，这两种脂肪酸是（）</p>",
+      "stemText": "[单选题]某些鱼类中含丰富的 DHA 和 EPA，有降低血脂作用，这两种脂肪酸是（）",
+      "options": [
+        {
+          "id": "op_90006900b3d20133b_itjq",
+          "text": "<p>饱和脂肪酸</p>",
+          "textPlain": "饱和脂肪酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d201383_0CbP",
+          "text": "<p>单不饱和脂肪酸</p>",
+          "textPlain": "单不饱和脂肪酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d2013b3_p4Hm",
+          "text": "<p>多不饱和脂肪酸</p>",
+          "textPlain": "多不饱和脂肪酸",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d2013fc_XASn",
+          "text": "<p>短链脂肪酸</p>",
+          "textPlain": "短链脂肪酸",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d2013b3_p4Hm"
+      ],
+      "correctAnswer": "op_90006900b3d2013b3_p4Hm",
+      "analysis": "<p>基础知识 P175、90。α-亚麻酸作为 n-3 系列多不饱和脂肪酸的前体，可转变生成 DHA、EPA。故选 C。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d20451e_033J9ywB0A24",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 6,
+      "stem": "<p>[单选题]水果中有机酸的作用不包括（）</p>",
+      "stemText": "[单选题]水果中有机酸的作用不包括（）",
+      "options": [
+        {
+          "id": "op_90006900b3d2031c0_SAoQ",
+          "text": "<p>刺激消化液分泌</p>",
+          "textPlain": "刺激消化液分泌",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d203209_Y0LY",
+          "text": "<p>促进钙的吸收</p>",
+          "textPlain": "促进钙的吸收",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d203250_yaij",
+          "text": "<p>保护维生素 C 的稳定性</p>",
+          "textPlain": "保护维生素 C 的稳定性",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d20329a_rLb2",
+          "text": "<p>抑制膳食纤维作用</p>",
+          "textPlain": "抑制膳食纤维作用",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d20329a_rLb2"
+      ],
+      "correctAnswer": "op_90006900b3d20329a_rLb2",
+      "analysis": "<p>基础知识 P169。水果中因含有多种有机酸而具有酸味，有机酸中柠檬酸、苹果酸、酒石酸含量较多。有机酸能刺激人体消化腺的分泌，增进食欲，有利于食物消化；有机酸还可以使食物保持一定的酸度，对维生素 C 的稳定性具有保护作用；促进钙的吸收。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d204734_iYadKrvR0A15",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 7,
+      "stem": "<p>[单选题]女，40 岁，喝牛奶后常出现腹痛、腹泻等症状，可建议其食用（）</p>",
+      "stemText": "[单选题]女，40 岁，喝牛奶后常出现腹痛、腹泻等症状，可建议其食用（）",
+      "options": [
+        {
+          "id": "op_90006900b3d2021b4_LJzQ",
+          "text": "<p>脱脂奶</p>",
+          "textPlain": "脱脂奶",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d202201_GyOs",
+          "text": "<p>炼乳</p>",
+          "textPlain": "炼乳",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d20224a_TA1a",
+          "text": "<p>奶粉</p>",
+          "textPlain": "奶粉",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d202294_vJ5C",
+          "text": "<p>酸奶</p>",
+          "textPlain": "酸奶",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d202294_vJ5C"
+      ],
+      "correctAnswer": "op_90006900b3d202294_vJ5C",
+      "analysis": "<p>基础知识 P177。（1）体内乳糖酶活性过低，大量使用乳及其制品可能因其乳糖不耐受的发生，出现腹痛、腹泻等症状。用固定化乳糖酶将乳糖分解为半乳糖和葡萄糖可以解决乳糖不耐受的问题。酸奶是在消毒鲜奶中接种乳酸杆菌并使其在控制条件下发酵而制成的。牛奶经发酵后，游离的氨基酸和肽增加，因此更易消化吸收。乳糖减少，使乳糖酶活性低的人易于接受。故 D 正确。（2）脱脂奶是将鲜奶脱去脂肪而制成，其碳水化合物形式主要是乳糖。故排除 A。（3）炼乳为浓缩奶的一种，是新鲜奶在低温真空条件下浓缩，除去约 2/3的水分再经灭菌而制成，其碳水化合物形式主要是乳糖。故排除 B。（4）奶粉是经脱水干燥制成的粉，碳水化合物形式主要是乳糖。故排除 C。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d204833_alMV3BOU0A11",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 8,
+      "stem": "<p>[单选题]在面粉中强化哪一种氨基酸可明显提高蛋白质的营养价值（）</p>",
+      "stemText": "[单选题]在面粉中强化哪一种氨基酸可明显提高蛋白质的营养价值（）",
+      "options": [
+        {
+          "id": "op_90006900b3d201a9a_E26H",
+          "text": "<p>亮氨酸</p>",
+          "textPlain": "亮氨酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d201aeb_51a0",
+          "text": "<p>赖氨酸</p>",
+          "textPlain": "赖氨酸",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d201b3d_jANE",
+          "text": "<p>苏氨酸</p>",
+          "textPlain": "苏氨酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d201b76_SpeI",
+          "text": "<p>组氨酸</p>",
+          "textPlain": "组氨酸",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d201aeb_51a0"
+      ],
+      "correctAnswer": "op_90006900b3d201aeb_51a0",
+      "analysis": "<p>基础知识 P76。食物蛋白质的必需氨基酸组成与参考蛋白质相比较，缺乏较多的氨基酸称限制氨基酸，缺乏最多的一种称第一限制氨基酸。在植物蛋白质中，赖氨酸、蛋氨酸、苏氨酸和色氨酸含量相对较低，营养价值也相对较低。面粉的第一限制氨基酸是赖氨酸，面粉中强化赖氨酸，可提高蛋白质的营养价值。故选 B。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d2047b3_2l2AGcii0A13",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 9,
+      "stem": "<p>[单选题]下列有关谷类的描述错误的是（）</p>",
+      "stemText": "[单选题]下列有关谷类的描述错误的是（）",
+      "options": [
+        {
+          "id": "op_90006900b3d201e20_ZM2e",
+          "text": "<p>谷类蛋白中缺乏亮氨酸、异亮氨酸</p>",
+          "textPlain": "谷类蛋白中缺乏亮氨酸、异亮氨酸",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d201e68_lIyc",
+          "text": "<p>维生素大部分集中在胚芽和糊粉层中</p>",
+          "textPlain": "维生素大部分集中在胚芽和糊粉层中",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d201eae_Kwd4",
+          "text": "<p>过分加工使维生素、脂肪丢失严重</p>",
+          "textPlain": "过分加工使维生素、脂肪丢失严重",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d201ef3_7nZD",
+          "text": "<p>谷类不是铁的良好来源</p>",
+          "textPlain": "谷类不是铁的良好来源",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d201e20_ZM2e"
+      ],
+      "correctAnswer": "op_90006900b3d201e20_ZM2e",
+      "analysis": "<p>基础知识 P161。（1）谷类蛋白质氨基酸组成中赖氨酸含量相对较低，所以谷类蛋白质生物学价值不及动物性蛋白质。故 A 错误。（2）谷类的维生素主要以 B 族维生素为主，小麦胚粉中含有丰富的维生素 E。维生素主要分布在糊粉层和谷胚中，因此加工越细，维生素的损失就越多。故排除 BC。（3）谷类含矿物质约 1.5%～3%，其中小麦胚粉中除铁含量较低外，其他矿物质含量普遍较高。谷类矿物质主要分布在谷皮和糊粉层中，因其受植酸和膳食纤维等因素的影响，吸收利用率不高。故排除 D。故选 A。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d204421_SVdjjLVI0A28",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 10,
+      "stem": "<p>[单选题]动物肌肉内碳水化合物的存在形式为（）</p>",
+      "stemText": "[单选题]动物肌肉内碳水化合物的存在形式为（）",
+      "options": [
+        {
+          "id": "op_90006900b3d20385a_nG5R",
+          "text": "<p>葡萄糖</p>",
+          "textPlain": "葡萄糖",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d2038af_RNkI",
+          "text": "<p>乳糖</p>",
+          "textPlain": "乳糖",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d203901_fnnU",
+          "text": "<p>半乳糖</p>",
+          "textPlain": "半乳糖",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d20394a_7wGt",
+          "text": "<p>糖原</p>",
+          "textPlain": "糖原",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d20394a_7wGt"
+      ],
+      "correctAnswer": "op_90006900b3d20394a_7wGt",
+      "analysis": "<p>基础知识 P172。畜禽肉碳水化合物含量为 0%~9%，多数在 1.5%，主要以糖原的形式存在于肌肉和肝脏中。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d204460_e1G2q3Wi0A27",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 11,
+      "stem": "<p>[单选题]以下说法中不正确的是（）</p>",
+      "stemText": "[单选题]以下说法中不正确的是（）",
+      "options": [
+        {
+          "id": "op_90006900b3d2036af_x47T",
+          "text": "<p>大豆富含蛋白质</p>",
+          "textPlain": "大豆富含蛋白质",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d2036d0_kzUa",
+          "text": "<p>大豆富含不饱和脂肪酸</p>",
+          "textPlain": "大豆富含不饱和脂肪酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d20373f_jnyV",
+          "text": "<p>大豆富含磷脂</p>",
+          "textPlain": "大豆富含磷脂",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d203787_7qHK",
+          "text": "<p>大豆蛋白质是最好的优质蛋白质</p>",
+          "textPlain": "大豆蛋白质是最好的优质蛋白质",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d203787_7qHK"
+      ],
+      "correctAnswer": "op_90006900b3d203787_7qHK",
+      "analysis": "<p>基础知识 P163。（1）豆类是蛋白质含量较高的食品，为 20%~36%；其中大豆类最高，在 30%以上。豆制品蛋白质含量差别较大，高者可达 16%~20%。蛋白质中含有人体需要的全部氨基酸，属完全蛋白，虽然赖氨酸含量较高，蛋蛋氨酸含量较少，因此蛋白质的利用率相对较低，故 A 说法正确，D 说法不正确。（2）大豆脂肪组成以不饱和脂肪酸居多，其中油酸占 32%~36%，亚油酸占51.7%~57%，亚麻酸占 2%~10%，此外尚有 1.64%左右的磷脂。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d204362_gygKm5fw0A31",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 12,
+      "stem": "<p>[单选题]鲜奶消毒常采用（）</p>",
+      "stemText": "[单选题]鲜奶消毒常采用（）",
+      "options": [
+        {
+          "id": "op_90006900b3d203de1_yIuM",
+          "text": "<p>腌渍保藏</p>",
+          "textPlain": "腌渍保藏",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d203e2a_9R2E",
+          "text": "<p>高温杀菌法</p>",
+          "textPlain": "高温杀菌法",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d203e70_eaTk",
+          "text": "<p>巴氏消毒法</p>",
+          "textPlain": "巴氏消毒法",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d203ea9_plNT",
+          "text": "<p>熏制法</p>",
+          "textPlain": "熏制法",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d203e70_eaTk"
+      ],
+      "correctAnswer": "op_90006900b3d203e70_eaTk",
+      "analysis": "<p>基础知识 P179。（1）由于鲜奶水分含量高，营养素种类齐全，十分有利于微生物生长繁殖，因此须经严格消毒灭菌后方可食用。按照杀菌程度来划分，没有经过调配的液态奶可以分为生鲜奶、消毒奶和灭菌奶。（2）生鲜奶未经过消毒和灭菌，完全保留生奶的天然状态；（3）消毒奶经过巴氏杀菌处理，但其中的细菌芽孢并未失活，只能在 0~4℃下运输和保存，储存时间短。（4）灭菌奶包括超高温灭菌第和保持灭菌乳（UHT）。前者先经超高温杀菌，然后在无菌环境下进行灌装；后者则是在灌装密闭后，经连续 15~40min 的 110℃以上灭菌处理，达到商业无菌水平，可在室温下保存 6 个月以上。题干为消毒，故选 C。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d2044a0_RJonNzmL0A26",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 13,
+      "stem": "<p>[单选题]谷类主要提供的维生素是（）</p>",
+      "stemText": "[单选题]谷类主要提供的维生素是（）",
+      "options": [
+        {
+          "id": "op_90006900b3d203521_TC48",
+          "text": "<p>维生素 A</p>",
+          "textPlain": "维生素 A",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d203568_YCNx",
+          "text": "<p>维生素 D</p>",
+          "textPlain": "维生素 D",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d2035ac_XPr7",
+          "text": "<p>维生素 E</p>",
+          "textPlain": "维生素 E",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d2035f0_Evou",
+          "text": "<p>维生素 B</p>",
+          "textPlain": "维生素 B",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d2035f0_Evou"
+      ],
+      "correctAnswer": "op_90006900b3d2035f0_Evou",
+      "analysis": "<p>基础知识 P161。谷类中的维生素主要以 B 族维生素为主，如维生素 B1、维生素 B2、烟酸、泛酸、吡哆醇等，其中维生素 B1 和烟酸含量较多，是我国居民膳食维生素 B1 和烟酸的主要来源，维生素 B2 含量普遍较低，在黄色玉米和小米中还含有较多的类胡萝卜素，在小麦胚粉中含有丰富的维生素 E。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d2043a3_3IWVXZoq0A30",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 14,
+      "stem": "<p>[单选题]为改善缺铁性贫血，对食品进行铁的强化，最适合作为载体的为（）</p>",
+      "stemText": "[单选题]为改善缺铁性贫血，对食品进行铁的强化，最适合作为载体的为（）",
+      "options": [
+        {
+          "id": "op_90006900b3d203bdb_bjdh",
+          "text": "<p>果冻</p>",
+          "textPlain": "果冻",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d203c48_nFWg",
+          "text": "<p>冰淇凌</p>",
+          "textPlain": "冰淇凌",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d203c9a_rWRx",
+          "text": "<p>早餐饼</p>",
+          "textPlain": "早餐饼",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d203ce3_EDBL",
+          "text": "<p>酱油</p>",
+          "textPlain": "酱油",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d203ce3_EDBL"
+      ],
+      "correctAnswer": "op_90006900b3d203ce3_EDBL",
+      "analysis": "<p>基础知识 P190。食品载体的选择除了考虑经济上合理和便于推广外，覆盖率高、接受性好等也是科学选择食品载体的关键。食品载体的选择原则包括以下几方面：（1）食品载体的消费覆盖率高：食品载体的消费覆盖率指应用人群的广泛程度，特别是要能覆盖营养素缺乏最普遍的农村和贫困人群，而且这种食品应该是可以工业化生产的。（2）食物的摄入量均衡：稳定的或者相似的消费量是便于比较和方便准确地计算营养素添加量的基础。（3）个体变异数小：地区间和个体间变异数小，指制作方式和食用方法的相对变化较小，利于考虑强化食品中营养素的损失、变化和相互作用。（4）不因强化而改变品质：注意载体食品和强化营养素之间的匹配，防止由于食品强化所造成的微量元素强化剂或者载体食品在质量上的变化。（5）不因强化而改变口感。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d2047f2_bozI3h8k0A12",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 15,
+      "stem": "<p>[单选题]下列属于富钙的食物是（）</p>",
+      "stemText": "[单选题]下列属于富钙的食物是（）",
+      "options": [
+        {
+          "id": "op_90006900b3d201c71_fWH9",
+          "text": "<p>畜肉类</p>",
+          "textPlain": "畜肉类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d201cbe_wYCd",
+          "text": "<p>蛋类</p>",
+          "textPlain": "蛋类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d201d08_eqRp",
+          "text": "<p>奶类</p>",
+          "textPlain": "奶类",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d201d51_C9DD",
+          "text": "<p>大米</p>",
+          "textPlain": "大米",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d201d08_eqRp"
+      ],
+      "correctAnswer": "op_90006900b3d201d08_eqRp",
+      "analysis": "<p>基础知识 P100。奶和奶制品是钙的最佳食物来源，含量丰富，且吸收率高。豆类、坚果类、绿色蔬菜、各种瓜子也是钙的较好来源。少数食物如虾皮、海带、发菜、芝麻酱等含钙量特别高。故选 C。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d2048b2_TmaSomA70A9",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 16,
+      "stem": "<p>[单选题]高压灭菌方法主要用于（）</p>",
+      "stemText": "[单选题]高压灭菌方法主要用于（）",
+      "options": [
+        {
+          "id": "op_90006900b3d201678_SICE",
+          "text": "<p>果汁</p>",
+          "textPlain": "果汁",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d2016c1_r7zf",
+          "text": "<p>鲜奶</p>",
+          "textPlain": "鲜奶",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d201707_AXjB",
+          "text": "<p>饮料</p>",
+          "textPlain": "饮料",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d20174b_z84M",
+          "text": "<p>罐头食品</p>",
+          "textPlain": "罐头食品",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d20179c_u7ms",
+          "text": "<p>葡萄酒</p>",
+          "textPlain": "葡萄酒",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d20174b_z84M"
+      ],
+      "correctAnswer": "op_90006900b3d20174b_z84M",
+      "analysis": "<p>（旧版教材，新版删减）高压灭菌又称加压灭菌，需要一定的灭菌设备即高压蒸汽灭菌器。它是根据蒸汽的温度和蒸汽压力成正比，通过加压提高温度，利用高温蒸汽进行灭菌，灭菌完全、彻底，效果最好且可以大大缩短灭菌时间，是一种最有效、用途最广的灭菌方法。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d2046b4_ZM87dgN30A17",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 17,
+      "stem": "<p>[单选题]人体能量的主要食物来源是（）</p>",
+      "stemText": "[单选题]人体能量的主要食物来源是（）",
+      "options": [
+        {
+          "id": "op_90006900b3d20257a_iyu1",
+          "text": "<p>谷类</p>",
+          "textPlain": "谷类",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d2025c5_4z9o",
+          "text": "<p>肉类</p>",
+          "textPlain": "肉类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d20260e_SnNw",
+          "text": "<p>蛋类</p>",
+          "textPlain": "蛋类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d202656_zwLg",
+          "text": "<p>奶类</p>",
+          "textPlain": "奶类",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d20257a_iyu1"
+      ],
+      "correctAnswer": "op_90006900b3d20257a_iyu1",
+      "analysis": "<p>基础知识 P161。（1）人体所需要的能量来源于脂肪、蛋白质、碳水化合物，三者统称为“产能营养素”或“热源质”。（2）谷类富含碳水化合物，人体能量的主要来源。故选A。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d204873_51AeBPpA0A10",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 18,
+      "stem": "<p>[单选题]谷类中的碳水化合物主要是（）</p>",
+      "stemText": "[单选题]谷类中的碳水化合物主要是（）",
+      "options": [
+        {
+          "id": "op_90006900b3d20189e_PNwu",
+          "text": "<p>葡萄糖</p>",
+          "textPlain": "葡萄糖",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d2018fd_6r0W",
+          "text": "<p>纤维素</p>",
+          "textPlain": "纤维素",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d201952_hBhg",
+          "text": "<p>淀粉</p>",
+          "textPlain": "淀粉",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d201999_53AH",
+          "text": "<p>果糖</p>",
+          "textPlain": "果糖",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d201952_hBhg"
+      ],
+      "correctAnswer": "op_90006900b3d201952_hBhg",
+      "analysis": "<p>基础知识 P161。谷类碳水化合物含量最为丰富，主要集中在胚乳中，多数含量在 70%以上。一般而言，碳水化合物的含量在稻米中较高，小麦粉次之，玉米中较低。碳水化合物存在是主要形式为淀粉，直链淀粉和支链淀粉的比例因谷类品种不同而有差异，并直接影响谷类食物的风味和营养价值。故选C。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d20465b_USmTYZbn0A19",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 19,
+      "stem": "<p>[单选题]钙的最好食物来源是（）</p>",
+      "stemText": "[单选题]钙的最好食物来源是（）",
+      "options": [
+        {
+          "id": "op_90006900b3d202901_v0Yj",
+          "text": "<p>谷类</p>",
+          "textPlain": "谷类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d20294e_JroY",
+          "text": "<p>肉类</p>",
+          "textPlain": "肉类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d202999_1WC2",
+          "text": "<p>蛋类</p>",
+          "textPlain": "蛋类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d2029e5_THEA",
+          "text": "<p>奶类</p>",
+          "textPlain": "奶类",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d2029e5_THEA"
+      ],
+      "correctAnswer": "op_90006900b3d2029e5_THEA",
+      "analysis": "<p>基础知识 P。奶和奶制品是钙的最佳食物来源，含量丰富，且吸收率高。豆类、坚果类、绿色蔬菜、各种瓜子也是钙的较好来源。少数食物如虾皮、海带、发菜、芝麻酱等含钙量特别高。故选D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d20459c_c7qjwVVZ0A22",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 20,
+      "stem": "<p>[单选题]有助于预防缺铁性贫血的食物是（）</p>",
+      "stemText": "[单选题]有助于预防缺铁性贫血的食物是（）",
+      "options": [
+        {
+          "id": "op_90006900b3d202e32_4Ulq",
+          "text": "<p>牛奶</p>",
+          "textPlain": "牛奶",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d202e79_qzXE",
+          "text": "<p>鸡蛋</p>",
+          "textPlain": "鸡蛋",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d202ebe_xir0",
+          "text": "<p>精粉</p>",
+          "textPlain": "精粉",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d202efd_E0yM",
+          "text": "<p>动物内脏</p>",
+          "textPlain": "动物内脏",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d202efd_E0yM"
+      ],
+      "correctAnswer": "op_90006900b3d202efd_E0yM",
+      "analysis": "<p>基础知识 P112。（1）铁广泛存在于各种食物中，但分布极不均衡，吸收率相差也极大。一般动物性食物铁的含量和吸收率均较高，因此膳食中铁的良好来源，主要为动物肝脏、动物全血、畜禽肉类、鱼类。（2）植物性食物中铁吸收率较动物性食物为低，如大米为 1%，玉米和黑豆为 3%，莴苣为 4%，小麦、面粉为 5%，鱼为 11%，动物肉、肝为 22%。（3）蛋类铁的吸收率较低，仅达 3%。（4）牛奶是贫铁食物，且吸收率不高，以致缺铁动物模型可以采用牛奶粉或其制品喂养动物以建立。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d20466d_UmIbwX9z0A18",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 21,
+      "stem": "<p>[单选题]生物学价值最高的蛋白质存在于下列哪类食物中（）</p>",
+      "stemText": "[单选题]生物学价值最高的蛋白质存在于下列哪类食物中（）",
+      "options": [
+        {
+          "id": "op_90006900b3d20272f_zk64",
+          "text": "<p>谷类</p>",
+          "textPlain": "谷类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d20277c_LEFp",
+          "text": "<p>肉类</p>",
+          "textPlain": "肉类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d2027c5_Sgwg",
+          "text": "<p>蛋类</p>",
+          "textPlain": "蛋类",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d20280e_0hXZ",
+          "text": "<p>奶类</p>",
+          "textPlain": "奶类",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d2027c5_Sgwg"
+      ],
+      "correctAnswer": "op_90006900b3d2027c5_Sgwg",
+      "analysis": "<p>基础知识 P76。动物蛋白质中的蛋、奶、肉、鱼等以及大豆蛋白质的氨基酸组成与人体必需氨基酸需要量模式较接近，所含的必需氨基酸在体内的利用率较高，故称为优质蛋白质。其中鸡蛋蛋白质的氨基酸组成与人体蛋白质氨基酸模式最为接近，在比较食物蛋白质营养价值时常作为参考蛋白质。故选C.</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d204983_rh9YOQKp0A6",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 22,
+      "stem": "<p>[单选题]低温保藏食品的原理主要是低温可以（）</p>",
+      "stemText": "[单选题]低温保藏食品的原理主要是低温可以（）",
+      "options": [
+        {
+          "id": "op_90006900b3d2011a6_Qy61",
+          "text": "<p>抑制食品中微生物生长繁殖</p>",
+          "textPlain": "抑制食品中微生物生长繁殖",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d2011ef_lPHQ",
+          "text": "<p>杀灭食品中大部分细菌</p>",
+          "textPlain": "杀灭食品中大部分细菌",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d201235_PH3S",
+          "text": "<p>降低食品中水分含量</p>",
+          "textPlain": "降低食品中水分含量",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d20127b_WCZs",
+          "text": "<p>破坏食品中酶</p>",
+          "textPlain": "破坏食品中酶",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d2011a6_Qy61"
+      ],
+      "correctAnswer": "op_90006900b3d2011a6_Qy61",
+      "analysis": "<p>基础知识 P335。冷冻保藏也称低温保藏，即降低食品所处的储藏温度，维持低温水平或冻结状态，抑制微生物生长繁殖，延缓食品中的生化反应，抑制酶的活力，以保藏食品的方法。故选 A。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d2043e2_OoS5IvBE0A29",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 23,
+      "stem": "<p>[单选题]牛奶中碳水化合物的存在形式为（）</p>",
+      "stemText": "[单选题]牛奶中碳水化合物的存在形式为（）",
+      "options": [
+        {
+          "id": "op_90006900b3d203a1e_rtMk",
+          "text": "<p>葡萄糖</p>",
+          "textPlain": "葡萄糖",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d203a65_YHKh",
+          "text": "<p>糖原</p>",
+          "textPlain": "糖原",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d203aa9_FWRA",
+          "text": "<p>乳糖</p>",
+          "textPlain": "乳糖",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d203afe_9pfZ",
+          "text": "<p>半乳糖</p>",
+          "textPlain": "半乳糖",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d203aa9_FWRA"
+      ],
+      "correctAnswer": "op_90006900b3d203aa9_FWRA",
+      "analysis": "<p>基础知识 P177。乳类碳水化合物主要是乳糖，其含量为 3.4%～7.4%，人乳含量最高，羊乳居中，牛乳最少。故选 C。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d2042d8_dr9gfySb0A33",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 24,
+      "stem": "<p>[单选题]同时富含维生素 B2 和维生素 A 的食品是（）</p>",
+      "stemText": "[单选题]同时富含维生素 B2 和维生素 A 的食品是（）",
+      "options": [
+        {
+          "id": "op_90006900b3d20414a_UPoF",
+          "text": "<p>牛奶</p>",
+          "textPlain": "牛奶",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d204191_9Hfd",
+          "text": "<p>豆腐</p>",
+          "textPlain": "豆腐",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d2041d5_qhtC",
+          "text": "<p>虾皮</p>",
+          "textPlain": "虾皮",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d204218_wR6D",
+          "text": "<p>动物肝脏</p>",
+          "textPlain": "动物肝脏",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d204218_wR6D"
+      ],
+      "correctAnswer": "op_90006900b3d204218_wR6D",
+      "analysis": "<p>基础知识 P172。（1）维生素 B2 广泛存在于天然食物中，但因其来源不同，含量差异很大。动物性食品，尤以动物内脏如肝、肾、心肌含量最高；其次是蛋类、奶类；大豆和各种绿叶蔬菜也含有一定数量。其他植物性食物含量较低。（2）维生素 A 在动物性食物由含量丰富，最好的来源是各种动物的肝脏、鱼肝油、全奶、蛋黄等。此题题干中是“富含”，且是单选题，优选动物肝脏。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d204320_PchZesdk0A32",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 25,
+      "stem": "<p>[单选题]抑制土豆发芽采用（）</p>",
+      "stemText": "[单选题]抑制土豆发芽采用（）",
+      "options": [
+        {
+          "id": "op_90006900b3d203f7b_miBe",
+          "text": "<p>腌渍保藏</p>",
+          "textPlain": "腌渍保藏",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d203fc3_ZWc5",
+          "text": "<p>高温杀菌法</p>",
+          "textPlain": "高温杀菌法",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d204009_k54z",
+          "text": "<p>熏制法</p>",
+          "textPlain": "熏制法",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d204057_R2Z6",
+          "text": "<p>辐射保藏法</p>",
+          "textPlain": "辐射保藏法",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d204057_R2Z6"
+      ],
+      "correctAnswer": "op_90006900b3d204057_R2Z6",
+      "analysis": "<p>基础知识 P199。辐照保藏是利用放射性核素或低能加速器放出射线对食品进行辐射处理，达到长期保藏食品的目的。波长在200nm 以下的电磁波均可用于辐照，主要用 60Co和 137Cs 产生的 y 射线以及电子加速器产生的电子束，使生物体内能引起分子和原子的激发和电离，杀灭微生物并影响产品内的生物化学过程，抑制发芽（土豆、洋葱等食品原料）、延缓生长和成熟（蘑菇及水果）。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d2048f8_669N87BF0A8",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 26,
+      "stem": "<p>[单选题]膳食中优质蛋白质主要来自动物性食品和（）</p>",
+      "stemText": "[单选题]膳食中优质蛋白质主要来自动物性食品和（）",
+      "options": [
+        {
+          "id": "op_90006900b3d2014bf_3hEi",
+          "text": "<p>大米</p>",
+          "textPlain": "大米",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d201506_kyRs",
+          "text": "<p>玉米</p>",
+          "textPlain": "玉米",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d20154c_cLaK",
+          "text": "<p>大豆及豆制品</p>",
+          "textPlain": "大豆及豆制品",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d201592_RXBO",
+          "text": "<p>面粉</p>",
+          "textPlain": "面粉",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d20154c_cLaK"
+      ],
+      "correctAnswer": "op_90006900b3d20154c_cLaK",
+      "analysis": "<p>基础知识 P76。动物蛋白质中的蛋、奶、肉、鱼等以及大豆蛋白质的氨基酸组成与人体必需氨基酸需要量模式较接近，所含的必需氨基酸在体内的利用率较高，故称为优质蛋白质。故选C 。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d20455d_G69NNYX20A23",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 27,
+      "stem": "<p>[单选题]牛奶与蛋类比较，含量差别最大的营养素是（）</p>",
+      "stemText": "[单选题]牛奶与蛋类比较，含量差别最大的营养素是（）",
+      "options": [
+        {
+          "id": "op_90006900b3d202fde_YAfu",
+          "text": "<p>脂肪</p>",
+          "textPlain": "脂肪",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d203039_TYyj",
+          "text": "<p>蛋白质</p>",
+          "textPlain": "蛋白质",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d20308f_AHQI",
+          "text": "<p>矿物质</p>",
+          "textPlain": "矿物质",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d2030de_zTeO",
+          "text": "<p>乳糖</p>",
+          "textPlain": "乳糖",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d2030de_zTeO"
+      ],
+      "correctAnswer": "op_90006900b3d2030de_zTeO",
+      "analysis": "<p>基础知识 P177。牛奶中碳水化合物的主要存在形式是乳糖。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d2049c4_tDGX2Qvn0A5",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 28,
+      "stem": "<p>[单选题]蔬菜不正确的烹调加工方法是（）</p>",
+      "stemText": "[单选题]蔬菜不正确的烹调加工方法是（）",
+      "options": [
+        {
+          "id": "op_90006900b3d200fb3_N0Jg",
+          "text": "<p>先洗后切</p>",
+          "textPlain": "先洗后切",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d201010_MtVf",
+          "text": "<p>先泡后洗</p>",
+          "textPlain": "先泡后洗",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d201056_4PVW",
+          "text": "<p>现炒现切</p>",
+          "textPlain": "现炒现切",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d20109a_ue0q",
+          "text": "<p>急火快炒</p>",
+          "textPlain": "急火快炒",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d2010df_a62W",
+          "text": "<p>现吃现炒</p>",
+          "textPlain": "现吃现炒",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d201010_MtVf"
+      ],
+      "correctAnswer": "op_90006900b3d201010_MtVf",
+      "analysis": "<p>基础知识 P167。蔬菜所含的维生素和矿物质易溶于水，所以宜先洗后切，以减少蔬菜与水和空气的接触面积，避免损失。洗好的蔬菜放置时间不宜过长，以避免维生素氧化破坏，尤其要避免将切碎的蔬菜长时间地浸泡在水中。烹调时要尽可能做到急火快炒。故选 B。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d2046f4_SGH7pYWT0A16",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 29,
+      "stem": "<p>[单选题]某人食用刚从送奶站送来的当日消毒牛奶后，发生腹痛、胀气、腹泻。经检查排除了微生物引起的可能性。此人在此前饮用牛奶后，也曾出现类似的情况。其最可能的原因应是该人体内缺乏（）</p>",
+      "stemText": "[单选题]某人食用刚从送奶站送来的当日消毒牛奶后，发生腹痛、胀气、腹泻。经检查排除了微生物引起的可能性。此人在此前饮用牛奶后，也曾出现类似的情况。其最可能的原因应是该人体内缺乏（）",
+      "options": [
+        {
+          "id": "op_90006900b3d2023a8_NaWZ",
+          "text": "<p>蛋白酶</p>",
+          "textPlain": "蛋白酶",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d2023f6_SZtm",
+          "text": "<p>乳糖酶</p>",
+          "textPlain": "乳糖酶",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d20243d_epND",
+          "text": "<p>蔗糖酶</p>",
+          "textPlain": "蔗糖酶",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d202481_rn1H",
+          "text": "<p>果糖酶</p>",
+          "textPlain": "果糖酶",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d2023f6_SZtm"
+      ],
+      "correctAnswer": "op_90006900b3d2023f6_SZtm",
+      "analysis": "<p>基础知识 P177。体内乳糖酶活性过低，大量使用乳及其制品可能因其乳糖不耐受的<br/>发生，出现腹痛、腹泻等症状。故选 B。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d204a06_71NafTWw0A4",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 30,
+      "stem": "<p>[单选题]下列动物性食品中脂肪含量最高的是（）</p>",
+      "stemText": "[单选题]下列动物性食品中脂肪含量最高的是（）",
+      "options": [
+        {
+          "id": "op_90006900b3d200e06_PUSZ",
+          "text": "<p>猪肉</p>",
+          "textPlain": "猪肉",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d200e59_N7PA",
+          "text": "<p>牛肉</p>",
+          "textPlain": "牛肉",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d200ea0_4vir",
+          "text": "<p>鸡</p>",
+          "textPlain": "鸡",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d200ee4_X7J3",
+          "text": "<p>鱼</p>",
+          "textPlain": "鱼",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d200e06_PUSZ"
+      ],
+      "correctAnswer": "op_90006900b3d200e06_PUSZ",
+      "analysis": "<p>基础知识 P171。脂肪含量因动物的品种、年龄、肥瘦程度、部位不同有较大差异，低者为 2%，高者可达 89%以上。（1）在畜肉中猪肉的脂肪含量最高，羊肉次之，牛肉最低，兔肉仅为 2.2%。（2）在禽肉中，火鸡肉和鹌鹑肉的脂肪含量较低，在 3%左右；鸡肉和鸽子肉为 9~14%；鸭肉和鹅肉大 20%左右。（3）与畜肉相比，禽肉类脂肪含量较少，而且熔点低（23~40℃），并含有 20%的亚油酸，易于消化吸收。（4）鱼类脂肪含量约为 1%～10%，平均为 5%左右。故选 A。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d204a96_QiMu6Rp70A2",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 31,
+      "stem": "<p>[单选题]不同种类的食物混合食用，可提高膳食中（）</p>",
+      "stemText": "[单选题]不同种类的食物混合食用，可提高膳食中（）",
+      "options": [
+        {
+          "id": "op_90006900b3d200aa0_Czkb",
+          "text": "<p>蛋白质含量</p>",
+          "textPlain": "蛋白质含量",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d200aed_LjBR",
+          "text": "<p>蛋白质消化率</p>",
+          "textPlain": "蛋白质消化率",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d200b36_hkdS",
+          "text": "<p>必需氨基酸含量</p>",
+          "textPlain": "必需氨基酸含量",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d200b7c_DjMv",
+          "text": "<p>蛋白质利用率</p>",
+          "textPlain": "蛋白质利用率",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d200b7c_DjMv"
+      ],
+      "correctAnswer": "op_90006900b3d200b7c_DjMv",
+      "analysis": "<p>基础知识 P82。两种或两种以上食物蛋白质混合食用，其中所含有的必需氨基酸取长补短，互相补充，达到较好的比例，从而提高蛋白质利用率的作用，即蛋白质的互补作用。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d20461c_3eYu00fL0A20",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 32,
+      "stem": "<p>[单选题]下列食物中相对含钙高且吸收好的食物是（）</p>",
+      "stemText": "[单选题]下列食物中相对含钙高且吸收好的食物是（）",
+      "options": [
+        {
+          "id": "op_90006900b3d202ad0_pIBm",
+          "text": "<p>禽肉</p>",
+          "textPlain": "禽肉",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d202b26_lJyo",
+          "text": "<p>菠菜、苋菜等</p>",
+          "textPlain": "菠菜、苋菜等",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d202b72_8sCR",
+          "text": "<p>蛋类</p>",
+          "textPlain": "蛋类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d202bbd_9Qrr",
+          "text": "<p>乳类</p>",
+          "textPlain": "乳类",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d202bbd_9Qrr"
+      ],
+      "correctAnswer": "op_90006900b3d202bbd_9Qrr",
+      "analysis": "<p>基础知识 P100。奶和奶制品是钙的最佳食物来源，含量丰富，且吸收率高。豆类、坚果类、绿色蔬菜、各种瓜子也是钙的较好来源。少数食物如虾皮、海带、发菜、芝麻酱等含钙量特别高。故选 D。</p>",
+      "questionScore": 2,
+      "omitScoreRule": null,
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d2004d1_Ehq3ns8z1A16",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 33,
+      "stem": "<p>[多选题]蔬菜水果中富含下列哪些成分（）</p>",
+      "stemText": "[多选题]蔬菜水果中富含下列哪些成分（）",
+      "options": [
+        {
+          "id": "op_90006900b3d1ef7f5_JxyG",
+          "text": "<p>碳水化合物</p>",
+          "textPlain": "碳水化合物",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1ef827_KH40",
+          "text": "<p>蛋白质</p>",
+          "textPlain": "蛋白质",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1ef872_xPqJ",
+          "text": "<p>有机酸</p>",
+          "textPlain": "有机酸",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1ef8bc_j0KP",
+          "text": "<p>芳香物质</p>",
+          "textPlain": "芳香物质",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1ef907_CtWX",
+          "text": "<p>矿物质</p>",
+          "textPlain": "矿物质",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1ef7f5_JxyG",
+        "op_90006900b3d1ef872_xPqJ",
+        "op_90006900b3d1ef8bc_j0KP",
+        "op_90006900b3d1ef907_CtWX"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1ef7f5_JxyG",
+        "op_90006900b3d1ef872_xPqJ",
+        "op_90006900b3d1ef8bc_j0KP",
+        "op_90006900b3d1ef907_CtWX"
+      ],
+      "analysis": "<p>基础知识 P168。蔬菜水果中的蛋白质含量较低。故选 ACDE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d20037b_3AIkgk961A21",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 34,
+      "stem": "<p>[多选题]谷类中的 B 族维生素主要集中在（）</p>",
+      "stemText": "[多选题]谷类中的 B 族维生素主要集中在（）",
+      "options": [
+        {
+          "id": "op_90006900b3d1f0241_R4O8",
+          "text": "<p>谷皮</p>",
+          "textPlain": "谷皮",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1f028a_DJ6d",
+          "text": "<p>糊粉层</p>",
+          "textPlain": "糊粉层",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f02ce_wxMk",
+          "text": "<p>谷胚</p>",
+          "textPlain": "谷胚",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f0312_DmXR",
+          "text": "<p>胚乳</p>",
+          "textPlain": "胚乳",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1f0357_mqQ9",
+          "text": "<p>细胞</p>",
+          "textPlain": "细胞",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1f028a_DJ6d",
+        "op_90006900b3d1f02ce_wxMk"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1f028a_DJ6d",
+        "op_90006900b3d1f02ce_wxMk"
+      ],
+      "analysis": "<p>基础知识 P144。谷类中的的维生素主要以 B 族维生素为主，包括维生素 B1、维生素B2、烟酸、泛酸、吡哆醇等，其中维生素 B1 和烟酸含量较多，是我国居民膳食维生素 B1和烟酸的主要来源。维生素主要分布在糊粉层、谷胚中。维生素 E 分布在胚芽中。故选 BC。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d20044d_Q5iOGdRt1A18",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 35,
+      "stem": "<p>[多选题]位于谷粒一端的胚芽，含有丰富的（）</p>",
+      "stemText": "[多选题]位于谷粒一端的胚芽，含有丰富的（）",
+      "options": [
+        {
+          "id": "op_90006900b3d1efc10_S6Wk",
+          "text": "<p>蛋白质</p>",
+          "textPlain": "蛋白质",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1efc5e_Wx1K",
+          "text": "<p>脂类</p>",
+          "textPlain": "脂类",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1efca6_yqrb",
+          "text": "<p>矿物质</p>",
+          "textPlain": "矿物质",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1efceb_kOzD",
+          "text": "<p>维生素 E</p>",
+          "textPlain": "维生素 E",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1efd35_45WK",
+          "text": "<p>能量</p>",
+          "textPlain": "能量",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1efc10_S6Wk",
+        "op_90006900b3d1efc5e_Wx1K",
+        "op_90006900b3d1efca6_yqrb",
+        "op_90006900b3d1efceb_kOzD"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1efc10_S6Wk",
+        "op_90006900b3d1efc5e_Wx1K",
+        "op_90006900b3d1efca6_yqrb",
+        "op_90006900b3d1efceb_kOzD"
+      ],
+      "analysis": "<p>基础知识 P161。各种谷类种子一般可分为谷皮、胚乳和胚芽。胚芽位于谷粒的一端，脂肪、蛋白质、维生素及矿物质含量都很丰富。如小麦胚粉中的蛋白质含量可达 36.4%，小麦胚粉中除铁含量较低外，其他矿物质含量都比较高。谷粒中的胚乳中含有丰富的淀粉，是能量的主要来源。故选 ABCD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d1f415a_PzLIXCjU1A37",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 36,
+      "stem": "<p>[多选题]属于食品的生物加工技术的有（）。</p>",
+      "stemText": "[多选题]属于食品的生物加工技术的有（）。",
+      "options": [
+        {
+          "id": "op_90006900b3d1f2235_s2u2",
+          "text": "<p>发酵工程</p>",
+          "textPlain": "发酵工程",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f2281_vdpc",
+          "text": "<p>酶工程</p>",
+          "textPlain": "酶工程",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f22cb_X08V",
+          "text": "<p>膨化技术</p>",
+          "textPlain": "膨化技术",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1f2314_rkQC",
+          "text": "<p>微波技术</p>",
+          "textPlain": "微波技术",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1f2235_s2u2",
+        "op_90006900b3d1f2281_vdpc"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1f2235_s2u2",
+        "op_90006900b3d1f2281_vdpc"
+      ],
+      "analysis": "<p>基础知识 P211。一般认为，食品的生物技术包括发酵工程、酶工程、细胞工程及基因工程四个部分。细胞工程及基因工程是建立在细胞生物学和分子生物学基础上的加工技术。故选 AB。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d20021b_ttJ7W6Vz1A26",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 37,
+      "stem": "<p>[多选题]在某些菜肴的烹饪中加醋，可起到（）的作用。</p>",
+      "stemText": "[多选题]在某些菜肴的烹饪中加醋，可起到（）的作用。",
+      "options": [
+        {
+          "id": "op_90006900b3d1f0cf3_81Tt",
+          "text": "<p>保护维生素</p>",
+          "textPlain": "保护维生素",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f0d3f_Trpr",
+          "text": "<p>防止蛋白质变性</p>",
+          "textPlain": "防止蛋白质变性",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1f0d88_dHzO",
+          "text": "<p>促进钙吸收</p>",
+          "textPlain": "促进钙吸收",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f0dd1_YLvg",
+          "text": "<p>防止脂肪氧化</p>",
+          "textPlain": "防止脂肪氧化",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1f0e1c_5uOU",
+          "text": "<p>减少钠使用</p>",
+          "textPlain": "减少钠使用",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1f0cf3_81Tt",
+        "op_90006900b3d1f0d88_dHzO",
+        "op_90006900b3d1f0e1c_5uOU"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1f0cf3_81Tt",
+        "op_90006900b3d1f0d88_dHzO",
+        "op_90006900b3d1f0e1c_5uOU"
+      ],
+      "analysis": "<p>基础知识 P182。（1）由于维生素具有怕碱不怕酸的特性，因此在菜肴中尽可能放点醋。烹调动物性食物时，醋能使原料中的钙溶解的多一些，从而促进钙的吸收。故 AC 正确。（2）酸味对咸味具有强化作用，在 1~2%是食盐溶液中添加 0.01%的醋酸就可以感觉到咸味更强，因此烹调中加入少量的醋可减少食盐的用量，有利于减少钠的摄入。故 E 正确。故选 ACE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d200596_iIcLbK4x1A13",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 38,
+      "stem": "<p>[多选题]下面食品中含有的蛋白质，属于优质蛋白质的有（）</p>",
+      "stemText": "[多选题]下面食品中含有的蛋白质，属于优质蛋白质的有（）",
+      "options": [
+        {
+          "id": "op_90006900b3d1ef0bd_aAgv",
+          "text": "<p>鸡蛋</p>",
+          "textPlain": "鸡蛋",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1ef12a_UhLb",
+          "text": "<p>稻米</p>",
+          "textPlain": "稻米",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1ef175_EQjf",
+          "text": "<p>鸡肉</p>",
+          "textPlain": "鸡肉",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1ef1c0_6hVm",
+          "text": "<p>牛肉</p>",
+          "textPlain": "牛肉",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1ef209_uM0Q",
+          "text": "<p>大豆</p>",
+          "textPlain": "大豆",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1ef0bd_aAgv",
+        "op_90006900b3d1ef175_EQjf",
+        "op_90006900b3d1ef1c0_6hVm",
+        "op_90006900b3d1ef209_uM0Q"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1ef0bd_aAgv",
+        "op_90006900b3d1ef175_EQjf",
+        "op_90006900b3d1ef1c0_6hVm",
+        "op_90006900b3d1ef209_uM0Q"
+      ],
+      "analysis": "<p>基础知识 P76。动物蛋白质中的蛋、奶、肉、鱼等以及大豆蛋白质的氨基酸组成与人体必需氨基酸需要量模式较接近，所含的必需氨基酸在体内的利用率较高，故称为优质蛋白质。其中鸡蛋蛋白质的氨基酸组成与人体蛋白质氨基酸模式最为接近，在比较食物蛋白质营养价值时常作为参考蛋白质。故选ACDE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d200335_E2AgTjQ51A22",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 39,
+      "stem": "<p>[多选题]常用化学保藏方法有（）</p>",
+      "stemText": "[多选题]常用化学保藏方法有（）",
+      "options": [
+        {
+          "id": "op_90006900b3d1f0460_IwV1",
+          "text": "<p>盐渍</p>",
+          "textPlain": "盐渍",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f04ac_f1aF",
+          "text": "<p>糖渍</p>",
+          "textPlain": "糖渍",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f04f4_mYog",
+          "text": "<p>冷熏法</p>",
+          "textPlain": "冷熏法",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f053b_6UZT",
+          "text": "<p>热熏法</p>",
+          "textPlain": "热熏法",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f0583_6IYC",
+          "text": "<p>液熏法</p>",
+          "textPlain": "液熏法",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1f0460_IwV1",
+        "op_90006900b3d1f04ac_f1aF",
+        "op_90006900b3d1f04f4_mYog",
+        "op_90006900b3d1f053b_6UZT",
+        "op_90006900b3d1f0583_6IYC"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1f0460_IwV1",
+        "op_90006900b3d1f04ac_f1aF",
+        "op_90006900b3d1f04f4_mYog",
+        "op_90006900b3d1f053b_6UZT",
+        "op_90006900b3d1f0583_6IYC"
+      ],
+      "analysis": "<p>基础知识 P200。（1）食品保藏技术按保藏性质分为化学保藏和物理保藏两种。（2）化学保藏是指食品生产、储藏过程中利用腌渍、烟熏等化学方法抑制和阻止微生物生长，防止由于微生物等不利因素引起食品变质的食品保藏方法。包含腌渍保藏（盐渍和糖渍）、烟熏保藏（冷熏法、热熏法和液熏法）。（3）物理保藏是通过控制环境温度、气体或利用电磁波等物理手段来实现的安全和长期保藏。包括冷冻保藏（冷却保藏、冻结保藏）、辐照保藏和高压保藏。故选 ABCDE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d200405_swyBlm4V1A19",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 40,
+      "stem": "<p>[多选题]动物性食物包括肉类、蛋类和乳类等，主要为人体提供（）。</p>",
+      "stemText": "[多选题]动物性食物包括肉类、蛋类和乳类等，主要为人体提供（）。",
+      "options": [
+        {
+          "id": "op_90006900b3d1efe23_ChL6",
+          "text": "<p>蛋白质</p>",
+          "textPlain": "蛋白质",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1efe6a_OgbY",
+          "text": "<p>脂类</p>",
+          "textPlain": "脂类",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1efeae_Nh2S",
+          "text": "<p>矿物质</p>",
+          "textPlain": "矿物质",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1efef2_Hdmf",
+          "text": "<p>脂溶性维生素</p>",
+          "textPlain": "脂溶性维生素",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1efe23_ChL6",
+        "op_90006900b3d1efe6a_OgbY",
+        "op_90006900b3d1efeae_Nh2S",
+        "op_90006900b3d1efef2_Hdmf"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1efe23_ChL6",
+        "op_90006900b3d1efe6a_OgbY",
+        "op_90006900b3d1efeae_Nh2S",
+        "op_90006900b3d1efef2_Hdmf"
+      ],
+      "analysis": "<p>基础知识 P171。动物性食物包括畜禽肉、蛋类及其制品、水产类和乳类及其制品。动物性食物富含人体优质蛋白、脂类、脂溶性维生素、B 族维生素和矿物质。故选 ABCD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d1f41db_vxX7fyyv1A35",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 41,
+      "stem": "<p>[多选题]亚慢性毒性试验包括（）。</p>",
+      "stemText": "[多选题]亚慢性毒性试验包括（）。",
+      "options": [
+        {
+          "id": "op_90006900b3d1f1e62_Y45F",
+          "text": "<p>90 天喂养试验</p>",
+          "textPlain": "90 天喂养试验",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f1eb9_Sw5Z",
+          "text": "<p>繁殖试验</p>",
+          "textPlain": "繁殖试验",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f1f05_w2W2",
+          "text": "<p>传统致畸试验</p>",
+          "textPlain": "传统致畸试验",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1f1f36_3ZXk",
+          "text": "<p>代谢试验</p>",
+          "textPlain": "代谢试验",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1f1e62_Y45F",
+        "op_90006900b3d1f1eb9_Sw5Z",
+        "op_90006900b3d1f1f36_3ZXk"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1f1e62_Y45F",
+        "op_90006900b3d1f1eb9_Sw5Z",
+        "op_90006900b3d1f1f36_3ZXk"
+      ],
+      "analysis": "<p>基础知识 P195。由于保健食品不必在医生指导下食用，因此其安全性评价非常重要，多确保人群食用安全的前提。对保健食品的安全性评价应严格按照《食品安全性毒理学评价程序和方法》进行。食品安全性毒理学评价试验的四个阶段：①急性毒性试验，包括经口急性毒性（LD50）、联合急性毒性，一次最大耐受量实验。②遗传毒性试验，包括 30 天喂养试验，传统致畸试验。③亚慢性毒性试验（90 天喂养试验）、繁殖试验和代谢试验。④慢性毒性试验（包括致癌试验）。故选 ABD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d1f3e25_16Bws4WS1A49",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 42,
+      "stem": "<p>[多选题]微波加热的特点为（）</p>",
+      "stemText": "[多选题]微波加热的特点为（）",
+      "options": [
+        {
+          "id": "op_90006900b3d1f3c34_pV1G",
+          "text": "<p>加热快</p>",
+          "textPlain": "加热快",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f3c7f_9OAk",
+          "text": "<p>低温灭菌，保持营养</p>",
+          "textPlain": "低温灭菌，保持营养",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f3cc6_5AOq",
+          "text": "<p>加热均匀性好</p>",
+          "textPlain": "加热均匀性好",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f3d0d_BrHK",
+          "text": "<p>加热易于瞬时控制</p>",
+          "textPlain": "加热易于瞬时控制",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f3d54_Mz9A",
+          "text": "<p>节能高效</p>",
+          "textPlain": "节能高效",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1f3c34_pV1G",
+        "op_90006900b3d1f3c7f_9OAk",
+        "op_90006900b3d1f3cc6_5AOq",
+        "op_90006900b3d1f3d0d_BrHK",
+        "op_90006900b3d1f3d54_Mz9A"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1f3c34_pV1G",
+        "op_90006900b3d1f3c7f_9OAk",
+        "op_90006900b3d1f3cc6_5AOq",
+        "op_90006900b3d1f3d0d_BrHK",
+        "op_90006900b3d1f3d54_Mz9A"
+      ],
+      "analysis": "<p>基础知识 208.微波加热技术克服了常规加热先加热环境介质，再传导至物料的缺点，既不需要传热介质，也不利用对流，食品与微波相互作用而瞬时穿透式加热，称为内部加热法。微波加热具有如下几个特点：（1）加热速度快。微波加热不需要热传导，微波可以穿透食品物料内部，加热速度快，时间短，仅需传统加热方法的 1/100~1/10 的时间。（2）低温灭菌，保持营养。微波加热是通过热效应与非热效应（生物效应）共同作用灭菌，因而与常规加热灭菌比较，具有低温、短时灭菌的特点，不仅安全可靠，且能保持食品营养成分不被破坏或流失，有利于保持产品的原有品质，营养素及色、香、味损失较少，并有利于保持维生素C、氨基酸。（3）加热均匀性好。由于微波加热是内部加热，因此无论食品物料的形状如何，都能均匀渗透微波产生热量，具有自动平衡的性能，可避免外焦内生、外干内湿现象。（4）加热易于瞬时控制。微波加热可以立即发热和升温，易于控制，热惯性小，易于自动化控制。（5）节能高效。微波加热时，一般将被加热物体放在金属制造的加热室内，加热室对微波来说是个封闭的空腔，微波不能外泄；外部散热损失少，因此加热效率高。故选ABCDE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d2000ff_jNaXBRBU1A30",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 43,
+      "stem": "<p>[多选题]含碳水化合物丰富的食物是（）</p>",
+      "stemText": "[多选题]含碳水化合物丰富的食物是（）",
+      "options": [
+        {
+          "id": "op_90006900b3d1f14ed_L2aF",
+          "text": "<p>谷类</p>",
+          "textPlain": "谷类",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f1535_6CYy",
+          "text": "<p>薯类</p>",
+          "textPlain": "薯类",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f157c_wxKF",
+          "text": "<p>根茎类蔬菜</p>",
+          "textPlain": "根茎类蔬菜",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f15c6_oE2K",
+          "text": "<p>叶类蔬菜</p>",
+          "textPlain": "叶类蔬菜",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1f160e_qBAC",
+          "text": "<p>豆类</p>",
+          "textPlain": "豆类",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1f14ed_L2aF",
+        "op_90006900b3d1f1535_6CYy",
+        "op_90006900b3d1f157c_wxKF",
+        "op_90006900b3d1f160e_qBAC"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1f14ed_L2aF",
+        "op_90006900b3d1f1535_6CYy",
+        "op_90006900b3d1f157c_wxKF",
+        "op_90006900b3d1f160e_qBAC"
+      ],
+      "analysis": "<p>基础知识 P96。（1）谷类包括稻谷、小麦、玉米、高粱、大麦、燕麦、荞麦等，谷类碳水化合物含量最为丰富，主要集中在胚乳中，多数含量在 70%以上，存在形式为淀粉，以直链淀粉为主。故 A 正确。（2）薯类包括马铃薯、甘薯、木薯、芋头、山药等，是我国传统膳食是重要组成部分，他们除了提供丰富的碳水化合物、膳食纤维外，还有较多的矿物质和 B 族维生素，兼有谷类和蔬菜的双重特点。故 B 正确。（3）根茎类蔬菜碳水化合物含量相差较大，在 3%~20%，故 C 正确。（4）叶菜类食物蛋白质含量较低，一般为 1～2%，脂肪含量不足 1%，碳水化合物含量为 2~4%，膳食纤维含量约为 1.5%。故排除 D。（5）大豆主要包括大豆类和杂豆。大豆的碳水化合物在 34%左右，其他豆类的碳水化合物含量更高，&gt;60%。故 E 正确。故选 ABCE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d2002b0_nALrKZOw1A24",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 44,
+      "stem": "<p>[多选题]人体可从谷物食物中摄取大量的（）</p>",
+      "stemText": "[多选题]人体可从谷物食物中摄取大量的（）",
+      "options": [
+        {
+          "id": "op_90006900b3d1f08b6_pE2e",
+          "text": "<p>淀粉</p>",
+          "textPlain": "淀粉",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f0904_UNEp",
+          "text": "<p>脂肪</p>",
+          "textPlain": "脂肪",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1f094f_490q",
+          "text": "<p>B 族维生素</p>",
+          "textPlain": "B 族维生素",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f099a_1RPC",
+          "text": "<p>钙</p>",
+          "textPlain": "钙",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1f09e5_0nS6",
+          "text": "<p>能量</p>",
+          "textPlain": "能量",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1f08b6_pE2e",
+        "op_90006900b3d1f094f_490q",
+        "op_90006900b3d1f09e5_0nS6"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1f08b6_pE2e",
+        "op_90006900b3d1f094f_490q",
+        "op_90006900b3d1f09e5_0nS6"
+      ],
+      "analysis": "<p>基础知识 P161。谷类包括稻谷、小麦、玉米、高粱、大麦、燕麦、荞麦等，谷类碳水化合物含量最为丰富，主要集中在胚乳中，多数含量在 70%以上，存在形式为淀粉，以直链淀粉为主，是人体能量的主要来源，中国人 66%的能量，58%蛋白质来源于谷类。故选ACE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d1f411a_qvoSH4W21A38",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 45,
+      "stem": "<p>[多选题]禽肉的营养特点有（）。</p>",
+      "stemText": "[多选题]禽肉的营养特点有（）。",
+      "options": [
+        {
+          "id": "op_90006900b3d1f2411_tJmM",
+          "text": "<p>脂肪含量少</p>",
+          "textPlain": "脂肪含量少",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f245d_BU84",
+          "text": "<p>脂肪熔点低</p>",
+          "textPlain": "脂肪熔点低",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f24ae_TWAE",
+          "text": "<p>含氮浸出物少</p>",
+          "textPlain": "含氮浸出物少",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1f2503_hN7y",
+          "text": "<p>蛋白质的氨基酸组成接近人体需要</p>",
+          "textPlain": "蛋白质的氨基酸组成接近人体需要",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f2552_hGxJ",
+          "text": "<p>易消化吸收</p>",
+          "textPlain": "易消化吸收",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1f2411_tJmM",
+        "op_90006900b3d1f245d_BU84",
+        "op_90006900b3d1f2503_hN7y",
+        "op_90006900b3d1f2552_hGxJ"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1f2411_tJmM",
+        "op_90006900b3d1f245d_BU84",
+        "op_90006900b3d1f2503_hN7y",
+        "op_90006900b3d1f2552_hGxJ"
+      ],
+      "analysis": "<p>基础知识 P172（1）畜禽肉中含有能溶于水的含氮浸出物，包括肌凝蛋白原、肌肽、肌酸、肌酐、嘌呤、尿素和游离基酸等非蛋白含氮浸出物以及无氮浸出物，使肉汤具有鲜味，成年动物含氮浸出物含量高于幼年动物。禽肉的质地较畜肉细嫩且含氮浸出物多，故禽肉炖汤的味道较畜肉更鲜美。（2）畜肉类脂肪以饱和脂肪酸为主，主要为甘油三酯，还含有少量卵磷脂、胆固醇和游离脂肪酸。动物内脏含较高胆固醇。与畜肉相比，禽肉类脂肪含量较少，而且熔点低（23~40℃），并含有 20%的亚油酸，易于消化吸收。故选 ABDE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d1f4098_ywimapcX1A40",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 46,
+      "stem": "<p>[多选题]谷类中含量较高的蛋白质为（）。</p>",
+      "stemText": "[多选题]谷类中含量较高的蛋白质为（）。",
+      "options": [
+        {
+          "id": "op_90006900b3d1f28da_k9kg",
+          "text": "<p>谷蛋白</p>",
+          "textPlain": "谷蛋白",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f2931_9u69",
+          "text": "<p>球蛋白</p>",
+          "textPlain": "球蛋白",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1f2980_bKN1",
+          "text": "<p>白蛋白</p>",
+          "textPlain": "白蛋白",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1f29cf_pqgH",
+          "text": "<p>醇溶蛋白</p>",
+          "textPlain": "醇溶蛋白",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f2a1b_PNWz",
+          "text": "<p>酪蛋白</p>",
+          "textPlain": "酪蛋白",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1f28da_k9kg",
+        "op_90006900b3d1f29cf_pqgH"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1f28da_k9kg",
+        "op_90006900b3d1f29cf_pqgH"
+      ],
+      "analysis": "<p>基础知识 P161。球蛋白、白蛋白和酪蛋白主要在动物性食物中含量高。故选 AD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d200063_hHVxgWUU1A32",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 47,
+      "stem": "<p>[多选题]与谷类相比，豆类的哪些营养素含量较高（）。</p>",
+      "stemText": "[多选题]与谷类相比，豆类的哪些营养素含量较高（）。",
+      "options": [
+        {
+          "id": "op_90006900b3d1f1934_sknz",
+          "text": "<p>烟酸</p>",
+          "textPlain": "烟酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1f197b_sAPO",
+          "text": "<p>胡萝卜素</p>",
+          "textPlain": "胡萝卜素",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f19c1_x8RP",
+          "text": "<p>维生素 C</p>",
+          "textPlain": "维生素 C",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1f1a0a_tMT1",
+          "text": "<p>维生素 E</p>",
+          "textPlain": "维生素 E",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1f197b_sAPO",
+        "op_90006900b3d1f1a0a_tMT1"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1f197b_sAPO",
+        "op_90006900b3d1f1a0a_tMT1"
+      ],
+      "analysis": "<p>基础知识 P163。豆类含有胡萝卜素、维生素 B1、维生素 B2、烟酸、维生素 E 等，对于谷类而言，豆类的胡萝卜素和维生素 E 含量较高，但维生素 B1 含量较低，烟酸含量差别不大。种皮颜色较深的豆类，胡萝卜素含量较高如黄豆、黑豆、青豆、绿豆等，青豆中胡萝卜素含量可达 790μg/100g。干豆类几乎不含抗坏血酸，但经发芽做成豆芽后，其含量明显提高，如黄豆芽，每 100g 含有 8mg 维生素 C。故选 BD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d1f421c_zS163a9T1A34",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 48,
+      "stem": "<p>[多选题]可做营养强化剂的是（）。</p>",
+      "stemText": "[多选题]可做营养强化剂的是（）。",
+      "options": [
+        {
+          "id": "op_90006900b3d1f1c86_S5ss",
+          "text": "<p>维生素 B1</p>",
+          "textPlain": "维生素 B1",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f1cd2_RLzK",
+          "text": "<p>赖氨酸</p>",
+          "textPlain": "赖氨酸",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f1d1c_MfFJ",
+          "text": "<p>茶多酚</p>",
+          "textPlain": "茶多酚",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1f1d64_K6fb",
+          "text": "<p>铁</p>",
+          "textPlain": "铁",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1f1c86_S5ss",
+        "op_90006900b3d1f1cd2_RLzK",
+        "op_90006900b3d1f1d64_K6fb"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1f1c86_S5ss",
+        "op_90006900b3d1f1cd2_RLzK",
+        "op_90006900b3d1f1d64_K6fb"
+      ],
+      "analysis": "<p>基础知识 P189。根据不同人群的营养需要，向食物中添加一种或多种营养素或某些天然食物成分的食品添加剂，用以提高食品营养价值的过程称为食品营养强化，或简称食品强化。这种经过强化处理的食品称为营养强化食品。所添加的营养素（包括天然的和人工合成的）称为食品（营养）强化剂。营养强化剂属于公认的营养素，如维生素、矿物质和氨基酸等。故选 ABD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d20065b_VTiPpTXO1A10",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 49,
+      "stem": "<p>[多选题]可作为保健食品常用功效成分的是（）</p>",
+      "stemText": "[多选题]可作为保健食品常用功效成分的是（）",
+      "options": [
+        {
+          "id": "op_90006900b3d1eea84_43bZ",
+          "text": "<p>功能性脂类成分</p>",
+          "textPlain": "功能性脂类成分",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1eeaf9_zwz4",
+          "text": "<p>具有保健功能的微量营养素</p>",
+          "textPlain": "具有保健功能的微量营养素",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1eeb4d_NFvZ",
+          "text": "<p>食品防腐剂</p>",
+          "textPlain": "食品防腐剂",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1eeb9d_vw4C",
+          "text": "<p>益生菌</p>",
+          "textPlain": "益生菌",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1eea84_43bZ",
+        "op_90006900b3d1eeaf9_zwz4",
+        "op_90006900b3d1eeb9d_vw4C"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1eea84_43bZ",
+        "op_90006900b3d1eeaf9_zwz4",
+        "op_90006900b3d1eeb9d_vw4C"
+      ],
+      "analysis": "<p>基础知识 P192。（1）保健食品常见的功效成分：蛋白质和氨基酸类、功能性碳水化合物类、功能性脂类和脂肪酸、微量营养素、其他活性成分：植物化学物、其他：药食同源。（2）C 选项，食品防腐剂不是功效成分。（3）故选 ABD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d2006dd_2fgKk00u1A8",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 50,
+      "stem": "<p>[多选题]下列油脂中，因其饱和脂肪含量高应该少吃的是（）</p>",
+      "stemText": "[多选题]下列油脂中，因其饱和脂肪含量高应该少吃的是（）",
+      "options": [
+        {
+          "id": "op_90006900b3d1ee6a0_Tbty",
+          "text": "<p>大豆油</p>",
+          "textPlain": "大豆油",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1ee6ed_kT1S",
+          "text": "<p>花生油</p>",
+          "textPlain": "花生油",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1ee738_yOdz",
+          "text": "<p>牛油</p>",
+          "textPlain": "牛油",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1ee780_wB9X",
+          "text": "<p>猪油</p>",
+          "textPlain": "猪油",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1ee738_yOdz",
+        "op_90006900b3d1ee780_wB9X"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1ee738_yOdz",
+        "op_90006900b3d1ee780_wB9X"
+      ],
+      "analysis": "<p>基础知识 P180。植物油中不饱和脂肪酸含量高，熔点低，常温下呈液态。动物油脂中饱和脂肪酸含量高，熔点高，常温下呈固态。故选 CD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d2001d5_NXMnh4pz1A27",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 51,
+      "stem": "<p>[多选题]对于鸡蛋中铁的叙述正确的是（）。</p>",
+      "stemText": "[多选题]对于鸡蛋中铁的叙述正确的是（）。",
+      "options": [
+        {
+          "id": "op_90006900b3d1f0f15_YFO7",
+          "text": "<p>含量较高</p>",
+          "textPlain": "含量较高",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f0f5f_4dHy",
+          "text": "<p>人体吸收率较高</p>",
+          "textPlain": "人体吸收率较高",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1f0f9c_h4LC",
+          "text": "<p>主要存在于蛋清中</p>",
+          "textPlain": "主要存在于蛋清中",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1f0fea_ofV3",
+          "text": "<p>蛋黄中的铁与卵黄磷蛋白结合</p>",
+          "textPlain": "蛋黄中的铁与卵黄磷蛋白结合",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1f0f15_YFO7",
+        "op_90006900b3d1f0fea_ofV3"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1f0f15_YFO7",
+        "op_90006900b3d1f0fea_ofV3"
+      ],
+      "analysis": "<p>基础知识 P 174。蛋中的矿物质主要存在于蛋黄部分，蛋清部分含量较低。鸡蛋中的铁含量较高，但由于与蛋黄中的卵黄高磷蛋白结合而对铁的吸收具有干扰作用，所以蛋黄中铁的吸收率仅 3%。故选 AD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d1f3e7a_dOxiQ3vB1A48",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 52,
+      "stem": "<p>[多选题]冷冻干燥过程包括下列哪些阶段（）。</p>",
+      "stemText": "[多选题]冷冻干燥过程包括下列哪些阶段（）。",
+      "options": [
+        {
+          "id": "op_90006900b3d1f39dc_JXdF",
+          "text": "<p>物料中水分的预冻结</p>",
+          "textPlain": "物料中水分的预冻结",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f3a2b_1Fvt",
+          "text": "<p>物料对流干燥</p>",
+          "textPlain": "物料对流干燥",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1f3a9a_bIuH",
+          "text": "<p>物料蒸发浓缩</p>",
+          "textPlain": "物料蒸发浓缩",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1f3ae9_GF9k",
+          "text": "<p>物料升华干燥</p>",
+          "textPlain": "物料升华干燥",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f3b32_cfa0",
+          "text": "<p>物料加热升温</p>",
+          "textPlain": "物料加热升温",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1f39dc_JXdF",
+        "op_90006900b3d1f3ae9_GF9k",
+        "op_90006900b3d1f3b32_cfa0"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1f39dc_JXdF",
+        "op_90006900b3d1f3ae9_GF9k",
+        "op_90006900b3d1f3b32_cfa0"
+      ],
+      "analysis": "<p>基础知识 P205。冷冻干燥包括冻结物品和升华分离结晶体。在真空条件下，通过升华作用，把物料中冻结的水分不重新融化而从物料中分离除去。冷冻干燥的方法和过程：（1）物料中水分的预冻结：食品的冻结主要是水溶液的冻结。当食品内部溶质浓度低于低共熔浓度时，冷冻的结果是冰晶的析出，随后溶液的浓度越来越高，理论上达到低共熔浓度为止；若溶质浓度高于低共熔浓度时，冷却结果表现溶质不断析出，余下的溶液浓度越来越低，理论上也达到低共熔浓度为止。（2）冻结物料进行升华干燥：冻结物料的升华干燥是在真空干燥箱内进行的。在升华过程中，物料中冻结水分汽化需要吸收热量，因此，需要给物料加热，以提高冷冻干燥速率。（3）物料加热升温：当冻结水分全部蒸发后，开始蒸发剩余没有冻结的水分，此时干燥速率下降，加热速度可加快，以使水分不断排除掉。在此阶段物料温度会升高，但一般不超过 40℃。故选 ADE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d1f3fd4_olJmCZHJ1A43",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 53,
+      "stem": "<p>[多选题]合理的食品强化方式包括（）。</p>",
+      "stemText": "[多选题]合理的食品强化方式包括（）。",
+      "options": [
+        {
+          "id": "op_90006900b3d1f2f6b_eVWI",
+          "text": "<p>精白米面中添加 B 族维生素</p>",
+          "textPlain": "精白米面中添加 B 族维生素",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f2fba_HHfg",
+          "text": "<p>饮料中添加必需氨基酸</p>",
+          "textPlain": "饮料中添加必需氨基酸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1f3004_vwiP",
+          "text": "<p>面包中添加赖氨酸</p>",
+          "textPlain": "面包中添加赖氨酸",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f3052_nyfQ",
+          "text": "<p>牛奶中添加维生素 B2</p>",
+          "textPlain": "牛奶中添加维生素 B2",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1f30a6_fhCE",
+          "text": "<p>淀粉中添加铁</p>",
+          "textPlain": "淀粉中添加铁",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1f2f6b_eVWI",
+        "op_90006900b3d1f3004_vwiP"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1f2f6b_eVWI",
+        "op_90006900b3d1f3004_vwiP"
+      ],
+      "analysis": "<p>基础知识 P190。（1）蛋白质、脂类、矿物质和维生素主要存在于谷粒表层和谷胚中，因此加工精度越高，营养素损失就越多，影响最大的是维生素和矿物质，所以在精白米面中添加 B 族维生素，可防止缺乏。故 A 正确。（2）面包中的限制氨基酸为赖氨酸，所以添加赖氨酸可以做到蛋白质互补，提高蛋白质的生物利用率。故 C 正确。故选 AC。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d200555_zpeIEWPg1A14",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 54,
+      "stem": "<p>[多选题]大豆中的胀气因子包话（）</p>",
+      "stemText": "[多选题]大豆中的胀气因子包话（）",
+      "options": [
+        {
+          "id": "op_90006900b3d1ef326_GYrr",
+          "text": "<p>棉子糖</p>",
+          "textPlain": "棉子糖",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1ef376_SHYH",
+          "text": "<p>阿拉伯糖</p>",
+          "textPlain": "阿拉伯糖",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1ef3c0_khj9",
+          "text": "<p>水苏糖</p>",
+          "textPlain": "水苏糖",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1ef40a_NT2G",
+          "text": "<p>半乳聚糖</p>",
+          "textPlain": "半乳聚糖",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1ef494_wfeB",
+          "text": "<p>蔗糖</p>",
+          "textPlain": "蔗糖",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1ef326_GYrr",
+        "op_90006900b3d1ef3c0_khj9"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1ef326_GYrr",
+        "op_90006900b3d1ef3c0_khj9"
+      ],
+      "analysis": "<p>基础知识 P163。棉子糖和水苏糖属于寡糖，由于人体内缺乏水苏糖和棉子糖的水解酶，它们可不经消化吸收直接到达大肠内，可被双歧杆菌所利用。细菌在肠道内生长繁殖过程中能产生过多的气体而引起肠胀气。故选 AC。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d20076f_dnn1QMM01A6",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 55,
+      "stem": "<p>[多选题]含牛磺酸&gt;；500mg/100g 可食部的食物是（）</p>",
+      "stemText": "[多选题]含牛磺酸&gt;；500mg/100g 可食部的食物是（）",
+      "options": [
+        {
+          "id": "op_90006900b3d1ee26d_yqNW",
+          "text": "<p>海螺</p>",
+          "textPlain": "海螺",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1ee2e1_8qxI",
+          "text": "<p>毛蚶</p>",
+          "textPlain": "毛蚶",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1ee335_AQV1",
+          "text": "<p>杂色蛤</p>",
+          "textPlain": "杂色蛤",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1ee390_Npeu",
+          "text": "<p>鲫鱼</p>",
+          "textPlain": "鲫鱼",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1ee26d_yqNW",
+        "op_90006900b3d1ee2e1_8qxI",
+        "op_90006900b3d1ee335_AQV1"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1ee26d_yqNW",
+        "op_90006900b3d1ee2e1_8qxI",
+        "op_90006900b3d1ee335_AQV1"
+      ],
+      "analysis": "<p>基础知识 P176。牛磺酸可以促进胎儿、婴儿大脑发育，防止动脉硬化、维持血压、保护视力。贝类肉中含有丰富的牛磺酸，其含量普遍高于鱼类，尤以海螺、毛蚶、杂色蛤为最高，每百克新鲜可食部中含有 500-900mg。故选 ABC。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d1f3f91_VQOg4fs51A44",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 56,
+      "stem": "<p>[多选题]烹饪后的叶菜放置过久，则会发生（）</p>",
+      "stemText": "[多选题]烹饪后的叶菜放置过久，则会发生（）",
+      "options": [
+        {
+          "id": "op_90006900b3d1f31ab_cWvF",
+          "text": "<p>氧化反应</p>",
+          "textPlain": "氧化反应",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f320c_ZST9",
+          "text": "<p>咸度增加</p>",
+          "textPlain": "咸度增加",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f3258_7GM3",
+          "text": "<p>亚硝酸盐增加</p>",
+          "textPlain": "亚硝酸盐增加",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f329f_qYQy",
+          "text": "<p>水分减少</p>",
+          "textPlain": "水分减少",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f32c6_JLcQ",
+          "text": "<p>色泽变暗</p>",
+          "textPlain": "色泽变暗",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1f31ab_cWvF",
+        "op_90006900b3d1f320c_ZST9",
+        "op_90006900b3d1f3258_7GM3",
+        "op_90006900b3d1f329f_qYQy",
+        "op_90006900b3d1f32c6_JLcQ"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1f31ab_cWvF",
+        "op_90006900b3d1f320c_ZST9",
+        "op_90006900b3d1f3258_7GM3",
+        "op_90006900b3d1f329f_qYQy",
+        "op_90006900b3d1f32c6_JLcQ"
+      ],
+      "analysis": "<p>基础知识 P167。（1）放置时间越长，与空气接触的时间越长，氧化的几率增加，氧化后颜色发生变化，故 AE 正确。（2）盐渍过程是利用盐的渗透作用，使原料中的水分脱出，盐渗入原料内部，是原料入味，所以放置时间越久，水分会减少，也会越咸。故 BD 正确。（3）烹饪后的蔬菜在放置过程中，在微生物的作用下会产生亚硝酸盐，所以 C 正确。故选ABCDE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d2003c1_QG0lGjYQ1A20",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 57,
+      "stem": "<p>[多选题]深绿色叶菜富含（）</p>",
+      "stemText": "[多选题]深绿色叶菜富含（）",
+      "options": [
+        {
+          "id": "op_90006900b3d1effb7_4B7R",
+          "text": "<p>碳水化合物</p>",
+          "textPlain": "碳水化合物",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1f0027_nVj5",
+          "text": "<p>胡萝卜素</p>",
+          "textPlain": "胡萝卜素",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f0078_UUip",
+          "text": "<p>维生素 C</p>",
+          "textPlain": "维生素 C",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f00c3_9LrV",
+          "text": "<p>蛋白质</p>",
+          "textPlain": "蛋白质",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1f010e_Oelu",
+          "text": "<p>叶酸</p>",
+          "textPlain": "叶酸",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1f0027_nVj5",
+        "op_90006900b3d1f0078_UUip",
+        "op_90006900b3d1f010e_Oelu"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1f0027_nVj5",
+        "op_90006900b3d1f0078_UUip",
+        "op_90006900b3d1f010e_Oelu"
+      ],
+      "analysis": "<p>基础知识 P166。（1）叶菜类是类胡萝卜素、维生素 B2、矿物质和膳食纤维的良好来源，其中深绿和橙色蔬菜维生素含量较为丰富，特别是类胡萝卜素的含量较高。故 BC 正确。（2）叶酸广泛存在于各种动、植物食品中，富含叶酸的食物为动物肝、肾、鸡蛋、豆类、酵母、绿叶蔬菜、水果和坚果类，故 E 正确。（3）叶菜类食物蛋白质含量较低，一般为 1～2%，脂肪含量不足 1%，碳水化合物含量为 2~4%，膳食纤维含量约为 1.5%。故排除 A D。故选 BCE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d2007b3_h0APe8H31A5",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 58,
+      "stem": "<p>[多选题]下列食物中哪些食物ω-3 多不饱和脂肪酸（也称 n-3 多不饱和脂肪酸）含量高<br/>（）</p>",
+      "stemText": "[多选题]下列食物中哪些食物ω-3 多不饱和脂肪酸（也称 n-3 多不饱和脂肪酸）含量高 （）",
+      "options": [
+        {
+          "id": "op_90006900b3d1ee044_ToL1",
+          "text": "<p>三文鱼</p>",
+          "textPlain": "三文鱼",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1ee09c_y9Py",
+          "text": "<p>沙丁鱼</p>",
+          "textPlain": "沙丁鱼",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1ee0e5_fTdZ",
+          "text": "<p>菠菜</p>",
+          "textPlain": "菠菜",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1ee132_MxaL",
+          "text": "<p>猪肉</p>",
+          "textPlain": "猪肉",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1ee044_ToL1",
+        "op_90006900b3d1ee09c_y9Py"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1ee044_ToL1",
+        "op_90006900b3d1ee09c_y9Py"
+      ],
+      "analysis": "<p>基础知识 P175。（1）鱼类脂肪多由不饱和脂肪酸组成，一般占 60%以上，熔点较低，通常呈液态，消化率为 95%左右。不饱和脂肪酸的碳链较长，其碳原子数 14~22 个，不饱和双键有 1~6 个，多为 n-3 系列。故 AB 正确。（2）C 选项，菠菜中脂肪含量很低。D 选项，猪肉中的脂肪饱和脂肪酸含量较高。故选 AB。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d20014f_DbPpkqAX1A29",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 59,
+      "stem": "<p>[多选题]常用物理保藏方法有（）</p>",
+      "stemText": "[多选题]常用物理保藏方法有（）",
+      "options": [
+        {
+          "id": "op_90006900b3d1f12ff_x7Y5",
+          "text": "<p>冷却保藏</p>",
+          "textPlain": "冷却保藏",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f134c_DCiw",
+          "text": "<p>冻结保藏</p>",
+          "textPlain": "冻结保藏",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f137e_o0mh",
+          "text": "<p>辐照保藏</p>",
+          "textPlain": "辐照保藏",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f13ca_qIUv",
+          "text": "<p>高压保藏</p>",
+          "textPlain": "高压保藏",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f1415_Wfwg",
+          "text": "<p>液熏法</p>",
+          "textPlain": "液熏法",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1f12ff_x7Y5",
+        "op_90006900b3d1f134c_DCiw",
+        "op_90006900b3d1f137e_o0mh",
+        "op_90006900b3d1f13ca_qIUv"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1f12ff_x7Y5",
+        "op_90006900b3d1f134c_DCiw",
+        "op_90006900b3d1f137e_o0mh",
+        "op_90006900b3d1f13ca_qIUv"
+      ],
+      "analysis": "<p>基础知识 P197。（1）食品保藏技术按保藏性质分为化学保藏和物理保藏两种。（2）化学保藏是指食品生产、储藏过程中利用腌渍、烟熏等化学方法抑制和阻止微生物生长，防止由于微生物等不利因素引起食品变质的食品保藏方法。包含腌渍保藏（盐渍和糖渍）、烟熏保藏（冷熏法、热熏法和液熏法）。（3）物理保藏是通过控制环境温度、气体或利用电磁波等物理手段来实现的安全和长期保藏。包括冷冻保藏（冷却保藏、冻结保藏）、辐照保藏和高压保藏。故选 ABCD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d1f4056_HRcNDpAA1A41",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 60,
+      "stem": "<p>[多选题]（）不能很好地保存鱼肉中的营养成分。</p>",
+      "stemText": "[多选题]（）不能很好地保存鱼肉中的营养成分。",
+      "options": [
+        {
+          "id": "op_90006900b3d1f2af8_LqL7",
+          "text": "<p>红烧</p>",
+          "textPlain": "红烧",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1f2b48_ZOje",
+          "text": "<p>煎</p>",
+          "textPlain": "煎",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f2b91_rJaz",
+          "text": "<p>清蒸</p>",
+          "textPlain": "清蒸",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1f2bd8_O7rL",
+          "text": "<p>烤</p>",
+          "textPlain": "烤",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f2c22_AuPm",
+          "text": "<p>炖</p>",
+          "textPlain": "炖",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1f2b48_ZOje",
+        "op_90006900b3d1f2bd8_O7rL"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1f2b48_ZOje",
+        "op_90006900b3d1f2bd8_O7rL"
+      ],
+      "analysis": "<p>旧版教材新版删减。煎炸对所有的营养素都有不同程度的破坏，蛋白质因高温而严重变性，油脂热聚合物和过氧化物含量上升，产生丙烯醛。烧烤会使维生素A 、维生素B 、维生素C 大部分损失，脂肪、氨基酸受损，产生致癌物质 3,4-苯并（α）芘。故选 BD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d1f4015_WMJ64gfL1A42",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 61,
+      "stem": "<p>[多选题]豆类的营养特点包括（）。</p>",
+      "stemText": "[多选题]豆类的营养特点包括（）。",
+      "options": [
+        {
+          "id": "op_90006900b3d1f2d2d_J6TT",
+          "text": "<p>蛋白质含量较高</p>",
+          "textPlain": "蛋白质含量较高",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f2d7a_wIFj",
+          "text": "<p>脂肪含量中等</p>",
+          "textPlain": "脂肪含量中等",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f2dc6_2cBO",
+          "text": "<p>碳水化合物多为不消化成分</p>",
+          "textPlain": "碳水化合物多为不消化成分",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f2e12_kv1E",
+          "text": "<p>丰富的 B 族维生素</p>",
+          "textPlain": "丰富的 B 族维生素",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f2e5c_XDQd",
+          "text": "<p>膳食纤维丰富</p>",
+          "textPlain": "膳食纤维丰富",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1f2d2d_J6TT",
+        "op_90006900b3d1f2d7a_wIFj",
+        "op_90006900b3d1f2dc6_2cBO",
+        "op_90006900b3d1f2e12_kv1E",
+        "op_90006900b3d1f2e5c_XDQd"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1f2d2d_J6TT",
+        "op_90006900b3d1f2d7a_wIFj",
+        "op_90006900b3d1f2dc6_2cBO",
+        "op_90006900b3d1f2e12_kv1E",
+        "op_90006900b3d1f2e5c_XDQd"
+      ],
+      "analysis": "<p>基础知识 P163。（1）豆类是蛋白质含量较高的食品，为 20%~36%；其中大豆类最高，在 30%以上。（2）豆类脂肪含量以大豆类为高，在 15%以上；其他豆类较低，在 1%左右。（3）大豆类碳水化合物组成比较复杂，其中难消化纤维素和低聚糖在 15%以上，如棉籽糖、水苏糖等。（4）豆类含有胡萝卜素、维生素 B1、维生素 B2、烟酸、维生素 E 等，对于谷类而言，豆类的胡萝卜素和维生素 E 含量较高，但维生素 B1 含量较低，烟酸含量差别不大。种皮颜色较深的豆类，胡萝卜素含量较高。（5）豆类中膳食纤维含量较高，特别是豆皮。故选 ABCDE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d1f3f4b_PSM6K8Sm1A45",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 62,
+      "stem": "<p>[多选题]食品营养价值的评定指标包括（）</p>",
+      "stemText": "[多选题]食品营养价值的评定指标包括（）",
+      "options": [
+        {
+          "id": "op_90006900b3d1f33c0_gNxk",
+          "text": "<p>营养素的种类</p>",
+          "textPlain": "营养素的种类",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f340a_TX0J",
+          "text": "<p>营养素的含量</p>",
+          "textPlain": "营养素的含量",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f3451_5Ehi",
+          "text": "<p>营养素的消化率</p>",
+          "textPlain": "营养素的消化率",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f3496_6J4j",
+          "text": "<p>营养素的利用率</p>",
+          "textPlain": "营养素的利用率",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f34de_jpPX",
+          "text": "<p>食品的合理烹调</p>",
+          "textPlain": "食品的合理烹调",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1f33c0_gNxk",
+        "op_90006900b3d1f340a_TX0J",
+        "op_90006900b3d1f3451_5Ehi",
+        "op_90006900b3d1f3496_6J4j"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1f33c0_gNxk",
+        "op_90006900b3d1f340a_TX0J",
+        "op_90006900b3d1f3451_5Ehi",
+        "op_90006900b3d1f3496_6J4j"
+      ],
+      "analysis": "<p>基础知识 P160。各种食物由于所含营养素的种类和数量能满足人体营养需要的程度不同，故营养价值有高低之分。所含营养素种类齐全，数量及其相互比例适宜，易被人体消化吸收利用的食物，营养价值相对较高；所含营养素种类不全，或数量欠缺，或相互比例不适当，不易被机体消化吸收利用的食物，其营养价值相对较低。故选 ABCD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d20087b_vGWpbSpK1A2",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 63,
+      "stem": "<p>[多选题]下列可提供优质蛋白的食物包括（）</p>",
+      "stemText": "[多选题]下列可提供优质蛋白的食物包括（）",
+      "options": [
+        {
+          "id": "op_90006900b3d1ed988_CYkV",
+          "text": "<p>豆腐</p>",
+          "textPlain": "豆腐",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1ed9e4_ibjU",
+          "text": "<p>牛肉</p>",
+          "textPlain": "牛肉",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1eda2a_KAxF",
+          "text": "<p>鸡蛋</p>",
+          "textPlain": "鸡蛋",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1eda89_15dX",
+          "text": "<p>番茄</p>",
+          "textPlain": "番茄",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1ed988_CYkV",
+        "op_90006900b3d1ed9e4_ibjU",
+        "op_90006900b3d1eda2a_KAxF"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1ed988_CYkV",
+        "op_90006900b3d1ed9e4_ibjU",
+        "op_90006900b3d1eda2a_KAxF"
+      ],
+      "analysis": "<p>基础知识 P76。（1）动物蛋白质中的蛋、奶、肉、鱼等以及大豆蛋白质的氨基酸组成与人体必需氨基酸需要量模式较接近，所含的必需氨基酸在体内的利用率较高，故称为优质蛋白质。其中鸡蛋蛋白质的氨基酸组成与人体蛋白质氨基酸模式最为接近，在比较食物蛋白质营养价值时常作为参考蛋白质。故 ABC 正确。（2）番茄属于蔬菜。故排除 D。故选 ABC。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d1f419a_9BySS9E01A36",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 64,
+      "stem": "<p>[多选题]下列属于微波加热的特点有（）。</p>",
+      "stemText": "[多选题]下列属于微波加热的特点有（）。",
+      "options": [
+        {
+          "id": "op_90006900b3d1f203e_Gtht",
+          "text": "<p>加热速度快</p>",
+          "textPlain": "加热速度快",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f208a_vIXJ",
+          "text": "<p>低温灭菌，保持营养</p>",
+          "textPlain": "低温灭菌，保持营养",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f20d5_Zw1U",
+          "text": "<p>通过水分升华作用干燥</p>",
+          "textPlain": "通过水分升华作用干燥",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1f2120_ytbb",
+          "text": "<p>加热均匀性好</p>",
+          "textPlain": "加热均匀性好",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1f203e_Gtht",
+        "op_90006900b3d1f208a_vIXJ",
+        "op_90006900b3d1f2120_ytbb"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1f203e_Gtht",
+        "op_90006900b3d1f208a_vIXJ",
+        "op_90006900b3d1f2120_ytbb"
+      ],
+      "analysis": "<p>基础知识 P208。微波加热技术克服了常规加热先加热环境介质，再传导至物料的缺点，既不需要传热介质，也不利用对流，食品与微波相互作用而瞬时穿透式加热，称为内部加热法。微波加热具有如下几个特点：（1）加热速度快。微波加热不需要热传导，微波可以穿透食品物料内部，加热速度快，时间短，仅需传统加热方法的 1/100~1/10 的时间。（2）低温灭菌，保持营养。微波加热是通过热效应与非热效应（生物效应）共同作用灭菌，因而与常规加热灭菌比较，具有低温、短时灭菌的特点，不仅安全可靠，且能保持食品营养成分不被破坏或流失，有利于保持产品的原有品质，营养素及色、香、味损失较少，并有利于保持维生素C 、氨基酸。（3）加热均匀性好。由于微波加热是内部加热，因此无论食品物料的形状如何，都能均匀渗透微波产生热量，具有自动平衡的性能，可避免外焦内生、外干内湿现象。（4）加热易于瞬时控制。微波加热可以立即发热和升温，易于控制，热惯性小，易于自动化控制。（5）节能高效。微波加热时，一般将被加热物体放在金属制造的加热室内，加热室对微波来说是个封闭的空腔，微波不能外泄；外部散热损失少，因此加热效率高。故选ABD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d2000aa_xPpEm8Ug1A31",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 65,
+      "stem": "<p>[多选题]豆类是我国人民膳食中蛋白质的良好食物来源，其原因是（）</p>",
+      "stemText": "[多选题]豆类是我国人民膳食中蛋白质的良好食物来源，其原因是（）",
+      "options": [
+        {
+          "id": "op_90006900b3d1f171c_TIrv",
+          "text": "<p>蛋白质含量高</p>",
+          "textPlain": "蛋白质含量高",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f1766_lkWr",
+          "text": "<p>赖氨酸含量高</p>",
+          "textPlain": "赖氨酸含量高",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f17b0_mcmA",
+          "text": "<p>无机盐和维生素 B 族含量高</p>",
+          "textPlain": "无机盐和维生素 B 族含量高",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1f17fb_VfN6",
+          "text": "<p>必需氨基酸的比值优于肉、蛋类</p>",
+          "textPlain": "必需氨基酸的比值优于肉、蛋类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1f1845_G8RJ",
+          "text": "<p>蛋氨酸含量高</p>",
+          "textPlain": "蛋氨酸含量高",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1f171c_TIrv",
+        "op_90006900b3d1f1766_lkWr"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1f171c_TIrv",
+        "op_90006900b3d1f1766_lkWr"
+      ],
+      "analysis": "<p>基础知识 P163。（1）豆类是蛋白质含量较高的食品，为 20%~36%；其中大豆类最高，在 30%以上；其他豆类，如绿豆、赤小豆、扁豆、豌豆等的蛋白质含量在 20%～25%；豆制品蛋白质含量差别较大，高者可达 16%~20%，如烤麸、素鸡、豆腐干，低者只有 2%左右，如豆浆、豆腐脑。故 A 正确。（2）蛋白质中含有人体需要的全部氨基酸，属完全蛋白，虽然赖氨酸含量较多，但蛋氨酸含量较少，因此蛋白质的利用率相对较低。故 B 正确，排除DE。（3）维生素：豆类含有胡萝卜素、维生素 B1、维生素 B2、烟酸、维生素 E 等，对于谷类而言，豆类的胡萝卜素和维生素 E 含量较高，但维生素 B1 含量较低，烟酸含量差别不大。种皮颜色较深的豆类，胡萝卜素含量较高如黄豆、黑豆、青豆、绿豆等，青豆中胡萝卜素含量可达790ug/100g 干豆类几乎不含抗坏血酸，但经发芽做成豆芽后，其含量明显提高，如黄豆芽，每 100g 含有 8mg 维生素 C。（4）矿物质：豆类矿物质含量为 2%~4%，包括钾、钠、钙、镁、铁、锌、硒等。大豆中的矿物质含量略高于其他豆类，在 4%左右，其他豆类为 2%~3%，豆制品多数在 2%以下。与谷类比较，豆类的钙、钾、钠等的含量较高，但微量元素含量略低于谷类。相对而言，大豆类中钾、铁的含量较为丰富，而其他豆类略低。故选AB。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d20001d_4bsPmrhI1A33",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 66,
+      "stem": "<p>[多选题]晒干的冬菇微量元素含量丰富，下列哪些矿物质含量是大米的 2 倍以上（）</p>",
+      "stemText": "[多选题]晒干的冬菇微量元素含量丰富，下列哪些矿物质含量是大米的 2 倍以上（）",
+      "options": [
+        {
+          "id": "op_90006900b3d1f1ae5_zgJ8",
+          "text": "<p>铜</p>",
+          "textPlain": "铜",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1f1b31_iAK4",
+          "text": "<p>铁</p>",
+          "textPlain": "铁",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f1b4e_sBwI",
+          "text": "<p>锌</p>",
+          "textPlain": "锌",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f1b9a_Ztys",
+          "text": "<p>硒</p>",
+          "textPlain": "硒",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1f1b31_iAK4",
+        "op_90006900b3d1f1b4e_sBwI",
+        "op_90006900b3d1f1b9a_Ztys"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1f1b31_iAK4",
+        "op_90006900b3d1f1b4e_sBwI",
+        "op_90006900b3d1f1b9a_Ztys"
+      ],
+      "analysis": "<p>基础知识 P167。微量元素含量丰富，尤其是铁、锌和硒其含量约是其他食物的数倍甚至 10 余倍。故选 BCD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d200832_37gMbwxX1A3",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 67,
+      "stem": "<p>[多选题]谷类加工越细，哪些营养素损失得较多（）。</p>",
+      "stemText": "[多选题]谷类加工越细，哪些营养素损失得较多（）。",
+      "options": [
+        {
+          "id": "op_90006900b3d1edc00_bCZy",
+          "text": "<p>维生素 B1</p>",
+          "textPlain": "维生素 B1",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1edc60_OTEU",
+          "text": "<p>膳食纤维</p>",
+          "textPlain": "膳食纤维",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1edcb3_Gt77",
+          "text": "<p>维生素 E</p>",
+          "textPlain": "维生素 E",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1edd1f_tEU4",
+          "text": "<p>淀粉</p>",
+          "textPlain": "淀粉",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1edc00_bCZy",
+        "op_90006900b3d1edc60_OTEU",
+        "op_90006900b3d1edcb3_Gt77"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1edc00_bCZy",
+        "op_90006900b3d1edc60_OTEU",
+        "op_90006900b3d1edcb3_Gt77"
+      ],
+      "analysis": "<p>基础知识 P162。蛋白质、脂肪、维生素、矿物质以及膳食纤维主要在谷皮和糊粉层中，维生素 E 主要存在在胚芽中，淀粉主要存在谷类的胚乳中，而谷类加工过程中，会脱去谷皮、糊粉层、胚芽等，胚乳在加工过程中是被保留的成分。故选 ABC。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d20048f_uRHS01pM1A17",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 68,
+      "stem": "<p>[多选题]一般来说，植物油脂比动物油脂好，原因为（）</p>",
+      "stemText": "[多选题]一般来说，植物油脂比动物油脂好，原因为（）",
+      "options": [
+        {
+          "id": "op_90006900b3d1ef9f7_WQxF",
+          "text": "<p>植物油脂可促进脂溶性维生素的吸收</p>",
+          "textPlain": "植物油脂可促进脂溶性维生素的吸收",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1efa47_XAv7",
+          "text": "<p>多吃不致引起肥胖</p>",
+          "textPlain": "多吃不致引起肥胖",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1efa94_C0HP",
+          "text": "<p>植物油含多不饱和脂肪酸比动物油高</p>",
+          "textPlain": "植物油含多不饱和脂肪酸比动物油高",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1efae1_olNa",
+          "text": "<p>植物油供给的热能比动物油高</p>",
+          "textPlain": "植物油供给的热能比动物油高",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1efb2c_Wh3x",
+          "text": "<p>植物油的消化率比动物油高</p>",
+          "textPlain": "植物油的消化率比动物油高",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1efa94_C0HP",
+        "op_90006900b3d1efb2c_Wh3x"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1efa94_C0HP",
+        "op_90006900b3d1efb2c_Wh3x"
+      ],
+      "analysis": "<p>基础知识 P180。（1）油脂分为动物油脂和植物油脂，都可促进脂溶性维生素的吸收。故排除 A。（2）不管是动物油脂，还是植物油脂，1g 脂肪都可提供 9kc al 的热量，多吃都会导致能量摄入过多，引起体重增加和其他慢性疾病。故排除 BD。（3）油脂是甘油和不同脂肪酸组成的酯。植物油含不饱和脂肪酸多，熔点低，常温下呈液态，消化吸收率高；动物油以饱和脂肪酸为主，熔点较高，常温下一般呈固态，消化吸收率不如植物油高。故 C E正确、故选 CE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d20069c_FlgWre9w1A9",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 69,
+      "stem": "<p>[多选题]下列茶叶，加工过程中有发酵工艺的是（）</p>",
+      "stemText": "[多选题]下列茶叶，加工过程中有发酵工艺的是（）",
+      "options": [
+        {
+          "id": "op_90006900b3d1ee871_03ao",
+          "text": "<p>绿茶</p>",
+          "textPlain": "绿茶",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1ee8cb_8gDX",
+          "text": "<p>红茶</p>",
+          "textPlain": "红茶",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1ee921_Dn2G",
+          "text": "<p>乌龙茶</p>",
+          "textPlain": "乌龙茶",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1ee97d_5id1",
+          "text": "<p>白茶</p>",
+          "textPlain": "白茶",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1ee8cb_8gDX",
+        "op_90006900b3d1ee921_Dn2G",
+        "op_90006900b3d1ee97d_5id1"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1ee8cb_8gDX",
+        "op_90006900b3d1ee921_Dn2G",
+        "op_90006900b3d1ee97d_5id1"
+      ],
+      "analysis": "<p>基础知识 P186。以茶叶加工过程中发酵程度不同，而分为发酵茶，半发酵茶和不发酵茶；绿茶属不发酵茶，红茶属于发酵茶，乌龙茶属于半发酵茶，白茶属于轻微发酵茶。故选BCD 。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d200619_UdgqQ2Ti1A11",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 70,
+      "stem": "<p>[多选题]下列保藏方式属于物理保藏的是（）。</p>",
+      "stemText": "[多选题]下列保藏方式属于物理保藏的是（）。",
+      "options": [
+        {
+          "id": "op_90006900b3d1eec96_Yumh",
+          "text": "<p>冷冻保藏</p>",
+          "textPlain": "冷冻保藏",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1eece8_oXVl",
+          "text": "<p>冻结保藏</p>",
+          "textPlain": "冻结保藏",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1eed33_xO34",
+          "text": "<p>辐照保藏</p>",
+          "textPlain": "辐照保藏",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1eed7d_oSRg",
+          "text": "<p>盐渍保藏</p>",
+          "textPlain": "盐渍保藏",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1eec96_Yumh",
+        "op_90006900b3d1eece8_oXVl",
+        "op_90006900b3d1eed33_xO34"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1eec96_Yumh",
+        "op_90006900b3d1eece8_oXVl",
+        "op_90006900b3d1eed33_xO34"
+      ],
+      "analysis": "<p>（1）食品保藏技术按保藏性质分为化学保藏和物理保藏两种。（2）化学保藏是指食品生产、储藏过程中利用腌渍、烟熏等化学方法抑制和阻止微生物生长，防止由于微生物等不利因素引起食品变质的食品保藏方法。包含腌渍保藏（盐渍和糖渍）、烟熏保藏（冷熏法、热熏法和液熏法）。（3）物理保藏是通过控制环境温度、气体或利用电磁波等物理手段来实现的安全和长期保藏。包括冷冻保藏（冷却保藏、冻结保藏）、辐照保藏和高压保藏。故选ABC。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d20026b_43m49vDo1A25",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 71,
+      "stem": "<p>[多选题]（）为能量最经济的来源。</p>",
+      "stemText": "[多选题]（）为能量最经济的来源。",
+      "options": [
+        {
+          "id": "op_90006900b3d1f0add_Ngru",
+          "text": "<p>肉类</p>",
+          "textPlain": "肉类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1f0b2a_UMvj",
+          "text": "<p>薯类</p>",
+          "textPlain": "薯类",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f0b75_HnTI",
+          "text": "<p>粮谷类</p>",
+          "textPlain": "粮谷类",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f0bb2_Znz6",
+          "text": "<p>奶类</p>",
+          "textPlain": "奶类",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1f0bfe_LG8G",
+          "text": "<p>水</p>",
+          "textPlain": "水",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1f0b2a_UMvj",
+        "op_90006900b3d1f0b75_HnTI"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1f0b2a_UMvj",
+        "op_90006900b3d1f0b75_HnTI"
+      ],
+      "analysis": "<p>基础知识 P166。谷类包括米、面、杂粮等，富含碳水化合物，人体能量的主要来源，我国人民膳食中以谷类为主，约 66%的能量（多来源于碳水化合物），58%蛋白质来源于谷类，是人体最经济的能量来源。薯类富含大量淀粉，可提供较多能量，是人体能量经济的来源。故选 BC。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d1f40d8_ueUyk7Qp1A39",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 72,
+      "stem": "<p>[多选题]肉类食品在冷冻储藏中可发生哪些变化（）。</p>",
+      "stemText": "[多选题]肉类食品在冷冻储藏中可发生哪些变化（）。",
+      "options": [
+        {
+          "id": "op_90006900b3d1f2664_KTbu",
+          "text": "<p>变色</p>",
+          "textPlain": "变色",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f26b2_plTf",
+          "text": "<p>蛋白质变性</p>",
+          "textPlain": "蛋白质变性",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f26fd_bfs9",
+          "text": "<p>自溶</p>",
+          "textPlain": "自溶",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1f2757_SJKO",
+          "text": "<p>脂肪氧化</p>",
+          "textPlain": "脂肪氧化",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f27a1_0nHY",
+          "text": "<p>后熟</p>",
+          "textPlain": "后熟",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1f2664_KTbu",
+        "op_90006900b3d1f26b2_plTf",
+        "op_90006900b3d1f2757_SJKO"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1f2664_KTbu",
+        "op_90006900b3d1f26b2_plTf",
+        "op_90006900b3d1f2757_SJKO"
+      ],
+      "analysis": "<p>（1）蛋白质是肉类食品中的主要营养成分，构成肌肉的主要蛋白质是肌原纤维蛋白质，在冻结过程中，肌原纤维蛋白质发生冷冻变性。蛋白质变性后的肌肉组织，持水力降低，质地变硬，口感变差，颜色发生变化。（2）在食品的冻藏和冷藏过程中，脂肪会发生“水解酸败”和“氧化酸败”。（3）牲畜屠宰时肉呈中性或弱碱性（PH7.0～7.4），宰后畜肉从新鲜到腐败变质要经僵直、后熟、自溶和腐败四个过程。①僵直：刚宰杀的畜肉中糖原和含磷有机化合物在组织酶的作用下分解为乳酸和游离磷酸，使肉的酸度增加（pH5.4~6.7）。pH 为 5.4时肌纤维硬化出现僵直，此时肉有不愉快气味，肉汤浑浊，食用时味道较差。此时的肉品一般不宜直接用作烹饪原料。僵直一般出现在宰后 1.5 小时（夏季）或 3~4 小时（冬季）。②后熟：僵直后，肉内糖原继续分解为乳酸，使 pH 进一步下降，肌肉结缔组织变软并具有一定的弹性，此时肉松软多汁、滋味鲜美，表面因蛋白凝固形成一层干膜，可以阻止微生物侵入，这一过程称为后熟。后熟过程与畜肉中糖原含量和外界温度有关。疲劳牲畜的肌肉中糖原少，其后熟过程延长。一般在 4℃时 1~3 天可完成后熟过程，温度越高后熟速度越快。此外，肌肉中形成的乳酸具有一定的杀菌作用，如患口蹄疫的病畜肉经后熟过程，即可达到无害化的目的。畜肉处于僵直和后熟阶段为新鲜肉。③自溶：宰杀后的畜肉若在常温下存放，使畜肉原有体温维持较长时间，则其组织酶在无菌条件下仍然可继续活动，分解蛋白质、脂肪而使畜肉发生目溶。此为防止肉尸发生自溶，宰后的肉尸应及时降温或冷藏。④腐败：自溶为细菌的入侵、繁殖创造了条件，细菌的酶使蛋白质、含氮物质分解、使肉的 pH 上升，该过程即为腐败过程。腐败变质的主要表现为畜肉发黏、发绿、发臭。腐败肉含有的蛋白质和脂肪分解产物，如吲哚、硫化物、硫醇、粪臭素、尸胺、醛类、酮类和细菌毒素等，可导致人体中毒。故选 ABD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d2007eb_F6zParAQ1A4",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 73,
+      "stem": "<p>[多选题]属于油脂类的坚果包括（）</p>",
+      "stemText": "[多选题]属于油脂类的坚果包括（）",
+      "options": [
+        {
+          "id": "op_90006900b3d1ede5e_xK9c",
+          "text": "<p>榛子</p>",
+          "textPlain": "榛子",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1edead_39Ho",
+          "text": "<p>腰果</p>",
+          "textPlain": "腰果",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1edef4_tpBI",
+          "text": "<p>杏仁</p>",
+          "textPlain": "杏仁",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1edf38_4Cni",
+          "text": "<p>葵花籽</p>",
+          "textPlain": "葵花籽",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1ede5e_xK9c",
+        "op_90006900b3d1edead_39Ho",
+        "op_90006900b3d1edef4_tpBI",
+        "op_90006900b3d1edf38_4Cni"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1ede5e_xK9c",
+        "op_90006900b3d1edead_39Ho",
+        "op_90006900b3d1edef4_tpBI",
+        "op_90006900b3d1edf38_4Cni"
+      ],
+      "analysis": "<p>基础知识 P165。按照脂肪含量的不同，坚果可以分为油脂类果和淀粉类坚果，前者富含油脂多在 40%以上，如核桃、榛子、杏仁、松子、腰果、花生、葵花子等。淀粉类坚果淀粉含量高而脂肪很少，包括栗子、芡实、银杏、莲子等，碳水化合物含量在 70%左右。故选 ABCD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d200193_RLI83ctV1A28",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 74,
+      "stem": "<p>[多选题]对肉、鱼类蛋白质叙述正确的是（）</p>",
+      "stemText": "[多选题]对肉、鱼类蛋白质叙述正确的是（）",
+      "options": [
+        {
+          "id": "op_90006900b3d1f10df_HiUK",
+          "text": "<p>蛋白质含量 10%~20%</p>",
+          "textPlain": "蛋白质含量 10%~20%",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f112c_H7Hi",
+          "text": "<p>生物学价值高</p>",
+          "textPlain": "生物学价值高",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f1177_tC27",
+          "text": "<p>含人体需要的各类必需氨基酸</p>",
+          "textPlain": "含人体需要的各类必需氨基酸",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f11c1_eXm2",
+          "text": "<p>构成模式与合成人体蛋白质的模式相近</p>",
+          "textPlain": "构成模式与合成人体蛋白质的模式相近",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f1207_f9Et",
+          "text": "<p>肌肉蛋白质主要是胶原蛋白和黏蛋白</p>",
+          "textPlain": "肌肉蛋白质主要是胶原蛋白和黏蛋白",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1f10df_HiUK",
+        "op_90006900b3d1f112c_H7Hi",
+        "op_90006900b3d1f1177_tC27",
+        "op_90006900b3d1f11c1_eXm2"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1f10df_HiUK",
+        "op_90006900b3d1f112c_H7Hi",
+        "op_90006900b3d1f1177_tC27",
+        "op_90006900b3d1f11c1_eXm2"
+      ],
+      "analysis": "<p>基础知识 P171、175.（1）畜禽肉中的蛋白质含量一般在 10～20%，因动物的种类、年龄、肥胖程度以及部位而异。鱼类蛋白质含量在 15%～20%，平均为 18%左右。故 A 正确。（2）动物蛋白质中的蛋、奶、肉、鱼等以及大豆蛋白质的氨基酸组成与人体必需氨基酸需要量模式较接近，所含的必需氨基酸在体内的利用率较高，故称为优质蛋白质。故 B CD正确。（5）畜禽肉的皮肤与筋膜、一些鱼类制品如鱼翅，主要由结缔组织构成，结缔组织的蛋白质绝大部分是胶原蛋白和弹性蛋白。故排除 E。故选 ABCD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d2005d8_PipttYwI1A12",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 75,
+      "stem": "<p>[多选题]大豆中的非营养因子包括（）</p>",
+      "stemText": "[多选题]大豆中的非营养因子包括（）",
+      "options": [
+        {
+          "id": "op_90006900b3d1eee8c_xPJJ",
+          "text": "<p>蛋白酶抑制剂</p>",
+          "textPlain": "蛋白酶抑制剂",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1eeeda_QWsM",
+          "text": "<p>植酸</p>",
+          "textPlain": "植酸",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1eef24_RzPh",
+          "text": "<p>植物红细胞凝血素</p>",
+          "textPlain": "植物红细胞凝血素",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1eef6f_64oh",
+          "text": "<p>皂苷类</p>",
+          "textPlain": "皂苷类",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1eefb8_BZeO",
+          "text": "<p>异黄酮类</p>",
+          "textPlain": "异黄酮类",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1eee8c_xPJJ",
+        "op_90006900b3d1eeeda_QWsM",
+        "op_90006900b3d1eef24_RzPh",
+        "op_90006900b3d1eef6f_64oh",
+        "op_90006900b3d1eefb8_BZeO"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1eee8c_xPJJ",
+        "op_90006900b3d1eeeda_QWsM",
+        "op_90006900b3d1eef24_RzPh",
+        "op_90006900b3d1eef6f_64oh",
+        "op_90006900b3d1eefb8_BZeO"
+      ],
+      "analysis": "<p>基础知识 P164。大豆中的有很多生物活性物质，如大豆异黄酮、大豆低聚糖、大豆多肽、低聚肽、植物固醇、大豆磷脂、大豆皂苷等；另外还存在抗营养因子如蛋白酶抑制剂（彻底加热可去除）、植酸、红细胞凝集素、胀气因子等。故选 ABCDE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d200729_ofdMLc0R1A7",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 76,
+      "stem": "<p>[多选题]下列豆制品中，含量比原料中维生素 B12 较高的是（）</p>",
+      "stemText": "[多选题]下列豆制品中，含量比原料中维生素 B12 较高的是（）",
+      "options": [
+        {
+          "id": "op_90006900b3d1ee4a8_Hvem",
+          "text": "<p>豆豉</p>",
+          "textPlain": "豆豉",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1ee4fc_YMsh",
+          "text": "<p>水豆腐</p>",
+          "textPlain": "水豆腐",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1ee548_y4bl",
+          "text": "<p>黄酱</p>",
+          "textPlain": "黄酱",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1ee594_7RYI",
+          "text": "<p>豆芽</p>",
+          "textPlain": "豆芽",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1ee4a8_Hvem",
+        "op_90006900b3d1ee548_y4bl",
+        "op_90006900b3d1ee594_7RYI"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1ee4a8_Hvem",
+        "op_90006900b3d1ee548_y4bl",
+        "op_90006900b3d1ee594_7RYI"
+      ],
+      "analysis": "<p>基础知识 P182、146。维生素 B12 主要食物来源为肉类、动物内脏、鱼、禽、贝壳类及蛋类，乳及乳制品中含量较少，植物性食品基本不含维生素 B12.黄酱是以豆类和面粉混合制成，豆豉和黄酱在发酵过程中产生了原料中不含有的维生素 B12.大豆经浸泡和保温发芽后制成豆芽，后者维生素B12得含量为大豆的10倍故选 ACD。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d1f3ec2_ufn7j0091A47",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 77,
+      "stem": "<p>[多选题]常见的干燥技术有（）</p>",
+      "stemText": "[多选题]常见的干燥技术有（）",
+      "options": [
+        {
+          "id": "op_90006900b3d1f37ce_NHnr",
+          "text": "<p>对流干燥</p>",
+          "textPlain": "对流干燥",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f3818_jx7L",
+          "text": "<p>辐射干燥</p>",
+          "textPlain": "辐射干燥",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f3861_3cdA",
+          "text": "<p>接触干燥</p>",
+          "textPlain": "接触干燥",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f38b0_ZKvw",
+          "text": "<p>冷冻干燥</p>",
+          "textPlain": "冷冻干燥",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f38f5_hMfk",
+          "text": "<p>喷雾干燥</p>",
+          "textPlain": "喷雾干燥",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1f37ce_NHnr",
+        "op_90006900b3d1f3818_jx7L",
+        "op_90006900b3d1f3861_3cdA",
+        "op_90006900b3d1f38b0_ZKvw",
+        "op_90006900b3d1f38f5_hMfk"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1f37ce_NHnr",
+        "op_90006900b3d1f3818_jx7L",
+        "op_90006900b3d1f3861_3cdA",
+        "op_90006900b3d1f38b0_ZKvw",
+        "op_90006900b3d1f38f5_hMfk"
+      ],
+      "analysis": "<p>基础知识 P204。（1）食品工业的很多原料均含有大量水分，为使食品具有良好的保藏性和节约运输费用，要求水分含量尽可能降低。所以从物料中除去水分是食品加工过程中经常进行的过程，称为干燥或去湿。采用的技术有普通干燥、冷冻干燥和喷雾干燥。（2）根据物料加热的方式不同，普通干燥分为对流干燥（热风干燥）、辐射干燥及接触干燥（传导式）。故选 ABCDE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d1f3f09_zYFMqSPs1A46",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 78,
+      "stem": "<p>[多选题]常用化学保鲜技术有（）</p>",
+      "stemText": "[多选题]常用化学保鲜技术有（）",
+      "options": [
+        {
+          "id": "op_90006900b3d1f35cf_Cxoy",
+          "text": "<p>食品防腐剂</p>",
+          "textPlain": "食品防腐剂",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f361d_6o9S",
+          "text": "<p>食品抗氧化剂</p>",
+          "textPlain": "食品抗氧化剂",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f3668_xe4x",
+          "text": "<p>果蜡涂膜</p>",
+          "textPlain": "果蜡涂膜",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1f36aa_EHbf",
+          "text": "<p>食用膜</p>",
+          "textPlain": "食用膜",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1f36f6_AjTX",
+          "text": "<p>纤维素膜</p>",
+          "textPlain": "纤维素膜",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1f35cf_Cxoy",
+        "op_90006900b3d1f361d_6o9S"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1f35cf_Cxoy",
+        "op_90006900b3d1f361d_6o9S"
+      ],
+      "analysis": "<p>基础知识 P202。（1）化学保鲜就是利用抑菌或抗氧化的化学药剂来抑制微生物的生长或防止氧化反应的技术。食品化学保鲜剂种类繁多，按其保鲜机理不同，将其分为防腐剂和抗氧化剂。故 AB 正确。（2）果蜡涂膜、食用膜、纤维素膜属于涂膜保鲜技术。故排除CDE。故选 AB。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d200513_glJYiqp11A15",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 79,
+      "stem": "<p>[多选题]下列物质可以来源于大豆的有（）</p>",
+      "stemText": "[多选题]下列物质可以来源于大豆的有（）",
+      "options": [
+        {
+          "id": "op_90006900b3d1ef5cc_qqql",
+          "text": "<p>大豆蛋白</p>",
+          "textPlain": "大豆蛋白",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1ef61b_7YBA",
+          "text": "<p>乳清蛋白</p>",
+          "textPlain": "乳清蛋白",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1ef665_Zw0c",
+          "text": "<p>维生素 E</p>",
+          "textPlain": "维生素 E",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1ef6b0_MmAq",
+          "text": "<p>分离乳清蛋白质</p>",
+          "textPlain": "分离乳清蛋白质",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1ef6fd_raQi",
+          "text": "<p>植物甾醇</p>",
+          "textPlain": "植物甾醇",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1ef5cc_qqql",
+        "op_90006900b3d1ef665_Zw0c",
+        "op_90006900b3d1ef6fd_raQi"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1ef5cc_qqql",
+        "op_90006900b3d1ef665_Zw0c",
+        "op_90006900b3d1ef6fd_raQi"
+      ],
+      "analysis": "<p>基础知识 P163。乳清蛋白是乳清中的蛋白质。而分离乳清蛋白是在浓缩乳清蛋白的基础上经过进一步的工艺处理得到的高纯度乳清蛋白，纯度可达 90%以上。故排除 BD。故选 ACE。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b3d2002f2_B1w5NEym1A23",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 80,
+      "stem": "<p>[多选题]（）为膳食中铁的良好来源。</p>",
+      "stemText": "[多选题]（）为膳食中铁的良好来源。",
+      "options": [
+        {
+          "id": "op_90006900b3d1f0673_bb64",
+          "text": "<p>动物肝脏</p>",
+          "textPlain": "动物肝脏",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f06ba_yo4f",
+          "text": "<p>蛋黄</p>",
+          "textPlain": "蛋黄",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1f0700_MvH6",
+          "text": "<p>动物血</p>",
+          "textPlain": "动物血",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b3d1f074a_QqfG",
+          "text": "<p>菠菜</p>",
+          "textPlain": "菠菜",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b3d1f0793_hPAE",
+          "text": "<p>鸡肉</p>",
+          "textPlain": "鸡肉",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b3d1f0673_bb64",
+        "op_90006900b3d1f0700_MvH6"
+      ],
+      "correctAnswer": [
+        "op_90006900b3d1f0673_bb64",
+        "op_90006900b3d1f0700_MvH6"
+      ],
+      "analysis": "<p>基础知识 P112。（1）铁广泛存在于各种食物中，但分布极不均衡，吸收率相差也极大。一般动物性食物铁的含量和吸收率均较高，因此膳食中铁的良好来源，主要为动物肝脏、动物全血、畜禽肉类、鱼类。故 AC 正确。（2）植物性食物中铁吸收率较动物性食物为低，如大米为 1%，玉米和黑豆为 3%，莴苣为 4%，小麦、面粉为 5%，鱼为 11%，动物肉、肝为 22%。故排除 D。（3）蛋类铁的吸收率较低，由于与蛋黄中的卵黄高磷蛋白结合而对铁的吸收具有干扰作用，故而蛋黄中的铁的生物利用率较低，仅达 3%。故排除 B。（4）牛奶是贫铁食物，且吸收率不高，以致缺铁动物模型可以采用牛奶粉或其制品喂养动物以建立。<br/>（5）E 选项鸡肉中血红蛋白和肌红蛋白含量较少，故血红素铁含量不高。故排除 E。故选AC。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    }
+  ],
+  "scoring": {
+    "exam": {
+      "fullScore": null,
+      "passScore": null
+    },
+    "fromQuestions": {
+      "leafQuestionCount": 80,
+      "totalConfiguredScore": 160
+    }
+  },
+  "_stats": {
+    "questionCount": 80,
+    "leafQuestionCount": 80,
+    "totalConfiguredScore": 160
+  }
+}

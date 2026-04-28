@@ -1,0 +1,1653 @@
+{
+  "code": 0,
+  "msg": "success",
+  "data": {
+    "question_list": [
+      {
+        "id": "qs_6900b387f35ff_2grs0gcX0A18",
+        "type": 0,
+        "sort": 1,
+        "content": "<p>[单选题]中枢神经系统组成不包括（）。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b387f3519_AMA9"
+          ]
+        ],
+        "analysis": "<p>基础知识 P27（1）神经系统根据所在的部位分为中枢神经系统和周围神经系统。中枢神经系统位于颅腔和椎管内，包括脑和脊髓两部分。周围神经系统根据支配器官的性质分为躯体神经和内脏神经。躯体神经支配体表结构、骨、关节和骨骼肌，内脏神经支配内脏、心肌、平滑肌和腺体。（2）脑位于颅腔内，由脑干、间脑、小脑和端脑（主要包括左、右大脑半球）组成。故选 D。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b387f35ff_2grs0gcX0A18",
+            "id": "op_90006900b387f3411_tllA",
+            "content": "<p>脑干</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f35ff_2grs0gcX0A18",
+            "id": "op_90006900b387f3470_3m4B",
+            "content": "<p>脊髓</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f35ff_2grs0gcX0A18",
+            "id": "op_90006900b387f34c9_HDSC",
+            "content": "<p>小脑</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f35ff_2grs0gcX0A18",
+            "id": "op_90006900b387f3519_AMA9",
+            "content": "<p>内脏</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [
+            "op_90006900b387f3411_tllA"
+          ],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": true,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[]",
+        "describ": "[单选题]中枢神经系统组成不包括（）。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b387f376e_xF4wYC8X0A12",
+        "type": 0,
+        "sort": 2,
+        "content": "<p>[单选题]（）是构成人体的基本结构和功能单位。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b387f29f5_lez3"
+          ]
+        ],
+        "analysis": "<p>基础知识 12 细胞是构成人体的基本结构和功能单位，虽然细胞的大小和形态各异，但除极少数细胞（如红细胞）外，细胞均有细胞膜、细胞质和细胞核组成。故选 A。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b387f376e_xF4wYC8X0A12",
+            "id": "op_90006900b387f29f5_lez3",
+            "content": "<p>细胞</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f376e_xF4wYC8X0A12",
+            "id": "op_90006900b387f2a40_Efyz",
+            "content": "<p>组织</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f376e_xF4wYC8X0A12",
+            "id": "op_90006900b387f2a86_W1hx",
+            "content": "<p>器官</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f376e_xF4wYC8X0A12",
+            "id": "op_90006900b387f2ac9_DCdy",
+            "content": "<p>骨骼</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [
+            "op_90006900b387f29f5_lez3"
+          ],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": true,
+        "is_true": true,
+        "child_info": [],
+        "score": 2,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[]",
+        "describ": "[单选题]（）是构成人体的基本结构和功能单位。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b387f36aa_3Y8KgeHB0A15",
+        "type": 0,
+        "sort": 3,
+        "content": "<p>[单选题]正常人的血浆的 pH 值是（）。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b387f2f74_7P94"
+          ]
+        ],
+        "analysis": "<p>基础知识 P22（1）正常血液为红色黏稠液体，其相对密度在 1.050～1.060。血液由液体成分血浆和有形成分血细胞两部分组成。其中，有形成分包括红细胞、白细胞和血小板。按容积计算，血浆约占 55%，血细胞（主要是红细胞）约占 45%。（2）正常人血浆的PH 值为 7.35~7.45。①血浆含有大量水分和一定量溶质，血浆内所含的蛋白统称为血浆蛋白，可分为白蛋白（38~48g/L）、球蛋白（20～35g/L）和纤维蛋白原（2~4g/L）。血浆中所含的糖类主要是葡萄糖，简称血糖，浓度为 3.9~6.1mmol/L。血浆中所含脂类物质统称血脂，包括磷脂、甘油三酯和胆固醇等。②血浆中的无机物，绝大部分以离子状态存在。阳离子中以 Na+农度最高，还有 K+、Ca2+和 Mg2+等，阴离子中以 CI-最多，HCO3-次之，还有 HPO42-和 SO42-等。血浆中还有微量的铜、铁、锰、锌、钴和碘等元素，是构成某些酶类、维生素或激素的必要原料，或与某些生理功能有关。故选 C。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b387f36aa_3Y8KgeHB0A15",
+            "id": "op_90006900b387f2ee3_PyWK",
+            "content": "<p>5.35~6.35</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f36aa_3Y8KgeHB0A15",
+            "id": "op_90006900b387f2f2f_QomC",
+            "content": "<p>6.35~7.35</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f36aa_3Y8KgeHB0A15",
+            "id": "op_90006900b387f2f74_7P94",
+            "content": "<p>7.35～7.45</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f36aa_3Y8KgeHB0A15",
+            "id": "op_90006900b387f2fb8_CvCW",
+            "content": "<p>7.45~7.85</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [
+            "op_90006900b387f2ee3_PyWK"
+          ],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": true,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[]",
+        "describ": "[单选题]正常人的血浆的 pH 值是（）。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b387f3644_43Smdy0J0A17",
+        "type": 0,
+        "sort": 4,
+        "content": "<p>[单选题]正常情况下，机体通过（）免疫防御体系，保护机体免受外源性病原体的侵害。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b387f3285_sZQT"
+          ]
+        ],
+        "analysis": "<p>基础知识 P25 正常情况下，机体通过非特异性和特异性免疫防御体系，保护机体免受外源性病原体的侵害。非特异性免疫系统包括皮肤、黏膜、单核-吞噬细胞系统、补体、溶菌酶、黏液、纤毛等；特异性免疫系统包括 T 淋巴细胞介导的细胞免疫应答反应和 B 细胞介导的体液免疫应答反应。正常的免疫应答反应需要非特异性免疫应答反应和特异性免疫应答反应协同参与。如果免疫应答反应发生异常，将产生病理性免疫应答反应。机体表现为免疫功能低下，或免疫功能异常亢进，导致自身免疫性疾病。故选 B。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b387f3644_43Smdy0J0A17",
+            "id": "op_90006900b387f3238_GtNR",
+            "content": "<p>自身免疫</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f3644_43Smdy0J0A17",
+            "id": "op_90006900b387f3285_sZQT",
+            "content": "<p>非特异性和特异性</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f3644_43Smdy0J0A17",
+            "id": "op_90006900b387f32c2_Z5pr",
+            "content": "<p>内分泌</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f3644_43Smdy0J0A17",
+            "id": "op_90006900b387f331d_k8uZ",
+            "content": "<p>免疫分子</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [
+            "op_90006900b387f3238_GtNR"
+          ],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": true,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[]",
+        "describ": "[单选题]正常情况下，机体通过（）免疫防御体系，保护机体免受外源性病原体的侵害。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b387f3970_3UPEQErV0A4",
+        "type": 0,
+        "sort": 5,
+        "content": "<p>[单选题]胆汁主要是对（）进行消化和吸收。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b387f17e5_ygPF"
+          ]
+        ],
+        "analysis": "<p>基础知识 P36 胆汁除水分外，还有胆色素、胆盐、胆固醇、卵磷脂、脂肪酸、无机盐等成分。胆汁中没有消化酶，但胆汁对脂肪的消化与吸收具有重要作用。胆汁的作用主要是胆盐的作用，胆盐、胆固醇和卵磷脂等均可降低脂肪的表面张力，使脂肪乳化成许多微滴，从而增加胰脂肪酶的作用面积，有利于脂肪的消化。故选 A。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b387f3970_3UPEQErV0A4",
+            "id": "op_90006900b387f17e5_ygPF",
+            "content": "<p>脂肪</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f3970_3UPEQErV0A4",
+            "id": "op_90006900b387f1839_rA2Q",
+            "content": "<p>蛋白质</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f3970_3UPEQErV0A4",
+            "id": "op_90006900b387f188a_lu4a",
+            "content": "<p>矿物质</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f3970_3UPEQErV0A4",
+            "id": "op_90006900b387f18da_5IZp",
+            "content": "<p>维生素</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [
+            "op_90006900b387f17e5_ygPF"
+          ],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": true,
+        "is_true": true,
+        "child_info": [],
+        "score": 2,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[]",
+        "describ": "[单选题]胆汁主要是对（）进行消化和吸收。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b387f382e_XgjnpTvs0A9",
+        "type": 0,
+        "sort": 6,
+        "content": "<p>[单选题]胆汁在营养素消化吸收中的主要作用是（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b387f23b6_TlFy"
+          ]
+        ],
+        "analysis": "<p>基础知识 P36 胆汁除水分外，还有胆色素、胆盐、胆固醇、卵磷脂、脂肪酸、无机盐等成分。胆汁中没有消化酶，但胆汁对脂肪的消化与吸收具有重要作用。胆汁的作用主要是胆盐的作用，胆盐、胆固醇和卵磷脂等均可降低脂肪的表面张力，使脂肪乳化成许多微滴，从而增加胰脂肪酶的作用面积，有利于脂肪的消化。故选 A。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b387f382e_XgjnpTvs0A9",
+            "id": "op_90006900b387f23b6_TlFy",
+            "content": "<p>乳化脂肪</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f382e_XgjnpTvs0A9",
+            "id": "op_90006900b387f2416_RBxK",
+            "content": "<p>水解淀粉</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f382e_XgjnpTvs0A9",
+            "id": "op_90006900b387f2466_gsBU",
+            "content": "<p>水解蛋白质</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f382e_XgjnpTvs0A9",
+            "id": "op_90006900b387f24b1_cSkU",
+            "content": "<p>促进胃液分泌</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [
+            "op_90006900b387f23b6_TlFy"
+          ],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": true,
+        "is_true": true,
+        "child_info": [],
+        "score": 2,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[]",
+        "describ": "[单选题]胆汁在营养素消化吸收中的主要作用是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b387f37af_VR0PqdnL0A11",
+        "type": 0,
+        "sort": 7,
+        "content": "<p>[单选题]血浆中的糖类主要是（），正常浓度为（）mmol/L。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b387f284d_0cD3"
+          ]
+        ],
+        "analysis": "<p>基础知识 P22 血浆中的糖类主要是葡萄糖，正常浓度为 3.9~6.1mmol/L。而乳糖是乳类食物中的碳水化合物。故选 B。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b387f37af_VR0PqdnL0A11",
+            "id": "op_90006900b387f27fb_cAjj",
+            "content": "<p>葡萄糖，3.9~7</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f37af_VR0PqdnL0A11",
+            "id": "op_90006900b387f284d_0cD3",
+            "content": "<p>葡萄糖，3.9~6.1</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f37af_VR0PqdnL0A11",
+            "id": "op_90006900b387f289e_W4ax",
+            "content": "<p>乳糖，3.9~7</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f37af_VR0PqdnL0A11",
+            "id": "op_90006900b387f28f3_MVi4",
+            "content": "<p>乳糖，3.9~6.5</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [
+            "op_90006900b387f27fb_cAjj"
+          ],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": true,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[]",
+        "describ": "[单选题]血浆中的糖类主要是（），正常浓度为（）mmol/L。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b387f3a0a_L4HJ6NAs0A2",
+        "type": 0,
+        "sort": 8,
+        "content": "<p>[单选题]下列有关唾液作用的描述，错误的是（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b387f1436_Q5Jh"
+          ]
+        ],
+        "analysis": "<p>基础知识 P34.唾液的作用：（1）唾液可湿润与溶解食物，以引起味觉；（2）唾液可清洁和保护口腔，当有害物质进入口腔后，唾液可起冲洗、稀释及中和作用，其中的溶菌酶可杀灭进入口腔内的微生物；（3）唾液中的蛋白可使食物粘合成团，便于吞咽，防止呛咳；（4）唾液中的淀粉酶可对淀粉进行简单分解，且唾液淀粉酶仅在口腔起作用，进入胃后 PH 值下降，而迅速失去活性。故选 D。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b387f3a0a_L4HJ6NAs0A2",
+            "id": "op_90006900b387f1303_mZQR",
+            "content": "<p>唾液可湿润与溶解食物，以引起味觉</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f3a0a_L4HJ6NAs0A2",
+            "id": "op_90006900b387f1354_yntd",
+            "content": "<p>唾液可清洁和保护口腔</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f3a0a_L4HJ6NAs0A2",
+            "id": "op_90006900b387f13d9_N6UU",
+            "content": "<p>唾液可以杀灭进入口腔内的微生物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f3a0a_L4HJ6NAs0A2",
+            "id": "op_90006900b387f1436_Q5Jh",
+            "content": "<p>唾液淀粉酶可对淀粉进行彻底的分解</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [
+            "op_90006900b387f1303_mZQR"
+          ],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": true,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[]",
+        "describ": "[单选题]下列有关唾液作用的描述，错误的是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b387f38ac_RybNPGKw0A7",
+        "type": 0,
+        "sort": 9,
+        "content": "<p>[单选题]大肠主要吸收（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b387f1f94_eHH6"
+          ]
+        ],
+        "analysis": "<p>基础知识 P38 大肠是消化管的末端，人类的大肠内没有重要的消化活动，主要是吸收水分和盐类。故选 C。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b387f38ac_RybNPGKw0A7",
+            "id": "op_90006900b387f1ec9_4hK9",
+            "content": "<p>蛋白质</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f38ac_RybNPGKw0A7",
+            "id": "op_90006900b387f1f26_CMoU",
+            "content": "<p>脂肪</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f38ac_RybNPGKw0A7",
+            "id": "op_90006900b387f1f94_eHH6",
+            "content": "<p>水和盐类</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f38ac_RybNPGKw0A7",
+            "id": "op_90006900b387f1fed_0d2a",
+            "content": "<p>碳水化合物</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [
+            "op_90006900b387f1ec9_4hK9"
+          ],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": true,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[]",
+        "describ": "[单选题]大肠主要吸收（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b387f392d_mufhL15O0A5",
+        "type": 0,
+        "sort": 10,
+        "content": "<p>[单选题]食物消化吸收的主要部位是（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b387f1ab3_r3T6"
+          ]
+        ],
+        "analysis": "<p>基础知识 P35.（1）食物在口腔中主要进行的是机械性消化，伴随少量的化学性消化，且能反射性的引起胃、肠、胰、肝、胆囊等器官的活动，为以后的消化做准备。（2）食物进入胃后暂时储存，在此期间受到胃液的化学性消化和胃壁肌肉的机械性消化。胃的吸收功能很弱，正常情况下仅吸收少量的水分和酒精。（3）食糜进入小肠后，在小肠内停留的时间较长，一般是 3～8h，为充分吸收提供了充裕的时间。食糜在胰液、胆汁、小肠液和小肠运动的作用下，基本完成食物的消化和吸收过程。小肠内消化和吸收过程是消化吸收中的最重要的阶段。食物吸收的主要部位是小肠上段的十二指肠和空肠。（4）大肠是消化管的末端，人类的大肠内没有重要的消化活动，主要是吸收水分和盐类。故选 C。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b387f392d_mufhL15O0A5",
+            "id": "op_90006900b387f1a0a_48yN",
+            "content": "<p>胃</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f392d_mufhL15O0A5",
+            "id": "op_90006900b387f1a5f_n2yp",
+            "content": "<p>口腔</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f392d_mufhL15O0A5",
+            "id": "op_90006900b387f1ab3_r3T6",
+            "content": "<p>小肠</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f392d_mufhL15O0A5",
+            "id": "op_90006900b387f1b0a_60C7",
+            "content": "<p>大肠</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [
+            "op_90006900b387f1a0a_48yN"
+          ],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": true,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[]",
+        "describ": "[单选题]食物消化吸收的主要部位是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b387f386d_126V2P6O0A8",
+        "type": 0,
+        "sort": 11,
+        "content": "<p>[单选题]胃分泌的内因子不足时，则（）吸收不良，影响红细胞的生成，造成巨幼红细胞性贫血。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b387f2246_r3Lz"
+          ]
+        ],
+        "analysis": "<p>基础知识 P35 内因子和食入的维生素 B12 结合，形成一种复合物，可保护维生素 B12 不被小肠内水解酶破坏。当复合物移行到回肠，与回肠粘膜的特殊受体结合，从而促进回肠上皮细胞吸收维生素 B12。若机体缺乏内因子，则维生素 B12 吸收不良，影响红细胞的生成，造成巨幼红细胞贫血。故选 D。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b387f386d_126V2P6O0A8",
+            "id": "op_90006900b387f212b_HrKn",
+            "content": "<p>维生素 A</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f386d_126V2P6O0A8",
+            "id": "op_90006900b387f2188_ydGZ",
+            "content": "<p>维生素 B1</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f386d_126V2P6O0A8",
+            "id": "op_90006900b387f21e6_wwuF",
+            "content": "<p>维生素 B2</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f386d_126V2P6O0A8",
+            "id": "op_90006900b387f2246_r3Lz",
+            "content": "<p>维生素 B12</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [
+            "op_90006900b387f212b_HrKn"
+          ],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": true,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[]",
+        "describ": "[单选题]胃分泌的内因子不足时，则（）吸收不良，影响红细胞的生成，造成巨幼红细胞性贫血。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b387f37ef_1t0MZIpj0A10",
+        "type": 0,
+        "sort": 12,
+        "content": "<p>[单选题]机体的免疫系统不包括（）。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b387f262b_vH5B"
+          ]
+        ],
+        "analysis": "<p>基础知识 P24 免疫系统有免疫器官、免疫细胞和免疫分子组成。免疫器官分为中枢与外周免疫器官，中枢免疫器官包括胸腺和骨髓。外周免疫器官包括脾脏以及分布全身脏器、皮肤、黏膜的淋巴结和弥散性淋巴组织。故选 B。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b387f37ef_1t0MZIpj0A10",
+            "id": "op_90006900b387f25d9_MqxR",
+            "content": "<p>淋巴结</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f37ef_1t0MZIpj0A10",
+            "id": "op_90006900b387f262b_vH5B",
+            "content": "<p>肝脏</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f37ef_1t0MZIpj0A10",
+            "id": "op_90006900b387f267a_2dyS",
+            "content": "<p>骨髓</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f37ef_1t0MZIpj0A10",
+            "id": "op_90006900b387f26c8_TvuW",
+            "content": "<p>脾</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [
+            "op_90006900b387f25d9_MqxR"
+          ],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": true,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[]",
+        "describ": "[单选题]机体的免疫系统不包括（）。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b387f372e_g0rAhiQG0A13",
+        "type": 0,
+        "sort": 13,
+        "content": "<p>[单选题]人体内钙的（）存在于骨骼及牙齿。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b387f2c66_R0HY"
+          ]
+        ],
+        "analysis": "<p>基础知识 P14 骨由骨质、骨膜、骨髓及血管、神经等构成。骨质是人体最坚硬的结缔组织，分为骨松质和骨密质两部分。骨质包括有机质和无机质，前者主要由骨胶原纤维和黏多糖组成，使骨具有韧性和一定的弹性，后者主要由钙盐（如磷酸钙和碳酸钙）组成，使骨具有硬度和脆性。骨为体内最大的钙库，人体内的钙 99%存在于骨内。故选 D。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b387f372e_g0rAhiQG0A13",
+            "id": "op_90006900b387f2b99_RhEH",
+            "content": "<p>80%</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f372e_g0rAhiQG0A13",
+            "id": "op_90006900b387f2be0_7jRp",
+            "content": "<p>50%</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f372e_g0rAhiQG0A13",
+            "id": "op_90006900b387f2c24_EFJp",
+            "content": "<p>90%</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f372e_g0rAhiQG0A13",
+            "id": "op_90006900b387f2c66_R0HY",
+            "content": "<p>99%</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [
+            "op_90006900b387f2b99_RhEH"
+          ],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": true,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[]",
+        "describ": "[单选题]人体内钙的（）存在于骨骼及牙齿。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b387f38ec_Y0yHqfcE0A6",
+        "type": 0,
+        "sort": 14,
+        "content": "<p>[单选题]脂肪大部分在（）吸收。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b387f1c6c_TzWz"
+          ]
+        ],
+        "analysis": "<p>基础知识 P88（1）食物进入口腔后脂肪的消化就已开始，唾液腺分泌的脂肪酶可水解部分食物脂肪，但这种消化能力很弱。婴儿口腔中的脂肪酶则可有效地分解奶中短链和中链脂肪酸。（2）脂肪的消化在胃内也有限，主要消化场所是小肠。来自胆囊中的胆汁首先将脂肪乳化，胰腺和小肠分泌的脂肪酶将甘油三酯水解生成游离脂肪酸和甘油单酯。（3）脂肪水解后的小分子，如甘油、短链和中链脂肪酸很容易被小肠细胞吸收直接进入血液。甘油单酯和长链脂肪酸被吸收后先在小肠细胞中重新合成甘油三酯，并和磷脂、胆固醇以<br/>及蛋白质形成乳糜微粒，由淋巴系统进入血液循环。食物脂肪的吸收率一般在 80%以上，最高的如菜子油可达 99%。故选 A。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b387f38ec_Y0yHqfcE0A6",
+            "id": "op_90006900b387f1c6c_TzWz",
+            "content": "<p>小肠</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f38ec_Y0yHqfcE0A6",
+            "id": "op_90006900b387f1cc5_r6vM",
+            "content": "<p>胃</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f38ec_Y0yHqfcE0A6",
+            "id": "op_90006900b387f1d19_3Gm3",
+            "content": "<p>肝脏</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f38ec_Y0yHqfcE0A6",
+            "id": "op_90006900b387f1d6a_v21D",
+            "content": "<p>大肠</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [
+            "op_90006900b387f1c6c_TzWz"
+          ],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": true,
+        "is_true": true,
+        "child_info": [],
+        "score": 2,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[]",
+        "describ": "[单选题]脂肪大部分在（）吸收。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b387f39bc_swrTl57H0A3",
+        "type": 0,
+        "sort": 15,
+        "content": "<p>.[单选题]以下关于胰液的描述错误的是（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b387f15ec_LoPq"
+          ]
+        ],
+        "analysis": "<p>基础知识 P35.胰液是由胰腺的外分泌腺部所分泌，pH 约为 7.8~8.4，且分泌量为 1～2L。胰液由无机物和有机物组成。无机物成分中最重要的是碳酸氢盐，其主要作用是中和进入十二指肠的胃酸，使肠黏膜免受胃酸的侵蚀，并为小肠内多种消化酶的活动提供适宜的 PH 环境（PH7~8）。胰液中的有机物主要是消化三种营养物质的消化酶，即胰淀粉酶、胰脂肪酶、胰蛋白酶原和糜蛋白酶原。故选 B。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b387f39bc_swrTl57H0A3",
+            "id": "op_90006900b387f1592_XcHE",
+            "content": "<p>胰液是由胰腺的外分泌腺分泌的</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f39bc_swrTl57H0A3",
+            "id": "op_90006900b387f15ec_LoPq",
+            "content": "<p>胰液是弱酸性液体</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f39bc_swrTl57H0A3",
+            "id": "op_90006900b387f1640_U5mh",
+            "content": "<p>胰液能中和进入十二指肠的胃酸</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f39bc_swrTl57H0A3",
+            "id": "op_90006900b387f1693_p8tV",
+            "content": "<p>胰液提供小肠内多种消化酶的最适 pH 值</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [
+            "op_90006900b387f1592_XcHE"
+          ],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": true,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[]",
+        "describ": ".[单选题]以下关于胰液的描述错误的是（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b387f3685_OcRWjHbH0A16",
+        "type": 0,
+        "sort": 16,
+        "content": "<p>[单选题]通常所说的血型是指红细胞的血型，主要包括两个血型系统。（）血型系统可分为 A 型、B 型、AB 型和 O 型。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b387f311b_ZIqA"
+          ]
+        ],
+        "analysis": "<p>基础知识 P22 通常所说的血型是指红细胞的血型，主要包括 ABO 血型系统和 Rh 血型系统。ABO 血型系统可分为 A 型、B 型、AB型和 O 型，Rh 血型系统可分为 Rh 阳性和 Rh 阴性。如果血型不匹配而进行输血，可导致严重后果。故选 C。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b387f3685_OcRWjHbH0A16",
+            "id": "op_90006900b387f308e_H5fC",
+            "content": "<p>RH 血型系统</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f3685_OcRWjHbH0A16",
+            "id": "op_90006900b387f30d6_iup3",
+            "content": "<p>RY 血型系统</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f3685_OcRWjHbH0A16",
+            "id": "op_90006900b387f311b_ZIqA",
+            "content": "<p>ABO 血型系统</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f3685_OcRWjHbH0A16",
+            "id": "op_90006900b387f315f_ShbK",
+            "content": "<p>OAB 血型系统</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [
+            "op_90006900b387f308e_H5fC"
+          ],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": true,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[]",
+        "describ": "[单选题]通常所说的血型是指红细胞的血型，主要包括两个血型系统。（）血型系统可分为 A 型、B 型、AB 型和 O 型。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b387f36ed_5npqo1jD0A14",
+        "type": 0,
+        "sort": 17,
+        "content": "<p>[单选题]进行气体交换的场所是（）。</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b387f2dd1_4ilc"
+          ]
+        ],
+        "analysis": "<p>基础知识 P19 机体从外界环境中摄取氧气并将二氧化碳排除体外的过程称气体交换，而完成气体交换功能的是呼吸系统。呼吸系统由呼吸道和肺两部分组成。①呼吸道是气体进出肺的通道，由鼻、咽、喉、气管、支气管及其分支组成；呼吸道分为上、下呼吸道，上呼吸道包括鼻、咽、喉，下呼吸道包括气管、支气管及其在肺内的分支。②肺是气体交换的场所。故选 C。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b387f36ed_5npqo1jD0A14",
+            "id": "op_90006900b387f2d2b_W2Af",
+            "content": "<p>鼻</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f36ed_5npqo1jD0A14",
+            "id": "op_90006900b387f2d74_Ei0R",
+            "content": "<p>气管</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f36ed_5npqo1jD0A14",
+            "id": "op_90006900b387f2dd1_4ilc",
+            "content": "<p>肺</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f36ed_5npqo1jD0A14",
+            "id": "op_90006900b387f2e29_mGfz",
+            "content": "<p>咽</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [
+            "op_90006900b387f2d2b_W2Af"
+          ],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": true,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[]",
+        "describ": "[单选题]进行气体交换的场所是（）。",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b387f117e_ACsVGABE1A3",
+        "type": 1,
+        "sort": 18,
+        "content": "<p>下列关于胃酸的描述正确的是（ ）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b387f00f9_DGiA"
+          ],
+          [
+            "op_90006900b387f0154_ANFE"
+          ],
+          [
+            "op_90006900b387f01fe_Tb2i"
+          ],
+          [
+            "op_90006900b387f0253_fvbj"
+          ],
+          [
+            "op_90006900b387f02a8_fESW"
+          ]
+        ],
+        "analysis": "<p>（1）胃腺主要由三种细胞组成：主细胞分泌胃蛋白酶原；壁细胞分泌盐酸，还产生“内因子”；颈粘液细胞，能分泌粘液。（2）胃酸主要有以下功能：①能激活胃蛋白酶原，并提供胃蛋白酶发挥作用所需的酸性环境；②可抑制和杀死随食物进入胃内的细菌。③胃酸进入小肠后能促进胰液、胆汁和小肠液的分泌。④盐酸所造成的酸性环境，有助于小肠对铁和钙的吸收。⑤造成蛋白质变性，更容易被消化酶分解。⑥软化膳食纤维，减少纤维的机械损伤。（3）胃酸可维持胃内 pH 值，使钙、铁等处于游离状态，便于吸收。故排除 C。故选 ABDEF。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b387f117e_ACsVGABE1A3",
+            "id": "op_90006900b387f00f9_DGiA",
+            "content": "<p>胃酸由盐酸构成，由胃黏膜的壁细胞分泌</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f117e_ACsVGABE1A3",
+            "id": "op_90006900b387f0154_ANFE",
+            "content": "<p>可激活胃蛋白酶原形成胃蛋白酶</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f117e_ACsVGABE1A3",
+            "id": "op_90006900b387f01a9_MZ3c",
+            "content": "<p>维持胃内 pH 值，使钙、铁等处于结合状态</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f117e_ACsVGABE1A3",
+            "id": "op_90006900b387f01fe_Tb2i",
+            "content": "<p>杀死随同食物进入胃内的微生物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f117e_ACsVGABE1A3",
+            "id": "op_90006900b387f0253_fvbj",
+            "content": "<p>使蛋白质变性，更容易被消化酶分解</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f117e_ACsVGABE1A3",
+            "id": "op_90006900b387f02a8_fESW",
+            "content": "<p>可促进胰液、小肠液的分泌</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [
+            "op_90006900b387f00f9_DGiA"
+          ],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": true,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "下列关于胃酸的描述正确的是（ ）\n",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b387f11bf_PXdrpIZa1A2",
+        "type": 1,
+        "sort": 19,
+        "content": "<p>[多选题]胰液中所含的有机物主要包括（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b387efe24_wnag"
+          ],
+          [
+            "op_90006900b387efe7a_A2Gz"
+          ],
+          [
+            "op_90006900b387efecd_bkIk"
+          ],
+          [
+            "op_90006900b387eff20_nUQS"
+          ]
+        ],
+        "analysis": "<p>基础知识 P35.36（1）胰液由无机物和有机物组成。无机物成分中最重要的是碳酸氢盐，其主要作用是中和进入十二指肠的胃酸，使肠黏膜免受胃酸的侵蚀，并为小肠内多种消化酶的活动提供适宜的 PH 环境（PH7~8）。（2）胰液中的有机物主要是消化三种营养物质的消化酶，即胰淀粉酶、胰脂肪酶、胰蛋白酶原和糜蛋白酶原。后两种酶原均不具活性，只有当胰液进入十二指肠后，胰蛋白酶原被肠液中的肠致活酶激活成为具有活性的胰蛋白酶，而糜蛋白酶原则由胰蛋白酶激活为糜蛋白酶。胰蛋白酶和糜蛋白酶都能分解蛋白质，二者共同作用时，可使蛋白质分解为更小分子的多肽和氨基酸。（3）胆汁是由肝细胞合成的，储存于胆囊，消化时由胆囊排出至十二指肠。故排除 A。故选 BCDE。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b387f11bf_PXdrpIZa1A2",
+            "id": "op_90006900b387efdbd_8sH9",
+            "content": "<p>胆汁酸</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f11bf_PXdrpIZa1A2",
+            "id": "op_90006900b387efe24_wnag",
+            "content": "<p>胰淀粉酶</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f11bf_PXdrpIZa1A2",
+            "id": "op_90006900b387efe7a_A2Gz",
+            "content": "<p>胰脂肪酶</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f11bf_PXdrpIZa1A2",
+            "id": "op_90006900b387efecd_bkIk",
+            "content": "<p>胰蛋白酶</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f11bf_PXdrpIZa1A2",
+            "id": "op_90006900b387eff20_nUQS",
+            "content": "<p>糜蛋白酶</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [
+            "op_90006900b387efdbd_8sH9"
+          ],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": true,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "[多选题]胰液中所含的有机物主要包括（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b387f10bb_sAjfNX2N1A6",
+        "type": 1,
+        "sort": 20,
+        "content": "<p>[多选题]下列对肝的表述不正确的有（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b387f099c_5WL1"
+          ],
+          [
+            "op_90006900b387f0a5b_re5s"
+          ]
+        ],
+        "analysis": "<p>基础知识 P18 肝是人体中最大的腺体，成年人的肝重约 1500g，位于右上腹部，大部为肋弓所覆蔽。肝由几十万个结构相同的肝小叶组成。肝小叶是肝的基本结构和功能单位。肝细胞不断分泌胆汁，最后流入十二指肠或由肝总管经胆囊管如胆囊储存。故选 AC。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b387f10bb_sAjfNX2N1A6",
+            "id": "op_90006900b387f099c_5WL1",
+            "content": "<p>肝是人体中最大的消化道</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f10bb_sAjfNX2N1A6",
+            "id": "op_90006900b387f09fa_aZ0w",
+            "content": "<p>肝由几十万个结构基本相同的肝小叶组成</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f10bb_sAjfNX2N1A6",
+            "id": "op_90006900b387f0a5b_re5s",
+            "content": "<p>肝细胞是肝的最基本的功能单位</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f10bb_sAjfNX2N1A6",
+            "id": "op_90006900b387f0aae_DjYH",
+            "content": "<p>肝小叶是肝的最基本功能单位</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f10bb_sAjfNX2N1A6",
+            "id": "op_90006900b387f0afd_FJ78",
+            "content": "<p>成年人的肝重约 1500g</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [
+            "op_90006900b387f099c_5WL1"
+          ],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": true,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "[多选题]下列对肝的表述不正确的有（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b387f113e_nVX8CZIg1A4",
+        "type": 1,
+        "sort": 21,
+        "content": "<p>[多选题]参与食物消化吸收的器官有（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b387f03e9_Pi6o"
+          ],
+          [
+            "op_90006900b387f0441_YWCH"
+          ],
+          [
+            "op_90006900b387f0494_s6sq"
+          ],
+          [
+            "op_90006900b387f04e6_45IA"
+          ],
+          [
+            "op_90006900b387f058a_9D70"
+          ]
+        ],
+        "analysis": "<p>基础知识 P15.消化系统由消化管和消化腺两部分组成。消化管包括口腔（牙齿、舌）、咽、食管、胃、小肠（十二指肠、空场、回肠）、大肠（盲肠、结肠和直肠）。消化腺包括口腔唾液腺、肝、胰及消化管壁内的小腺体（如胃腺、肠腺等）。故选 ABCDF。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b387f113e_nVX8CZIg1A4",
+            "id": "op_90006900b387f03e9_Pi6o",
+            "content": "<p>牙</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f113e_nVX8CZIg1A4",
+            "id": "op_90006900b387f0441_YWCH",
+            "content": "<p>胃</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f113e_nVX8CZIg1A4",
+            "id": "op_90006900b387f0494_s6sq",
+            "content": "<p>十二指肠</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f113e_nVX8CZIg1A4",
+            "id": "op_90006900b387f04e6_45IA",
+            "content": "<p>结肠</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f113e_nVX8CZIg1A4",
+            "id": "op_90006900b387f0538_RtZC",
+            "content": "<p>阑尾</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f113e_nVX8CZIg1A4",
+            "id": "op_90006900b387f058a_9D70",
+            "content": "<p>胰腺</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "[多选题]参与食物消化吸收的器官有（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b387f1032_rIkoe6sV1A8",
+        "type": 1,
+        "sort": 22,
+        "content": "<p>[多选题]胰液的主要作用有（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b387f0ea0_Awk1"
+          ],
+          [
+            "op_90006900b387f0ee7_OMlj"
+          ],
+          [
+            "op_90006900b387f0f71_2eEo"
+          ]
+        ],
+        "analysis": "<p>基础知识 P35 胰液有无机物和有机物组成。（1）无机物成分中最重要的是碳酸氢盐，主要作用是中和进入十二指肠的胃酸，使肠粘膜免受胃酸的侵蚀，并为小肠内多种消化酶的活动提供最适宜的 pH 环境。（2）有机物主要是消化三种营养物质的消化酶，即胰淀粉酶、胰脂肪酶、胰蛋白酶原和糜蛋白酶原。故选 BCE。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b387f1032_rIkoe6sV1A8",
+            "id": "op_90006900b387f0e58_PIKb",
+            "content": "<p>激活胃蛋白酶原</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f1032_rIkoe6sV1A8",
+            "id": "op_90006900b387f0ea0_Awk1",
+            "content": "<p>中和胃酸</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f1032_rIkoe6sV1A8",
+            "id": "op_90006900b387f0ee7_OMlj",
+            "content": "<p>调节 pH 值</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f1032_rIkoe6sV1A8",
+            "id": "op_90006900b387f0f2c_2uxw",
+            "content": "<p>刺激胆汁的分泌</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f1032_rIkoe6sV1A8",
+            "id": "op_90006900b387f0f71_2eEo",
+            "content": "<p>消化三大产能营养素</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "[多选题]胰液的主要作用有（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b387f10fc_e7UAEBYO1A5",
+        "type": 1,
+        "sort": 23,
+        "content": "<p>[多选题]胃吸收能力较弱，仅能吸收少量的（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b387f06c0_g2lT"
+          ],
+          [
+            "op_90006900b387f0820_NgM3"
+          ]
+        ],
+        "analysis": "<p>基础知识 P35 胃的吸收功能很弱，正常情况下仅吸收少量的水分和酒精。故选 AE。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b387f10fc_e7UAEBYO1A5",
+            "id": "op_90006900b387f06c0_g2lT",
+            "content": "<p>水分</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f10fc_e7UAEBYO1A5",
+            "id": "op_90006900b387f0716_2YaZ",
+            "content": "<p>蛋白质</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f10fc_e7UAEBYO1A5",
+            "id": "op_90006900b387f076a_jogf",
+            "content": "<p>脂肪</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f10fc_e7UAEBYO1A5",
+            "id": "op_90006900b387f07c8_xS5G",
+            "content": "<p>碳水化合物</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f10fc_e7UAEBYO1A5",
+            "id": "op_90006900b387f0820_NgM3",
+            "content": "<p>酒精</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f10fc_e7UAEBYO1A5",
+            "id": "op_90006900b387f0873_IwqD",
+            "content": "<p>维生素</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "[多选题]胃吸收能力较弱，仅能吸收少量的（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      },
+      {
+        "id": "qs_6900b387f1077_Otk9lBHE1A7",
+        "type": 1,
+        "sort": 24,
+        "content": "<p>[多选题]免疫细胞包括（）</p>",
+        "question_score": 2,
+        "correct_answer": [
+          [
+            "op_90006900b387f0c2a_t0Gn"
+          ],
+          [
+            "op_90006900b387f0c78_MXUi"
+          ],
+          [
+            "op_90006900b387f0cc5_nSsd"
+          ],
+          [
+            "op_90006900b387f0d15_TEds"
+          ],
+          [
+            "op_90006900b387f0d64_DO21"
+          ]
+        ],
+        "analysis": "<p>基础知识 P24 免疫细胞泛指所有参与免疫应答反应或与免疫应答反应有关的细胞及其前身，包括造血干细胞，淋巴细胞、单核吞噬细胞、及其他抗原提呈细胞、中性粒细胞、肥大细胞等。（1）免疫应答过程中起核心作用的是淋巴细胞，分为 T、B、NK、K 细胞。（2）T 淋巴细胞发挥细胞免疫与免疫调节功能；B 淋巴细胞发挥体液免疫功能。故选 ABCDE。</p>",
+        "option": [
+          {
+            "question_id": "qs_6900b387f1077_Otk9lBHE1A7",
+            "id": "op_90006900b387f0c2a_t0Gn",
+            "content": "<p>造血干细胞</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f1077_Otk9lBHE1A7",
+            "id": "op_90006900b387f0c78_MXUi",
+            "content": "<p>T 淋巴细胞</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f1077_Otk9lBHE1A7",
+            "id": "op_90006900b387f0cc5_nSsd",
+            "content": "<p>B 淋巴细胞</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f1077_Otk9lBHE1A7",
+            "id": "op_90006900b387f0d15_TEds",
+            "content": "<p>中性粒细胞</p>",
+            "describ": ""
+          },
+          {
+            "question_id": "qs_6900b387f1077_Otk9lBHE1A7",
+            "id": "op_90006900b387f0d64_DO21",
+            "content": "<p>单核吞噬细胞</p>",
+            "describ": ""
+          }
+        ],
+        "audio_urls": [],
+        "answer": {
+          "answer": [],
+          "audio_urls": [],
+          "img_urls": []
+        },
+        "is_answer": false,
+        "is_true": false,
+        "child_info": [],
+        "score": 0,
+        "comment": {
+          "text": "",
+          "score": 0,
+          "is_read": false,
+          "audio_urls": [],
+          "image_urls": []
+        },
+        "disorder_match": 0,
+        "omit_score": "[{\"omit\":-1,\"score\":0}]",
+        "describ": "[多选题]免疫细胞包括（）",
+        "fill_right_index": [],
+        "stats": null,
+        "is_collected": false
+      }
+    ]
+  }
+}
