@@ -28,10 +28,12 @@ jobs:
 
       - run: npm ci
 
+      # 普通项目仓库：https://OWNER.github.io/REPO/ → VITE_BASE=/REPO/
+      # 用户站点仓库（仓库名 = OWNER.github.io）：https://OWNER.github.io/ → VITE_BASE=/
       - name: Build
         run: npm run build
         env:
-          VITE_BASE: /${{ github.event.repository.name }}/
+          VITE_BASE: ${{ github.event.repository.name == format('{0}.github.io', github.repository_owner) && '/' || format('/{0}/', github.event.repository.name) }}
 
       - uses: actions/upload-pages-artifact@v3
         with:
