@@ -21,7 +21,12 @@ const DEFAULT_CONFIG: ExamModulesConfig = {
     { id: "chapter", label: "跟章练习", keywords: ["跟章", "章节", "章测", "单元", "分章"] },
     { id: "basic", label: "基础知识", keywords: ["基础", "公基", "综合知识", "知识要点"] },
     { id: "skill", label: "职业技能", keywords: ["职业", "技能", "实务", "操作", "应用"] },
-    { id: "sprint", label: "考前冲刺", keywords: ["冲刺", "密卷", "预测", "押题", "考前", "模拟考场"] },
+    {
+      id: "sprint",
+      label: "考前冲刺",
+      /** 「考前冲刺」整词优先于「基础」等前缀，避免「基础知识考前冲刺」误入基础知识 */
+      keywords: ["考前冲刺", "冲刺", "密卷", "预测", "押题", "考前", "模拟考场"]
+    },
     { id: "sim", label: "历年真题", keywords: [] }
   ]
 };
@@ -42,7 +47,12 @@ export async function loadModuleConfig(): Promise<ExamModulesConfig> {
 }
 
 export function matchModuleForTitle(title: string, config: ExamModulesConfig): string {
-  const t = (title || "").toLowerCase();
+  const raw = title || "";
+  if (raw.includes("考前冲刺")) {
+    const sprint = config.modules.find((m) => m.id === "sprint" || m.label === "考前冲刺");
+    if (sprint) return sprint.id;
+  }
+  const t = raw.toLowerCase();
   const def = config.defaultModuleId;
   for (const m of config.modules) {
     if (m.id === def) continue;
