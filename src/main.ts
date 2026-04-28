@@ -244,8 +244,7 @@ ${homeModTileSummary("错题强化", `${wrongN} 道在册`, tileIconSvgForTool("
   </div>
 </details>`;
 
-  return `<p class="hint">题目在 <code>public/exams</code>。点击下方宫格进入各模块，展开后见问卷或操作。导入可写 <strong>moduleId</strong> 或按 <code>exam-modules.json</code> 归类。</p>
-<div class="home-tile-grid">
+  return `<div class="home-tile-grid">
 ${sections}
 ${tools}
 </div>`;
@@ -1068,7 +1067,7 @@ async function render() {
       .map((r) => {
         const when = esc(r.completedAt.slice(0, 19).replace("T", " "));
         return `<tr class="history-row">
-          <td data-label="试卷">${esc(r.title)}</td>
+          <td data-label="试卷" class="history-cell-title"><span class="history-title" title="${esc(r.title)}">${esc(r.title)}</span></td>
           <td data-label="类型"><span class="history-kind">${esc(sessionKindLabel(r.sessionKind))}</span></td>
           <td data-label="得分">${r.earnedAuto} / ${r.maxAuto}</td>
           <td data-label="题数">${r.leafCount}</td>

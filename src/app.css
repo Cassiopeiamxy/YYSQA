@@ -954,12 +954,92 @@ button:disabled {
   font-size: 0.8rem;
   white-space: nowrap;
 }
+.history-cell-title {
+  max-width: 16rem;
+}
+.history-title {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+  word-break: break-word;
+  line-height: 1.35;
+}
 .history-kind {
   white-space: nowrap;
 }
 .history-when {
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
+}
+
+/* 答题记录：手机端改为卡片，避免长试卷名撑高表格行 */
+@media (max-width: 640px) {
+  .history-table-wrap {
+    overflow-x: visible;
+  }
+  .history-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+  .history-table tbody {
+    display: block;
+  }
+  .history-table tr.history-row {
+    display: block;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 0.65rem 0.75rem;
+    margin-bottom: 0.65rem;
+    background: var(--surface);
+  }
+  .history-table tr.history-row td {
+    display: grid;
+    grid-template-columns: 5rem minmax(0, 1fr);
+    gap: 0.2rem 0.6rem;
+    align-items: start;
+    padding: 0.32rem 0;
+    border: none;
+    vertical-align: top;
+  }
+  .history-table tr.history-row td::before {
+    content: attr(data-label);
+    color: var(--muted);
+    font-size: 0.76rem;
+    line-height: 1.35;
+    padding-top: 0.08rem;
+  }
+  .history-table tr.history-row td.history-cell-title {
+    display: block;
+    max-width: none;
+    padding-top: 0;
+    padding-bottom: 0.5rem;
+    margin-bottom: 0.35rem;
+    border-bottom: 1px solid var(--line);
+  }
+  .history-table tr.history-row td.history-cell-title::before {
+    display: block;
+    margin-bottom: 0.3rem;
+  }
+  .history-table tr.history-row .history-title {
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    font-weight: 500;
+    font-size: 0.88rem;
+  }
+  .history-table tr.history-row .history-when {
+    white-space: normal;
+    word-break: break-all;
+    font-size: 0.82rem;
+  }
 }
 .result-favrow {
   margin: 0.5rem 0 0 0;
