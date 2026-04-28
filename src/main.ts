@@ -29,6 +29,7 @@ import {
   saveExamOverride
 } from "./exam-storage";
 import { clearAnswerHistory, loadAnswerHistory, recordAnswerAttempt } from "./answer-history";
+import { publicAsset } from "./public-url";
 
 const app = document.getElementById("app");
 if (!app) throw new Error("#app");
@@ -95,13 +96,14 @@ function favBadge() {
 }
 
 async function loadIndex(): Promise<ExamIndex> {
-  const r = await fetch("/exams/index.json");
-  if (!r.ok) throw new Error("无法加载 /exams/index.json。请执行：npm run sync:web");
+  const url = publicAsset("exams/index.json");
+  const r = await fetch(url);
+  if (!r.ok) throw new Error(`无法加载 ${url}。本地开发请执行：npm run sync:web`);
   return r.json();
 }
 
 async function fetchExamFromNetwork(id: string): Promise<ExamRecord> {
-  const r = await fetch(`/exams/${id}.json`);
+  const r = await fetch(publicAsset(`exams/${id}.json`));
   if (!r.ok) throw new Error("找不到试卷。");
   return r.json();
 }

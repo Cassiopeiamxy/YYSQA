@@ -1,4 +1,5 @@
 import type { ExamIndex, ExamIndexEntry } from "./types";
+import { publicAsset } from "./public-url";
 
 export interface ExamModuleRule {
   id: string;
@@ -27,7 +28,7 @@ const DEFAULT_CONFIG: ExamModulesConfig = {
 
 export async function loadModuleConfig(): Promise<ExamModulesConfig> {
   try {
-    const r = await fetch("/exam-modules.json", { cache: "no-store" });
+    const r = await fetch(publicAsset("exam-modules.json"), { cache: "no-store" });
     if (r.ok) {
       const j = (await r.json()) as ExamModulesConfig;
       if (j?.modules?.length) {
