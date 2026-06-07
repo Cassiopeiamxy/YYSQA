@@ -11,7 +11,7 @@
       "type": "single",
       "typeRaw": 0,
       "sort": 1,
-      "stem": "<p>请给一位临近退休餐厅服务员设计一日食谱，具体情况如下：男，身高175cm，体重72kg据此人职业特点及下表提供信息，他身体活动水平等级及食谱中每日能量摄入量应选择（）</p><p><img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/7khb7qmn473lw1.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\"/></p>",
+      "stem": "<p>请给一位临近退休餐厅服务员设计一日食谱，具体情况如下：男，身高175cm，体重72kg据此人职业特点及下表提供信息，他身体活动水平等级及食谱中每日能量摄入量应选择（）</p><p><img class=\"\" src=\"exam-images/uexam_69ef360e4bf17_ncdpHcTkKK/a4552f647621a381.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\"/></p>",
       "stemText": "请给一位临近退休餐厅服务员设计一日食谱，具体情况如下：男，身高175cm，体重72kg据此人职业特点及下表提供信息，他身体活动水平等级及食谱中每日能量摄入量应选择（）",
       "options": [
         {
@@ -54,7 +54,7 @@
       "type": "single",
       "typeRaw": 0,
       "sort": 2,
-      "stem": "<p>请给一位临近退休餐厅服务员设计一日食谱，具体情况如下：男，身高175cm，体重72kg营养师为该服务员只做了一日食谱，如下表；并做了计算了能量和营养素的结果以便查核，在不增加热量的情况下，请回答：能量是否超标？如果让你调整食谱，你首需要调整的为（）</p><p><img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/bv9tzymn48jbif.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\"/></p>",
+      "stem": "<p>请给一位临近退休餐厅服务员设计一日食谱，具体情况如下：男，身高175cm，体重72kg营养师为该服务员只做了一日食谱，如下表；并做了计算了能量和营养素的结果以便查核，在不增加热量的情况下，请回答：能量是否超标？如果让你调整食谱，你首需要调整的为（）</p><p><img class=\"\" src=\"exam-images/uexam_69ef360e4bf17_ncdpHcTkKK/17b259abc7b94782.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\"/></p>",
       "stemText": "请给一位临近退休餐厅服务员设计一日食谱，具体情况如下：男，身高175cm，体重72kg营养师为该服务员只做了一日食谱，如下表；并做了计算了能量和营养素的结果以便查核，在不增加热量的情况下，请回答：能量是否超标？如果让你调整食谱，你首需要调整的为（）",
       "options": [
         {
@@ -97,7 +97,7 @@
       "type": "single",
       "typeRaw": 0,
       "sort": 3,
-      "stem": "<p>请给一位临近退休餐厅服务员设计一日食谱，具体情况如下：男，身高175cm，体重72kg,按照膳食指南食物多样建议摄入的主要食物品类数，这份食谱涉及食物的总类是（）种，是否满足多样性的原则</p><p><img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/9hjzmumn46zieh.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\"/></p>",
+      "stem": "<p>请给一位临近退休餐厅服务员设计一日食谱，具体情况如下：男，身高175cm，体重72kg,按照膳食指南食物多样建议摄入的主要食物品类数，这份食谱涉及食物的总类是（）种，是否满足多样性的原则</p><p><img class=\"\" src=\"exam-images/uexam_69ef360e4bf17_ncdpHcTkKK/c02e3f258f08b7bf.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\"/></p>",
       "stemText": "请给一位临近退休餐厅服务员设计一日食谱，具体情况如下：男，身高175cm，体重72kg,按照膳食指南食物多样建议摄入的主要食物品类数，这份食谱涉及食物的总类是（）种，是否满足多样性的原则",
       "options": [
         {
@@ -325,7 +325,7 @@
       "type": "multi",
       "typeRaw": 1,
       "sort": 8,
-      "stem": "<p>请给一位临近退休餐厅服务员设计一日食谱，具体情况如下：男，身高175cm，体重72kg，优化此食谱下列说法正确的是（）</p><p><img class=\"\" src=\"https://wechatapppro-1252524126.cdn.xiaoeknow.com/appA8AIyXhk5189/image/b_u_5ebcb9bb3fc57_jNj1cuvf/v4uhrgmn48lvru.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\"/></p>",
+      "stem": "<p>请给一位临近退休餐厅服务员设计一日食谱，具体情况如下：男，身高175cm，体重72kg，优化此食谱下列说法正确的是（）</p><p><img class=\"\" src=\"exam-images/uexam_69ef360e4bf17_ncdpHcTkKK/d13963370319dfac.png\" data-material-id=\"\" title=\"image.png\" alt=\"image/png\"/></p>",
       "stemText": "请给一位临近退休餐厅服务员设计一日食谱，具体情况如下：男，身高175cm，体重72kg，优化此食谱下列说法正确的是（）",
       "options": [
         {
@@ -1261,5 +1261,6 @@
     "questionCount": 24,
     "leafQuestionCount": 24,
     "totalConfiguredScore": 24
-  }
+  },
+  "moduleId": "sim"
 }

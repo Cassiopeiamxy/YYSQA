@@ -70,19 +70,22 @@
       "id": "uexam_69ef35e12eb4d_GbJWHtNYju",
       "title": "（2022年9月）中国营养学会三级真题-技能",
       "importedAt": "2026-04-27T14:14:44.937Z",
-      "path": "data/exams/uexam_69ef35e12eb4d_GbJWHtNYju.json"
+      "path": "data/exams/uexam_69ef35e12eb4d_GbJWHtNYju.json",
+      "moduleId": "sim"
     },
     {
       "id": "uexam_69ef35f056389_Sl6sSEXvTc",
       "title": "（2022年9月）中国营养学会三级真题-理论",
       "importedAt": "2026-04-27T14:14:05.629Z",
-      "path": "data/exams/uexam_69ef35f056389_Sl6sSEXvTc.json"
+      "path": "data/exams/uexam_69ef35f056389_Sl6sSEXvTc.json",
+      "moduleId": "sim"
     },
     {
       "id": "uexam_69ef360e4bf17_ncdpHcTkKK",
       "title": "（2022年5月）中国营养学会三级真题-技能",
       "importedAt": "2026-04-27T14:13:15.117Z",
-      "path": "data/exams/uexam_69ef360e4bf17_ncdpHcTkKK.json"
+      "path": "data/exams/uexam_69ef360e4bf17_ncdpHcTkKK.json",
+      "moduleId": "sim"
     },
     {
       "id": "uexam_69ef362652ae7_m0wFOzAj13",
@@ -208,97 +211,126 @@
       "id": "uexam_69ef635640f5c_ZkfObQqOtk",
       "title": "（2025年3月）中国营养学会三级真题-理论",
       "importedAt": "2026-04-27T13:59:55.351Z",
-      "path": "data/exams/uexam_69ef635640f5c_ZkfObQqOtk.json"
+      "path": "data/exams/uexam_69ef635640f5c_ZkfObQqOtk.json",
+      "moduleId": "sim"
     },
     {
       "id": "uexam_69ef637b56650_pnHNv7cv4W",
       "title": "（2024年12月）中国营养学会三级真题-技能",
       "importedAt": "2026-04-27T14:02:42.518Z",
-      "path": "data/exams/uexam_69ef637b56650_pnHNv7cv4W.json"
+      "path": "data/exams/uexam_69ef637b56650_pnHNv7cv4W.json",
+      "moduleId": "sim"
     },
     {
       "id": "uexam_69ef638c48679_7jVe8ptaln",
       "title": "（2024年9月）中国营养学会三级真题-理论",
       "importedAt": "2026-04-27T14:03:41.900Z",
-      "path": "data/exams/uexam_69ef638c48679_7jVe8ptaln.json"
+      "path": "data/exams/uexam_69ef638c48679_7jVe8ptaln.json",
+      "moduleId": "sim"
     },
     {
       "id": "uexam_69ef63aa48a26_rdMNNfbWoX",
       "title": "（2024年9月）中国营养学会三级真题-技能",
       "importedAt": "2026-04-27T14:04:19.582Z",
-      "path": "data/exams/uexam_69ef63aa48a26_rdMNNfbWoX.json"
+      "path": "data/exams/uexam_69ef63aa48a26_rdMNNfbWoX.json",
+      "moduleId": "sim"
     },
     {
       "id": "uexam_69ef63bc89364_cLJvd7Ny9x",
       "title": "（2024年6月）中国营养学会三级真题-理论",
       "importedAt": "2026-04-27T14:05:21.762Z",
-      "path": "data/exams/uexam_69ef63bc89364_cLJvd7Ny9x.json"
+      "path": "data/exams/uexam_69ef63bc89364_cLJvd7Ny9x.json",
+      "moduleId": "sim"
     },
     {
       "id": "uexam_69ef63df0658b_6XnHTyDr4z",
       "title": "（2024年6月）中国营养学会三级真题-技能",
       "importedAt": "2026-04-27T14:06:07.827Z",
-      "path": "data/exams/uexam_69ef63df0658b_6XnHTyDr4z.json"
+      "path": "data/exams/uexam_69ef63df0658b_6XnHTyDr4z.json",
+      "moduleId": "sim"
     },
     {
       "id": "uexam_69ef63fee8bb9_aOL1fb7uG4",
       "title": "（2024年3月）中国营养学会三级真题-理论",
       "importedAt": "2026-04-27T14:06:55.871Z",
-      "path": "data/exams/uexam_69ef63fee8bb9_aOL1fb7uG4.json"
+      "path": "data/exams/uexam_69ef63fee8bb9_aOL1fb7uG4.json",
+      "moduleId": "sim"
     },
     {
       "id": "uexam_69ef642280aaa_oXUd6EUpXR",
       "title": "（2024年3月）中国营养学会三级真题-技能",
       "importedAt": "2026-04-27T14:07:48.272Z",
-      "path": "data/exams/uexam_69ef642280aaa_oXUd6EUpXR.json"
+      "path": "data/exams/uexam_69ef642280aaa_oXUd6EUpXR.json",
+      "moduleId": "sim"
     },
     {
       "id": "uexam_69ef643865ab8_HRWOZledxX",
       "title": "（2023年10月）中国营养学会三级真题-理论",
       "importedAt": "2026-04-27T14:08:36.767Z",
-      "path": "data/exams/uexam_69ef643865ab8_HRWOZledxX.json"
+      "path": "data/exams/uexam_69ef643865ab8_HRWOZledxX.json",
+      "moduleId": "sim"
     },
     {
       "id": "uexam_69ef645e73756_nsSXCBuEMC",
       "title": "（2023年7月）中国营养学会三级真题-理论",
       "importedAt": "2026-04-27T14:09:30.802Z",
-      "path": "data/exams/uexam_69ef645e73756_nsSXCBuEMC.json"
+      "path": "data/exams/uexam_69ef645e73756_nsSXCBuEMC.json",
+      "moduleId": "sim"
     },
     {
       "id": "uexam_69ef64832c650_HdsVIIxf99",
       "title": "（2023年7月）中国营养学会三级真题-技能",
       "importedAt": "2026-04-27T14:10:36.358Z",
-      "path": "data/exams/uexam_69ef64832c650_HdsVIIxf99.json"
+      "path": "data/exams/uexam_69ef64832c650_HdsVIIxf99.json",
+      "moduleId": "sim"
     },
     {
       "id": "uexam_69ef6492bed3e_NvstO0HQWz",
       "title": "（2023年3月）中国营养学会三级真题-理论",
       "importedAt": "2026-04-27T14:11:15.862Z",
-      "path": "data/exams/uexam_69ef6492bed3e_NvstO0HQWz.json"
+      "path": "data/exams/uexam_69ef6492bed3e_NvstO0HQWz.json",
+      "moduleId": "sim"
     },
     {
       "id": "uexam_69ef64bd0b409_ONSslNhHBV",
       "title": "（2025年3月）中国营养学会三级真题-技能",
       "importedAt": "2026-04-27T14:00:58.497Z",
-      "path": "data/exams/uexam_69ef64bd0b409_ONSslNhHBV.json"
+      "path": "data/exams/uexam_69ef64bd0b409_ONSslNhHBV.json",
+      "moduleId": "sim"
     },
     {
       "id": "uexam_69ef64eeea1fa_eRzjWFeVkT",
       "title": "（2024年12月）中国营养学会三级真题-理论",
       "importedAt": "2026-04-27T14:01:50.569Z",
-      "path": "data/exams/uexam_69ef64eeea1fa_eRzjWFeVkT.json"
+      "path": "data/exams/uexam_69ef64eeea1fa_eRzjWFeVkT.json",
+      "moduleId": "sim"
     },
     {
       "id": "uexam_69ef6521e6cc7_BpDWFgyyXV",
       "title": "（2023年3月）中国营养学会三级真题-技能",
       "importedAt": "2026-04-27T14:11:56.330Z",
-      "path": "data/exams/uexam_69ef6521e6cc7_BpDWFgyyXV.json"
+      "path": "data/exams/uexam_69ef6521e6cc7_BpDWFgyyXV.json",
+      "moduleId": "sim"
     },
     {
       "id": "uexam_69ef6538cd0d5_dKegzYUGjT",
       "title": "（2022年5月）中国营养学会三级真题-理论",
       "importedAt": "2026-04-27T14:12:37.018Z",
-      "path": "data/exams/uexam_69ef6538cd0d5_dKegzYUGjT.json"
+      "path": "data/exams/uexam_69ef6538cd0d5_dKegzYUGjT.json",
+      "moduleId": "sim"
+    },
+    {
+      "id": "uexam_6a22d92616458_jbQsQAsXxu",
+      "title": "（2023年10月）中国营养学会三级真题-技能",
+      "importedAt": "2026-06-05T14:29:06.924Z",
+      "path": "data/exams/uexam_6a22d92616458_jbQsQAsXxu.json",
+      "moduleId": "sim"
+    },
+    {
+      "id": "uexam_6a22dd5653f2b_T0MdkV4TCS",
+      "title": "跟章-相关法律、法规（中国营养学会）",
+      "importedAt": "2026-06-05T14:30:46.798Z",
+      "path": "data/exams/uexam_6a22dd5653f2b_T0MdkV4TCS.json"
     }
   ]
 }

@@ -3204,5 +3204,6 @@
     "questionCount": 70,
     "leafQuestionCount": 70,
     "totalConfiguredScore": 70
-  }
+  },
+  "moduleId": "sim"
 }

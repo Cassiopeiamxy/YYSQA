@@ -25,10 +25,12 @@ import { dirname, join, isAbsolute, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { normalizeExamPayload } from "./normalize-xiaoE.mjs";
 import { extractTitleFromExamResultConf } from "./exam-conf.mjs";
+import { localizeExamImages } from "./image-localizer.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = join(__dirname, "..");
 const dataDir = join(root, "data", "exams");
+const publicDir = join(root, "public");
 /** 与前端静态站一致，构建/开发时从 /exams/ 读取题库 */
 const publicExamsDir = join(root, "public", "exams");
 const rawDir = join(root, "data", "sources");
@@ -167,7 +169,7 @@ async function importPayload(
     }
   }
 
-  const record = {
+  let record = {
     id,
     title: finalTitle,
     sourceUrl: sourceLabel && sourceLabel.startsWith("http") ? sourceLabel : null,
@@ -183,6 +185,8 @@ async function importPayload(
     },
     ...(resolvedModuleId ? { moduleId: resolvedModuleId } : {})
   };
+
+  record = await localizeExamImages(record, { publicDir });
 
   const recordJson = JSON.stringify(record, null, 2);
   await mkdir(dataDir, { recursive: true });

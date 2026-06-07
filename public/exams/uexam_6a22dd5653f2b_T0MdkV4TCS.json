@@ -1,0 +1,725 @@
+{
+  "id": "uexam_6a22dd5653f2b_T0MdkV4TCS",
+  "title": "跟章-相关法律、法规（中国营养学会）",
+  "sourceUrl": "https://appa8aiyxhk5189.h5.tcm.xiaoeknow.com/xe.exam.question_list/1.0.0?app_id=appA8AIyXhk5189&content_app_id=&exam_id=ex_6904b36d7c19f_GsCwmWkX&uexam_id=uexam_6a22dd5653f2b_T0MdkV4TCS&is_analysis_page=1",
+  "sourceConfUrl": "https://appa8aiyxhk5189.h5.tcm.xiaoeknow.com/xe.exam.result.conf/1.0.0?exam_id=ex_6904b36d7c19f_GsCwmWkX&app_id=appA8AIyXhk5189",
+  "sourceNote": "import",
+  "importedAt": "2026-06-05T14:30:46.798Z",
+  "questions": [
+    {
+      "id": "qs_6900b90e2b2af_8cP2kjRq0A23",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 1,
+      "stem": "<p>《中华人民共和国食品安全法》规定，食品安全工作实行（ &nbsp;），建立科学、严格的监督管理制度</p>",
+      "stemText": "《中华人民共和国食品安全法》规定，食品安全工作实行（ &nbsp;），建立科学、严格的监督管理制度",
+      "options": [
+        {
+          "id": "op_90006900b90e28c08_M0IH",
+          "text": "<p>预防为主、风险管理、全程控制、社会共治</p>",
+          "textPlain": "预防为主、风险管理、全程控制、社会共治",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b90e28c54_SN7H",
+          "text": "<p>预防为主、重点控制、全面监管、政府主导</p>",
+          "textPlain": "预防为主、重点控制、全面监管、政府主导",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b90e28c9d_FSvJ",
+          "text": "<p>风险评估、分类管理、重点监督、企业负责</p>",
+          "textPlain": "风险评估、分类管理、重点监督、企业负责",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b90e28ce5_8Vsa",
+          "text": "<p>源头治理、风险防控、多元参与、行业自律</p>",
+          "textPlain": "源头治理、风险防控、多元参与、行业自律",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b90e28c08_M0IH"
+      ],
+      "correctAnswer": "op_90006900b90e28c08_M0IH",
+      "analysis": "<p>《中华人民共和国食品安全法》第三条明确规定，食品安全工作实行预防为主、风险管理、全程控制、社会共治，建立科学、严格的监督管理制度。这样的原则强调从源头预防，对风险进行科学管理，对食品生产经营全过程把控，并鼓励全社会共同参与食品安全治理。所以 A 选项正确。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b90e2af99_9vlCsd7P0A34",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 2,
+      "stem": "<p>食品生产经营者应当依照法律、法规和食品安全标准从事生产经营活动，对（ &nbsp;）负责，保证食品安全</p>",
+      "stemText": "食品生产经营者应当依照法律、法规和食品安全标准从事生产经营活动，对（ &nbsp;）负责，保证食品安全",
+      "options": [
+        {
+          "id": "op_90006900b90e29eb2_SQra",
+          "text": "<p>社会</p>",
+          "textPlain": "社会",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b90e29ee5_YgRD",
+          "text": "<p>公众</p>",
+          "textPlain": "公众",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b90e29f3b_UDH0",
+          "text": "<p>消费者</p>",
+          "textPlain": "消费者",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b90e29f87_Kh1L",
+          "text": "<p>以上都对</p>",
+          "textPlain": "以上都对",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b90e29f87_Kh1L"
+      ],
+      "correctAnswer": "op_90006900b90e29f87_Kh1L",
+      "analysis": "<p>食品生产经营者有责任依照相关法律法规和标准开展生产经营，其行为对社会、公众、消费者都产生影响，要对他们负责，确保食品安全。所以食品生产经营者需对社会、公众、消费者负责，D 选项正确。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b90e2b843_uWEL9ciu0A3",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 3,
+      "stem": "<p>以下哪种情况，食品生产经营者不需要承担民事赔偿责任（ &nbsp;）</p>",
+      "stemText": "以下哪种情况，食品生产经营者不需要承担民事赔偿责任（ &nbsp;）",
+      "options": [
+        {
+          "id": "op_90006900b90e266b3_EDjI",
+          "text": "<p>生产不符合食品安全标准的食品</p>",
+          "textPlain": "生产不符合食品安全标准的食品",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b90e26702_u5Re",
+          "text": "<p>销售明知是不符合食品安全标准的食品</p>",
+          "textPlain": "销售明知是不符合食品安全标准的食品",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b90e2674f_FiFT",
+          "text": "<p>食品存在质量问题但未造成消费者人身伤害</p>",
+          "textPlain": "食品存在质量问题但未造成消费者人身伤害",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b90e2679a_mrDN",
+          "text": "<p>食品的标签、说明书存在不影响食品安全且不会对消费者造成误导的瑕疵</p>",
+          "textPlain": "食品的标签、说明书存在不影响食品安全且不会对消费者造成误导的瑕疵",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b90e2679a_mrDN"
+      ],
+      "correctAnswer": "op_90006900b90e2679a_mrDN",
+      "analysis": "<p>生产不符合食品安全标准的食品或销售明知是不符合食品安全标准的食品，消费者除要求赔偿损失外，还可向生产者或销售者要求支付价款十倍或者损失三倍的赔偿金；食品存在质量问题即便未造成消费者人身伤害，也可能因不符合约定等需承担民事责任。但食品的标签、说明书存在不影响食品安全且不会对消费者造成误导的瑕疵的，生产经营者不需要承担民事赔偿责任。所以 D 选项正确。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b90e2af13_9NieGiL30A36",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 4,
+      "stem": "<p>被吊销许可证的食品生产经营者及其法定代表人、直接负责的主管人员和其他直接责任人员自处罚决定作出之日起（ &nbsp;）内不得申请食品生产经营许可，或者从事食品生产经营管理工作、担任食品生产经营企业食品安全管理人员</p>",
+      "stemText": "被吊销许可证的食品生产经营者及其法定代表人、直接负责的主管人员和其他直接责任人员自处罚决定作出之日起（ &nbsp;）内不得申请食品生产经营许可，或者从事食品生产经营管理工作、担任食品生产经营企业食品安全管理人员",
+      "options": [
+        {
+          "id": "op_90006900b90e2a20a_qID3",
+          "text": "<p>一年</p>",
+          "textPlain": "一年",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b90e2a258_Spsb",
+          "text": "<p>三年</p>",
+          "textPlain": "三年",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b90e2a2a7_cNkS",
+          "text": "<p>五年</p>",
+          "textPlain": "五年",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b90e2a2cd_763Z",
+          "text": "<p>十年</p>",
+          "textPlain": "十年",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b90e2a2a7_cNkS"
+      ],
+      "correctAnswer": "op_90006900b90e2a2a7_cNkS",
+      "analysis": "<p>《食品安全法》规定，被吊销许可证的食品生产经营者及其法定代表人、直接负责的主管人员和其他直接责任人员自处罚决定作出之日起五年内不得申请食品生产经营许可，或者从事食品生产经营管理工作、担任食品生产经营企业食品安全管理人员，以加强对食品行业违法违规行为的惩处力度。所以 C 选项正确。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b90e2b7b4_mok5GkqF0A5",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 5,
+      "stem": "<p>《食品添加剂使用标准》属于（ &nbsp;）</p>",
+      "stemText": "《食品添加剂使用标准》属于（ &nbsp;）",
+      "options": [
+        {
+          "id": "op_90006900b90e26a2e_VPe9",
+          "text": "<p>食品安全国家标准</p>",
+          "textPlain": "食品安全国家标准",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b90e26a7d_N3J9",
+          "text": "<p>食品安全行业标准</p>",
+          "textPlain": "食品安全行业标准",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b90e26acd_4Tq4",
+          "text": "<p>食品安全地方标准</p>",
+          "textPlain": "食品安全地方标准",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b90e26b18_sZu1",
+          "text": "<p>企业标准</p>",
+          "textPlain": "企业标准",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b90e26a2e_VPe9"
+      ],
+      "correctAnswer": "op_90006900b90e26a2e_VPe9",
+      "analysis": "<p>《食品添加剂使用标准》是由国家统一制定，对食品添加剂的使用范围、使用量等作出规范，属于食品安全国家标准，旨在保障全国范围内食品添加剂使用的安全性和规范性。所以 A 选项正确。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b90e2ad91_HPzbHruW0A42",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 6,
+      "stem": "<p>进口的预包装食品应当有中文标签、中文说明书。标签、说明书应当符合《食品安全法》以及我国其他有关法律、行政法规的规定和食品安全国家标准的要求，载明食品的原产地以及境内（ &nbsp;）的名称、地址、联系方式</p>",
+      "stemText": "进口的预包装食品应当有中文标签、中文说明书。标签、说明书应当符合《食品安全法》以及我国其他有关法律、行政法规的规定和食品安全国家标准的要求，载明食品的原产地以及境内（ &nbsp;）的名称、地址、联系方式",
+      "options": [
+        {
+          "id": "op_90006900b90e2ac07_dvHz",
+          "text": "<p>生产者</p>",
+          "textPlain": "生产者",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b90e2ac53_KwH9",
+          "text": "<p>销售者</p>",
+          "textPlain": "销售者",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b90e2ac9c_IJAj",
+          "text": "<p>进口商</p>",
+          "textPlain": "进口商",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b90e2ace5_iqR4",
+          "text": "<p>代理商</p>",
+          "textPlain": "代理商",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b90e2ac9c_IJAj"
+      ],
+      "correctAnswer": "op_90006900b90e2ac9c_IJAj",
+      "analysis": "<p>进口预包装食品的标签、说明书需载明食品原产地以及境内进口商的名称、地址、联系方式，以便在出现食品安全问题时能够追溯和明确责任主体。所以 C 选项正确。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b90e2b4e1_WicbAAWW0A15",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 7,
+      "stem": "<p>食品检验实行（ &nbsp;）负责制</p>",
+      "stemText": "食品检验实行（ &nbsp;）负责制",
+      "options": [
+        {
+          "id": "op_90006900b90e27c58_NC9S",
+          "text": "<p>食品检验机构</p>",
+          "textPlain": "食品检验机构",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b90e27ca6_sIX5",
+          "text": "<p>检验人</p>",
+          "textPlain": "检验人",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b90e27cef_wB6x",
+          "text": "<p>食品检验机构与检验人</p>",
+          "textPlain": "食品检验机构与检验人",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b90e27d39_D2fl",
+          "text": "<p>食品安全监督管理部门</p>",
+          "textPlain": "食品安全监督管理部门",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b90e27cef_wB6x"
+      ],
+      "correctAnswer": "op_90006900b90e27cef_wB6x",
+      "analysis": "<p>食品检验实行食品检验机构与检验人负责制，食品检验机构和检验人需对出具的检验报告负责，保证检验数据和结论的客观、准确。所以 C 选项正确。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b90e2ae1f_CfOvNzlQ0A40",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 8,
+      "stem": "<p>违反《食品安全法》规定，在广告中对食品作虚假宣传，欺骗消费者，或者发布未取得批准文件、广告内容与批准文件不一致的保健食品广告的，依照（ &nbsp;）的规定给予处罚</p>",
+      "stemText": "违反《食品安全法》规定，在广告中对食品作虚假宣传，欺骗消费者，或者发布未取得批准文件、广告内容与批准文件不一致的保健食品广告的，依照（ &nbsp;）的规定给予处罚",
+      "options": [
+        {
+          "id": "op_90006900b90e2a8b6_Eyfy",
+          "text": "<p>中华人民共和国广告法》</p>",
+          "textPlain": "中华人民共和国广告法》",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b90e2a903_IfaB",
+          "text": "<p>《中华人民共和国消费者权益保护法》</p>",
+          "textPlain": "《中华人民共和国消费者权益保护法》",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b90e2a94e_s2kJ",
+          "text": "<p>《中华人民共和国产品质量法》</p>",
+          "textPlain": "《中华人民共和国产品质量法》",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b90e2a997_fBtJ",
+          "text": "<p>《中华人民共和国刑法》</p>",
+          "textPlain": "《中华人民共和国刑法》",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b90e2a8b6_Eyfy"
+      ],
+      "correctAnswer": "op_90006900b90e2a8b6_Eyfy",
+      "analysis": "<p>涉及食品广告虚假宣传等问题，应依照《中华人民共和国广告法》的规定给予处罚，因为广告法专门对广告活动包括食品广告进行规范。所以 A 选项正确。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b90e2b88d_SZH0Ymg80A2",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 9,
+      "stem": "<p>明知从事无证生产经营食品行为，仍为其提供生产经营场所或者其他条件的，由县级以上人民政府食品安全监督管理部门责令停止违法行为，没收违法所得，并处（ &nbsp;）罚款</p>",
+      "stemText": "明知从事无证生产经营食品行为，仍为其提供生产经营场所或者其他条件的，由县级以上人民政府食品安全监督管理部门责令停止违法行为，没收违法所得，并处（ &nbsp;）罚款",
+      "options": [
+        {
+          "id": "op_90006900b90e264c2_AgmH",
+          "text": "<p>五万元以上十万元以下</p>",
+          "textPlain": "五万元以上十万元以下",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b90e26514_UMfa",
+          "text": "<p>一万元以上五万元以下</p>",
+          "textPlain": "一万元以上五万元以下",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b90e2655f_rvwh",
+          "text": "<p>五千元以上五万元以下</p>",
+          "textPlain": "五千元以上五万元以下",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b90e265a7_uKIe",
+          "text": "<p>三千元以上三万元以下</p>",
+          "textPlain": "三千元以上三万元以下",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b90e2655f_rvwh"
+      ],
+      "correctAnswer": "op_90006900b90e2655f_rvwh",
+      "analysis": "<p>明知他人无证生产经营食品仍提供条件的，由县级以上人民政府食品安全监督管理部门责令停止违法行为，没收违法所得，并处五千元以上五万元以下罚款，以此打击为无证食品生产经营提供便利的行为。所以 C 选项正确。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b90e2b01f_1gyHL90v0A32",
+      "type": "single",
+      "typeRaw": 0,
+      "sort": 10,
+      "stem": "<p>食品生产企业应当建立食品出厂检验记录制度，查验出厂食品的检验合格证和安全状况，如实记录食品的名称、规格、数量、生产日期、生产批号、检验合格证号、购货者名称及联系方式、销售日期等内容，并保存相关凭证。记录和凭证保存期限不得少于产品保质期满后（ &nbsp;）；没有明确保质期的，保存期限不得少于（ &nbsp;）</p>",
+      "stemText": "食品生产企业应当建立食品出厂检验记录制度，查验出厂食品的检验合格证和安全状况，如实记录食品的名称、规格、数量、生产日期、生产批号、检验合格证号、购货者名称及联系方式、销售日期等内容，并保存相关凭证。记录和凭证保存期限不得少于产品保质期满后（ &nbsp;）；没有明确保质期的，保存期限不得少于（ &nbsp;）",
+      "options": [
+        {
+          "id": "op_90006900b90e29b02_lWRt",
+          "text": "<p>三个月，一年</p>",
+          "textPlain": "三个月，一年",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b90e29b5a_YUkB",
+          "text": "<p>六个月，二年</p>",
+          "textPlain": "六个月，二年",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b90e29ba5_s14i",
+          "text": "<p>九个月，三年</p>",
+          "textPlain": "九个月，三年",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b90e29bf4_fqUg",
+          "text": "<p>一年，五年</p>",
+          "textPlain": "一年，五年",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b90e29b5a_YUkB"
+      ],
+      "correctAnswer": "op_90006900b90e29b5a_YUkB",
+      "analysis": "<p>食品生产企业食品出厂检验记录和凭证保存期限不得少于产品保质期满后六个月；没有明确保质期的，保存期限不得少于二年，以便在需要时对产品质量安全进行追溯和查证。所以 B 选项正确。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b90e26016_7HJ2A6xK1A9",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 11,
+      "stem": "<p>食品安全标准应当包括下列哪些内容（ &nbsp;）</p>",
+      "stemText": "食品安全标准应当包括下列哪些内容（ &nbsp;）",
+      "options": [
+        {
+          "id": "op_90006900b90e250ac_MEdC",
+          "text": "<p>食品、食品添加剂、食品相关产品中的致病性微生物，农药残留、兽药残留、生物毒素、重金属等污染物质以及其他危害人体健康物质的限量规定</p>",
+          "textPlain": "食品、食品添加剂、食品相关产品中的致病性微生物，农药残留、兽药残留、生物毒素、重金属等污染物质以及其他危害人体健康物质的限量规定",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b90e2510a_LiGT",
+          "text": "<p>食品添加剂的品种、使用范围、用量</p>",
+          "textPlain": "食品添加剂的品种、使用范围、用量",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b90e25156_5r4W",
+          "text": "<p>专供婴幼儿和其他特定人群的主辅食品的营养成分要求</p>",
+          "textPlain": "专供婴幼儿和其他特定人群的主辅食品的营养成分要求",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b90e2519f_p9zE",
+          "text": "<p>对与卫生、营养等食品安全要求有关的标签、标志、说明书的要求</p>",
+          "textPlain": "对与卫生、营养等食品安全要求有关的标签、标志、说明书的要求",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b90e250ac_MEdC",
+        "op_90006900b90e2510a_LiGT",
+        "op_90006900b90e25156_5r4W",
+        "op_90006900b90e2519f_p9zE"
+      ],
+      "correctAnswer": [
+        "op_90006900b90e250ac_MEdC",
+        "op_90006900b90e2510a_LiGT",
+        "op_90006900b90e25156_5r4W",
+        "op_90006900b90e2519f_p9zE"
+      ],
+      "analysis": "<p>食品安全标准涵盖多方面内容，包括对食品及相关产品中危害人体健康物质的限量规定，确保食品安全；对食品添加剂品种、使用范围和用量的规范，保证添加剂使用安全合理；对专供特定人群主辅食品营养成分要求，满足特殊人群营养需求；以及对食品标签、标志、说明书与食品安全有关要求的规定，保障消费者知情权。所以 ABCD 均正确。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b90e260ce_cJSta5no1A7",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 12,
+      "stem": "<p>食品生产经营企业应当建立健全食品安全管理制度，对职工进行食品安全知识培训，加强食品检验工作，依法从事生产经营活动。食品生产经营企业的主要负责人应当落实企业食品安全管理制度，对本企业的食品安全工作（ &nbsp;）</p>",
+      "stemText": "食品生产经营企业应当建立健全食品安全管理制度，对职工进行食品安全知识培训，加强食品检验工作，依法从事生产经营活动。食品生产经营企业的主要负责人应当落实企业食品安全管理制度，对本企业的食品安全工作（ &nbsp;）",
+      "options": [
+        {
+          "id": "op_90006900b90e24cd9_7R7Z",
+          "text": "<p>全面负责</p>",
+          "textPlain": "全面负责",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b90e24d34_2Hy3",
+          "text": "<p>承担主要责任</p>",
+          "textPlain": "承担主要责任",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b90e24d86_Bp3f",
+          "text": "<p>承担直接责任</p>",
+          "textPlain": "承担直接责任",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b90e24dd3_wtdN",
+          "text": "<p>承担间接责任</p>",
+          "textPlain": "承担间接责任",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b90e24cd9_7R7Z",
+        "op_90006900b90e24d34_2Hy3"
+      ],
+      "correctAnswer": [
+        "op_90006900b90e24cd9_7R7Z",
+        "op_90006900b90e24d34_2Hy3"
+      ],
+      "analysis": "<p>食品生产经营企业主要负责人应落实企业食品安全管理制度，对本企业食品安全工作全面负责并承担主要责任，明确主要负责人在食品安全管理中的核心地位和责任。所以 AB 选项正确。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b90e25dfd_qUXSK2UH1A15",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 13,
+      "stem": "<p>县级以上人民政府食品安全监督管理部门履行食品安全监督管理职责，有权采取下列哪些措施，对生产经营者遵守本法的情况进行监督检查（ &nbsp;）</p>",
+      "stemText": "县级以上人民政府食品安全监督管理部门履行食品安全监督管理职责，有权采取下列哪些措施，对生产经营者遵守本法的情况进行监督检查（ &nbsp;）",
+      "options": [
+        {
+          "id": "op_90006900b90e25bcd_SW6J",
+          "text": "<p>进入生产经营场所实施现场检查</p>",
+          "textPlain": "进入生产经营场所实施现场检查",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b90e25c35_BViN",
+          "text": "<p>对生产经营的食品、食品添加剂、食品相关产品进行抽样检验</p>",
+          "textPlain": "对生产经营的食品、食品添加剂、食品相关产品进行抽样检验",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b90e25c81_HYrZ",
+          "text": "<p>查阅、复制有关合同、票据、账簿以及其他有关资料</p>",
+          "textPlain": "查阅、复制有关合同、票据、账簿以及其他有关资料",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b90e25cee_qQRM",
+          "text": "<p>查封、扣押有证据证明不符合食品安全标准或者有证据证明存在安全隐患以及用于违法生产经营的食品、食品添加剂、食品相关产品</p>",
+          "textPlain": "查封、扣押有证据证明不符合食品安全标准或者有证据证明存在安全隐患以及用于违法生产经营的食品、食品添加剂、食品相关产品",
+          "isCorrect": true
+        }
+      ],
+      "correctIds": [
+        "op_90006900b90e25bcd_SW6J",
+        "op_90006900b90e25c35_BViN",
+        "op_90006900b90e25c81_HYrZ",
+        "op_90006900b90e25cee_qQRM"
+      ],
+      "correctAnswer": [
+        "op_90006900b90e25bcd_SW6J",
+        "op_90006900b90e25c35_BViN",
+        "op_90006900b90e25c81_HYrZ",
+        "op_90006900b90e25cee_qQRM"
+      ],
+      "analysis": "<p>县级以上人民政府食品安全监督管理部门为履行职责，有权进入生产经营场所现场检查，直观了解生产经营情况；对相关产品抽样检验，检测其是否符合食品安全标准；查阅、复制相关合同、票据、账簿等资料，掌握生产经营信息；查封、扣押不符合标准或存在隐患及用于违法生产经营的产品，防止问题食品流入市场。所以 ABCD 均正确。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b90e261de_eGm3tEKw1A3",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 14,
+      "stem": "<p>消费者因不符合食品安全标准的食品受到损害的，可以向（ &nbsp;）要求赔偿损失</p>",
+      "stemText": "消费者因不符合食品安全标准的食品受到损害的，可以向（ &nbsp;）要求赔偿损失",
+      "options": [
+        {
+          "id": "op_90006900b90e24273_mbOj",
+          "text": "<p>生产者</p>",
+          "textPlain": "生产者",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b90e242d8_urdr",
+          "text": "<p>销售者</p>",
+          "textPlain": "销售者",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b90e2433e_D0Df",
+          "text": "<p>广告经营者</p>",
+          "textPlain": "广告经营者",
+          "isCorrect": false
+        },
+        {
+          "id": "op_90006900b90e243a3_t7LF",
+          "text": "<p>认证机构</p>",
+          "textPlain": "认证机构",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b90e24273_mbOj",
+        "op_90006900b90e242d8_urdr"
+      ],
+      "correctAnswer": [
+        "op_90006900b90e24273_mbOj",
+        "op_90006900b90e242d8_urdr"
+      ],
+      "analysis": "<p>消费者因不符合食品安全标准的食品受到损害的，可以向生产者或者销售者要求赔偿损失，这是基于食品生产和销售环节与消费者直接关联，便于消费者维权。广告经营者和认证机构在特定情形下可能承担连带责任，但消费者首先可向生产者或销售者索赔。所以 AB 选项正确。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    },
+    {
+      "id": "qs_6900b90e2619b_cHDBl4vw1A4",
+      "type": "multi",
+      "typeRaw": 1,
+      "sort": 15,
+      "stem": "<p>国家对（ &nbsp;）等特殊食品实行严格监督管理</p>",
+      "stemText": "国家对（ &nbsp;）等特殊食品实行严格监督管理",
+      "options": [
+        {
+          "id": "op_90006900b90e2451d_flqa",
+          "text": "<p>保健食品</p>",
+          "textPlain": "保健食品",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b90e24592_0kEY",
+          "text": "<p>特殊医学用途配方食品</p>",
+          "textPlain": "特殊医学用途配方食品",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b90e245f8_oHH0",
+          "text": "<p>婴幼儿配方食品</p>",
+          "textPlain": "婴幼儿配方食品",
+          "isCorrect": true
+        },
+        {
+          "id": "op_90006900b90e2465a_6Ns1",
+          "text": "<p>绿色食品</p>",
+          "textPlain": "绿色食品",
+          "isCorrect": false
+        }
+      ],
+      "correctIds": [
+        "op_90006900b90e2451d_flqa",
+        "op_90006900b90e24592_0kEY",
+        "op_90006900b90e245f8_oHH0"
+      ],
+      "correctAnswer": [
+        "op_90006900b90e2451d_flqa",
+        "op_90006900b90e24592_0kEY",
+        "op_90006900b90e245f8_oHH0"
+      ],
+      "analysis": "<p>国家对保健食品、特殊医学用途配方食品、婴幼儿配方食品等特殊食品实行严格监督管理，因为这些食品涉及特定人群健康，如保健食品针对特定保健功能需求人群，特殊医学用途配方食品针对病人等特殊医学状况人群，婴幼儿配方食品针对婴幼儿，其质量安全至关重要。绿色食品是遵循可持续发展原则，按照特定生产方式生产，经专门机构认定的无污染的安全、优质、营养类食品，不属于严格监管的特殊食品范畴。所以 ABC 选项正确。</p>",
+      "questionScore": 2,
+      "omitScoreRule": [
+        {
+          "omit": -1,
+          "score": 0
+        }
+      ],
+      "disorderMatch": 0,
+      "isMaterial": false
+    }
+  ],
+  "scoring": {
+    "exam": {
+      "fullScore": null,
+      "passScore": null
+    },
+    "fromQuestions": {
+      "leafQuestionCount": 15,
+      "totalConfiguredScore": 30
+    }
+  },
+  "_stats": {
+    "questionCount": 15,
+    "leafQuestionCount": 15,
+    "totalConfiguredScore": 30
+  }
+}

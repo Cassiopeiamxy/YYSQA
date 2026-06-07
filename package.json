@@ -6,6 +6,8 @@
     "import": "node scripts/import-exam.mjs",
     "import:all": "node scripts/batch-import.mjs",
     "sync:web": "node scripts/sync-web-exams.mjs",
+    "images:localize": "node scripts/localize-existing-images.mjs",
+    "pdf:sim": "python scripts/export-all-questions-pdf.py",
     "dev": "vite",
     "dev:host": "vite --host",
     "pwa:icons": "node scripts/generate-pwa-icons.mjs",
